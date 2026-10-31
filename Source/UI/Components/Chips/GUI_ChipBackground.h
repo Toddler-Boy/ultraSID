@@ -2,8 +2,6 @@
 
 #include <JuceHeader.h>
 
-#include "ultra-shared/Helpers/MipMap.h"
-
 //-----------------------------------------------------------------------------
 
 class GUI_ChipBackground final : public juce::Component
@@ -21,7 +19,7 @@ public:
 private:
 	std::vector<juce::Component*>	indentationComponents;
 
-	MipMap		background;
+	gin::MipMap	background;
 	bool		digiVisible = false;
 
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_ChipBackground )

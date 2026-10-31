@@ -95,14 +95,17 @@ public:
 		if ( tuneExporter->getNumWorkEntries () == 0 )
 			return quit ();
 
-		juce::NativeMessageBox::showYesNoBox ( juce::MessageBoxIconType::WarningIcon,
-			strings->get ( "quit/title" ), strings->get ( "quit/message" ),
-			nullptr,
-			juce::ModalCallbackFunction::create ( [] ( int r )
+		quitBox = juce::NativeMessageBox::showScopedAsync ( juce::MessageBoxOptions ()
+															.withIconType ( juce::MessageBoxIconType::WarningIcon )
+															.withTitle ( strings->get ( "quit/title" ) )
+															.withMessage ( strings->get ( "quit/message" ) )
+															.withButton ( TRANS ( "Yes" ), 1 )
+															.withButton ( TRANS ( "No" ), 0 ),
+			[] ( int r )
 			{
 				if ( r == 1 )
 					quit ();
-			} )
+			}
 		);
 	}
 	//-----------------------------------------------------------------------------
@@ -290,6 +293,8 @@ private:
 
 	juce::SharedResourcePointer<TuneExporter>	tuneExporter;
 	juce::SharedResourcePointer<Strings>		strings;
+
+	juce::ScopedMessageBox	quitBox;
 };
 //-----------------------------------------------------------------------------
 

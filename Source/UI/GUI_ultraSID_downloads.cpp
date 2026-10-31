@@ -20,15 +20,18 @@ void GUI_ultraSID::startFullInstall ()
 		return;
 	}
 
-	juce::NativeMessageBox::showYesNoBox ( juce::MessageBoxIconType::WarningIcon,
-		strings->get ( "install/replace_title" ),
-		strings->get ( "install/replace_message" ).replace ( "{}", roots.hvsc.getFullPathName () ),
-		this,
-		juce::ModalCallbackFunction::create ( [ safe = juce::Component::SafePointer<GUI_ultraSID> ( this ) ] ( int r )
+	replaceBox = juce::NativeMessageBox::showScopedAsync ( juce::MessageBoxOptions ()
+															.withIconType ( juce::MessageBoxIconType::WarningIcon )
+															.withTitle ( strings->get ( "install/replace_title" ) )
+															.withMessage ( strings->get ( "install/replace_message" ).replace ( "{}", roots.hvsc.getFullPathName () ) )
+															.withButton ( TRANS ( "Yes" ), 1 )
+															.withButton ( TRANS ( "No" ), 0 )
+															.withAssociatedComponent ( this ),
+		[ this ] ( int r )
 		{
-			if ( r == 1 && safe != nullptr )
-				safe->hvscInstaller.downloadFull ();
-		} )
+			if ( r == 1 )
+				hvscInstaller.downloadFull ();
+		}
 	);
 }
 //-----------------------------------------------------------------------------

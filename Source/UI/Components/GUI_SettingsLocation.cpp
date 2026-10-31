@@ -85,15 +85,18 @@ GUI_SettingsLocation::GUI_SettingsLocation ( const juce::String& setName, const 
 				return;
 			}
 
-			juce::NativeMessageBox::showYesNoBox ( juce::MessageBoxIconType::WarningIcon,
-				strings->get ( "settings/move-title" ),
-				strings->get ( "settings/move-message" ).replace ( "{}", dst.getFullPathName () ),
-				this,
-				juce::ModalCallbackFunction::create ( [ safe = juce::Component::SafePointer<GUI_SettingsLocation> ( this ), src, dst ] ( int r )
+			moveBox = juce::NativeMessageBox::showScopedAsync ( juce::MessageBoxOptions ()
+																.withIconType ( juce::MessageBoxIconType::WarningIcon )
+																.withTitle ( strings->get ( "settings/move-title" ) )
+																.withMessage ( strings->get ( "settings/move-message" ).replace ( "{}", dst.getFullPathName () ) )
+																.withButton ( TRANS ( "Yes" ), 1 )
+																.withButton ( TRANS ( "No" ), 0 )
+																.withAssociatedComponent ( this ),
+				[ this, src, dst ] ( int r )
 				{
-					if ( r == 1 && safe != nullptr )
-						safe->moveTo ( src, dst );
-				} )
+					if ( r == 1 )
+						moveTo ( src, dst );
+				}
 			);
 		} );
 	};

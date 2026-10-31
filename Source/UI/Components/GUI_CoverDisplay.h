@@ -2,7 +2,6 @@
 
 #include <JuceHeader.h>
 
-#include "ultra-shared/Helpers/MipMap.h"
 #include "ultra-shared/UI/UI_Helpers.h"
 
 #include "Database/Database.h"
@@ -40,8 +39,8 @@ private:
 	juce::Image		coverImage;
 
 	// Mip-mapped final images, avoids shimmering when drawn smaller
-	MipMap			finalMipMap;
-	MipMap			finalMipMapHover;
+	gin::MipMap		finalMipMap;
+	gin::MipMap		finalMipMapHover;
 	juce::Colour	averageColor;
 	bool			needsUpdate = true;
 

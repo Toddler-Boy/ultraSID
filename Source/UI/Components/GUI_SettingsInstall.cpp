@@ -46,15 +46,18 @@ void GUI_SettingsInstall::addShortcut ()
 
 void GUI_SettingsInstall::confirmMove ()
 {
-	juce::NativeMessageBox::showYesNoBox ( juce::MessageBoxIconType::QuestionIcon,
-		strings->get ( "settings/install/move-title" ),
-		strings->get ( "settings/install/move-message" ).replace ( "{}", appinstall::programsFolderExe ().getParentDirectory ().getFullPathName () ),
-		this,
-		juce::ModalCallbackFunction::create ( [ safe = juce::Component::SafePointer<GUI_SettingsInstall> ( this ) ] ( int r )
+	moveBox = juce::NativeMessageBox::showScopedAsync ( juce::MessageBoxOptions ()
+														.withIconType ( juce::MessageBoxIconType::QuestionIcon )
+														.withTitle ( strings->get ( "settings/install/move-title" ) )
+														.withMessage ( strings->get ( "settings/install/move-message" ).replace ( "{}", appinstall::programsFolderExe ().getParentDirectory ().getFullPathName () ) )
+														.withButton ( TRANS ( "Yes" ), 1 )
+														.withButton ( TRANS ( "No" ), 0 )
+														.withAssociatedComponent ( this ),
+		[ this ] ( int r )
 		{
-			if ( r == 1 && safe != nullptr )
-				safe->move ();
-		} )
+			if ( r == 1 )
+				move ();
+		}
 	);
 }
 //-----------------------------------------------------------------------------

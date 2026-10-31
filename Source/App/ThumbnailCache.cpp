@@ -65,7 +65,7 @@ ThumbnailCache::~ThumbnailCache ()
 }
 //-----------------------------------------------------------------------------
 
-MipMap& ThumbnailCache::getThumbnail ( const std::string_view tunenameView, const bool isNTSC, std::function<void ()> callback )
+gin::MipMap& ThumbnailCache::getThumbnail ( const std::string_view tunenameView, const bool isNTSC, std::function<void ()> callback )
 {
 	const juce::CriticalSection::ScopedLockType	csLock ( cacheCs );
 
@@ -93,7 +93,7 @@ MipMap& ThumbnailCache::getThumbnail ( const std::string_view tunenameView, cons
 }
 //-----------------------------------------------------------------------------
 
-MipMap& ThumbnailCache::getArtThumbnail ( const std::string& artName, const bool isNTSC, std::function<void ()> callback )
+gin::MipMap& ThumbnailCache::getArtThumbnail ( const std::string& artName, const bool isNTSC, std::function<void ()> callback )
 {
 	const juce::CriticalSection::ScopedLockType	csLock ( cacheCs );
 
@@ -109,7 +109,7 @@ MipMap& ThumbnailCache::getArtThumbnail ( const std::string& artName, const bool
 }
 //-----------------------------------------------------------------------------
 
-MipMap& ThumbnailCache::getOrRender ( const std::string& key, const std::string& artName, const bool isNTSC, const bool analyze, std::function<void ()> callback )
+gin::MipMap& ThumbnailCache::getOrRender ( const std::string& key, const std::string& artName, const bool isNTSC, const bool analyze, std::function<void ()> callback )
 {
 	// No callback: render the thumbnail synchronously and return it
 	if ( ! callback )
@@ -192,7 +192,7 @@ ThumbnailCache::CacheEntry ThumbnailCache::renderThumbnail ( VIC2_Render& vic2, 
 	std::optional<uint16_t>	pictureFlags;
 	auto	img = createImage ( vic2, artName, analyze ? &pictureFlags : nullptr );
 
-	return { MipMap ( img.convertedToFormat ( juce::Image::PixelFormat::RGB ).rescaled ( img.getWidth () / 2, img.getHeight () / 2 ), vic2Enhance ),
+	return { gin::MipMap ( img.convertedToFormat ( juce::Image::PixelFormat::RGB ).rescaled ( img.getWidth () / 2, img.getHeight () / 2 ), vic2Enhance ),
 			 artName,
 			 std::chrono::steady_clock::now (),
 			 vic2.getNumFields () > 1,

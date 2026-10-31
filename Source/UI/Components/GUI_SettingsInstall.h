@@ -37,6 +37,8 @@ private:
 
 	GUI_SettingsLocationStatus	status;
 
+	juce::ScopedMessageBox	moveBox;
+
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_SettingsInstall )
 };
 //-----------------------------------------------------------------------------

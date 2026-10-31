@@ -364,6 +364,8 @@ private:
 	HVSCInstaller	hvscInstaller;
 	AppUpdater		appUpdater { "https://ultrasid.com/api" };
 
+	juce::ScopedMessageBox	replaceBox;
+
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_ultraSID )
 };
 //-----------------------------------------------------------------------------

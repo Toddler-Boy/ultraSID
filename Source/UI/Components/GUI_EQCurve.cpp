@@ -2,13 +2,13 @@
 
 #include "GUI_EQCurve.h"
 
+#include "ultra-shared/UI/GUI_LookAndFeel.h"
 #include "ultra-shared/UI/UI_Helpers.h"
 
 #include "Audio/SIDEffects.h"
 #include "Helpers/Messages.h"
 #include "UI/Components/FFT/fft-helpers.h"
 #include "UI/Components/FFT/FFTMeasurement.h"
-#include "UI/GUI_AppLookAndFeel.h"
 #include "UI/ui-colors.h"
 
 //-----------------------------------------------------------------------------
@@ -144,7 +144,7 @@ void GUI_EQCurve::Spectrum::rebuildGradient ()
 	anchors.addColour ( 0.5, findColour ( UI::colors::eq_cold ) );
 	anchors.addColour ( 0.75, findColour ( UI::colors::eq_neutral ) );
 
-	gradient = GUI_AppLookAndFeel::withOklchStops ( anchors );
+	gradient = GUI_LookAndFeel::withOklchStops ( anchors );
 	gradient.multiplyOpacity ( UI::paddingDef ( UI::paddings::eq_bars_alpha ).top );
 }
 //-----------------------------------------------------------------------------
@@ -338,7 +338,7 @@ juce::ColourGradient GUI_EQCurve::Curve::temperatureGradient ( const float alpha
 									  findColour ( UI::colors::eq_cold ), 0.0f, offsetToY ( -1.0f ), false );
 	anchors.addColour ( 0.5, findColour ( UI::colors::eq_neutral ) );
 
-	auto	bridged = GUI_AppLookAndFeel::withOklchStops ( anchors );
+	auto	bridged = GUI_LookAndFeel::withOklchStops ( anchors );
 	bridged.multiplyOpacity ( alpha );
 
 	return bridged;

@@ -72,7 +72,8 @@
 	X(keycap,			"keycap/font",				11.5f,	700) \
 	X(shortcuts_title,	"shortcuts/title-font",		28.0f,	800) \
 	X(shortcuts_section, "shortcuts/section-font",	18.0f,	800) \
-	X(shortcuts_hint,	"shortcuts/hint-font",		12.0f,	500)
+	X(shortcuts_hint,	"shortcuts/hint-font",		12.0f,	500) \
+	X(header_text,		"header/font",				14.0f,	700)
 
 namespace UI::fonts
 {

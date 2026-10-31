@@ -2,8 +2,6 @@
 
 #include <JuceHeader.h>
 
-#include "ultra-shared/Helpers/MipMap.h"
-
 #include "Audio/sid-constants.h"
 
 #include "GUI_Chip.h"

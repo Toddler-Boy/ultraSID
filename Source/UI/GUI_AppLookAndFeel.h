@@ -18,14 +18,6 @@ public:
 
 	void updateProgressColors ();
 
-	// OkLch-interpolated colors from start to end (both included), staying
-	// saturated instead of dipping through sRGB gray
-	[[ nodiscard ]] static std::vector<juce::Colour> oklchPalette ( juce::Colour startColor, juce::Colour endColor, int numSteps );
-
-	// The gradient with every pair of neighboring stops bridged by OkLch
-	// in-between colors
-	[[ nodiscard ]] static juce::ColourGradient withOklchStops ( const juce::ColourGradient& gradient, int stepsPerSegment = 8 );
-
 	// juce::LookAndFeel_V4
 	void drawLinearSlider ( juce::Graphics&, int x, int y, int width, int height,
 							float sliderPos, float minSliderPos, float maxSliderPos,

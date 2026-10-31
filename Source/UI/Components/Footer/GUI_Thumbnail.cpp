@@ -25,7 +25,7 @@ void GUI_Thumbnail::paintButton ( juce::Graphics& g, bool hover, bool /*isButton
 }
 //-----------------------------------------------------------------------------
 
-void GUI_Thumbnail::setMipMap ( MipMap& newImage )
+void GUI_Thumbnail::setMipMap ( gin::MipMap& newImage )
 {
 	mipMap[ 0 ] = newImage;
 

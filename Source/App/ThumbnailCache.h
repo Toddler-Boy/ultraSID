@@ -7,7 +7,6 @@
 
 #include "std_lime/lime_string_utils.h"
 
-#include "ultra-shared/Helpers/MipMap.h"
 #include "ultra-shared/Video/VIC2_Render.h"
 
 //-----------------------------------------------------------------------------
@@ -21,7 +20,7 @@ public:
 
 	// The mip-map sharpening and saturation lift tuned for the VIC2 renders; anything
 	// composed from them should use the same
-	static constexpr MipMap::Enhance	vic2Enhance { 1.0f, 1.0f };
+	static constexpr gin::MipMap::Enhance	vic2Enhance { 1.0f, 1.0f };
 
 	// this
 	void reset ();
@@ -30,11 +29,11 @@ public:
 
 	// Use the returned reference immediately, never store it. It stays valid only while
 	// nothing evicts or reassigns that entry
-	[[ nodiscard ]] MipMap& getThumbnail ( std::string_view tunename, const bool isNTSC, std::function<void()> callback = nullptr );
+	[[ nodiscard ]] gin::MipMap& getThumbnail ( std::string_view tunename, const bool isNTSC, std::function<void()> callback = nullptr );
 
 	// The same for one art file (Screenshots-relative name), whichever tune it
 	// belongs to; the screenshot browser's rows
-	[[ nodiscard ]] MipMap& getArtThumbnail ( const std::string& artName, const bool isNTSC, std::function<void()> callback = nullptr );
+	[[ nodiscard ]] gin::MipMap& getArtThumbnail ( const std::string& artName, const bool isNTSC, std::function<void()> callback = nullptr );
 
 	void removeCacheEntry ( const std::string& tunename );
 
@@ -49,7 +48,7 @@ public:
 
 	[[ nodiscard ]] juce::Image& getDefaultScreen () { return defaultScreen; }
 	[[ nodiscard ]] int getCacheSize () const;
-	[[ nodiscard ]] bool isDefaultImage ( const MipMap& img ) const { return std::addressof ( img ) == std::addressof ( defaultImage ); }
+	[[ nodiscard ]] bool isDefaultImage ( const gin::MipMap& img ) const { return std::addressof ( img ) == std::addressof ( defaultImage ); }
 
 	// Bumped by refreshDefaultImage, so consumers can drop baked copies
 	[[ nodiscard ]] int getDefaultImageVersion () const { return defaultImageVersion; }
@@ -60,11 +59,11 @@ private:
 	[[ nodiscard ]] bool hasCacheEntry ( const std::string& tunename );
 
 	// The cache entry under key, rendered from artName when missing
-	[[ nodiscard ]] MipMap& getOrRender ( const std::string& key, const std::string& artName, const bool isNTSC, const bool analyze, std::function<void()> callback );
+	[[ nodiscard ]] gin::MipMap& getOrRender ( const std::string& key, const std::string& artName, const bool isNTSC, const bool analyze, std::function<void()> callback );
 
 	struct CacheEntry
 	{
-		MipMap	image;
+		gin::MipMap	image;
 		std::string	artName;
 		std::chrono::steady_clock::time_point	lastAccess;
 		bool	interlaced = false;
@@ -104,7 +103,7 @@ private:
 
 	int	cacheMaxEntries = 200;
 
-	MipMap		defaultImage;
+	gin::MipMap	defaultImage;
 	juce::Image	defaultScreen;
 	int			defaultImageVersion = 0;
 

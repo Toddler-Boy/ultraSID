@@ -94,7 +94,7 @@ public:
 	// Tune info
 	//
 	void showTuneInfo ( const SidTuneInfoEZ& tuneInfo )	{	info.setStrings ( tuneInfo );	}
-	void setThumbnail ( MipMap& mipmap )				{	info.thumbnail.setMipMap ( mipmap );	}
+	void setThumbnail ( gin::MipMap& mipmap )			{	info.thumbnail.setMipMap ( mipmap );	}
 
 private:
 	gin::LayoutSupport	layout { *this };

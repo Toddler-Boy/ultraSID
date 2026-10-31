@@ -130,7 +130,7 @@ void GUI_CoverDisplay::paintButton ( juce::Graphics& g, bool /*isHover*/, bool /
 			gin::applyContrast ( finalImageHover, 20.0f );
 
 			// Re-create mip-maps; only the tiles composed from VIC2 renders get the enhancement
-			const auto	enhance = coverImage.isValid () ? MipMap::Enhance {} : ThumbnailCache::vic2Enhance;
+			const auto	enhance = coverImage.isValid () ? gin::MipMap::Enhance {} : ThumbnailCache::vic2Enhance;
 
 			finalMipMap.setImage ( finalImage, enhance );
 			finalMipMapHover.setImage ( finalImageHover, enhance );

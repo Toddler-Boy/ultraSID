@@ -2,8 +2,6 @@
 
 #include <JuceHeader.h>
 
-#include "ultra-shared/Helpers/MipMap.h"
-
 #include "GUI_PortraitPlaceholder.h"
 
 //-----------------------------------------------------------------------------
@@ -22,7 +20,7 @@ public:
 
 private:
 	juce::String			bitmap;
-	MipMap					mipMap;
+	gin::MipMap				mipMap;
 	GUI_PortraitPlaceholder	placeholder;
 	bool					useGoldenBorder = false;
 

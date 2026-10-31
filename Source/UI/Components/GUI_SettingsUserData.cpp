@@ -196,28 +196,27 @@ void GUI_SettingsUserData::importArchive ()
 								.withIconType ( juce::MessageBoxIconType::QuestionIcon )
 								.withTitle ( strings->get ( "settings/user-data/import-title" ) )
 								.withMessage ( strings->get ( "settings/user-data/import-message" ).replace ( "{}", names.joinIntoString ( ", " ) ) )
-								.withButton ( strings->get ( "settings/user-data/merge" ) )
-								.withButton ( strings->get ( "settings/user-data/replace" ) )
-								.withButton ( strings->get ( "settings/user-data/cancel" ) )
+								.withButton ( strings->get ( "settings/user-data/merge" ), 1 )
+								.withButton ( strings->get ( "settings/user-data/replace" ), 2 )
+								.withButton ( juce::MessageBoxButtonOptions ( strings->get ( "settings/user-data/cancel" ), 0 ).withRole ( juce::MessageBoxButtonRole::cancel ) )
 								.withAssociatedComponent ( this );
 
-		// Buttons report as 1, 2 and 0 in order
-		juce::NativeMessageBox::showAsync ( options, [ safe = juce::Component::SafePointer<GUI_SettingsUserData> ( this ), src, picked ] ( int result )
+		importBox = juce::NativeMessageBox::showScopedAsync ( options, [ this, src, picked ] ( int result )
 		{
-			if ( result == 0 || safe == nullptr )
+			if ( result == 0 )
 				return;
 
 			// Pending preference edits would otherwise be flushed over the
 			// imported file when the folder reloads
-			safe->preferences->save ();
+			preferences->save ();
 
 			const auto	mode = result == 1 ? userdata::Mode::merge : userdata::Mode::replace;
-			const auto	numFiles = userdata::importArchive ( safe->userRoot (), src, picked, mode );
+			const auto	numFiles = userdata::importArchive ( userRoot (), src, picked, mode );
 
 			if ( numFiles < 0 )
-				safe->setStatus ( GUI_SettingsLocationStatus::error, safe->strings->get ( "settings/user-data/import-failed" ) );
+				setStatus ( GUI_SettingsLocationStatus::error, strings->get ( "settings/user-data/import-failed" ) );
 			else
-				safe->setStatus ( GUI_SettingsLocationStatus::ok, safe->strings->get ( "settings/user-data/imported" ).replace ( "{}", juce::String ( numFiles ) ) );
+				setStatus ( GUI_SettingsLocationStatus::ok, strings->get ( "settings/user-data/imported" ).replace ( "{}", juce::String ( numFiles ) ) );
 
 			// Reloads everything from the folder, this component included
 			msg::SetLocation { "user" }.send ();
