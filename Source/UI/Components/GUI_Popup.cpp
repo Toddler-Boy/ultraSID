@@ -1,6 +1,5 @@
 #include "GUI_Popup.h"
 
-#include "ultra-shared/Helpers/PlatformHelper.h"
 #include "ultra-shared/UI/UI_Helpers.h"
 
 #include "UI/ui-corners.h"
@@ -69,7 +68,7 @@ void GUI_Popup::paint ( juce::Graphics& g )
 }
 //-----------------------------------------------------------------------------
 
-void GUI_Popup::open ( const juce::Component& owner )
+void GUI_Popup::open ( juce::Component& owner )
 {
 	if ( isOpen () )
 		return;
@@ -81,10 +80,9 @@ void GUI_Popup::open ( const juce::Component& owner )
 	else
 		previouslyFocused = juce::Component::getCurrentlyFocusedComponent ();
 
-	addToDesktop ( juce::ComponentPeer::windowIsTemporary );
-
-	if ( auto peer = getPeer (), ownerPeer = owner.getPeer (); peer && ownerPeer )
-		setWindowOwner ( peer->getNativeHandle (), ownerPeer->getNativeHandle () );
+	addToDesktop ( juce::DesktopWindowOptions {}
+					.withStyleFlags ( juce::ComponentPeer::windowIsTemporary )
+					.withAssociatedComponent ( &owner ) );
 
 	if ( ! staysOpen )
 		focusOnOpen ();
@@ -99,9 +97,6 @@ void GUI_Popup::close ()
 	// Hand the focus back only if the popup still holds it; a click outside
 	// has already placed it elsewhere
 	const auto	restoreFocus = hasKeyboardFocus ( true );
-
-	if ( auto peer = getPeer () )
-		setWindowOwner ( peer->getNativeHandle (), nullptr );
 
 	removeFromDesktop ();
 

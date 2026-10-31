@@ -233,14 +233,6 @@ public:
 			JUCEApplication::getInstance ()->systemRequestedQuit ();
 		}
 
-		void minimisationStateChanged ( const bool isNowMinimised ) override
-		{
-			juce::DocumentWindow::minimisationStateChanged ( isNowMinimised );
-
-			if ( auto content = dynamic_cast<GUI_ultraSID*> ( getContentComponent () ) )
-				content->minimisationChanged ( isNowMinimised );
-		}
-
 		void resized () override
 		{
 			juce::DocumentWindow::resized ();
@@ -261,11 +253,7 @@ public:
 			if ( ! isVisible () )
 				return;
 
-			if ( auto cc = getContentComponent () )
-			{
-				cc->moved ();
-				saveState ();
-			}
+			saveState ();
 		}
 
 	private:

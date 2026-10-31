@@ -22,11 +22,11 @@ static juce::Font undoFont ()
 }
 //-----------------------------------------------------------------------------
 
-GUI_UndoToast::GUI_UndoToast ()
+GUI_UndoToast::GUI_UndoToast ( juce::Component& _owner )
 	: juce::Component ( "undoToast" )
+	, owner ( _owner )
 {
 	setVisible ( false );
-	setAlwaysOnTop ( true );
 	setOpaque ( false );
 	setMouseClickGrabsKeyboardFocus ( false );
 }
@@ -209,7 +209,9 @@ void GUI_UndoToast::setMessage ( const juce::String& msg )
 									  buttonWidth, buttonHeight );
 
 	if ( ! isOnDesktop () )
-		addToDesktop ( juce::ComponentPeer::windowIsTemporary | juce::ComponentPeer::windowIgnoresKeyPresses );
+		addToDesktop ( juce::DesktopWindowOptions {}
+						.withStyleFlags ( juce::ComponentPeer::windowIsTemporary | juce::ComponentPeer::windowIgnoresKeyPresses )
+						.withAssociatedComponent ( &owner ) );
 
 	repaint ();
 }

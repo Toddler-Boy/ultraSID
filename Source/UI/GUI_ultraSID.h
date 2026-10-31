@@ -73,11 +73,8 @@ public:
 	void releaseResources () override;
 
 	// juce::Component
-	void moved () override;
 	void resized () override;
 	void parentHierarchyChanged () override;
-
-	void minimisationChanged ( const bool minimised );
 
 	// juce::MouseListener
 	void mouseDoubleClick ( const juce::MouseEvent& evt ) override;
@@ -327,7 +324,7 @@ private:
 	juce::SharedResourcePointer<GUI_TooltipWindow>	tooltipWindow;
 
 	juce::SharedResourcePointer<UndoManager>	undoManager;
-	GUI_UndoToast	undoToast;
+	GUI_UndoToast	undoToast { *this };
 	void positionUndoToast ();
 
 	GUI_BadgeOverlay	badgeOverlay;

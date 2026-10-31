@@ -6,13 +6,13 @@
 
 //-----------------------------------------------------------------------------
 
-// Message strip for the undo slot, a desktop window above every screen.
+// Message strip for the undo slot, a desktop window above the owner's window.
 // Paint chains repaint for the bar, the timer commits (also while minimized)
 class GUI_UndoToast final : public juce::Component
 						  , private juce::Timer
 {
 public:
-	GUI_UndoToast ();
+	explicit GUI_UndoToast ( juce::Component& owner );
 
 	// juce::Component
 	void paint ( juce::Graphics& g ) override;
@@ -39,6 +39,8 @@ public:
 	std::function<void ()>	onExpired;
 
 private:
+	juce::Component&	owner;
+
 	juce::SharedResourcePointer<Strings>	strings;
 
 	// juce::Timer

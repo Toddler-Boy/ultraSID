@@ -303,13 +303,6 @@ void GUI_ultraSID::toWindowed ()
 }
 //-----------------------------------------------------------------------------
 
-void GUI_ultraSID::moved ()
-{
-	mainScreen.footer.updatePopupPositions ();
-	positionUndoToast ();
-}
-//-----------------------------------------------------------------------------
-
 void GUI_ultraSID::resized ()
 {
 	UI::setLayout ( layout, { "UI/layouts/screens.json" } );
@@ -325,22 +318,6 @@ void GUI_ultraSID::resized ()
 	positionUndoToast ();
 	badgeOverlay.setBounds ( getLocalBounds () );
 	focusRing.setBounds ( getLocalBounds () );
-}
-//-----------------------------------------------------------------------------
-
-void GUI_ultraSID::minimisationChanged ( const bool minimised )
-{
-	// The toast is a desktop window of its own
-	if ( minimised )
-	{
-		undoToast.setVisible ( false );
-	}
-	else if ( undoToast.isPending () )
-	{
-		positionUndoToast ();
-		undoToast.setVisible ( true );
-		undoToast.toFront ( false );
-	}
 }
 //-----------------------------------------------------------------------------
 

@@ -25,7 +25,7 @@ public:
 	bool keyPressed ( const juce::KeyPress& key ) override;
 
 	// this
-	void open ( const juce::Component& owner );
+	void open ( juce::Component& owner );
 	void close ();
 
 	[[ nodiscard ]] bool isOpen () const	{	return isOnDesktop ();	}
