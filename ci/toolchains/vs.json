@@ -27,7 +27,8 @@
       "displayName": "Build with Visual Studio",
       "generator": "Visual Studio 18 2026",
       "inherits": "base",
-      "name": "vs"
+      "name": "vs",
+      "toolset": "ClangCL"
     }
   ],
   "include": [

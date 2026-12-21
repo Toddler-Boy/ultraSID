@@ -47,6 +47,9 @@ set (CMAKE_EXE_LINKER_FLAGS_DEVELOPMENT "${CMAKE_EXE_LINKER_FLAGS_RELEASE}")
 set (CMAKE_SHARED_LINKER_FLAGS_DEVELOPMENT "${CMAKE_SHARED_LINKER_FLAGS_RELEASE}")
 
 if (WIN32)
+	# Parallel compiles within a project; JUCE adds /MP only for cl
+	add_compile_options (/MP)
+
 	# Plus a pdb for profilers; the inherited explicit /OPT pair keeps /DEBUG
 	# from disabling those optimizations
 	set (CMAKE_C_FLAGS_DEVELOPMENT "${CMAKE_C_FLAGS_DEVELOPMENT} /Zi")
@@ -125,6 +128,9 @@ FetchContent_Declare (melatonin_blur
 					GIT_SHALLOW TRUE
 					SOURCE_DIR ${CMAKE_CURRENT_BINARY_DIR}/melatonin_blur)
 FetchContent_MakeAvailable (melatonin_blur)
+
+# A JUCE module compiles inside the app target, under its warning flags
+set_source_files_properties (${melatonin_blur_SOURCE_DIR}/melatonin_blur.cpp PROPERTIES COMPILE_OPTIONS -w)
 
 # fmt replaces std::format (features land overnight instead of every three
 # years); hard pin on a release, bumped deliberately. Plain includes only, the
@@ -234,9 +240,6 @@ if(WIN32)
   # libarchive 3.8.6+ calls BCryptGenRandom unconditionally on Windows
   # (archive_util.c temp names) but only links bcrypt when ENABLE_CNG is ON.
   target_link_libraries(archive_static bcrypt)
-  # Build the dependency libs with the same toolset as the app (they would
-  # otherwise fall back to the solution default, MSVC)
-  set_target_properties(liblzma libgnu archive_static fmt PROPERTIES VS_PLATFORM_TOOLSET ClangCL)
   # no C++20 modules, clang-cl has no /scanDependencies. The inherited
   # /fp:fast would strip the inf/nan handling fmt's float paths rely on
   set_target_properties(fmt PROPERTIES CXX_SCAN_FOR_MODULES OFF)
@@ -300,14 +303,11 @@ if (EXISTS ${pgo_profile}.commit)
 	endif ()
 endif ()
 
-# Own targets: clang-cl on Windows, no module scanning, finite-math-only off
-# (same reasons as fmt above); DSP adds the fast-math set, PGO the profile
+# Own targets: no module scanning, finite-math-only off (same reasons as fmt
+# above); DSP adds the fast-math set, PGO the profile
 function (ultra_target target)
 	cmake_parse_arguments (arg "DSP;PGO" "" "" ${ARGN})
 	set_target_properties (${target} PROPERTIES CXX_SCAN_FOR_MODULES OFF)
-	if (WIN32)
-		set_target_properties (${target} PROPERTIES VS_PLATFORM_TOOLSET ClangCL)
-	endif ()
 	if (arg_DSP AND WIN32)
 		target_compile_options (${target} PRIVATE -Wno-missing-braces $<$<CONFIG:Release,Development>:/clang:-O3> /clang:-fno-math-errno /clang:-ffast-math /clang:-fno-finite-math-only /clang:-msse4.2 /clang:-ffp-contract=fast /clang:-funsafe-math-optimizations)
 	elseif (arg_DSP)
