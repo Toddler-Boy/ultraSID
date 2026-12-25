@@ -1,5 +1,6 @@
 $HVSC$/DEMOS/0-9/1982_Xyce.sid
 $HVSC$/DEMOS/A-F/Desole.sid
+$HVSC$/MUSICIANS/0-9/4-Mat/FMX_Demo_FM.sid
 $HVSC$/MUSICIANS/B/Bjerregaard_Johannes/Eagles.sid
 $HVSC$/MUSICIANS/C/C0zmo/50_Shades_of_Gradius.sid
 $HVSC$/MUSICIANS/C/Clarke_Peter/Ocean_Loader_3.sid
