@@ -71,7 +71,7 @@ On macOS, Cmd stands in for Ctrl and Option for Alt.
 | 1987 | Released that year |
 | 198? | Any year in the eighties |
 | 1985-1989, -1990, 1990- | Ranges, open at either end |
-| Pioneers, Winners, Gems, Liked, Local | Filter results by tag, or to your own tunes |
+| Pioneers, Winners, Gems, Liked, Local | Filter results by tag, or to the tunes you've added yourself |
 
 ## Drop targets
 

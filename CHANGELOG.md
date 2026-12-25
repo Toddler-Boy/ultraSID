@@ -2,8 +2,18 @@
 
 Headline changes only: small fixes and internal work are not listed.
 
-## 85.3.1 (2026-10-10)
+## 86.0.0 (2026-12-25)
 
+- Built for HVSC 86: 61,722 tunes, your collection updates itself.
+- FM tunes: the SFX Sound Expander and the FM-YAM are emulated, so tunes that use an
+  FM chip next to the SID play as intended.
+- Tunes that the HVSC has moved keep their place in your playlists, likes and history.
+- Export to MP3, at the best variable bitrate setting.
+- A heart in the footer likes the playing tune.
+- Local, a new search filter next to Gems and Winners, shows only the tunes you've added
+  yourself.
+- Tunes that talk without samples show their speech as a waveform, like 64 Forever and
+  Ithaka.
 - Find similar tunes: right-click any tune or subtune to find the tunes that sound like it.
 - Search got a lot smarter: "hero" finds H.E.R.O., "turrican 2" finds Turrican II, a
   typo still finds the tune, results come in relevance order with the matched text
