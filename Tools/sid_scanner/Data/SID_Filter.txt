@@ -10,6 +10,7 @@
 /DEMOS/0-9/1_45_Tune=1
 /DEMOS/0-9/1st_Chaff=1
 /DEMOS/0-9/1st_Sound=0
+/DEMOS/0-9/2762_Bytes=1
 /DEMOS/0-9/2Pac_Intro=0
 /DEMOS/0-9/2_Hours_NOT_Enough=1
 /DEMOS/0-9/2hero=0
@@ -22,6 +23,7 @@
 /DEMOS/0-9/3_Oversample=1
 /DEMOS/0-9/3rd_intro=0
 /DEMOS/0-9/4PIT=1
+/DEMOS/0-9/4_Years=1
 /DEMOS/0-9/4checkers=1
 /DEMOS/0-9/4kefrenzy=0
 /DEMOS/0-9/53_Miles_West_of_Venus=0
@@ -179,6 +181,7 @@
 /DEMOS/A-F/Blaster=1
 /DEMOS/A-F/Blasty_Pwn2own_Cracktro=0
 /DEMOS/A-F/Block_n_Roll=0
+/DEMOS/A-F/Blocky_Trance=1
 /DEMOS/A-F/Bloodpit=0
 /DEMOS/A-F/Blue_Gnerk=1
 /DEMOS/A-F/Blue_Matter=0
@@ -189,14 +192,17 @@
 /DEMOS/A-F/Blueseczka=1
 /DEMOS/A-F/Bob_01=1
 /DEMOS/A-F/Bob_02=1
+/DEMOS/A-F/Bob_Zedong=0
 /DEMOS/A-F/Bohemian_Rhapsody_part_1=0
 /DEMOS/A-F/Bohemian_Rhapsody_part_2=0
+/DEMOS/A-F/Bolsonabo=0
 /DEMOS/A-F/Boogie_Drugaine=1
 /DEMOS/A-F/Boz_Hubbard=0
 /DEMOS/A-F/Brain_Wash=0
 /DEMOS/A-F/Brak_2_part_3=1
 /DEMOS/A-F/Brandenburg_BASIC=0
 /DEMOS/A-F/Breadtronic=1
+/DEMOS/A-F/Breakout=1
 /DEMOS/A-F/Breathless_part_2=0
 /DEMOS/A-F/Brillant_Tune=1
 /DEMOS/A-F/Brilliant=0
@@ -233,6 +239,7 @@
 /DEMOS/A-F/Cat_Demo_I=1
 /DEMOS/A-F/Catalysis=1
 /DEMOS/A-F/Cathode_Chaos=0
+/DEMOS/A-F/Catya_Dancing_Queen_tune_1=0
 /DEMOS/A-F/Cavalry_March=1
 /DEMOS/A-F/Chameleon=1
 /DEMOS/A-F/Chaser_01=1
@@ -265,6 +272,7 @@
 /DEMOS/A-F/City_of_New_Orleans=1
 /DEMOS/A-F/Clockbeat=1
 /DEMOS/A-F/Clowns_Fart=1
+/DEMOS/A-F/Codex=1
 /DEMOS/A-F/Coffin_Dance=1
 /DEMOS/A-F/Cologne=1
 /DEMOS/A-F/Colourbar_Designer_tune_2=0
@@ -315,6 +323,7 @@
 /DEMOS/A-F/Damn_Fine_Digi=0
 /DEMOS/A-F/Dance_Mix=0
 /DEMOS/A-F/Dance_at_Night_Remix=1
+/DEMOS/A-F/Dance_of_the_Sugar_Plum_Fairy_10SID=1
 /DEMOS/A-F/Dancing_with_SID=0
 /DEMOS/A-F/Danger=1
 /DEMOS/A-F/Daniel=0
@@ -376,7 +385,9 @@
 /DEMOS/A-F/Disky_01=1
 /DEMOS/A-F/Dismembered=1
 /DEMOS/A-F/Dive=1
+/DEMOS/A-F/Divine=1
 /DEMOS/A-F/Diving_into_You=1
+/DEMOS/A-F/Dixie=0
 /DEMOS/A-F/Dixie_on_My_Mind=0
 /DEMOS/A-F/Dizzy_Miss_Lizzy=0
 /DEMOS/A-F/DnB64=1
@@ -390,6 +401,7 @@
 /DEMOS/A-F/Dont_Tell_Me_You_Love_Me=0
 /DEMOS/A-F/Dont_You=1
 /DEMOS/A-F/Dont_You_Want_Me=1
+/DEMOS/A-F/Donut=1
 /DEMOS/A-F/Dopocalino_tune_4=1
 /DEMOS/A-F/Dorabian_Night=1
 /DEMOS/A-F/Dossier_Demo_tune_1=0
@@ -429,6 +441,7 @@
 /DEMOS/A-F/Egg_in_Space_remix=0
 /DEMOS/A-F/Eight_lo=0
 /DEMOS/A-F/Eighties_Megahit=1
+/DEMOS/A-F/Ein_Rose=0
 /DEMOS/A-F/Eine_Kleine=0
 /DEMOS/A-F/Ektune=1
 /DEMOS/A-F/El-Shaddai_BASIC=0
@@ -456,6 +469,7 @@
 /DEMOS/A-F/Euphoria=1
 /DEMOS/A-F/Every_Breath_You_Take=1
 /DEMOS/A-F/Everybody_Read=1
+/DEMOS/A-F/Everybody_in_the_Place_BASIC=0
 /DEMOS/A-F/Evolution_end=1
 /DEMOS/A-F/Exact_Intro=0
 /DEMOS/A-F/Exalt_01=1
@@ -478,6 +492,7 @@
 /DEMOS/A-F/Face2face=1
 /DEMOS/A-F/Faces=1
 /DEMOS/A-F/Faces_Intro=1
+/DEMOS/A-F/Faded_Polaroids=1
 /DEMOS/A-F/Faderik=0
 /DEMOS/A-F/Fading_Lights=1
 /DEMOS/A-F/Fallen_Down_Reprise=1
@@ -653,6 +668,7 @@
 /DEMOS/G-L/Hangover_part_1=1
 /DEMOS/G-L/Hangover_part_3=1
 /DEMOS/G-L/Hangover_part_7=1
+/DEMOS/G-L/Happy_Chap=0
 /DEMOS/G-L/Happy_Day=1
 /DEMOS/G-L/Happy_Honksdays=0
 /DEMOS/G-L/Happy_New_Kong=0
@@ -671,6 +687,7 @@
 /DEMOS/G-L/Hell=0
 /DEMOS/G-L/Hell_Machine_part_1=1
 /DEMOS/G-L/Hello=1
+/DEMOS/G-L/Hello_Peace_Peace_Hello=1
 /DEMOS/G-L/Helloween_tune_2=1
 /DEMOS/G-L/Hells_Gate_tune_1=1
 /DEMOS/G-L/Helou_Melou=1
@@ -705,6 +722,7 @@
 /DEMOS/G-L/Hymna_CCCP_BASIC=0
 /DEMOS/G-L/Hyperman-Demo=0
 /DEMOS/G-L/Hypodermic=0
+/DEMOS/G-L/Hysteria=1
 /DEMOS/G-L/I2_Bass_Loop=1
 /DEMOS/G-L/I_Am_the_Walrus=0
 /DEMOS/G-L/I_Dont_Know=0
@@ -842,6 +860,7 @@
 /DEMOS/G-L/Lady_Luck_end=0
 /DEMOS/G-L/Lady_Madonna=0
 /DEMOS/G-L/Lady_with_the_Red_Dress=0
+/DEMOS/G-L/Lagrange_Point_NES_VRC7_FM=1111111111111111111111111111111
 /DEMOS/G-L/Lambada=1
 /DEMOS/G-L/Lambada_Intro=0
 /DEMOS/G-L/Land_of_Confusion_tune_3=0
@@ -922,6 +941,7 @@
 /DEMOS/M-R/Marks_First=1
 /DEMOS/M-R/Mars_Lander_2048=1
 /DEMOS/M-R/Mary_Had_a_Little_Blam=1
+/DEMOS/M-R/Masik_V=1
 /DEMOS/M-R/Massive_Intro=1
 /DEMOS/M-R/MasterComposer_sample=0
 /DEMOS/M-R/Master_Demo_I=1
@@ -933,6 +953,7 @@
 /DEMOS/M-R/Max_Richter_Vivaldi-Summer_3=1
 /DEMOS/M-R/Maxell_01=1
 /DEMOS/M-R/Maybe_Next_Time=0
+/DEMOS/M-R/Me_das_cada_dia_mas=1
 /DEMOS/M-R/Media_Demo_tune_1=1
 /DEMOS/M-R/Medieval_Party=1
 /DEMOS/M-R/Meet_the_Snowball=0
@@ -973,6 +994,7 @@
 /DEMOS/M-R/Mini_Digi_Drum_512_bytes_BASIC=0
 /DEMOS/M-R/Mini_Mania_tune_4=1
 /DEMOS/M-R/Minimal_Bip=1
+/DEMOS/M-R/Minor_Place=1
 /DEMOS/M-R/Minuette=0
 /DEMOS/M-R/Miracle_Witch_Cassava=1
 /DEMOS/M-R/Mis_001_Intro=0
@@ -995,6 +1017,7 @@
 /DEMOS/M-R/Mr_Wendal=0
 /DEMOS/M-R/Muh=0
 /DEMOS/M-R/Multi-media_Massagre=1
+/DEMOS/M-R/Muse=1
 /DEMOS/M-R/Music-Demo_BASIC=1
 /DEMOS/M-R/Music_1=0
 /DEMOS/M-R/Music_2=0
@@ -1127,6 +1150,7 @@
 /DEMOS/M-R/Palladium_2_intro=1
 /DEMOS/M-R/Palle_01=1
 /DEMOS/M-R/Panama=0
+/DEMOS/M-R/Panic_Intro=1
 /DEMOS/M-R/Panos-Tuotto=11
 /DEMOS/M-R/Papathanassious_Descent=1
 /DEMOS/M-R/Paperboy=1
@@ -1134,6 +1158,7 @@
 /DEMOS/M-R/Parallaxative=1
 /DEMOS/M-R/Paranoja_part_2=0
 /DEMOS/M-R/Pari_e_Dispari=1
+/DEMOS/M-R/Parodius_NES_FM_2SID=1111111111111111111111
 /DEMOS/M-R/Parsecs_Away_from_Home_2SID=1
 /DEMOS/M-R/Party_Songs=00000000000000000000
 /DEMOS/M-R/Patman-Isqatsi=0
@@ -1159,6 +1184,7 @@
 /DEMOS/M-R/Plastic_Hand=1
 /DEMOS/M-R/Pleasure_of_Tension=1
 /DEMOS/M-R/Plus_Triad=0
+/DEMOS/M-R/Poison_Muzax=1
 /DEMOS/M-R/Poison_Rip_06=1
 /DEMOS/M-R/Pojedynek_z_Blizniakami=0
 /DEMOS/M-R/Poland=0
@@ -1166,7 +1192,9 @@
 /DEMOS/M-R/Polka_of_Death=0
 /DEMOS/M-R/Poop_Nukem_3D=0
 /DEMOS/M-R/Popcorn=1
+/DEMOS/M-R/Possujuna=1
 /DEMOS/M-R/Pot-Pourri=1
+/DEMOS/M-R/Pottermore=1
 /DEMOS/M-R/Pouvoir_II_tune_2=1
 /DEMOS/M-R/Power=0
 /DEMOS/M-R/Power_of_Lard_part_11=1
@@ -1276,6 +1304,7 @@
 /DEMOS/M-R/Rotation=0
 /DEMOS/M-R/Roundabout=0
 /DEMOS/M-R/Roundo=0
+/DEMOS/M-R/Royaha=1
 /DEMOS/M-R/Run=1
 /DEMOS/M-R/Run_Runaway_BASIC=1
 /DEMOS/M-R/Running_from_a_Ghost=1
@@ -1284,6 +1313,7 @@
 /DEMOS/M-R/Rybnik_Compo_1_Sam=1
 /DEMOS/M-R/Rybnik_Compo_2_Grendel=1
 /DEMOS/M-R/Rybnik_Compo_2_Sam=1
+/DEMOS/S-Z/S-Xpress_Are_Back=1
 /DEMOS/S-Z/S1=0
 /DEMOS/S-Z/SCI_Music_1=0
 /DEMOS/S-Z/SETI_Scroll=0
@@ -1358,6 +1388,7 @@
 /DEMOS/S-Z/Singed=1
 /DEMOS/S-Z/Sipilae=0
 /DEMOS/S-Z/Sirs_Mistake=0
+/DEMOS/S-Z/Sister_Location=1
 /DEMOS/S-Z/Sizzl_n=0
 /DEMOS/S-Z/Skeme_Joke=0
 /DEMOS/S-Z/Ski_Jumper_from_the_Ashes_tune_1=1
@@ -1388,6 +1419,7 @@
 /DEMOS/S-Z/Soon_Coming_tune_1=0
 /DEMOS/S-Z/Soon_Coming_tune_2=0
 /DEMOS/S-Z/Soothe_as_a=0
+/DEMOS/S-Z/Sotet_Alfold=1
 /DEMOS/S-Z/Soul_Sieve=1
 /DEMOS/S-Z/Sound_5_1=1
 /DEMOS/S-Z/Sound_Mix=1
@@ -1453,6 +1485,7 @@
 /DEMOS/S-Z/Summer_Will_End=1
 /DEMOS/S-Z/Sun_is_Shining_on_Vreden=1
 /DEMOS/S-Z/Sun_of_Japan=1
+/DEMOS/S-Z/Sun_of_a_Beach=1
 /DEMOS/S-Z/Sundrench_and_Tidal_Extasy=11
 /DEMOS/S-Z/Sunflowers=0
 /DEMOS/S-Z/Sunnuntaikalastaja=1
@@ -1521,6 +1554,7 @@
 /DEMOS/S-Z/Time_to_Kill_tune_2=1
 /DEMOS/S-Z/Time_to_Swim=0
 /DEMOS/S-Z/Titus-Fuck=1
+/DEMOS/S-Z/Tivoli_Intro=1
 /DEMOS/S-Z/Tktune=1
 /DEMOS/S-Z/To_Be_Continued_tune_3=0
 /DEMOS/S-Z/To_Be_on_Top_Remix=1
@@ -1542,6 +1576,7 @@
 /DEMOS/S-Z/Tre_Fluer=0
 /DEMOS/S-Z/Treble_tune_3=0
 /DEMOS/S-Z/Trek_Theme_BASIC=0
+/DEMOS/S-Z/Tremendous_Demo=0
 /DEMOS/S-Z/Trevor_Baileys_Music_Demo=1001000
 /DEMOS/S-Z/Tribute=1
 /DEMOS/S-Z/Tribute_to_Chris_Huelsbeck=0
@@ -1580,6 +1615,7 @@
 /DEMOS/S-Z/Unheimlich=1
 /DEMOS/S-Z/Unholy_01=1
 /DEMOS/S-Z/Unipacker_v1=1
+/DEMOS/S-Z/Unison_Stops=1
 /DEMOS/S-Z/Unjust_Life=0
 /DEMOS/S-Z/Unknown_Sound_2=1
 /DEMOS/S-Z/Unknown_Space=0
@@ -1592,6 +1628,7 @@
 /DEMOS/S-Z/Vaeliaikamerkki=0
 /DEMOS/S-Z/Vandalism_News_48_intro=1
 /DEMOS/S-Z/Vanila=1
+/DEMOS/S-Z/Varmuuden_Vuo=1
 /DEMOS/S-Z/Verfahren_1337=1
 /DEMOS/S-Z/Verschlimmbesserung=1
 /DEMOS/S-Z/Vertical_Smiley=1
@@ -1642,12 +1679,14 @@
 /DEMOS/S-Z/Wolfman_Rock_Theme=0
 /DEMOS/S-Z/Wonderfull_Days=1
 /DEMOS/S-Z/Wonderland_IV_part_4=0
+/DEMOS/S-Z/Woohooo=1
 /DEMOS/S-Z/Workaholic=0
 /DEMOS/S-Z/Worldcup_90_Arcade_Soccer_loader=1
 /DEMOS/S-Z/Wretched=0
 /DEMOS/S-Z/Writer_Demo=0
 /DEMOS/S-Z/X-Factor_Intro=0
 /DEMOS/S-Z/X-Ray_Intro=0
+/DEMOS/S-Z/X-Tunnel_Scene_1=1
 /DEMOS/S-Z/XAKK-Mix_1=1
 /DEMOS/S-Z/XAKK-Mix_2=1
 /DEMOS/S-Z/Xantirox=1
@@ -1660,6 +1699,7 @@
 /DEMOS/S-Z/YYZ=0
 /DEMOS/S-Z/Yahoo_Music_Collection=1
 /DEMOS/S-Z/Yahoo_Music_Collection_2=1
+/DEMOS/S-Z/Yakkity_Sax=0
 /DEMOS/S-Z/Yardies_Intro=0
 /DEMOS/S-Z/Yeah=1
 /DEMOS/S-Z/Yellow_Submarine_BASIC=0
@@ -1778,6 +1818,7 @@
 /DEMOS/UNKNOWN/Boogie_Woogie=0
 /DEMOS/UNKNOWN/Booooooo0ooring=0
 /DEMOS/UNKNOWN/Borderline=0
+/DEMOS/UNKNOWN/Boredom=0
 /DEMOS/UNKNOWN/Bransle=0
 /DEMOS/UNKNOWN/Break_the_Walls=1
 /DEMOS/UNKNOWN/Breda_Hub=0
@@ -1822,6 +1863,7 @@
 /DEMOS/UNKNOWN/Compo_Tune=1
 /DEMOS/UNKNOWN/Computer_Blues_BASIC=0
 /DEMOS/UNKNOWN/Conquer=0
+/DEMOS/UNKNOWN/Contact_Addyss=1
 /DEMOS/UNKNOWN/Contact_Bad=0
 /DEMOS/UNKNOWN/Contact_Browbeat=0
 /DEMOS/UNKNOWN/Contact_Demo=1
@@ -1853,6 +1895,9 @@
 /DEMOS/UNKNOWN/Days_of_Rain=1
 /DEMOS/UNKNOWN/Deeence=1
 /DEMOS/UNKNOWN/Delta-Music=0
+/DEMOS/UNKNOWN/Demo1=0000000101010
+/DEMOS/UNKNOWN/Demo3=1
+/DEMOS/UNKNOWN/Demo4=0
 /DEMOS/UNKNOWN/Demo_Against_SCC=1
 /DEMOS/UNKNOWN/Demo_Demon_tune_0=0
 /DEMOS/UNKNOWN/Demo_Demon_tune_8=1
@@ -1897,12 +1942,14 @@
 /DEMOS/UNKNOWN/ET_Flame=0
 /DEMOS/UNKNOWN/Eelco=0
 /DEMOS/UNKNOWN/Egyptian=0
+/DEMOS/UNKNOWN/Eizuu=1
 /DEMOS/UNKNOWN/Eko_Music_2=1
 /DEMOS/UNKNOWN/Elite=0
 /DEMOS/UNKNOWN/Elizabet=0
 /DEMOS/UNKNOWN/En_Lille_Melodi=1
 /DEMOS/UNKNOWN/Encore_1_1_intro=1
 /DEMOS/UNKNOWN/EnsKerrallaOtetaanSittenKatriHelenakinMukaan=0
+/DEMOS/UNKNOWN/Entertainer=0
 /DEMOS/UNKNOWN/Entertainer_BASIC=0
 /DEMOS/UNKNOWN/Entertainer_Theme=1
 /DEMOS/UNKNOWN/Equator=0
@@ -1930,6 +1977,7 @@
 /DEMOS/UNKNOWN/First_Dream=0
 /DEMOS/UNKNOWN/Flippy=0
 /DEMOS/UNKNOWN/Floppy_Disk_Construction_Set=1
+/DEMOS/UNKNOWN/Flow_of_Ripples=0
 /DEMOS/UNKNOWN/Flute=0
 /DEMOS/UNKNOWN/Flute_BASIC=0
 /DEMOS/UNKNOWN/Flying_Ball=0
@@ -2601,6 +2649,7 @@
 /DEMOS/UNKNOWN/Mixtures=0
 /DEMOS/UNKNOWN/Mod_by_Phobos=0
 /DEMOS/UNKNOWN/Moody_Git=1
+/DEMOS/UNKNOWN/Moonlight=0
 /DEMOS/UNKNOWN/Mork_and_Mindy_Theme=0
 /DEMOS/UNKNOWN/Morning_has_Broken=0
 /DEMOS/UNKNOWN/Movie_Monster_Instructions=1
@@ -2854,6 +2903,7 @@
 /DEMOS/UNKNOWN/Rockit_Nr_1=0
 /DEMOS/UNKNOWN/Rockmonitor_V7=0
 /DEMOS/UNKNOWN/Ruelps_Construction_Kit_intro=1
+/DEMOS/UNKNOWN/S_H_E_60_percent=1
 /DEMOS/UNKNOWN/Salsbury=0
 /DEMOS/UNKNOWN/Saltwater=0
 /DEMOS/UNKNOWN/Sanctus=0
@@ -2894,6 +2944,7 @@
 /DEMOS/UNKNOWN/Spacers=0
 /DEMOS/UNKNOWN/Spec-Wonder=0
 /DEMOS/UNKNOWN/Special_Delivery=1
+/DEMOS/UNKNOWN/Spell=100
 /DEMOS/UNKNOWN/Spik_i_Foten_3_part_10=1
 /DEMOS/UNKNOWN/Spik_i_Foten_3_part_15=1
 /DEMOS/UNKNOWN/Spinning_Song_BASIC=0
@@ -2922,6 +2973,7 @@
 /DEMOS/UNKNOWN/Techno-Mix_V1=0
 /DEMOS/UNKNOWN/Techtron=0
 /DEMOS/UNKNOWN/Telemann=0
+/DEMOS/UNKNOWN/Tenochca_Music=000
 /DEMOS/UNKNOWN/Terminated=0
 /DEMOS/UNKNOWN/Testinger=1
 /DEMOS/UNKNOWN/Theme_001=0
@@ -2937,6 +2989,7 @@
 /DEMOS/UNKNOWN/Timelord=1
 /DEMOS/UNKNOWN/Trans_Axel=0
 /DEMOS/UNKNOWN/Transition=0
+/DEMOS/UNKNOWN/Tribute_to_the_Coach=1
 /DEMOS/UNKNOWN/Tune_2_BASIC=0
 /DEMOS/UNKNOWN/Tune_BASIC=0
 /DEMOS/UNKNOWN/Turbo-Roach=0
@@ -3014,6 +3067,7 @@
 /DEMOS/UNKNOWN/Vivaldi=0
 /DEMOS/UNKNOWN/Vivaldi_Concerto=0
 /DEMOS/UNKNOWN/Voicemonitor_1=0
+/DEMOS/UNKNOWN/Vroom_and_Dreesmann_Demo=1
 /DEMOS/UNKNOWN/WOW_and_IRS_Intro=0
 /DEMOS/UNKNOWN/Wanderer_german_version=1
 /DEMOS/UNKNOWN/Warning_Demo=0
@@ -3116,6 +3170,7 @@
 /GAMES/A-F/Angry_Ninja_BASIC=00
 /GAMES/A-F/Animated_Strip_Poker=00
 /GAMES/A-F/Another_Sex_Adventure=1
+/GAMES/A-F/Ant_Attack=111
 /GAMES/A-F/Antics=0
 /GAMES/A-F/Apache_Strike=1
 /GAMES/A-F/Apartment_of_Mystery_BASIC=0
@@ -3133,7 +3188,7 @@
 /GAMES/A-F/Arctic_Shipwreck=000000010
 /GAMES/A-F/Arex=1
 /GAMES/A-F/Argos_Expedition=0
-/GAMES/A-F/Arithmetician=1110110001
+/GAMES/A-F/Arithmetician=1110110001000
 /GAMES/A-F/Asteroid_Run=0
 /GAMES/A-F/Asteroid_War=0
 /GAMES/A-F/Asteroids=0
@@ -3224,6 +3279,7 @@
 /GAMES/A-F/Bod_Squad=10
 /GAMES/A-F/Boing=000
 /GAMES/A-F/Bomb_Catch=1
+/GAMES/A-F/Bomb_Jack=00000000000000
 /GAMES/A-F/Bomb_Mania=11111
 /GAMES/A-F/Bonzo=000
 /GAMES/A-F/Booga-Boo_the_Flea=00
@@ -3255,6 +3311,7 @@
 /GAMES/A-F/Brick_Out_64_BASIC=0
 /GAMES/A-F/Brickout_BASIC=1
 /GAMES/A-F/Bride_of_Frankenstein=0
+/GAMES/A-F/Brightmoor=111111111111
 /GAMES/A-F/Bristles=0000
 /GAMES/A-F/Broker=0
 /GAMES/A-F/Brunhilde_Loves_Bruno_BASIC=0000
@@ -3366,6 +3423,7 @@
 /GAMES/A-F/Comet=1011
 /GAMES/A-F/Complete_Computer_Fireworks_Celebration_Kit=00000000000000000000
 /GAMES/A-F/Computrivia=0
+/GAMES/A-F/Conflict_in_Vietnam=0
 /GAMES/A-F/Congo_Bongo=00000
 /GAMES/A-F/Congo_Bongo_version_2=0000000000
 /GAMES/A-F/Continental_Circus=0000000000000
@@ -3417,6 +3475,7 @@
 /GAMES/A-F/Davy-King_of_the_Wild_Frontier=00000000
 /GAMES/A-F/Days_of_Thunder=1
 /GAMES/A-F/Deactivators=000000000000000
+/GAMES/A-F/Deadlight=11
 /GAMES/A-F/Deadzone=1
 /GAMES/A-F/Death_Blow_preview=0
 /GAMES/A-F/Death_Knights_of_Krynn=0
@@ -3473,6 +3532,7 @@
 /GAMES/A-F/Drol=1
 /GAMES/A-F/Dropper=0
 /GAMES/A-F/Duel=1
+/GAMES/A-F/Dune_2=11
 /GAMES/A-F/Dungeon=0
 /GAMES/A-F/Dungeon_Blaster=000
 /GAMES/A-F/Dungeons_of_Doom=01111111111111111111111111111111111111111
@@ -3541,6 +3601,7 @@
 /GAMES/A-F/Florida_Man_Saves_the_World=00000
 /GAMES/A-F/Flower_Man=0
 /GAMES/A-F/Floyd_of_the_Jungle=000
+/GAMES/A-F/Flunky=00000
 /GAMES/A-F/Flying_Shark=00000000
 /GAMES/A-F/Flying_Shark_preview=000
 /GAMES/A-F/Forbidden_Fruit=0000
@@ -3564,6 +3625,7 @@
 /GAMES/A-F/Frogger_Parker_Bros=000000000
 /GAMES/A-F/Frogs_and_Flies=0000
 /GAMES/A-F/Frospi=0
+/GAMES/A-F/Fruit_RSI=0000
 /GAMES/A-F/Fugger=01
 /GAMES/A-F/Fumar=0
 /GAMES/A-F/Fussball_preview=0
@@ -3609,6 +3671,8 @@
 /GAMES/G-L/Gradius=00
 /GAMES/G-L/Grand_Slam_Baseball=0
 /GAMES/G-L/Gravitrix=0000
+/GAMES/G-L/Greatest_American_Hero_V1=0
+/GAMES/G-L/Greatest_American_Hero_V2=0
 /GAMES/G-L/Gremlins=00000000000000000000
 /GAMES/G-L/Greyfell=0
 /GAMES/G-L/Gridtrap=0
@@ -3758,6 +3822,8 @@
 /GAMES/G-L/Jurl=0
 /GAMES/G-L/Kaiser=0
 /GAMES/G-L/Kaktus=0
+/GAMES/G-L/Kalevala=01
+/GAMES/G-L/Kalevala_2SID=01
 /GAMES/G-L/Kami-Kaze=0
 /GAMES/G-L/Kane=0
 /GAMES/G-L/Kane_II=00
@@ -3800,6 +3866,7 @@
 /GAMES/G-L/Krypton=0
 /GAMES/G-L/Krystals_of_Zong=0000000
 /GAMES/G-L/Kuhala-Adventure=01010
+/GAMES/G-L/Kumite=1
 /GAMES/G-L/Kung-Fu_Master=00000
 /GAMES/G-L/Kye=1
 /GAMES/G-L/L_Test=0
@@ -3815,6 +3882,7 @@
 /GAMES/G-L/Lady_Tut=000
 /GAMES/G-L/Land_of_Neverwhere=00
 /GAMES/G-L/Lapis_Philosophorum=0
+/GAMES/G-L/Last_Relic_preview=0011
 /GAMES/G-L/Laurel_and_Hardy=0
 /GAMES/G-L/Lazer_Maze=0
 /GAMES/G-L/Leaping_Larry=0
@@ -4000,11 +4068,13 @@
 /GAMES/M-R/Niterider=0
 /GAMES/M-R/Nosferatu_the_Vampyre=0
 /GAMES/M-R/Novaload_loader=0
+/GAMES/M-R/Nox_Atra=1
 /GAMES/M-R/Nucleus=1
 /GAMES/M-R/Number_Bowling=0
 /GAMES/M-R/Number_Quest_BASIC=0000
 /GAMES/M-R/Number_Tumbler=0000
 /GAMES/M-R/Nutcraka=0000
+/GAMES/M-R/Nybble_and_Nibble=1111111
 /GAMES/M-R/O_Rileys_Mine=00
 /GAMES/M-R/Obsternte=00
 /GAMES/M-R/Ocean_Conqueror=000
@@ -4028,9 +4098,11 @@
 /GAMES/M-R/Orion=0
 /GAMES/M-R/Orm_and_Cheep-Narrow_Squeaks=00
 /GAMES/M-R/Othello_BASIC=0010
+/GAMES/M-R/Ouroboros=011111
 /GAMES/M-R/Out_on_a_Limb=000000000
 /GAMES/M-R/Outbreak=0
 /GAMES/M-R/Outlaw=1
+/GAMES/M-R/Outski=0
 /GAMES/M-R/PREX=111000101
 /GAMES/M-R/Pac-Man=0
 /GAMES/M-R/Pacboy=0
@@ -4089,6 +4161,7 @@
 /GAMES/M-R/Plumbers_Smile_preview=000
 /GAMES/M-R/Pocket_Rockets=0000
 /GAMES/M-R/Pogotron=0
+/GAMES/M-R/Point_Blank=11
 /GAMES/M-R/Poker=1
 /GAMES/M-R/Pole_Position=0001000000
 /GAMES/M-R/Pole_Position_II=00010000000
@@ -4098,6 +4171,7 @@
 /GAMES/M-R/Pooyan=000000000000
 /GAMES/M-R/Popeye=0000000000000000000000
 /GAMES/M-R/Poppem=0
+/GAMES/M-R/Pow=0
 /GAMES/M-R/Power_of_Black_Bandit=0000000000000
 /GAMES/M-R/Powerplay_The_Game_of_the_Gods=0000000000
 /GAMES/M-R/Powers_of_Gloom=000000000000000000
@@ -4159,6 +4233,7 @@
 /GAMES/M-R/Return_of_the_Jedi=00
 /GAMES/M-R/Return_of_the_Space_Warriors=1
 /GAMES/M-R/Revelation=1
+/GAMES/M-R/Revenge_on_School=0
 /GAMES/M-R/Reversi=0
 /GAMES/M-R/Reversi_BASIC=0
 /GAMES/M-R/Rhymes_and_Riddles=0
@@ -4220,6 +4295,8 @@
 /GAMES/S-Z/Schotter=1
 /GAMES/S-Z/Scooby_Doo=000000
 /GAMES/S-Z/Scotti=0
+/GAMES/S-Z/Scrapyard=1111101
+/GAMES/S-Z/Scrapyard_II-Meltdown=1111101
 /GAMES/S-Z/Scrilling_BASIC=0
 /GAMES/S-Z/Scruples=000
 /GAMES/S-Z/Secret_of_Monkey_Island_tune_5=1
@@ -4264,6 +4341,7 @@
 /GAMES/S-Z/Skull=0000000000
 /GAMES/S-Z/Sky_Runner=1
 /GAMES/S-Z/Slapshot=000
+/GAMES/S-Z/Slop_Beetle=1
 /GAMES/S-Z/Slotshot=111
 /GAMES/S-Z/Smartie_on_the_Trip=0
 /GAMES/S-Z/Smash=11
@@ -4385,6 +4463,7 @@
 /GAMES/S-Z/System_65595_BASIC=0
 /GAMES/S-Z/T-Rex_64=11101
 /GAMES/S-Z/T-Rex_64_Preview=1111
+/GAMES/S-Z/TULT_64=0
 /GAMES/S-Z/Tag=0
 /GAMES/S-Z/Tag_Team_Wrestling=0000
 /GAMES/S-Z/Take_Down=000
@@ -4417,12 +4496,14 @@
 /GAMES/S-Z/Thrust_II=11
 /GAMES/S-Z/Thunder_Blade=10
 /GAMES/S-Z/Tilt=111110100110
+/GAMES/S-Z/Tiltrune=110
 /GAMES/S-Z/Time_Crystal_preview=101
 /GAMES/S-Z/Time_Puzzle=1111
 /GAMES/S-Z/Time_Runner=000
 /GAMES/S-Z/Time_Tunnel=000000
 /GAMES/S-Z/Time_Zero=0
 /GAMES/S-Z/Timezone=0
+/GAMES/S-Z/Titan_Fall=0
 /GAMES/S-Z/Titanic-The_Adventure_Begins=0
 /GAMES/S-Z/Titans=0
 /GAMES/S-Z/Toccata=00
@@ -4577,7 +4658,9 @@
 /GAMES/S-Z/Zenji=0000
 /GAMES/S-Z/Zenon=1
 /GAMES/S-Z/Zero-X_preview=1
+/GAMES/S-Z/Zero_Polarity=100
 /GAMES/S-Z/Zeus_preview=0
+/GAMES/S-Z/Zezito_and_the_Lost_Stars=001
 /GAMES/S-Z/Zilch=10000
 /GAMES/S-Z/Zilvervloot_BASIC=0
 /GAMES/S-Z/Zinj_Complex=1
@@ -4728,6 +4811,7 @@
 /MUSICIANS/0-9/2NY/2NY_01=1
 /MUSICIANS/0-9/2NY/Heavy-Beat=0
 /MUSICIANS/0-9/2NY/Plague_part_3=1
+/MUSICIANS/0-9/4-Mat/7_Voice_Demo=0
 /MUSICIANS/0-9/4-Mat/AY_Tester=0
 /MUSICIANS/0-9/4-Mat/All_in_the_Past=1
 /MUSICIANS/0-9/4-Mat/And_Again=0
@@ -4747,8 +4831,13 @@
 /MUSICIANS/0-9/4-Mat/Complete=0
 /MUSICIANS/0-9/4-Mat/Cosine_Theme=0
 /MUSICIANS/0-9/4-Mat/Cyberwing-Loader=0
+/MUSICIANS/0-9/4-Mat/Decline_FM=1
 /MUSICIANS/0-9/4-Mat/Elf_Caper=10
 /MUSICIANS/0-9/4-Mat/Empty_512_bytes=0
+/MUSICIANS/0-9/4-Mat/Endless_FM=1
+/MUSICIANS/0-9/4-Mat/FMSid_1_3_FM=1
+/MUSICIANS/0-9/4-Mat/FMSid_FM=1
+/MUSICIANS/0-9/4-Mat/FMX_Demo_FM=1
 /MUSICIANS/0-9/4-Mat/Femtotro_2=0
 /MUSICIANS/0-9/4-Mat/Filter=1
 /MUSICIANS/0-9/4-Mat/Final_Boss=1
@@ -5383,12 +5472,15 @@
 /MUSICIANS/A/Abynx/Hybris_Tribute=01
 /MUSICIANS/A/Abynx/International_Karate_RT=0
 /MUSICIANS/A/Abynx/Lightforce_Filter_Friendly=1
+/MUSICIANS/A/Abynx/Magazines_Pt_II=1
 /MUSICIANS/A/Abynx/Maple=1
 /MUSICIANS/A/Abynx/Pumpkin_Spice_NTSC=1
 /MUSICIANS/A/Abynx/Pumpkin_Spice_PAL=1
 /MUSICIANS/A/Abynx/Signals=1
+/MUSICIANS/A/Abynx/Sometimes=1
 /MUSICIANS/A/Abynx/SpaceFight=00
 /MUSICIANS/A/Abynx/Star_Snake=1
+/MUSICIANS/A/Abynx/Wavemotion=1
 /MUSICIANS/A/Abynx/Wizball_Hiscore_Remake=1
 /MUSICIANS/A/Abynx/Xmas25=1
 /MUSICIANS/A/Accused/Graffiti_part_1=0
@@ -5685,6 +5777,7 @@
 /MUSICIANS/A/Agemixer/Tarzan-lento=0
 /MUSICIANS/A/Agemixer/Tiny_Heart_In_Farct_remix=1
 /MUSICIANS/A/Agemixer/Tired_2_Love=0
+/MUSICIANS/A/Agemixer/TranceMission64=1
 /MUSICIANS/A/Agemixer/Triblet_One=0
 /MUSICIANS/A/Agemixer/Tropical_Seaside=1
 /MUSICIANS/A/Agemixer/Turbo_Flight=1
@@ -5694,6 +5787,7 @@
 /MUSICIANS/A/Agemixer/Vulcanus=1
 /MUSICIANS/A/Agemixer/Wader_2=1
 /MUSICIANS/A/Agemixer/Wader_Shores=1
+/MUSICIANS/A/Agemixer/What_Samples=1
 /MUSICIANS/A/Agemixer/Whats_This=0
 /MUSICIANS/A/Agemixer/Wild_Summer=1
 /MUSICIANS/A/Agemixer/X-Files_remix=1
@@ -6468,6 +6562,7 @@
 /MUSICIANS/A/AnnoyedArt1256/Frodigi-ish_Test_Toms_Diner=1
 /MUSICIANS/A/AnnoyedArt1256/Intromatic=0
 /MUSICIANS/A/AnnoyedArt1256/Mah_Tracker_Carillon_Cover_Test=1
+/MUSICIANS/A/AnnoyedArt1256/SID_Tracker_Migration=0
 /MUSICIANS/A/Ant1/Algae_tune_2=1
 /MUSICIANS/A/Ant1/Camelopard=1
 /MUSICIANS/A/Ant1/LVLLVLtro_tune_2=1
@@ -6574,6 +6669,8 @@
 /MUSICIANS/A/Apollyon/Still_Here=1
 /MUSICIANS/A/Apollyon/Tres_Horas=1
 /MUSICIANS/A/Apollyon/Valmis=1
+/MUSICIANS/A/Apollyon/Where_to_Go=1
+/MUSICIANS/A/Apollyon/Writers_Block=1
 /MUSICIANS/A/Apollyon/Yesteryears=1
 /MUSICIANS/A/Archmage/Arcade_Hustlers=1
 /MUSICIANS/A/Archmage/Crack_of_Dawn=0
@@ -8527,6 +8624,7 @@
 /MUSICIANS/B/Barracuda/Dreamy=1
 /MUSICIANS/B/Barracuda/Durum_and_Basta=1
 /MUSICIANS/B/Barracuda/Elon_Mush=1
+/MUSICIANS/B/Barracuda/Emergency=1
 /MUSICIANS/B/Barracuda/Enlightmentos=1
 /MUSICIANS/B/Barracuda/Epa_ahina=1
 /MUSICIANS/B/Barracuda/Even_Funk_Die=1
@@ -8713,6 +8811,7 @@
 /MUSICIANS/B/Bauernfeind_Andreas/Brektwon-The_Curse_of_the_Key=1
 /MUSICIANS/B/Bauernfeind_Andreas/Girlguard=11
 /MUSICIANS/B/Bauernfeind_Andreas/Jupple_Dust=0
+/MUSICIANS/B/Bauernfeind_Andreas/Rust_N_Steel_Reboot=1
 /MUSICIANS/B/Bauernfeind_Andreas/Underland=10
 /MUSICIANS/B/Bauernfeind_Andreas/Vault_of_Seraphim=0
 /MUSICIANS/B/Bauernfeind_Andreas/Wizerior=0
@@ -8940,6 +9039,7 @@
 /MUSICIANS/B/Bayliss_Richard/Biblet_Dance=1
 /MUSICIANS/B/Bayliss_Richard/Biblet_Land=1
 /MUSICIANS/B/Bayliss_Richard/Biblet_Techno=1
+/MUSICIANS/B/Bayliss_Richard/Big_Ball_Back_Breaker=1111111
 /MUSICIANS/B/Bayliss_Richard/Big_Gun_Loader=1
 /MUSICIANS/B/Bayliss_Richard/Big_Mech_Alpha=1
 /MUSICIANS/B/Bayliss_Richard/Binary_Zone=1
@@ -8982,6 +9082,7 @@
 /MUSICIANS/B/Bayliss_Richard/Border_Blast_3=1
 /MUSICIANS/B/Bayliss_Richard/Border_Blast_3_enhanced=1011111
 /MUSICIANS/B/Bayliss_Richard/Bottom=1
+/MUSICIANS/B/Bayliss_Richard/Bouncing_Bytes=1
 /MUSICIANS/B/Bayliss_Richard/Brain_Smasher=1
 /MUSICIANS/B/Bayliss_Richard/Break_the_Raster=1
 /MUSICIANS/B/Bayliss_Richard/Breakaway=1
@@ -9007,6 +9108,7 @@
 /MUSICIANS/B/Bayliss_Richard/Carribean_Trip=1
 /MUSICIANS/B/Bayliss_Richard/Cats_Can_Fly=1
 /MUSICIANS/B/Bayliss_Richard/Cauldron=0
+/MUSICIANS/B/Bayliss_Richard/Cavernario=1111
 /MUSICIANS/B/Bayliss_Richard/Celebratory_Drink=11
 /MUSICIANS/B/Bayliss_Richard/Ceti_21=1
 /MUSICIANS/B/Bayliss_Richard/Ceti_22=1111
@@ -9135,6 +9237,7 @@
 /MUSICIANS/B/Bayliss_Richard/Disconnected=1
 /MUSICIANS/B/Bayliss_Richard/Discovery_Trip=1
 /MUSICIANS/B/Bayliss_Richard/Disko_Time=1
+/MUSICIANS/B/Bayliss_Richard/Distant_Dimension=1
 /MUSICIANS/B/Bayliss_Richard/Division_by_Zero=1
 /MUSICIANS/B/Bayliss_Richard/Dodos_Deep_Doo-Doo=11111
 /MUSICIANS/B/Bayliss_Richard/Dogstar=0
@@ -9267,6 +9370,7 @@
 /MUSICIANS/B/Bayliss_Richard/Friendship_2001=1
 /MUSICIANS/B/Bayliss_Richard/Friendship_Designs_Intro=1
 /MUSICIANS/B/Bayliss_Richard/Frisbee=1
+/MUSICIANS/B/Bayliss_Richard/Froggetts_Run=1
 /MUSICIANS/B/Bayliss_Richard/Froggy_Goes_Splat=1
 /MUSICIANS/B/Bayliss_Richard/Frontier=1
 /MUSICIANS/B/Bayliss_Richard/Frontpage_18_Remix=1
@@ -9324,6 +9428,7 @@
 /MUSICIANS/B/Bayliss_Richard/Great_Escape_V2=1
 /MUSICIANS/B/Bayliss_Richard/Great_Giana_Sisters_Castle_Remix=1
 /MUSICIANS/B/Bayliss_Richard/Green_Beret_Dance_Mix=1
+/MUSICIANS/B/Bayliss_Richard/Green_Demo_tune_5=1
 /MUSICIANS/B/Bayliss_Richard/Grid_Zone=11010000
 /MUSICIANS/B/Bayliss_Richard/Grid_Zone_Remix=11111111
 /MUSICIANS/B/Bayliss_Richard/Grid_Zone_Remix_loader=0
@@ -9351,6 +9456,7 @@
 /MUSICIANS/B/Bayliss_Richard/Hi-Score_Harmony=1
 /MUSICIANS/B/Bayliss_Richard/Hidden_Heart=1
 /MUSICIANS/B/Bayliss_Richard/Hidden_Planet=1
+/MUSICIANS/B/Bayliss_Richard/High_Pointed_Star=1
 /MUSICIANS/B/Bayliss_Richard/High_Speed=1
 /MUSICIANS/B/Bayliss_Richard/High_Voltage_Trance=1
 /MUSICIANS/B/Bayliss_Richard/Highest_Fall=1
@@ -9360,6 +9466,7 @@
 /MUSICIANS/B/Bayliss_Richard/Hit_That_Bass=0
 /MUSICIANS/B/Bayliss_Richard/Hit_and_Run=1
 /MUSICIANS/B/Bayliss_Richard/Hitsong_Remix=1
+/MUSICIANS/B/Bayliss_Richard/Holcan_Game_Tune=1
 /MUSICIANS/B/Bayliss_Richard/Honesty_and_Love=1
 /MUSICIANS/B/Bayliss_Richard/Honey_Bee_loader=1
 /MUSICIANS/B/Bayliss_Richard/Horizon=1
@@ -9430,6 +9537,7 @@
 /MUSICIANS/B/Bayliss_Richard/Jihad=110
 /MUSICIANS/B/Bayliss_Richard/Jingle_Bells=1
 /MUSICIANS/B/Bayliss_Richard/Jingle_Bells_v2=0
+/MUSICIANS/B/Bayliss_Richard/Jingle_for_SWO_36=1
 /MUSICIANS/B/Bayliss_Richard/Joystick_Port_2=10
 /MUSICIANS/B/Bayliss_Richard/Just_Another_Hazy_Summer=1
 /MUSICIANS/B/Bayliss_Richard/Just_Like_to_Fart=11
@@ -9441,6 +9549,7 @@
 /MUSICIANS/B/Bayliss_Richard/Kill_Hill-The_Game=1
 /MUSICIANS/B/Bayliss_Richard/Killer_Saucers=11
 /MUSICIANS/B/Bayliss_Richard/Killer_Virus_Trance_2020=1
+/MUSICIANS/B/Bayliss_Richard/Kinetika=1
 /MUSICIANS/B/Bayliss_Richard/Knightshift=1111
 /MUSICIANS/B/Bayliss_Richard/Koala_2_Frame_Picture=1
 /MUSICIANS/B/Bayliss_Richard/Koma=11
@@ -9555,11 +9664,13 @@
 /MUSICIANS/B/Bayliss_Richard/Moodswings=1
 /MUSICIANS/B/Bayliss_Richard/Moon_Madness=1
 /MUSICIANS/B/Bayliss_Richard/Moon_Madness-Episode_II=1
+/MUSICIANS/B/Bayliss_Richard/Moon_Skimmer=1
 /MUSICIANS/B/Bayliss_Richard/Moon_Strike=1
 /MUSICIANS/B/Bayliss_Richard/More_Gray=0
 /MUSICIANS/B/Bayliss_Richard/More_Please=1
 /MUSICIANS/B/Bayliss_Richard/More_and_More=1
 /MUSICIANS/B/Bayliss_Richard/Motorway_Crash=0
+/MUSICIANS/B/Bayliss_Richard/Munchy_Worm=1
 /MUSICIANS/B/Bayliss_Richard/Music_43=1
 /MUSICIANS/B/Bayliss_Richard/Music_Match_2-The_Revenge=0101
 /MUSICIANS/B/Bayliss_Richard/Music_Match_3=111
@@ -9784,6 +9895,7 @@
 /MUSICIANS/B/Bayliss_Richard/Rockit=111
 /MUSICIANS/B/Bayliss_Richard/Rogue_Ninja=11
 /MUSICIANS/B/Bayliss_Richard/Rolling_On=1
+/MUSICIANS/B/Bayliss_Richard/Rotor_Repeat=1111111
 /MUSICIANS/B/Bayliss_Richard/Rudolph_Jazz=1
 /MUSICIANS/B/Bayliss_Richard/Run_Demon_Run=1111
 /MUSICIANS/B/Bayliss_Richard/Run_and_Gun=1
@@ -9803,6 +9915,7 @@
 /MUSICIANS/B/Bayliss_Richard/Scene_Invasion=1
 /MUSICIANS/B/Bayliss_Richard/Scene_World_35_Fanfare=1
 /MUSICIANS/B/Bayliss_Richard/Scene_World_35_Intro=1
+/MUSICIANS/B/Bayliss_Richard/Scene_World_36_Intro=1
 /MUSICIANS/B/Bayliss_Richard/Sceptre=1
 /MUSICIANS/B/Bayliss_Richard/Scoff=1
 /MUSICIANS/B/Bayliss_Richard/Scorched_Like_an_Intro=1
@@ -9910,6 +10023,7 @@
 /MUSICIANS/B/Bayliss_Richard/Star_Mig=1
 /MUSICIANS/B/Bayliss_Richard/Star_Phoenix=1
 /MUSICIANS/B/Bayliss_Richard/Star_Signal=1
+/MUSICIANS/B/Bayliss_Richard/Star_Skimmer=1111111
 /MUSICIANS/B/Bayliss_Richard/Star_Toast=1
 /MUSICIANS/B/Bayliss_Richard/Star_Wars_Dance_Mix=1
 /MUSICIANS/B/Bayliss_Richard/Starfysh=111111
@@ -9926,6 +10040,7 @@
 /MUSICIANS/B/Bayliss_Richard/Strike_Team_Delta=11111
 /MUSICIANS/B/Bayliss_Richard/Strip_Darts=111
 /MUSICIANS/B/Bayliss_Richard/Strobestorm=1
+/MUSICIANS/B/Bayliss_Richard/Stylish_FLD_Intro=1
 /MUSICIANS/B/Bayliss_Richard/Sub_Duel=111001
 /MUSICIANS/B/Bayliss_Richard/Sub_Hunter_preview=11
 /MUSICIANS/B/Bayliss_Richard/Sub_Hunter_prototype=1
@@ -9962,6 +10077,7 @@
 /MUSICIANS/B/Bayliss_Richard/TND_Intro_2009=1
 /MUSICIANS/B/Bayliss_Richard/TND_Intro_2017_v2=0
 /MUSICIANS/B/Bayliss_Richard/TND_Intro_2020=1
+/MUSICIANS/B/Bayliss_Richard/TND_Intro_2026=101
 /MUSICIANS/B/Bayliss_Richard/TND_Loader_2013=11
 /MUSICIANS/B/Bayliss_Richard/TND_Loader_2020=1
 /MUSICIANS/B/Bayliss_Richard/TND_Loader_V3=1
@@ -9990,7 +10106,7 @@
 /MUSICIANS/B/Bayliss_Richard/Tea_Please=1
 /MUSICIANS/B/Bayliss_Richard/Tears=1
 /MUSICIANS/B/Bayliss_Richard/Tears_for_Fears=1
-/MUSICIANS/B/Bayliss_Richard/Tech_Melody=1
+/MUSICIANS/B/Bayliss_Richard/Tech_Melody=110
 /MUSICIANS/B/Bayliss_Richard/Technix=1
 /MUSICIANS/B/Bayliss_Richard/Techno-Matic=1
 /MUSICIANS/B/Bayliss_Richard/Techno_2=1
@@ -11299,6 +11415,7 @@
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/N0s_Intro_83=0
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/N0s_Intro_84=0
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/N0s_Intro_85=0
+/MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/N0s_Intro_86=0
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/N0s_TapeCart_Intro=1
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Napalm=1
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Nasty_Hombre=1
@@ -12224,6 +12341,7 @@
 /MUSICIANS/B/Boased/Bunnybop=1
 /MUSICIANS/B/Boased/Forever_Revisited=0
 /MUSICIANS/B/Bobbi_Towers/Adio_Kerida=1
+/MUSICIANS/B/Bobbi_Towers/Bach_Chaconne=1
 /MUSICIANS/B/Bobbi_Towers/Beethoven_Piano_Sonata_No_1=1
 /MUSICIANS/B/Bobbi_Towers/Beggin=1
 /MUSICIANS/B/Bobbi_Towers/Breathe_into_the_Night=1
@@ -12601,7 +12719,7 @@
 /MUSICIANS/B/Brandt_Georg/Werner-Mach_hin=00001000000000000000010000010001100
 /MUSICIANS/B/Brennan_Neil/Asterix_and_the_Magic_Cauldron=1111
 /MUSICIANS/B/Brennan_Neil/Bazooka_Bill=111
-/MUSICIANS/B/Brennan_Neil/Bedlam=0
+/MUSICIANS/B/Brennan_Neil/Bedlam=0011100000000000010
 /MUSICIANS/B/Brennan_Neil/Bop_n_Rumble=11111111111111111111111
 /MUSICIANS/B/Brennan_Neil/Castle_of_Terror=11111111
 /MUSICIANS/B/Brennan_Neil/Doc_the_Destroyer=1
@@ -12860,6 +12978,7 @@
 /MUSICIANS/B/Brizz/Short_House=1
 /MUSICIANS/B/Brizz/Snyderdome_note=1
 /MUSICIANS/B/Brizz/Sonic_Impression=1
+/MUSICIANS/B/Brizz/Statisticum_002=1
 /MUSICIANS/B/Brizz/Think_Why=1
 /MUSICIANS/B/Brizz/Threestone=1
 /MUSICIANS/B/Brizz/Tune_for_Da_Capo=1
@@ -13536,6 +13655,7 @@
 /MUSICIANS/C/Cadaver/Soldiers_of_Satan=1
 /MUSICIANS/C/Cadaver/Space_Metroidvania_83=0
 /MUSICIANS/C/Cadaver/Steel_Ranger=11001100011101111111111111
+/MUSICIANS/C/Cadaver/Steel_Ranger_2=111111111111111111111100001
 /MUSICIANS/C/Cadaver/Stereotest_2SID=0
 /MUSICIANS/C/Cadaver/Storming_Through_Pink_Clouds=1
 /MUSICIANS/C/Cadaver/Tarantula=0
@@ -13859,6 +13979,7 @@
 /MUSICIANS/C/Cerror/Sunstreak=1
 /MUSICIANS/C/Cerror/Superchip2_plus_xtra=11
 /MUSICIANS/C/Cerror/Xmas_Sux=1
+/MUSICIANS/C/Chabee/8bit_Tales=1
 /MUSICIANS/C/Chabee/Angry_Birds=1
 /MUSICIANS/C/Chabee/Delicious_Pudding=1
 /MUSICIANS/C/Chabee/Electric_Raindrops=1
@@ -13908,6 +14029,9 @@
 /MUSICIANS/C/Charnetski_Joseph/Silver_Bells_BASIC=0
 /MUSICIANS/C/Charnetski_Joseph/White_Christmas_BASIC=0
 /MUSICIANS/C/Charnetski_Joseph/Winter_Wonderland_BASIC=0
+/MUSICIANS/C/Chavez/R2D2_Phone_Home=1
+/MUSICIANS/C/Chavez/Slits_tune_1=1
+/MUSICIANS/C/Chavez/Slits_tune_2=1
 /MUSICIANS/C/Chesser/Blaz-On_GFX_Collection=1
 /MUSICIANS/C/Chesser/Blaz-On_GFX_Collection_credits=1
 /MUSICIANS/C/Chesser/Blaz-On_GFX_Collection_note=1
@@ -13955,6 +14079,7 @@
 /MUSICIANS/C/Chiummo_Aldo/Planet_Golf=1111111111
 /MUSICIANS/C/Chiummo_Aldo/Planet_Golf_preview=11
 /MUSICIANS/C/Chiummo_Aldo/Re-Alienator=0
+/MUSICIANS/C/Chiummo_Aldo/Roc_n_Rope=00000000
 /MUSICIANS/C/Chiummo_Aldo/Rocky_Memphis_Preview_2_intro=1
 /MUSICIANS/C/Chiummo_Aldo/SNK_vs_CAPCOM_V2-Part_1=0000000000000000
 /MUSICIANS/C/Chiummo_Aldo/SNK_vs_CAPCOM_V2-Part_2=000000000000
@@ -13985,6 +14110,7 @@
 /MUSICIANS/C/Chiummo_Gaetano/Dreamworld=1
 /MUSICIANS/C/Chiummo_Gaetano/Edelin_Tales_Theme_3SID=1
 /MUSICIANS/C/Chiummo_Gaetano/Enchanted_Forest_3SID=1
+/MUSICIANS/C/Chiummo_Gaetano/Escape_from_Callisto=1111
 /MUSICIANS/C/Chiummo_Gaetano/Filtered_Feelings=0
 /MUSICIANS/C/Chiummo_Gaetano/Flappy_Night=1
 /MUSICIANS/C/Chiummo_Gaetano/Happy_New_Wave_3SID=1
@@ -14108,6 +14234,7 @@
 /MUSICIANS/C/Chris-Do/Pippi_Langstrumpf=1
 /MUSICIANS/C/Chris-Do/Spring_64=1
 /MUSICIANS/C/Chris-Do/Techyes_No_2=1
+/MUSICIANS/C/Chris-Do/Thunder_in_Paradise_end=1
 /MUSICIANS/C/Chris-Do/Tom_and_Jerry=1
 /MUSICIANS/C/Chris-Do/Wonderful_64days_hard_edit=1
 /MUSICIANS/C/Chris-Do/Wonderful_Dream=1
@@ -14448,9 +14575,12 @@
 /MUSICIANS/C/Codex/H0yspenning_part_3=1
 /MUSICIANS/C/Codex/Ready_for_Destruction_2=1
 /MUSICIANS/C/Codex/Telephone=1
+/MUSICIANS/C/Codey/America_250=1
 /MUSICIANS/C/Codey/Codeys_Tune=1
 /MUSICIANS/C/Codey/Neon_Intro=0
 /MUSICIANS/C/Codey/Paper_Toss=1
+/MUSICIANS/C/Codey/Pumpkin_Pie_NTSC=1
+/MUSICIANS/C/Codey/Pumpkin_Pie_PAL=1
 /MUSICIANS/C/Codey/Summer_Breeze=1
 /MUSICIANS/C/Coelus_Bart/Acorn-Tree=1
 /MUSICIANS/C/Coelus_Bart/Acorn_01=1
@@ -14893,6 +15023,7 @@
 /MUSICIANS/C/Connolly_Sean/Ninja_Rabbits=11
 /MUSICIANS/C/Connolly_Sean/Noisy_Pillars=1
 /MUSICIANS/C/Connolly_Sean/Nuts_n_Bolts=1
+/MUSICIANS/C/Connolly_Sean/OutRun_PETSCII=111110
 /MUSICIANS/C/Connolly_Sean/Outer_Space=1
 /MUSICIANS/C/Connolly_Sean/Oxygene_4=1
 /MUSICIANS/C/Connolly_Sean/Paradigm=1
@@ -15079,6 +15210,9 @@
 /MUSICIANS/C/Cosowi/Wild_Child=1
 /MUSICIANS/C/Cosowi/World_Wide_Message_Tribe=1
 /MUSICIANS/C/Cosowi/World_Wide_Message_Tribe_remix=1
+/MUSICIANS/C/Covitz_Frank/Maxs_Hammer=0
+/MUSICIANS/C/Covitz_Frank/Sinfonia_1=0
+/MUSICIANS/C/Covitz_Frank/Sinfonia_2=0
 /MUSICIANS/C/Cox_Chris/A_Fistful_of_Bucks=000
 /MUSICIANS/C/Cox_Chris/Aquanaut=00
 /MUSICIANS/C/Cox_Chris/Burger_Time=0
@@ -15116,6 +15250,9 @@
 /MUSICIANS/C/Crabtree_Ian/Total_Eclipse=0
 /MUSICIANS/C/Crabtree_Ian/Warhawk_Music=0
 /MUSICIANS/C/Crabtree_Ian/Youre_Next=000
+/MUSICIANS/C/Crain/Flappity=1
+/MUSICIANS/C/Crain/Gravity_Snake=11
+/MUSICIANS/C/Crain/Nicos_Run=0
 /MUSICIANS/C/Cranksy/I_Dont_Know_What_I_Am_Doing=1
 /MUSICIANS/C/Cranksy/Maximus=1
 /MUSICIANS/C/Cranksy/Zerodust=0
@@ -15224,7 +15361,9 @@
 /MUSICIANS/C/Criminal/Seek_and_Destroy=1
 /MUSICIANS/C/Criminal/Turn_It_Up=1
 /MUSICIANS/C/Crisps/Ball_and_Chain=110010
+/MUSICIANS/C/Crisps/Beltrunner=0111111
 /MUSICIANS/C/Crisps/Broken_Altars=00101
+/MUSICIANS/C/Crisps/Comchinko=0
 /MUSICIANS/C/Crisps/Corescape=1111111
 /MUSICIANS/C/Crisps/Metal_Mayhem=111111
 /MUSICIANS/C/Crisps/Mineshaft_Gap=11111
@@ -15348,6 +15487,7 @@
 /MUSICIANS/C/Cross_Saul/Let_It_Slide=1
 /MUSICIANS/C/Cross_Saul/Little_Guy_SID_Cover=1
 /MUSICIANS/C/Cross_Saul/Magnetic_Fields_2=00
+/MUSICIANS/C/Cross_Saul/Mappy=111111111111
 /MUSICIANS/C/Cross_Saul/Marble_Machine=1
 /MUSICIANS/C/Cross_Saul/Mid_83=0
 /MUSICIANS/C/Cross_Saul/Mid_83_V2=1
@@ -15363,6 +15503,7 @@
 /MUSICIANS/C/Cross_Saul/Platman=111
 /MUSICIANS/C/Cross_Saul/Platman_Worlds=111111111
 /MUSICIANS/C/Cross_Saul/Politicemon_2016_OST=111111011101111111111
+/MUSICIANS/C/Cross_Saul/Pressure_Cooker=11111
 /MUSICIANS/C/Cross_Saul/Princess=0
 /MUSICIANS/C/Cross_Saul/Quad=1
 /MUSICIANS/C/Cross_Saul/Quad_2=11
@@ -15419,6 +15560,7 @@
 /MUSICIANS/C/Cross_Saul/Tyrians_Towers=1111111111111
 /MUSICIANS/C/Cross_Saul/Unshine=1
 /MUSICIANS/C/Cross_Saul/Unstable_92_Seconds_Loop=1
+/MUSICIANS/C/Cross_Saul/Van_Helsing=1111111
 /MUSICIANS/C/Cross_Saul/Vandalismic=1
 /MUSICIANS/C/Cross_Saul/Vandalistic=1
 /MUSICIANS/C/Cross_Saul/Very_Very_Twang=1
@@ -16029,12 +16171,15 @@
 /MUSICIANS/D/DJ_Space/Conformer=10111000000100001000000
 /MUSICIANS/D/DJ_Space/Contra_Jungle_Theme=1
 /MUSICIANS/D/DJ_Space/Daisys_Nightmare=1
+/MUSICIANS/D/DJ_Space/Dancing_with_Ghosts_2SID=1
 /MUSICIANS/D/DJ_Space/Deadpool=1
 /MUSICIANS/D/DJ_Space/DooM_Medley=1
 /MUSICIANS/D/DJ_Space/Doom_in_Chains=1
 /MUSICIANS/D/DJ_Space/Ducktales=1
 /MUSICIANS/D/DJ_Space/Dynasty=1
+/MUSICIANS/D/DJ_Space/Enorme=1
 /MUSICIANS/D/DJ_Space/Espana_Cani_Remix=1
+/MUSICIANS/D/DJ_Space/Even_Numbers=1
 /MUSICIANS/D/DJ_Space/Everything_I_Do=1
 /MUSICIANS/D/DJ_Space/Fear_Not=1
 /MUSICIANS/D/DJ_Space/Fearless_Astronaut=1
@@ -16049,6 +16194,7 @@
 /MUSICIANS/D/DJ_Space/Halloween_1984=1
 /MUSICIANS/D/DJ_Space/Hellas_Guys=1
 /MUSICIANS/D/DJ_Space/Hunchback_Enhanced=0
+/MUSICIANS/D/DJ_Space/Ill_Wait=1
 /MUSICIANS/D/DJ_Space/In_the_Hall_of_Miner_Willy=1
 /MUSICIANS/D/DJ_Space/Inadmissibles=1
 /MUSICIANS/D/DJ_Space/Inside_My_Mind=1
@@ -16068,6 +16214,7 @@
 /MUSICIANS/D/DJ_Space/Moonlight_Sonata=1
 /MUSICIANS/D/DJ_Space/Neon_Glow=1
 /MUSICIANS/D/DJ_Space/Ninja_Gaiden_4-2=0
+/MUSICIANS/D/DJ_Space/Ocean_Reload_2SID=1
 /MUSICIANS/D/DJ_Space/Out_of_Space=1
 /MUSICIANS/D/DJ_Space/Penthouse=1
 /MUSICIANS/D/DJ_Space/Petscii_Drink=1
@@ -16077,12 +16224,15 @@
 /MUSICIANS/D/DJ_Space/Ride=1
 /MUSICIANS/D/DJ_Space/Right_in_the_Night=1
 /MUSICIANS/D/DJ_Space/SIDstorm=1
+/MUSICIANS/D/DJ_Space/Sadeness_2SID=1
 /MUSICIANS/D/DJ_Space/Scatman=1
 /MUSICIANS/D/DJ_Space/Searching_for_Peace=1
 /MUSICIANS/D/DJ_Space/Self_Control=1
+/MUSICIANS/D/DJ_Space/Separate_Ways=1
 /MUSICIANS/D/DJ_Space/Sky_is_the_Limit=1
 /MUSICIANS/D/DJ_Space/SmurfSCII_Way=1
 /MUSICIANS/D/DJ_Space/Step_On=1
+/MUSICIANS/D/DJ_Space/Step_by_Step=1
 /MUSICIANS/D/DJ_Space/Stranger_Things=1
 /MUSICIANS/D/DJ_Space/Streets_of_Rage=1
 /MUSICIANS/D/DJ_Space/Streets_of_Rage_2=1
@@ -16151,6 +16301,7 @@
 /MUSICIANS/D/DOS/Metamorphosis_8_note_2=1
 /MUSICIANS/D/DOS/Microtune=1
 /MUSICIANS/D/DOS/Mistery_Arts_Intro=0
+/MUSICIANS/D/DOS/Mystery_Arts_Intro=0
 /MUSICIANS/D/DOS/Promised_Land_loader=1
 /MUSICIANS/D/DOS/Pursuit=1
 /MUSICIANS/D/DOS/Reflect=111
@@ -16469,6 +16620,8 @@
 /MUSICIANS/D/DRAX/Loaded=1
 /MUSICIANS/D/DRAX/Loading=1
 /MUSICIANS/D/DRAX/Looort=1
+/MUSICIANS/D/DRAX/Loose_CTRL_part_1=1
+/MUSICIANS/D/DRAX/Loose_CTRL_part_2=1
 /MUSICIANS/D/DRAX/Lost=1
 /MUSICIANS/D/DRAX/Lost_Inside_a_Dream=1
 /MUSICIANS/D/DRAX/Lumbago=1
@@ -16506,6 +16659,7 @@
 /MUSICIANS/D/DRAX/NATO_Intro=1
 /MUSICIANS/D/DRAX/Natural_Cause_of_Death=1
 /MUSICIANS/D/DRAX/Neckbanger=1
+/MUSICIANS/D/DRAX/Neonpulse=1
 /MUSICIANS/D/DRAX/Neurosis=1
 /MUSICIANS/D/DRAX/New_Version=1
 /MUSICIANS/D/DRAX/Nibbly_92=11111
@@ -17228,16 +17382,20 @@
 /MUSICIANS/D/DRAX/Zybery=1
 /MUSICIANS/D/DRAX/Zynaps=1
 /MUSICIANS/D/D_V/3SID_Test_3SID=0
+/MUSICIANS/D/D_V/4_Times_the_Juice=1
 /MUSICIANS/D/D_V/Castle_of_8_Bits=1
 /MUSICIANS/D/D_V/Filet_of_Filters=1
 /MUSICIANS/D/D_V/Filteries=1
 /MUSICIANS/D/D_V/Fun_Times=1
 /MUSICIANS/D/D_V/Gooberz_in_da_Scene=1
+/MUSICIANS/D/D_V/How_So_2SID=1
+/MUSICIANS/D/D_V/Just_Small_Enough_to_Fit=0
 /MUSICIANS/D/D_V/Mah_Tracker_Test=1
 /MUSICIANS/D/D_V/Next_Time_Youll_Get_It=0
 /MUSICIANS/D/D_V/ShortTune3=0
 /MUSICIANS/D/D_V/Take_Away_Food_2SID=0
 /MUSICIANS/D/D_V/Tomato_Freakshow=0
+/MUSICIANS/D/D_V/Triplet_End_2SID=0
 /MUSICIANS/D/D_V/Unimaginable=1
 /MUSICIANS/D/D_V/Untitled=0
 /MUSICIANS/D/DaFunk/3-Speed=1
@@ -17323,6 +17481,7 @@
 /MUSICIANS/D/Da_Blondie/Brain_Damage=1
 /MUSICIANS/D/Da_Blondie/Cheese_Overdose=1
 /MUSICIANS/D/Da_Blondie/Chill_n_Beer=1
+/MUSICIANS/D/Da_Blondie/Cozy_Headbanging=1
 /MUSICIANS/D/Da_Blondie/Day=0
 /MUSICIANS/D/Da_Blondie/Death=0
 /MUSICIANS/D/Da_Blondie/Early_Spring=1
@@ -17339,6 +17498,7 @@
 /MUSICIANS/D/Da_Blondie/Happy_Music=0
 /MUSICIANS/D/Da_Blondie/In_the_Pub=1
 /MUSICIANS/D/Da_Blondie/Inspiration=0
+/MUSICIANS/D/Da_Blondie/Kaizenschmarn=1
 /MUSICIANS/D/Da_Blondie/Kempelen=1
 /MUSICIANS/D/Da_Blondie/La_Linea_of_Me=1
 /MUSICIANS/D/Da_Blondie/Lions_Birthday=0
@@ -17554,6 +17714,7 @@
 /MUSICIANS/D/Dalezy/Becsi_szelet_reggelire=1
 /MUSICIANS/D/Dalezy/Bewitched_preview=0
 /MUSICIANS/D/Dalezy/Boszorkanyhaz=1
+/MUSICIANS/D/Dalezy/Bozsi_neni_itt_a_dobszereles=1
 /MUSICIANS/D/Dalezy/Chantal_No_5=1
 /MUSICIANS/D/Dalezy/Circadin_tune_2=1
 /MUSICIANS/D/Dalezy/Circadin_tune_3=1
@@ -17566,6 +17727,7 @@
 /MUSICIANS/D/Dalezy/Fekete_Fem=1
 /MUSICIANS/D/Dalezy/Feny_es_varazslat_2SID=1
 /MUSICIANS/D/Dalezy/Fulbemaszo=1
+/MUSICIANS/D/Dalezy/Future_Sound_of_Friedrichshain=1
 /MUSICIANS/D/Dalezy/Helicopter_Attack_preview=1
 /MUSICIANS/D/Dalezy/Howdy_Hackers=1
 /MUSICIANS/D/Dalezy/Inside=1
@@ -17794,6 +17956,7 @@
 /MUSICIANS/D/Danko_Tomas/Big_Eddie=1
 /MUSICIANS/D/Danko_Tomas/Big_Funk=1
 /MUSICIANS/D/Danko_Tomas/Big_Funk_plus_FX=11
+/MUSICIANS/D/Danko_Tomas/Binky-Frozen_in_Time=111000
 /MUSICIANS/D/Danko_Tomas/Birdwatching=1
 /MUSICIANS/D/Danko_Tomas/Blast_Off=1
 /MUSICIANS/D/Danko_Tomas/Blind_Test=1
@@ -17830,6 +17993,8 @@
 /MUSICIANS/D/Danko_Tomas/Dont_Give_Up=0
 /MUSICIANS/D/Danko_Tomas/Dont_Stop=0
 /MUSICIANS/D/Danko_Tomas/Dopemixx=0
+/MUSICIANS/D/Danko_Tomas/Druid_II=1
+/MUSICIANS/D/Danko_Tomas/Druid_II_Cracktro=0
 /MUSICIANS/D/Danko_Tomas/Druid_II_Remix=1
 /MUSICIANS/D/Danko_Tomas/Dual_Crew_Introtune=1
 /MUSICIANS/D/Danko_Tomas/Eastcoast=1
@@ -18031,6 +18196,7 @@
 /MUSICIANS/D/Danko_Tomas/Tapeloader=1
 /MUSICIANS/D/Danko_Tomas/That_Was_That=0
 /MUSICIANS/D/Danko_Tomas/There_Was=0
+/MUSICIANS/D/Danko_Tomas/Thin_Ice=11110111
 /MUSICIANS/D/Danko_Tomas/To_All_My_Friends=0
 /MUSICIANS/D/Danko_Tomas/Tracking=0
 /MUSICIANS/D/Danko_Tomas/Transatlantix=0
@@ -18205,6 +18371,7 @@
 /MUSICIANS/D/Dave_Sidnify/Son_of_a_Gun=1
 /MUSICIANS/D/Dave_Sidnify/Squad_Signal=1
 /MUSICIANS/D/Dave_Sidnify/Taming_the_Fire=1
+/MUSICIANS/D/Dave_Sidnify/When_Grudges_Come_and_Go=1
 /MUSICIANS/D/Davies_Colin/Bad_Toon=0
 /MUSICIANS/D/Davies_Colin/Remix_Toon=0
 /MUSICIANS/D/Davies_Colin/Very_Naff=0
@@ -18336,6 +18503,17 @@
 /MUSICIANS/D/Deadman/Ubik-Musik_Collection_VII=1011
 /MUSICIANS/D/Deadman/Vaptune=0
 /MUSICIANS/D/Deadman/W_A_R_Remix=0
+/MUSICIANS/D/Deal_Liz/Aria=0
+/MUSICIANS/D/Deal_Liz/Canary_Jig=0
+/MUSICIANS/D/Deal_Liz/Cat=0
+/MUSICIANS/D/Deal_Liz/Daphne=0
+/MUSICIANS/D/Deal_Liz/Gavotte=0
+/MUSICIANS/D/Deal_Liz/Goose=0
+/MUSICIANS/D/Deal_Liz/Hen=0
+/MUSICIANS/D/Deal_Liz/Minuet=0
+/MUSICIANS/D/Deal_Liz/Musette=0
+/MUSICIANS/D/Deal_Liz/Prelude_1=0
+/MUSICIANS/D/Deal_Liz/Watkins_Ale=0
 /MUSICIANS/D/Dealer/Tune_1=1
 /MUSICIANS/D/Dealer/Tune_2=1
 /MUSICIANS/D/Dealer/Tune_3=1
@@ -18710,6 +18888,7 @@
 /MUSICIANS/D/Deetsay/Despacito=1
 /MUSICIANS/D/Deetsay/Elaein=1
 /MUSICIANS/D/Deetsay/FOTFDMAO=1
+/MUSICIANS/D/Deetsay/Gravity_Battery=1
 /MUSICIANS/D/Deetsay/Great_Hirmu_Sisters=1
 /MUSICIANS/D/Deetsay/Haven_367=1
 /MUSICIANS/D/Deetsay/Hold_That_Thought=1
@@ -19021,6 +19200,7 @@
 /MUSICIANS/D/Detert_Thomas/Game_On_1990_02=1
 /MUSICIANS/D/Detert_Thomas/Game_On_1990_07=1
 /MUSICIANS/D/Detert_Thomas/Game_On_1991_01=1
+/MUSICIANS/D/Detert_Thomas/Game_On_1991_02=1
 /MUSICIANS/D/Detert_Thomas/Game_On_1991_04=1
 /MUSICIANS/D/Detert_Thomas/Game_On_1991_05=1
 /MUSICIANS/D/Detert_Thomas/Game_On_1991_08=1
@@ -19657,6 +19837,7 @@
 /MUSICIANS/D/Dobek_Eric/Empty_Town=0
 /MUSICIANS/D/Dobek_Eric/Enigma_Force_2022=0
 /MUSICIANS/D/Dobek_Eric/Forbidden_Forest_Movie_Mix=0
+/MUSICIANS/D/Dobek_Eric/Founders_Folly=0
 /MUSICIANS/D/Dobek_Eric/Fox-Tune_2024=0
 /MUSICIANS/D/Dobek_Eric/Future_Games=0
 /MUSICIANS/D/Dobek_Eric/G_U_T_Z_2=0
@@ -19844,6 +20025,7 @@
 /MUSICIANS/D/Donovan/A_Piece_of_Noice=0
 /MUSICIANS/D/Donovan/Always_Hungry=1
 /MUSICIANS/D/Donovan/Argh_Lovely=1
+/MUSICIANS/D/Donovan/Awesome_Slam_Sibs_Infinite=111111111111111111
 /MUSICIANS/D/Donovan/Awesome_Slam_Sibs_preview=11
 /MUSICIANS/D/Donovan/Burps_Bodega=0
 /MUSICIANS/D/Donovan/Death_Struggle=1
@@ -20189,6 +20371,7 @@
 /MUSICIANS/D/Dr_Silence/Trott_og_Sliten_part_3=1
 /MUSICIANS/D/Dr_Terrorz/Advanced_Pet_Dragons=0
 /MUSICIANS/D/Dr_Terrorz/Digiloi=1
+/MUSICIANS/D/Dr_Terrorz/Domain_83=10
 /MUSICIANS/D/Dr_Terrorz/Force4=1
 /MUSICIANS/D/Dr_Terrorz/Fort_Django_V1_1=0000
 /MUSICIANS/D/Dr_Terrorz/Lancess_Priya=0
@@ -20235,6 +20418,7 @@
 /MUSICIANS/D/Dr_Voice/Sit_in_My_Underwear_Drinking_Pepsi=1
 /MUSICIANS/D/Dr_Voice/Stars=1
 /MUSICIANS/D/Dr_Voice/Things_before=1
+/MUSICIANS/D/Dr_Voice/Voyager=0
 /MUSICIANS/D/Dr_Voice/Years=1
 /MUSICIANS/D/Dr_Zoom/1764=1
 /MUSICIANS/D/Dr_Zoom/Acid_Power=11111
@@ -20398,6 +20582,7 @@
 /MUSICIANS/D/Drumtex/Screwdriver=1
 /MUSICIANS/D/Drumtex/Self_Control=0
 /MUSICIANS/D/Drumtex/Shortie=1
+/MUSICIANS/D/Drumtex/Slicks_64=0
 /MUSICIANS/D/Drumtex/Spikes=111
 /MUSICIANS/D/Drumtex/Strange_Dod=1
 /MUSICIANS/D/Drumtex/Tacky=000
@@ -20459,6 +20644,7 @@
 /MUSICIANS/D/Duck_LaRock/One_Bad_Duck=1
 /MUSICIANS/D/Duck_LaRock/One_Year_Camelot_3_part_6=1
 /MUSICIANS/D/Duck_LaRock/Paranormal_Hoax=1
+/MUSICIANS/D/Duck_LaRock/Rise_of_the_Camels=1
 /MUSICIANS/D/Duck_LaRock/Skofabrik=1
 /MUSICIANS/D/Duck_LaRock/Smasher=1
 /MUSICIANS/D/Duck_LaRock/Starless=1
@@ -20710,6 +20896,7 @@
 /MUSICIANS/E/Eclipse/Ambition=1
 /MUSICIANS/E/Eclipse/Anywhere=1
 /MUSICIANS/E/Eclipse/Bad_Day=1
+/MUSICIANS/E/Eclipse/Bellatrix=0
 /MUSICIANS/E/Eclipse/Codey_Turns_50=1
 /MUSICIANS/E/Eclipse/Compomusic_97=1
 /MUSICIANS/E/Eclipse/Cube1=1
@@ -20725,6 +20912,7 @@
 /MUSICIANS/E/Eclipse/Fancy_1=1
 /MUSICIANS/E/Eclipse/Farewell=1
 /MUSICIANS/E/Eclipse/Feeling=1
+/MUSICIANS/E/Eclipse/Fire=1
 /MUSICIANS/E/Eclipse/Flash=1
 /MUSICIANS/E/Eclipse/Flight=1
 /MUSICIANS/E/Eclipse/Flower=1
@@ -20743,12 +20931,15 @@
 /MUSICIANS/E/Eclipse/No_Name=1
 /MUSICIANS/E/Eclipse/No_Name_V2=1
 /MUSICIANS/E/Eclipse/Nova=1
+/MUSICIANS/E/Eclipse/Orionids=1
 /MUSICIANS/E/Eclipse/Osmium=1
 /MUSICIANS/E/Eclipse/Osmium_V1_1=1
 /MUSICIANS/E/Eclipse/Pardeylikeits1988=0
 /MUSICIANS/E/Eclipse/Peace=1
+/MUSICIANS/E/Eclipse/Plasma=0
 /MUSICIANS/E/Eclipse/Q_Intro_Zak=1
 /MUSICIANS/E/Eclipse/Rail=1
+/MUSICIANS/E/Eclipse/Rambonak=1
 /MUSICIANS/E/Eclipse/Raster_Split_Fun=1
 /MUSICIANS/E/Eclipse/Remember=1
 /MUSICIANS/E/Eclipse/Sadness=1
@@ -20766,6 +20957,7 @@
 /MUSICIANS/E/Eclipse/Virus=1
 /MUSICIANS/E/Eclipse/Void_tune_1=1
 /MUSICIANS/E/Eclipse/Void_tune_2=1
+/MUSICIANS/E/Eclipse/Walk=1
 /MUSICIANS/E/Eclipse/Weekend=1
 /MUSICIANS/E/Eclipse/Winner=1
 /MUSICIANS/E/Eclipse/Winner_intro_version=1
@@ -21081,6 +21273,7 @@
 /MUSICIANS/E/Eeben_Aleksi/Greenrunner=11111111111
 /MUSICIANS/E/Eeben_Aleksi/Ground_Expansion=1
 /MUSICIANS/E/Eeben_Aleksi/Invitation=1
+/MUSICIANS/E/Eeben_Aleksi/Islands=0
 /MUSICIANS/E/Eeben_Aleksi/Jinxs_Birthday_Demo=1
 /MUSICIANS/E/Eeben_Aleksi/Jinxs_Intro_1=1
 /MUSICIANS/E/Eeben_Aleksi/Jinxs_Intro_2=0
@@ -21125,6 +21318,7 @@
 /MUSICIANS/E/Ekaitis_Joe/Maple_Leaf_Rag=0
 /MUSICIANS/E/Ekaitis_Joe/Telstar=0
 /MUSICIANS/E/El_Topo/Bacon_Thief=1
+/MUSICIANS/E/El_Topo/Cydonian_Faces=1
 /MUSICIANS/E/El_Topo/Nova_nekropola=1
 /MUSICIANS/E/El_Topo/Shaking_Robert_Theme=1
 /MUSICIANS/E/El_Topo/Wanderer=1
@@ -21308,6 +21502,7 @@
 /MUSICIANS/E/Emotional_Mozes/We_Are_Chillin_tune_1=0
 /MUSICIANS/E/Emotional_Mozes/We_Need_the_Dope=1
 /MUSICIANS/E/Emotional_Mozes/Xmas_88_Mix=1
+/MUSICIANS/E/Emu/Artventure=1
 /MUSICIANS/E/Emu/Boxed_Away=0100000
 /MUSICIANS/E/Emu/Eternal_Flamingo_Love=10
 /MUSICIANS/E/Emu/Tritopia_V1_1=01110
@@ -21358,10 +21553,15 @@
 /MUSICIANS/E/Enzoottobit/8_Bit_Winter=1
 /MUSICIANS/E/Enzoottobit/Alien_Message=1
 /MUSICIANS/E/Enzoottobit/Boundaries_of_the_Universe=1
+/MUSICIANS/E/Enzoottobit/Caos_2SID=1
 /MUSICIANS/E/Enzoottobit/Disco_China=1
 /MUSICIANS/E/Enzoottobit/Hello_Doraemon=1
 /MUSICIANS/E/Enzoottobit/My_Face=1
+/MUSICIANS/E/Enzoottobit/Sweet_Aro_2SID=1
 /MUSICIANS/E/Enzoottobit/Tribalism=1
+/MUSICIANS/E/Enzoottobit/Vincent_Aro2_2SID=1
+/MUSICIANS/E/Enzoottobit/Vincent_Aro_2SID=1
+/MUSICIANS/E/Enzoottobit/Voyager_2SID=1
 /MUSICIANS/E/Eprom/1581_Swappers=1
 /MUSICIANS/E/Eprom/2_x_600_Watt_tune_6=1
 /MUSICIANS/E/Eprom/Careless_Whisper=0
@@ -21448,6 +21648,7 @@
 /MUSICIANS/E/Et1999cc/Flowerguys_Pool_Party_2SID=1
 /MUSICIANS/E/Et1999cc/Freedom_2SID=1
 /MUSICIANS/E/Et1999cc/Gusty_Garden_Galaxy=1
+/MUSICIANS/E/Et1999cc/Hipofruta=111111
 /MUSICIANS/E/Et1999cc/Hipofruta_Preview=111111
 /MUSICIANS/E/Et1999cc/Just_to_Funk=1
 /MUSICIANS/E/Et1999cc/LED_Storm-InGame_2=1
@@ -21900,6 +22101,7 @@
 /MUSICIANS/F/Fanta/Natural_Wonders=1
 /MUSICIANS/F/Fanta/Natural_Wonders_2=1
 /MUSICIANS/F/Fanta/Nestle=1
+/MUSICIANS/F/Fanta/Next_Round_tune_7=1
 /MUSICIANS/F/Fanta/Nightwalk=1
 /MUSICIANS/F/Fanta/No_Limits=1
 /MUSICIANS/F/Fanta/Numero_1=1
@@ -22155,6 +22357,7 @@
 /MUSICIANS/F/Fegolhuzz/80s_Ad=1
 /MUSICIANS/F/Fegolhuzz/A_Bunch_of_Notes=1
 /MUSICIANS/F/Fegolhuzz/Al_Gore_Rythm=1
+/MUSICIANS/F/Fegolhuzz/Ammo_for_a_Gunslingers_Colt=1
 /MUSICIANS/F/Fegolhuzz/Another_Time=1
 /MUSICIANS/F/Fegolhuzz/Antikrundan_Allstars=1
 /MUSICIANS/F/Fegolhuzz/Aslaang_paa_Skansen=1
@@ -22247,6 +22450,7 @@
 /MUSICIANS/F/Fegolhuzz/Prop_Notch=1
 /MUSICIANS/F/Fegolhuzz/Psytrance=1
 /MUSICIANS/F/Fegolhuzz/Psytrance_III=1
+/MUSICIANS/F/Fegolhuzz/Pun_Stop=1
 /MUSICIANS/F/Fegolhuzz/Raster_Linie_Aquavit=1
 /MUSICIANS/F/Fegolhuzz/Release_the_Rastersplits=1
 /MUSICIANS/F/Fegolhuzz/Rom_o_Carola=1
@@ -22386,11 +22590,14 @@
 /MUSICIANS/F/Ferrara/I_Was_the_Saboteur=1
 /MUSICIANS/F/Ferrara/Kikkomen=1
 /MUSICIANS/F/Ferrara/Lo-Fiction_c64_edit=1
+/MUSICIANS/F/Ferrara/Mayan_Fighters=1
 /MUSICIANS/F/Ferrara/Party_Pumpkin_and_the_Cauldron_of_Zoo=1
 /MUSICIANS/F/Ferrara/Pinball_Dreams_Table_4_Title=1
 /MUSICIANS/F/Ferrara/Retrospect_130=1
 /MUSICIANS/F/Ferrara/Rusketusraidat_C64_edit=1
+/MUSICIANS/F/Ferrara/Shuriken_Sent_Me=1
 /MUSICIANS/F/Ferrara/Sister_of_the_Last_Ninja=1
+/MUSICIANS/F/Ferrara/Sugarwater_Adventure_87=1
 /MUSICIANS/F/Ferrara/Taas_arkipaeivaeh=1
 /MUSICIANS/F/Ferrara/Thermos_Terrorist=1
 /MUSICIANS/F/Ferrara/Way_of_the_Exploding_Wrist=1
@@ -22620,6 +22827,7 @@
 /MUSICIANS/F/Flotsam/Bob_n_Wobble=1
 /MUSICIANS/F/Flotsam/Break_Force=1
 /MUSICIANS/F/Flotsam/Burnout=10
+/MUSICIANS/F/Flotsam/Changing_Tracks=1
 /MUSICIANS/F/Flotsam/Chase=1
 /MUSICIANS/F/Flotsam/Chased=1
 /MUSICIANS/F/Flotsam/Christmas_Leftovers=11
@@ -22648,6 +22856,7 @@
 /MUSICIANS/F/Flotsam/Escherian_Stairwell=1
 /MUSICIANS/F/Flotsam/Escherian_Stairwell_Frantic_Mix=111
 /MUSICIANS/F/Flotsam/Evoluer=1
+/MUSICIANS/F/Flotsam/First_Connect=1
 /MUSICIANS/F/Flotsam/Follow_the_Night=1
 /MUSICIANS/F/Flotsam/Fusion=1
 /MUSICIANS/F/Flotsam/Generations=1
@@ -23025,6 +23234,9 @@
 /MUSICIANS/F/Franz_koopa/Paisajes_de_la_Ciudad_Futurista=1
 /MUSICIANS/F/Franz_koopa/Pirate_Domination=1
 /MUSICIANS/F/Franz_koopa/Vers_de_Nouvelles_Aventures=1
+/MUSICIANS/F/Freaky_DNA/128_Byte_Blues_BASIC=0
+/MUSICIANS/F/Freaky_DNA/Cranes_and_Me=0
+/MUSICIANS/F/Freaky_DNA/Zoopedia=1
 /MUSICIANS/F/FrederikC1/Aftermath=1
 /MUSICIANS/F/FrederikC1/Eclipse=1
 /MUSICIANS/F/FrederikC1/Ocean=1
@@ -23656,6 +23868,7 @@
 /MUSICIANS/G/G-Fellow/Cool_X-Mas=1
 /MUSICIANS/G/G-Fellow/Cooler_Cant_Be=1
 /MUSICIANS/G/G-Fellow/Cooler_Cant_Be_v2=1
+/MUSICIANS/G/G-Fellow/Cosmically=1
 /MUSICIANS/G/G-Fellow/Cracker_Nostalgic=0
 /MUSICIANS/G/G-Fellow/Cracker_Nostalgic_2024=0
 /MUSICIANS/G/G-Fellow/Crackers_Delight=0
@@ -24288,7 +24501,7 @@
 /MUSICIANS/G/Gillies_Ewen/Insinuanity=0
 /MUSICIANS/G/Gillies_Ewen/Kuevar_preview=0
 /MUSICIANS/G/Gillies_Ewen/Mindmaze=0
-/MUSICIANS/G/Gillies_Ewen/Most_Evil_Dream_tune_1=0
+/MUSICIANS/G/Gillies_Ewen/Most_Evil_Dream_tune_1=000
 /MUSICIANS/G/Gillies_Ewen/Most_Evil_Dream_tune_2=0
 /MUSICIANS/G/Gillies_Ewen/Musical_Joke=1
 /MUSICIANS/G/Gillies_Ewen/News_Press_05_intro=1
@@ -24724,6 +24937,7 @@
 /MUSICIANS/G/Gouafhg/Mele_Kalikimaka=1
 /MUSICIANS/G/Gouafhg/Rudolph_the_Rednosed_Reindeer=1
 /MUSICIANS/G/Gouafhg/Sequel=1
+/MUSICIANS/G/Gouafhg/Western_Greetro=0
 /MUSICIANS/G/Gourd_Jonathan/Duelling_Banjos=1
 /MUSICIANS/G/Gourd_Jonathan/Quadrophenia_part_1=1
 /MUSICIANS/G/Gourd_Jonathan/Quadrophenia_part_2=1
@@ -25012,6 +25226,7 @@
 /MUSICIANS/G/Gregfeel/Happy_Song=1
 /MUSICIANS/G/Gregfeel/Hearts_of_Stars=1
 /MUSICIANS/G/Gregfeel/Hearts_of_Stars_V2=1
+/MUSICIANS/G/Gregfeel/High_Voltage=1
 /MUSICIANS/G/Gregfeel/Holiday_Train=1
 /MUSICIANS/G/Gregfeel/Holiday_Train_credits=1
 /MUSICIANS/G/Gregfeel/Hollywood_Nights=1
@@ -25025,11 +25240,13 @@
 /MUSICIANS/G/Gregfeel/Impatients=1
 /MUSICIANS/G/Gregfeel/In_My_Dreams=1
 /MUSICIANS/G/Gregfeel/In_This_Moment=1
+/MUSICIANS/G/Gregfeel/Insert_Coin=1
 /MUSICIANS/G/Gregfeel/Its_Springs=1
 /MUSICIANS/G/Gregfeel/Its_Time_to_Go=1
 /MUSICIANS/G/Gregfeel/Janosik_Song=1
 /MUSICIANS/G/Gregfeel/Ka-Boom=1
 /MUSICIANS/G/Gregfeel/Kiss_the_Night=1
+/MUSICIANS/G/Gregfeel/Last_Lap=1
 /MUSICIANS/G/Gregfeel/Last_Winter=1
 /MUSICIANS/G/Gregfeel/Leila=1
 /MUSICIANS/G/Gregfeel/Lemon_Tree=1
@@ -25050,6 +25267,7 @@
 /MUSICIANS/G/Gregfeel/My_Lovly=0
 /MUSICIANS/G/Gregfeel/My_New_Live=1
 /MUSICIANS/G/Gregfeel/Never_Ending_Story=1
+/MUSICIANS/G/Gregfeel/New_Delhi_Market=1
 /MUSICIANS/G/Gregfeel/Newman_Born=1
 /MUSICIANS/G/Gregfeel/NoName_World=1
 /MUSICIANS/G/Gregfeel/No_Cry_Aga=1
@@ -25087,6 +25305,7 @@
 /MUSICIANS/G/Gregfeel/Technologic=1
 /MUSICIANS/G/Gregfeel/Teen_Minutes=1
 /MUSICIANS/G/Gregfeel/Time_F_Croc=1
+/MUSICIANS/G/Gregfeel/Time_Machine=1
 /MUSICIANS/G/Gregfeel/Top=1
 /MUSICIANS/G/Gregfeel/Top_Gun_Theme=1
 /MUSICIANS/G/Gregfeel/Two_Heatrs=1
@@ -25214,6 +25433,10 @@
 /MUSICIANS/G/Groms/We_Are_Demo_tune_3=1
 /MUSICIANS/G/Groo/Axel_F=0
 /MUSICIANS/G/Groo/Broken_Limits=0
+/MUSICIANS/G/Groo/Danger_IV_tune_3=1
+/MUSICIANS/G/Groo/Danger_IV_tune_4=1
+/MUSICIANS/G/Groo/Danger_IV_tune_5=1
+/MUSICIANS/G/Groo/Danger_IV_tune_6=0
 /MUSICIANS/G/Groo/Freelogy=1
 /MUSICIANS/G/Groo/Holiday_Morning_Remix=0
 /MUSICIANS/G/Groo/Mechanix_Introtune=0
@@ -25244,6 +25467,7 @@
 /MUSICIANS/G/GuyGavin/Disco_Zax_Cover=0
 /MUSICIANS/G/GuyGavin/Evoke-Report_2=1
 /MUSICIANS/G/GuyGavin/Follin_N_Rolling=1
+/MUSICIANS/G/GuyGavin/Gremlins_2_Name_Entry=1
 /MUSICIANS/G/GuyGavin/Homer_the_Runzi=1
 /MUSICIANS/G/GuyGavin/Intro_Number_33=1
 /MUSICIANS/G/GuyGavin/Led_Storm_Checkpoint_Cover=1
@@ -25256,6 +25480,7 @@
 /MUSICIANS/G/GuyGavin/R2-D2_Unit_Defence=0
 /MUSICIANS/G/GuyGavin/Sbd_Beat=1
 /MUSICIANS/G/GuyGavin/Tiger_Mission_High-Score=1
+/MUSICIANS/G/GuyGavin/Tiny_TNC=0
 /MUSICIANS/G/Gwildor/Muzax_01=1
 /MUSICIANS/G/Gwildor/Muzax_02=1
 /MUSICIANS/G/Gwildor/Muzax_03=1
@@ -25408,23 +25633,28 @@
 /MUSICIANS/H/Haas_Eric/Swan_Lake_BASIC=0
 /MUSICIANS/H/Hairdog/100lat_Yugorin=1
 /MUSICIANS/H/Hairdog/Abduction=1
+/MUSICIANS/H/Hairdog/Antares_Trip=1
 /MUSICIANS/H/Hairdog/Basic_Invitation=1
 /MUSICIANS/H/Hairdog/Be_Kind=1
+/MUSICIANS/H/Hairdog/Betelgeuse_Trip=1
 /MUSICIANS/H/Hairdog/Blow_the_Party=1
 /MUSICIANS/H/Hairdog/Boom_Party_2025=1
 /MUSICIANS/H/Hairdog/Boom_Party_2025_invitation=1
 /MUSICIANS/H/Hairdog/Boomtro=0
 /MUSICIANS/H/Hairdog/Broken_Bulb=1
 /MUSICIANS/H/Hairdog/Bunch_of_Puppies=1
+/MUSICIANS/H/Hairdog/Catya_Dancing_Queen_tune_2=1
 /MUSICIANS/H/Hairdog/Catyas_Birthday=1
 /MUSICIANS/H/Hairdog/Chicken_Coop=1
 /MUSICIANS/H/Hairdog/Christmas_Wishes=1
 /MUSICIANS/H/Hairdog/Copporn=1
 /MUSICIANS/H/Hairdog/Czolgi=11110
+/MUSICIANS/H/Hairdog/Daimyo=111
 /MUSICIANS/H/Hairdog/Dinasours_Attack=1
 /MUSICIANS/H/Hairdog/Disco_n_Derlando=1
 /MUSICIANS/H/Hairdog/Ducks_25Hz=0
 /MUSICIANS/H/Hairdog/Eighth_Wonder=1
+/MUSICIANS/H/Hairdog/Endless_Runner=1
 /MUSICIANS/H/Hairdog/Fafkulce=1
 /MUSICIANS/H/Hairdog/Forever_Friends=1
 /MUSICIANS/H/Hairdog/Funeral_tune_1=1
@@ -25438,6 +25668,7 @@
 /MUSICIANS/H/Hairdog/Just_Wesolych=1
 /MUSICIANS/H/Hairdog/March_of_Independent_Ants=1
 /MUSICIANS/H/Hairdog/Mascot=1
+/MUSICIANS/H/Hairdog/Miko_Mission_Terminator=1
 /MUSICIANS/H/Hairdog/Myrna=1
 /MUSICIANS/H/Hairdog/Nocne_Retro_Granie_2023=1
 /MUSICIANS/H/Hairdog/November_Disco=1
@@ -25544,6 +25775,8 @@
 /MUSICIANS/H/Hannula_Antti/Belmondo=1
 /MUSICIANS/H/Hannula_Antti/Beyond_Grave=1
 /MUSICIANS/H/Hannula_Antti/Bisquit=1
+/MUSICIANS/H/Hannula_Antti/Bliss_Machine_Side_1=1
+/MUSICIANS/H/Hannula_Antti/Bliss_Machine_Side_2=1
 /MUSICIANS/H/Hannula_Antti/Bomba=1
 /MUSICIANS/H/Hannula_Antti/Brutopian_Schlager=1
 /MUSICIANS/H/Hannula_Antti/Bubble_Wobble_Intro=1
@@ -25658,6 +25891,7 @@
 /MUSICIANS/H/Hannula_Antti/Reflection=1
 /MUSICIANS/H/Hannula_Antti/Rob_to_the_Rescue=0
 /MUSICIANS/H/Hannula_Antti/Rockin_Knockin=1
+/MUSICIANS/H/Hannula_Antti/Routines_Ending=1
 /MUSICIANS/H/Hannula_Antti/Russian=1
 /MUSICIANS/H/Hannula_Antti/Sad_Song_2SID=1
 /MUSICIANS/H/Hannula_Antti/Scorpion_50_Years=1
@@ -25668,6 +25902,7 @@
 /MUSICIANS/H/Hannula_Antti/Space_Debris=1
 /MUSICIANS/H/Hannula_Antti/Spark_in_Me=1
 /MUSICIANS/H/Hannula_Antti/Special_Tape=1
+/MUSICIANS/H/Hannula_Antti/Spectrumize_Zoo_Invitation_26=1
 /MUSICIANS/H/Hannula_Antti/Star_Striker=0
 /MUSICIANS/H/Hannula_Antti/Stardust=1
 /MUSICIANS/H/Hannula_Antti/Starfall_Remix=1
@@ -25706,6 +25941,7 @@
 /MUSICIANS/H/Hannula_Janne/Electrostatic=1
 /MUSICIANS/H/Hannula_Janne/Futurology=1
 /MUSICIANS/H/Hannula_Janne/Genetrix=1
+/MUSICIANS/H/Hannula_Janne/Hyperspace=1
 /MUSICIANS/H/Hannula_Janne/Nyt_Tanssitaan=1
 /MUSICIANS/H/Hansford_Graham/Caverns_of_Sillahc=00000
 /MUSICIANS/H/Hansford_Graham/Micro_Load=0
@@ -26097,6 +26333,7 @@
 /MUSICIANS/H/Havoc/Sound=1
 /MUSICIANS/H/Havoc/Staccata=0
 /MUSICIANS/H/Havoc/Stay_Silence=1
+/MUSICIANS/H/Havoc/Sundergroove=1
 /MUSICIANS/H/Havoc/Take5=1
 /MUSICIANS/H/Havoc/Time_for_Ever=1
 /MUSICIANS/H/Havoc/Tuning_BB=1
@@ -26314,6 +26551,7 @@
 /MUSICIANS/H/Henne/Animatron=1
 /MUSICIANS/H/Henne/Beeing_at_UC13=1
 /MUSICIANS/H/Henne/Bunker_2009_Invtro=1
+/MUSICIANS/H/Henne/Demo_Nights_with_Quiet_Starfields=1
 /MUSICIANS/H/Henne/Dont_Start_Dont_Stop=1
 /MUSICIANS/H/Henne/Doppelpack=1
 /MUSICIANS/H/Henne/Downstream=1
@@ -26339,6 +26577,7 @@
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_1_3SID=1
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_2=1
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_3=1
+/MUSICIANS/H/Hermit/4SID_Example-Tune_4SID=1
 /MUSICIANS/H/Hermit/4_Emelet=1
 /MUSICIANS/H/Hermit/A_Nevem_Villany_Leo=1
 /MUSICIANS/H/Hermit/Acting_Up=1
@@ -26408,6 +26647,7 @@
 /MUSICIANS/H/Hermit/Magyar_Nepzenek=11111
 /MUSICIANS/H/Hermit/MajomTanc=0
 /MUSICIANS/H/Hermit/Majorzak=1
+/MUSICIANS/H/Hermit/Mehet_bele_minden=1
 /MUSICIANS/H/Hermit/Mendegel_A_Mandarin=1
 /MUSICIANS/H/Hermit/Ne_stirold_a_seggem=1
 /MUSICIANS/H/Hermit/Noise_Music=1
@@ -26857,6 +27097,7 @@
 /MUSICIANS/H/Holt_Hein/1989=1
 /MUSICIANS/H/Holt_Hein/A_Jellyfish=1
 /MUSICIANS/H/Holt_Hein/A_Juicy_Doodle=1
+/MUSICIANS/H/Holt_Hein/A_Monocle_for_Two_Eyes_2SID=1
 /MUSICIANS/H/Holt_Hein/A_New_Haircut=1
 /MUSICIANS/H/Holt_Hein/A_Strange_Dream=1
 /MUSICIANS/H/Holt_Hein/A_Tune=1
@@ -27085,6 +27326,7 @@
 /MUSICIANS/H/Howlin_Mad/Into_the_Eagles_Nest_USA=0
 /MUSICIANS/H/Howlin_Mad/Swamp_Fever=0
 /MUSICIANS/H/Hubbard_Rob/5_Title_Tunes=00000
+/MUSICIANS/H/Hubbard_Rob/ACE_2=1
 /MUSICIANS/H/Hubbard_Rob/ACE_II=1
 /MUSICIANS/H/Hubbard_Rob/Action_Biker=000
 /MUSICIANS/H/Hubbard_Rob/After_8=1
@@ -27297,6 +27539,7 @@
 /MUSICIANS/H/Hulten_Jonas/Cosmos=1
 /MUSICIANS/H/Hulten_Jonas/SCK_Intro=1
 /MUSICIANS/H/Hulten_Jonas/Sound_Expander_Intro=1
+/MUSICIANS/H/Hulten_Jonas/Sound_Expander_Intro_FM=1
 /MUSICIANS/H/Hulten_Jonas/Trailblazer_Square_Root_2=1
 /MUSICIANS/H/Hultink_Gerard/1941=1
 /MUSICIANS/H/Hultink_Gerard/2_Track_also=1
@@ -27469,6 +27712,7 @@
 /MUSICIANS/H/Hyperunknown/Brown_Bice=0
 /MUSICIANS/H/Hyperunknown/Great_Goatsby=0
 /MUSICIANS/H/Hyperunknown/My_First_SID_WAT=0
+/MUSICIANS/H/Hyperunknown/PaugaDautaSID=0
 /MUSICIANS/I/IGP/64K_Cigarettes=1
 /MUSICIANS/I/IGP/Acid_Lounge=1
 /MUSICIANS/I/IGP/Anal_SID=0
@@ -28607,6 +28851,7 @@
 /MUSICIANS/J/JLD/Reggae=1
 /MUSICIANS/J/JLD/Reggae_2=1
 /MUSICIANS/J/JLD/Return=1
+/MUSICIANS/J/JLD/Ride_the_wav_e=1
 /MUSICIANS/J/JLD/Shit_Music=1
 /MUSICIANS/J/JLD/Smells_Like_Zoo_Spirit=1
 /MUSICIANS/J/JLD/Trade_of_Shit=1
@@ -28754,6 +28999,7 @@
 /MUSICIANS/J/JVD/Liefde_Op_Het_Eerste_Gezicht=1
 /MUSICIANS/J/JVD/Magnitude=1
 /MUSICIANS/J/JVD/Maniax_Music=1
+/MUSICIANS/J/JVD/Mendip=1
 /MUSICIANS/J/JVD/Mendip_Tune=1
 /MUSICIANS/J/JVD/Mindless_tune_2=1
 /MUSICIANS/J/JVD/Mindless_tune_4=1
@@ -28920,6 +29166,7 @@
 /MUSICIANS/J/Jammer/Awesawme_or_Saw_I_Heard=0
 /MUSICIANS/J/Jammer/Aye_Contact=1
 /MUSICIANS/J/Jammer/BBC_2SID=1
+/MUSICIANS/J/Jammer/Back_to_the_Roots=1
 /MUSICIANS/J/Jammer/Bad_Coords=0
 /MUSICIANS/J/Jammer/Bakakaj=0
 /MUSICIANS/J/Jammer/Balatro=1
@@ -28972,6 +29219,7 @@
 /MUSICIANS/J/Jammer/E2IRA=1
 /MUSICIANS/J/Jammer/Eager_to_Play=1
 /MUSICIANS/J/Jammer/Easy_Going=1
+/MUSICIANS/J/Jammer/Ed_in_His_Lib_FM=1
 /MUSICIANS/J/Jammer/El_Loco_Challenge=111111111111111
 /MUSICIANS/J/Jammer/El_Loco_Challenge_intro=1
 /MUSICIANS/J/Jammer/Elektro_Klacz=1
@@ -29167,6 +29415,7 @@
 /MUSICIANS/J/Jammer/Teloman=1
 /MUSICIANS/J/Jammer/Thin_Lines=1
 /MUSICIANS/J/Jammer/Tillax=1
+/MUSICIANS/J/Jammer/Tomorrow_Never_Knows=1
 /MUSICIANS/J/Jammer/Too_Many_Happy_Sunsets=1
 /MUSICIANS/J/Jammer/Torture_Song=1
 /MUSICIANS/J/Jammer/Trapped_Again_tune_1=11
@@ -29494,6 +29743,7 @@
 /MUSICIANS/J/Jellica/Retrotech_Romance_hidden_tune_2=1
 /MUSICIANS/J/Jellica/Sack=1
 /MUSICIANS/J/Jellica/Talotoo_2SID=1
+/MUSICIANS/J/Jellica/Techno_Video=1
 /MUSICIANS/J/Jellica/Teilmins2_2SID=1
 /MUSICIANS/J/Jellica/Trape3_2SID=1
 /MUSICIANS/J/Jellica/Triboscusx1_2SID=1
@@ -29619,6 +29869,7 @@
 /MUSICIANS/J/Joe/Summernight_Surprise_tune_2=0
 /MUSICIANS/J/Joe/Tilt_note=1
 /MUSICIANS/J/Joe/Tilt_part_4=1
+/MUSICIANS/J/Joe/Together_tune_3=1
 /MUSICIANS/J/Joeli_Jani/4matted=1
 /MUSICIANS/J/Joeli_Jani/Empty=1
 /MUSICIANS/J/Joeli_Jani/Gubber_Eye_Joe=1
@@ -29789,6 +30040,7 @@
 /MUSICIANS/J/Jucke/Where_Is_Dino=0
 /MUSICIANS/J/Juice/Acne=1
 /MUSICIANS/J/Juice/Chat=0
+/MUSICIANS/J/Juice/Misho=1
 /MUSICIANS/J/Juice/PETSCII_Trip=1
 /MUSICIANS/J/Juice/Pipeline=1
 /MUSICIANS/J/Juice/Snowfall=0
@@ -29895,9 +30147,13 @@
 /MUSICIANS/J/Juzdie/Miss_You=1
 /MUSICIANS/J/Juzdie/Night_Ride=1
 /MUSICIANS/J/Juzdie/One_More_Dime=1
+/MUSICIANS/J/Juzdie/Rave-N=1
+/MUSICIANS/J/Juzdie/Routines_tune_1=1
+/MUSICIANS/J/Juzdie/Routines_tune_2=1
 /MUSICIANS/J/Juzdie/Saab_69=1
 /MUSICIANS/J/Juzdie/Sour_and_Salty=1
 /MUSICIANS/J/Juzdie/Step_Acide=1
+/MUSICIANS/J/Juzdie/Sunglasses=1
 /MUSICIANS/J/Juzdie/Those_Were_the_Days=1
 /MUSICIANS/J/Juzdie/Whisk_It=1
 /MUSICIANS/K/KB/1_67_Years_T_O_M_intro=00
@@ -31164,6 +31420,7 @@
 /MUSICIANS/K/Kompositkrut/Rain_of_Castamere=1
 /MUSICIANS/K/Kompositkrut/Slow_and_Chill=1
 /MUSICIANS/K/Kompositkrut/Sweet_Flow=1
+/MUSICIANS/K/Kompositkrut/Vandraren=1
 /MUSICIANS/K/Kompositkrut/Wedding_Waltz=1
 /MUSICIANS/K/Koops_Jeroen/Awkward=0
 /MUSICIANS/K/Koops_Jeroen/Beating_Baboon=1
@@ -31647,6 +31904,7 @@
 /MUSICIANS/K/Kyd_Jesper/Zargon_02=0
 /MUSICIANS/L/LDX40/Anal_Log=1
 /MUSICIANS/L/LDX40/Armalyte=1
+/MUSICIANS/L/LDX40/Bendin_Da_Scene=1
 /MUSICIANS/L/LDX40/Blood_on_the_CPU=1
 /MUSICIANS/L/LDX40/Clock_Four=1
 /MUSICIANS/L/LDX40/Delta=1
@@ -31743,6 +32001,7 @@
 /MUSICIANS/L/LMan/Take_a_Chance_on_Me=1
 /MUSICIANS/L/LMan/The_Tuneful_Eight_8SID=1
 /MUSICIANS/L/LMan/Tribute_to_Vangelis_tune_2=1
+/MUSICIANS/L/LMan/Tuneful_Eight_8SID=1
 /MUSICIANS/L/LMan/Tuneful_Eight_tune_1_2SID=1
 /MUSICIANS/L/LMan/Tuneful_Eight_tune_2_2SID=1
 /MUSICIANS/L/LMan/Tuneful_Eight_tune_3_2SID=1
@@ -31751,6 +32010,7 @@
 /MUSICIANS/L/LMan/Vandalissimo_Max=1
 /MUSICIANS/L/LMan/Venus_Falling=1
 /MUSICIANS/L/LMan/Venus_Falling_SCC_Extended=1
+/MUSICIANS/L/LMan/Viva_Las_Vegas_tune_1=1
 /MUSICIANS/L/LMan/Vortex=1
 /MUSICIANS/L/LMan/Who_Do_You_Think_You_Are=1
 /MUSICIANS/L/LMan/Wowzer=1
@@ -31829,13 +32089,17 @@
 /MUSICIANS/L/Laurikka/Congratulatheme=0
 /MUSICIANS/L/Laurikka/Greetings_from_Ectocosmos=1
 /MUSICIANS/L/Laurikka/Haptic_Cembalo=0
+/MUSICIANS/L/Laurikka/Helloheart=0
 /MUSICIANS/L/Laurikka/Interceptor_Cracktro_Remix=1
 /MUSICIANS/L/Laurikka/Irjala_Takaisin=1
+/MUSICIANS/L/Laurikka/Kairamo=0
 /MUSICIANS/L/Laurikka/Kantama=1
 /MUSICIANS/L/Laurikka/Medulla21=0
 /MUSICIANS/L/Laurikka/Neupolar=1
+/MUSICIANS/L/Laurikka/Parahulda=1
 /MUSICIANS/L/Laurikka/Robust_Condor=0
 /MUSICIANS/L/Laurikka/Rubber_Capricorn=1
+/MUSICIANS/L/Laurikka/Skrolli_Meets_Skraappa=1
 /MUSICIANS/L/Laurikka/Views_from_Elevation=1
 /MUSICIANS/L/Laxity/1983_Sauna_Tango=1
 /MUSICIANS/L/Laxity/2000_A_D=0
@@ -31873,6 +32137,7 @@
 /MUSICIANS/L/Laxity/Broom_Tycoon=1
 /MUSICIANS/L/Laxity/Broware=1
 /MUSICIANS/L/Laxity/C20H25N30=1
+/MUSICIANS/L/Laxity/Chariots_of_Halloween=1
 /MUSICIANS/L/Laxity/Close_to_You=1
 /MUSICIANS/L/Laxity/Cocktail_to_Go_tune_1=1
 /MUSICIANS/L/Laxity/Cocktail_to_Go_tune_2=1
@@ -31964,6 +32229,7 @@
 /MUSICIANS/L/Laxity/Intro_3=1
 /MUSICIANS/L/Laxity/Intro_4=1
 /MUSICIANS/L/Laxity/Introtune=0
+/MUSICIANS/L/Laxity/Is_that_Max=1
 /MUSICIANS/L/Laxity/Its_Funky=1
 /MUSICIANS/L/Laxity/JB_Go_Home=0
 /MUSICIANS/L/Laxity/James_Bond_Theme_Remix=0
@@ -32005,6 +32271,7 @@
 /MUSICIANS/L/Laxity/No_Nothing=1
 /MUSICIANS/L/Laxity/No_System-Part_2=0
 /MUSICIANS/L/Laxity/No_Way=0
+/MUSICIANS/L/Laxity/Notes_of_Fire=0
 /MUSICIANS/L/Laxity/Nowhere=1
 /MUSICIANS/L/Laxity/Numb=1
 /MUSICIANS/L/Laxity/O-solo-mip=1
@@ -32128,8 +32395,13 @@
 /MUSICIANS/L/Lead/No_Women_Allowed=0
 /MUSICIANS/L/Lead/Paradise=0
 /MUSICIANS/L/Lead/Poing=0
+/MUSICIANS/L/Leaf/A_Bit_Too_Much=1
+/MUSICIANS/L/Leaf/All_Your_SIDbase_Are_Belong_to_Us=1
 /MUSICIANS/L/Leaf/Bear_Tracking=1
+/MUSICIANS/L/Leaf/Fool_Me_Once=1
+/MUSICIANS/L/Leaf/In_the_Weeds=1
 /MUSICIANS/L/Leaf/Leaf_No_Trace=1
+/MUSICIANS/L/Leaf/Push_Through=1
 /MUSICIANS/L/Leaf/Screaming_Whispers=1
 /MUSICIANS/L/Leaf/Take_It_Easy=1
 /MUSICIANS/L/Leaf/Take_it_or_Leaf_it=1
@@ -32299,6 +32571,10 @@
 /MUSICIANS/L/Leming/Storm=0
 /MUSICIANS/L/Leming/VNews_Tune=1
 /MUSICIANS/L/Leming/Wspomnienie_Kutasa=1
+/MUSICIANS/L/Lemonade/Hallowed=1
+/MUSICIANS/L/Lemonade/Synthetic_Intelligence_Decay=1
+/MUSICIANS/L/Lemonade/Wizard_of_MOS=1
+/MUSICIANS/L/Lemonade/Zootrope=1
 /MUSICIANS/L/Lester/First_Time_2_part_4=1
 /MUSICIANS/L/Lester/First_Time_tune_1=1
 /MUSICIANS/L/Lester/Mad_Music_3=0
@@ -32320,9 +32596,11 @@
 /MUSICIANS/L/Lft/Dishwasher_Groove=1
 /MUSICIANS/L/Lft/Dithered_Island=1
 /MUSICIANS/L/Lft/Elvendance=1
+/MUSICIANS/L/Lft/Endscroller=1
 /MUSICIANS/L/Lft/Euclid_Was_Here=0
 /MUSICIANS/L/Lft/Fargo=1
 /MUSICIANS/L/Lft/Fjaellevator_Music=1
+/MUSICIANS/L/Lft/Foerklaedd_Gud_7SID=1
 /MUSICIANS/L/Lft/Foerklaedd_Gud_alpha=1
 /MUSICIANS/L/Lft/Foerklaedd_Gud_beta=1
 /MUSICIANS/L/Lft/Foerklaedd_Gud_delta=1
@@ -33716,6 +33994,7 @@
 /MUSICIANS/M/MSK/Pling=1
 /MUSICIANS/M/MSK/Plutonium=1
 /MUSICIANS/M/MSK/Pornoxo=1
+/MUSICIANS/M/MSK/Purrrplexity=1
 /MUSICIANS/M/MSK/Rain=1
 /MUSICIANS/M/MSK/Rain_Title=1
 /MUSICIANS/M/MSK/Raster-Eating=1
@@ -33738,6 +34017,7 @@
 /MUSICIANS/M/Maak/Aisyuu_Breakthrough=1
 /MUSICIANS/M/Maak/Delightful_B_B=1
 /MUSICIANS/M/Maak/Digital_Odyssey=1
+/MUSICIANS/M/Maak/Feel_That_Pulse=1
 /MUSICIANS/M/Maak/Illuminate=1
 /MUSICIANS/M/Maak/Illuminate_Patchwork_Edit=1
 /MUSICIANS/M/Maak/Neuron_Activator=1
@@ -33810,6 +34090,9 @@
 /MUSICIANS/M/Macabros/Muzak_7=1
 /MUSICIANS/M/Macabros/Remix_3=1
 /MUSICIANS/M/Macabros/Second_Tune=1
+/MUSICIANS/M/Macc/Gravity_Falls_Main_Themes=1
+/MUSICIANS/M/Macc/Jules_Gaia-Break_Fast=1
+/MUSICIANS/M/Macc/Max_Richter_Vivaldi-Summer_3=1
 /MUSICIANS/M/Mace/Band_in_the_Rain=1
 /MUSICIANS/M/Mace/Brainpop_I=1
 /MUSICIANS/M/Mace/Cantina-Band=1
@@ -33990,11 +34273,20 @@
 /MUSICIANS/M/Magic_Man/Mamba_Tune_plus_Digi=0
 /MUSICIANS/M/Magic_Man/Mamba_issue_15=1
 /MUSICIANS/M/Magic_Man/Sensor=11
+/MUSICIANS/M/Magic_The_Efficient/Christmas_Song=0
+/MUSICIANS/M/Magic_The_Efficient/Dreamwaves=0
+/MUSICIANS/M/Magic_The_Efficient/Enlightenment=0
+/MUSICIANS/M/Magic_The_Efficient/Fear_Remix=0
+/MUSICIANS/M/Magic_The_Efficient/Invade_Jupiter=0
+/MUSICIANS/M/Magic_The_Efficient/Lovelorn=0
+/MUSICIANS/M/Magic_The_Efficient/Ravenflight=0
+/MUSICIANS/M/Magic_The_Efficient/Remarks=0
 /MUSICIANS/M/Magnar/20CC_Style=1
 /MUSICIANS/M/Magnar/2_Days=1
 /MUSICIANS/M/Magnar/3_Game_Tunes=111
 /MUSICIANS/M/Magnar/3_Tunes=111
 /MUSICIANS/M/Magnar/A_Flock_of_Seagulls=1
+/MUSICIANS/M/Magnar/Airstrike=1
 /MUSICIANS/M/Magnar/Airwolf_Remix=1
 /MUSICIANS/M/Magnar/Alice_in_Wonderland=1
 /MUSICIANS/M/Magnar/Aliens_in_Wonderland_Flipdisk=1
@@ -34005,6 +34297,7 @@
 /MUSICIANS/M/Magnar/Axels_Magic_Hammer=1
 /MUSICIANS/M/Magnar/BYG_Dotz=1
 /MUSICIANS/M/Magnar/Bella_Ciao=1
+/MUSICIANS/M/Magnar/Bella_Ciao_V2=1
 /MUSICIANS/M/Magnar/Beyond=1
 /MUSICIANS/M/Magnar/Birdle=1
 /MUSICIANS/M/Magnar/Bitgang=1
@@ -34014,6 +34307,7 @@
 /MUSICIANS/M/Magnar/Censor_Intro_ICC26=1
 /MUSICIANS/M/Magnar/Cherry_Pepsi_NTSC=1
 /MUSICIANS/M/Magnar/Cherry_Pepsi_PAL=1
+/MUSICIANS/M/Magnar/City_Bomber_4k_Megastyle=1
 /MUSICIANS/M/Magnar/City_Bomber_4k_v1_1=11
 /MUSICIANS/M/Magnar/Clone=1
 /MUSICIANS/M/Magnar/Code=1
@@ -34030,6 +34324,8 @@
 /MUSICIANS/M/Magnar/Dreaming_of_Italy=1
 /MUSICIANS/M/Magnar/Electron=1
 /MUSICIANS/M/Magnar/Entry_Denied=1
+/MUSICIANS/M/Magnar/Expired=1
+/MUSICIANS/M/Magnar/Fairlighty=0
 /MUSICIANS/M/Magnar/Fantasmolytic_tune_1=1
 /MUSICIANS/M/Magnar/Far_from_Home=1
 /MUSICIANS/M/Magnar/Fight=1
@@ -34061,6 +34357,7 @@
 /MUSICIANS/M/Magnar/Kalle_Kloakk_part_12=1
 /MUSICIANS/M/Magnar/Lash_tune_1=1
 /MUSICIANS/M/Magnar/Last_Night_Redux_Stinsen=1
+/MUSICIANS/M/Magnar/Lightforce=1
 /MUSICIANS/M/Magnar/Lo-Sync=11
 /MUSICIANS/M/Magnar/Love=1
 /MUSICIANS/M/Magnar/Magic_Techno=1
@@ -34076,9 +34373,11 @@
 /MUSICIANS/M/Magnar/Moonshine=1
 /MUSICIANS/M/Magnar/Multiverse_tune_2=1
 /MUSICIANS/M/Magnar/Multiverse_tune_4=1
+/MUSICIANS/M/Magnar/MysData2026-Clarity=1
 /MUSICIANS/M/Magnar/Nostalgi=1
 /MUSICIANS/M/Magnar/Note_Tune=1
 /MUSICIANS/M/Magnar/Out_Run=1
+/MUSICIANS/M/Magnar/Outlaws=1
 /MUSICIANS/M/Magnar/Partycrasher=1
 /MUSICIANS/M/Magnar/Penetration=1
 /MUSICIANS/M/Magnar/Piece_of_Cake_2_part_6=1
@@ -34120,6 +34419,7 @@
 /MUSICIANS/M/Magnar/To_R_Ebus=1
 /MUSICIANS/M/Magnar/Today_Today=1
 /MUSICIANS/M/Magnar/Transactions=1
+/MUSICIANS/M/Magnar/Transfluid_Tut-Tut=1
 /MUSICIANS/M/Magnar/Tron_Legacy_Remix_NTSC=1
 /MUSICIANS/M/Magnar/Tron_Legacy_Remix_PAL=1
 /MUSICIANS/M/Magnar/Turdle=1
@@ -34127,6 +34427,7 @@
 /MUSICIANS/M/Magnar/Unit5=1
 /MUSICIANS/M/Magnar/Universal=1
 /MUSICIANS/M/Magnar/Violators-The_End=1
+/MUSICIANS/M/Magnar/Viva_Las_Vegas-The_End=1
 /MUSICIANS/M/Magnar/We_Are_Mature_tune_1=1
 /MUSICIANS/M/Magnar/We_Are_Mature_tune_5=1
 /MUSICIANS/M/Magnar/We_Are_New_tune_1=1
@@ -34184,9 +34485,11 @@
 /MUSICIANS/M/Mahoney/Wrong_Kind_of_Young=1
 /MUSICIANS/M/Mahoney/Zap=0001
 /MUSICIANS/M/Majaniemi/Assimilation=0
+/MUSICIANS/M/Majaniemi/Interstellar_Terror=0
 /MUSICIANS/M/Majaniemi/Memories_Fade=0
 /MUSICIANS/M/Majaniemi/Multi_Dimensional_Meltdown_1989=1
 /MUSICIANS/M/Majaniemi/Pohjois-karjala_Cracktro=1
+/MUSICIANS/M/Majaniemi/Syn-ack-sthesia=1
 /MUSICIANS/M/Maktone/1992=1
 /MUSICIANS/M/Maktone/3_Ankare=0
 /MUSICIANS/M/Maktone/4way=0
@@ -34399,6 +34702,7 @@
 /MUSICIANS/M/Manganoid/Call_of_Magic-Nerevar_Rising=1
 /MUSICIANS/M/Manganoid/Candy_Candy=1
 /MUSICIANS/M/Manganoid/Capitan_Futuro=1
+/MUSICIANS/M/Manganoid/Carl_Finlow-Anomaly_2SID=1
 /MUSICIANS/M/Manganoid/Carma-Das_Omen_Teil_Zwo=1
 /MUSICIANS/M/Manganoid/Children_2SID=1
 /MUSICIANS/M/Manganoid/City_Ruins=1
@@ -34425,10 +34729,12 @@
 /MUSICIANS/M/Manganoid/Halloween_2023_HF=1
 /MUSICIANS/M/Manganoid/Helix_of_Justice=1
 /MUSICIANS/M/Manganoid/Hokuto_Forcer=1
+/MUSICIANS/M/Manganoid/Hypnodancer_2SID=1
 /MUSICIANS/M/Manganoid/In_My_Mind=1
 /MUSICIANS/M/Manganoid/Incredible=1
 /MUSICIANS/M/Manganoid/Indian_Summer=1
 /MUSICIANS/M/Manganoid/Iza_horizonta_2SID=1
+/MUSICIANS/M/Manganoid/Jarre_en_Sync_2SID=1
 /MUSICIANS/M/Manganoid/Kaneda_Akira_OST=1
 /MUSICIANS/M/Manganoid/Katchi=1
 /MUSICIANS/M/Manganoid/Ken_il_guerriero=1
@@ -34442,6 +34748,7 @@
 /MUSICIANS/M/Manganoid/Mahadeva_2SID=1
 /MUSICIANS/M/Manganoid/Makedonski_Narodni_Prikazni=0
 /MUSICIANS/M/Manganoid/Maneater=1
+/MUSICIANS/M/Manganoid/Max_and_Intro-Ostavi_sve_2SID=1
 /MUSICIANS/M/Manganoid/Meanie_2SID=1
 /MUSICIANS/M/Manganoid/Memories_of_Dust=1
 /MUSICIANS/M/Manganoid/Mess_Xpress=1
@@ -34476,6 +34783,7 @@
 /MUSICIANS/M/Manganoid/Robotech_Rick_Hunters_Theme=1
 /MUSICIANS/M/Manganoid/Rondo_Droidissimo_2SID=1
 /MUSICIANS/M/Manganoid/Saber_Rider=1
+/MUSICIANS/M/Manganoid/Sandstorm=1
 /MUSICIANS/M/Manganoid/Severance_2SID=1
 /MUSICIANS/M/Manganoid/Shooting_Stars=1
 /MUSICIANS/M/Manganoid/Shuffle_2SID=1
@@ -35326,6 +35634,7 @@
 /MUSICIANS/M/Mermaid/0ldsk00l_introtheme=1
 /MUSICIANS/M/Mermaid/1988_Pale_Gold=1
 /MUSICIANS/M/Mermaid/1_Raster_4_Scrap=1
+/MUSICIANS/M/Mermaid/2048_bytes_for_Scrap=1
 /MUSICIANS/M/Mermaid/22_Years=0
 /MUSICIANS/M/Mermaid/2K_Efrens=1
 /MUSICIANS/M/Mermaid/2nd_Try=0
@@ -35467,6 +35776,7 @@
 /MUSICIANS/M/Mermaid/IsterReport_tune_1=1
 /MUSICIANS/M/Mermaid/Isterboenni=1
 /MUSICIANS/M/Mermaid/Jaemtlandssaangen_Reprise=1
+/MUSICIANS/M/Mermaid/Jag_kaenner_kaerlek=1
 /MUSICIANS/M/Mermaid/Jam=1
 /MUSICIANS/M/Mermaid/Jolly=1
 /MUSICIANS/M/Mermaid/Jonathan=1
@@ -35486,6 +35796,7 @@
 /MUSICIANS/M/Mermaid/Loadertune_01=00
 /MUSICIANS/M/Mermaid/Love_and_Rockets=111
 /MUSICIANS/M/Mermaid/Love_and_Rockets_oblivion_mix=1
+/MUSICIANS/M/Mermaid/Machete_Woof=1
 /MUSICIANS/M/Mermaid/Madness_II=1
 /MUSICIANS/M/Mermaid/Magical=00
 /MUSICIANS/M/Mermaid/Magicians_Hat=1
@@ -36477,6 +36788,8 @@
 /MUSICIANS/M/Metal/Fifty_Loonies=1
 /MUSICIANS/M/Metal/Flaciied=1
 /MUSICIANS/M/Metal/Flopper_2=1
+/MUSICIANS/M/Metal/Fortuneteller=1
+/MUSICIANS/M/Metal/Fugeous=1
 /MUSICIANS/M/Metal/Funcommie=1
 /MUSICIANS/M/Metal/Fusion=1
 /MUSICIANS/M/Metal/Garrison=1
@@ -36485,6 +36798,7 @@
 /MUSICIANS/M/Metal/Ghost_n_Crack=0
 /MUSICIANS/M/Metal/Gravoel=1
 /MUSICIANS/M/Metal/Groovin_High=1
+/MUSICIANS/M/Metal/Gruk=1
 /MUSICIANS/M/Metal/Hiscore=1
 /MUSICIANS/M/Metal/Hooligan=1
 /MUSICIANS/M/Metal/Hotshot=1
@@ -36528,8 +36842,11 @@
 /MUSICIANS/M/Metal/Pornstar=1
 /MUSICIANS/M/Metal/Profile=1
 /MUSICIANS/M/Metal/Psykologic=1
+/MUSICIANS/M/Metal/Pumpkin_Bytes_Demo_Edit=1
+/MUSICIANS/M/Metal/Pumpkin_Bytes_Full=1
 /MUSICIANS/M/Metal/Ramloesa=1
 /MUSICIANS/M/Metal/Ray-Ban=1
+/MUSICIANS/M/Metal/Rejoined=1
 /MUSICIANS/M/Metal/Resigning=1
 /MUSICIANS/M/Metal/Revealed=1
 /MUSICIANS/M/Metal/S-Depress=1
@@ -36612,6 +36929,7 @@
 /MUSICIANS/M/Mibri/Brandy_and_Coke=1
 /MUSICIANS/M/Mibri/Brigade_Akin_Eco=1
 /MUSICIANS/M/Mibri/Brothers_in_Oscillators=1
+/MUSICIANS/M/Mibri/Burn_Now_Like_the_Sun_FM=1
 /MUSICIANS/M/Mibri/Burning=1
 /MUSICIANS/M/Mibri/Capitulation=1
 /MUSICIANS/M/Mibri/Catastrophe=1
@@ -36635,6 +36953,7 @@
 /MUSICIANS/M/Mibri/Ebisu=1
 /MUSICIANS/M/Mibri/Elegy=1
 /MUSICIANS/M/Mibri/Eleventh_Heaven=1
+/MUSICIANS/M/Mibri/Embukyaku_FM=1
 /MUSICIANS/M/Mibri/En_Otra_Vida=1
 /MUSICIANS/M/Mibri/Eroismo=1
 /MUSICIANS/M/Mibri/Failures_of_Infinity=1
@@ -36658,25 +36977,31 @@
 /MUSICIANS/M/Mibri/In_Surgery=1
 /MUSICIANS/M/Mibri/International_Lobster_Racing=1
 /MUSICIANS/M/Mibri/Kamishibai_Opening=1
+/MUSICIANS/M/Mibri/Katasukashi=1
 /MUSICIANS/M/Mibri/Kraked_by_Khamen=1
 /MUSICIANS/M/Mibri/Lala_Prologue=1001
 /MUSICIANS/M/Mibri/Last_Night_Dream_Pop_Redux=1
+/MUSICIANS/M/Mibri/Lets_Scroll=1
 /MUSICIANS/M/Mibri/Lighthouse_in_a_Storm=0
 /MUSICIANS/M/Mibri/Little_One=1
 /MUSICIANS/M/Mibri/Long_Haul=1
 /MUSICIANS/M/Mibri/Lydia_on_Speed_Dial=1
 /MUSICIANS/M/Mibri/MOSH_Technology=1
+/MUSICIANS/M/Mibri/Melting_Bridges=1
 /MUSICIANS/M/Mibri/Merry_Xlantis=1
+/MUSICIANS/M/Mibri/Midnight_Kisses_FM=1
 /MUSICIANS/M/Mibri/Mintaka=1
 /MUSICIANS/M/Mibri/Morning_Fog_Lifting=1
 /MUSICIANS/M/Mibri/Moving_On=1
 /MUSICIANS/M/Mibri/Mythos_Cover=1
+/MUSICIANS/M/Mibri/Nemurenai=1
 /MUSICIANS/M/Mibri/Nineteen_Again=1
 /MUSICIANS/M/Mibri/Obscure_Alcopops=1
 /MUSICIANS/M/Mibri/Onamazu=1
 /MUSICIANS/M/Mibri/Onef1ler=1
 /MUSICIANS/M/Mibri/Out_for_Blood=1
 /MUSICIANS/M/Mibri/Pachinko_Wizard=1
+/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM=1
 /MUSICIANS/M/Mibri/Playa_de_los_Gatos=1
 /MUSICIANS/M/Mibri/Positron_Cannon=1
 /MUSICIANS/M/Mibri/Psychic_Carpet_Bombing=1
@@ -36687,6 +37012,7 @@
 /MUSICIANS/M/Mibri/Ramiel=1
 /MUSICIANS/M/Mibri/Riding_It_Out=1
 /MUSICIANS/M/Mibri/Riot_House=0
+/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM=1
 /MUSICIANS/M/Mibri/Saint_Goose=1
 /MUSICIANS/M/Mibri/Saiph=1
 /MUSICIANS/M/Mibri/Salvaged_Intro=1
@@ -36737,6 +37063,8 @@
 /MUSICIANS/M/Midas/Soundbooster_V1_mus6_remix=1
 /MUSICIANS/M/Midas/Soundbooster_V1_mus7=1
 /MUSICIANS/M/Mik/2112-The_Battle_for_Planet_Earth=1
+/MUSICIANS/M/Mik/Attack_of_the_Mutant_Ninja_Blueberries=1
+/MUSICIANS/M/Mik/Attack_of_the_Mutant_Ninja_Blueberries_II=1
 /MUSICIANS/M/Mik/Laser_Legion=1
 /MUSICIANS/M/Mik/Tau_Zero=0
 /MUSICIANS/M/Mike/Animantix=1
@@ -37210,6 +37538,7 @@
 /MUSICIANS/M/Moellpauk/Joda=1
 /MUSICIANS/M/Moellpauk/Leipaeae_laatikko=1
 /MUSICIANS/M/Moellpauk/Oblique=1
+/MUSICIANS/M/Moellpauk/So_Long=1
 /MUSICIANS/M/Moellpauk/Ten_Beers_After=1
 /MUSICIANS/M/Moellpauk/Too_Long_on_Disk=1
 /MUSICIANS/M/Moellpauk/X-Copy-The_Intro=1
@@ -37255,6 +37584,7 @@
 /MUSICIANS/M/Monopoly/As_Good_as_New=0
 /MUSICIANS/M/Monopoly/Kaerleken_Aer_Evig=0
 /MUSICIANS/M/Monopoly/Svindlande_Affaerer=0
+/MUSICIANS/M/Monte_Boyd/Infe2tation=00000100
 /MUSICIANS/M/Monte_Boyd/InfeZtation=00000
 /MUSICIANS/M/Monte_Boyd/Knights_and_Slimes=0000000
 /MUSICIANS/M/Monte_Boyd/Snow_Wars=0
@@ -37289,6 +37619,7 @@
 /MUSICIANS/M/Moog/Bach_VC-41=1
 /MUSICIANS/M/Moog/Bach_VC-56=1
 /MUSICIANS/M/Moog/Bach_VC-7=1
+/MUSICIANS/M/Moog/Base_Invaders=1
 /MUSICIANS/M/Moog/Beverly_Hills_Cop=1
 /MUSICIANS/M/Moog/Blues_n_Bop=1
 /MUSICIANS/M/Moog/Boom=1
@@ -37305,6 +37636,7 @@
 /MUSICIANS/M/Moog/Delusion=1
 /MUSICIANS/M/Moog/Dervish_D=0
 /MUSICIANS/M/Moog/Disco_Rock=1
+/MUSICIANS/M/Moog/Dr_Funk_and_the_Vitamins=1
 /MUSICIANS/M/Moog/Dyna_Blaster=1111111
 /MUSICIANS/M/Moog/End_Music=1
 /MUSICIANS/M/Moog/Entertainer=1
@@ -37655,6 +37987,9 @@
 /MUSICIANS/M/Moraff/Constant_Repetition=1
 /MUSICIANS/M/Moraff/Coo_Per=1
 /MUSICIANS/M/Moraff/Cosmodrome_Teaser=1
+/MUSICIANS/M/Moraff/Cosmodrome_tune_1=1
+/MUSICIANS/M/Moraff/Cosmodrome_tune_2=1
+/MUSICIANS/M/Moraff/Cosmodrome_tune_3=1
 /MUSICIANS/M/Moraff/Digisauri=0
 /MUSICIANS/M/Moraff/Feelgood=1
 /MUSICIANS/M/Moraff/Fence_Around_the_Emptiness_2SID=1
@@ -37662,6 +37997,7 @@
 /MUSICIANS/M/Moraff/Hanka_Salmi=1
 /MUSICIANS/M/Moraff/Havukka=1
 /MUSICIANS/M/Moraff/Herrasmies=1
+/MUSICIANS/M/Moraff/Herrasmies_V2=111111
 /MUSICIANS/M/Moraff/Hirvaskankaan_makkaivero=1
 /MUSICIANS/M/Moraff/Innerverse=1
 /MUSICIANS/M/Moraff/Kevyet_mullat=1
@@ -37684,6 +38020,7 @@
 /MUSICIANS/M/Moraff/Ripaskacha=1
 /MUSICIANS/M/Moraff/Ripaskacha_Intro=1
 /MUSICIANS/M/Moraff/Ripaskacha_in_Stereo_2SID=1
+/MUSICIANS/M/Moraff/Rujek=1
 /MUSICIANS/M/Moraff/Sparrow_on_Christmas_Morning=1
 /MUSICIANS/M/Moraff/Spoof_of_Concept=1
 /MUSICIANS/M/Moraff/Sweeping=1
@@ -37692,6 +38029,7 @@
 /MUSICIANS/M/Moraff/Too_Slow=1
 /MUSICIANS/M/Moraff/Ukkomehto=1
 /MUSICIANS/M/Moraff/Vilhula=1
+/MUSICIANS/M/Moraff/Virsi_64=11
 /MUSICIANS/M/Morra_Mario/Commodore_Connection=0
 /MUSICIANS/M/Morra_Mario/Flappy_Fairy=000
 /MUSICIANS/M/Morra_Mario/Kings_Valley=0000000
@@ -37821,6 +38159,7 @@
 /MUSICIANS/M/Morton_Adam/Turtle=0
 /MUSICIANS/M/Morton_Adam/USG_Digiplayer-Test_1=0
 /MUSICIANS/M/Morton_Adam/Vandalism_News_61_intro=1
+/MUSICIANS/M/Morton_Adam/What=0
 /MUSICIANS/M/Morton_Adam/Wierdo=00
 /MUSICIANS/M/Morton_Adam/Work-GameEffects_1=0000000000
 /MUSICIANS/M/Morton_Adam/Yeah_Ok=0
@@ -37998,6 +38337,10 @@
 /MUSICIANS/M/Mr_Death/Vandalism_News=1
 /MUSICIANS/M/Mr_Death/Volvo_IT_Sponsored=0
 /MUSICIANS/M/Mr_Death/Wonders_of_the_World=0
+/MUSICIANS/M/Mr_Digital_76/Amegas_2026=1
+/MUSICIANS/M/Mr_Digital_76/Endtheme_2026=1
+/MUSICIANS/M/Mr_Digital_76/MegaForce_Demo_2=0
+/MUSICIANS/M/Mr_Digital_76/Pretend=1
 /MUSICIANS/M/Mr_Joe/All_or_Nothin=1
 /MUSICIANS/M/Mr_Joe/Beach_Song=1
 /MUSICIANS/M/Mr_Joe/Crossroad=1
@@ -38051,6 +38394,7 @@
 /MUSICIANS/M/Mr_Lonely/Woke_Up_with_Wood=0
 /MUSICIANS/M/Mr_Mouse/5Mixin=0
 /MUSICIANS/M/Mr_Mouse/Believe=1
+/MUSICIANS/M/Mr_Mouse/Casu_Quo_FM=1
 /MUSICIANS/M/Mr_Mouse/Compotune=1
 /MUSICIANS/M/Mr_Mouse/Conquer=1
 /MUSICIANS/M/Mr_Mouse/Crazy_Fly=1
@@ -38074,6 +38418,7 @@
 /MUSICIANS/M/Mr_Mouse/Ferdie_C=1
 /MUSICIANS/M/Mr_Mouse/Freakey=1
 /MUSICIANS/M/Mr_Mouse/Go_Go_Go=1
+/MUSICIANS/M/Mr_Mouse/Greatness_is_a_Vision_FM=1
 /MUSICIANS/M/Mr_Mouse/Hatched=0
 /MUSICIANS/M/Mr_Mouse/Illusie=1
 /MUSICIANS/M/Mr_Mouse/Implode=1
@@ -38136,6 +38481,7 @@
 /MUSICIANS/M/Mr_Mouse/Vampire_Killer_OST_Intro=0
 /MUSICIANS/M/Mr_Mouse/Wait_for_It=1
 /MUSICIANS/M/Mr_Mouse/We_Raw_Music=1
+/MUSICIANS/M/Mr_Mouse/What_Lovely_Feathers_You_Got_FM=1
 /MUSICIANS/M/Mr_Mouse/Wind_of_Change=1
 /MUSICIANS/M/Mr_Mouse/Yuntarc=1
 /MUSICIANS/M/Mr_Mouse/Zak_A=1
@@ -38259,6 +38605,9 @@
 /MUSICIANS/M/Mule/For_Beaty=0
 /MUSICIANS/M/Mule/Madonna=0
 /MUSICIANS/M/Mule/Tetra_Demo_tune_1=0
+/MUSICIANS/M/Mulperi/Lokakuu=1
+/MUSICIANS/M/Mulperi/New_Horizons=1
+/MUSICIANS/M/Mulperi/Unsaid=1
 /MUSICIANS/M/Mushroom_and_Pickle/All_Stood_Still=0
 /MUSICIANS/M/Mushroom_and_Pickle/Cherish=0
 /MUSICIANS/M/Mushroom_and_Pickle/Dont_Loose_Your_Head=0
@@ -38313,6 +38662,7 @@
 /MUSICIANS/M/Muson_Etienne/We_Wish_You_A_Merry_Christmas=0
 /MUSICIANS/M/Muson_Etienne/While_Shepards_Watched_Their=0
 /MUSICIANS/M/Muson_Etienne/Yesterday=0
+/MUSICIANS/M/Mutetus/8580_tegno_frosbytoelle=1
 /MUSICIANS/M/Mutetus/An_UFO_Attack_from_Space=0
 /MUSICIANS/M/Mutetus/Another_Qualiyt_Crack=1
 /MUSICIANS/M/Mutetus/Artificial_Idiocy=1
@@ -38370,6 +38720,7 @@
 /MUSICIANS/M/Mutetus/Table_Scraps=1
 /MUSICIANS/M/Mutetus/Tony-Born_for_Adventure_prv=11
 /MUSICIANS/M/Mutetus/Tooting_My_Own_Horn=1
+/MUSICIANS/M/Mutetus/Uusix=1
 /MUSICIANS/M/Mutetus/Welcome_to_the_Future=1
 /MUSICIANS/M/Mutetus/What_is_Puddle_of_Developer=1
 /MUSICIANS/M/Mutetus/Yeah_I_Got_it_Game_Over=0
@@ -38400,6 +38751,7 @@
 /MUSICIANS/M/Mythus/Enchanted=1
 /MUSICIANS/M/Mythus/Eternity=1
 /MUSICIANS/M/Mythus/Every_BIT_You_Take=1
+/MUSICIANS/M/Mythus/Exodus=1
 /MUSICIANS/M/Mythus/Falcons_Eye=1
 /MUSICIANS/M/Mythus/Figurehead=1
 /MUSICIANS/M/Mythus/Filterlicious=1
@@ -38728,6 +39080,7 @@
 /MUSICIANS/N/Nagie_Sascha/Rainy_Afternoon_2=1
 /MUSICIANS/N/Nagie_Sascha/Random=1
 /MUSICIANS/N/Nagie_Sascha/Reflexion=1
+/MUSICIANS/N/Nagie_Sascha/Reflexion_GOTU_2024_Mix=1
 /MUSICIANS/N/Nagie_Sascha/Reflexion_short_edit=1
 /MUSICIANS/N/Nagie_Sascha/Reset_Ability=1
 /MUSICIANS/N/Nagie_Sascha/Ride_on_My_Pride=1
@@ -39856,6 +40209,7 @@
 /MUSICIANS/N/No-XS/Ambient_Light=1
 /MUSICIANS/N/No-XS/Animo_tune_3=1
 /MUSICIANS/N/No-XS/Anna-Stiina=1
+/MUSICIANS/N/No-XS/Astral_Echoes=1
 /MUSICIANS/N/No-XS/Attitude=00
 /MUSICIANS/N/No-XS/Best_Compopic_Around=1
 /MUSICIANS/N/No-XS/Blade=1
@@ -39898,6 +40252,7 @@
 /MUSICIANS/N/No-XS/Hall_Probs_The_Monty_Paradox=1
 /MUSICIANS/N/No-XS/Her11=1
 /MUSICIANS/N/No-XS/Her_7=1
+/MUSICIANS/N/No-XS/Hoodlum=1
 /MUSICIANS/N/No-XS/Hope_and_Grief=1
 /MUSICIANS/N/No-XS/House_Note=1
 /MUSICIANS/N/No-XS/House_Party=0
@@ -39968,10 +40323,12 @@
 /MUSICIANS/N/No-XS/Under_the_Moon=1
 /MUSICIANS/N/No-XS/Uppers=1
 /MUSICIANS/N/No-XS/Van_Housen=1
+/MUSICIANS/N/No-XS/Vivid_Vision_tune_1=1
 /MUSICIANS/N/No-XS/Waves_Intro=1
 /MUSICIANS/N/No-XS/Way_up_High_tune_3=1
 /MUSICIANS/N/No-XS/Wednesday_Weirdness=1
 /MUSICIANS/N/No-XS/Welcome_to_the_Miami_Airport=1
+/MUSICIANS/N/No-XS/Whispering_Grove=1
 /MUSICIANS/N/No-XS/Who_Is_Jeroen_Tel=1
 /MUSICIANS/N/No-XS/World_Is_Awake=1
 /MUSICIANS/N/No_Sync/Abbra_Cadaver=0
@@ -40195,7 +40552,7 @@
 /MUSICIANS/N/Nordic_Beat/Matrix/Psychadelica=1
 /MUSICIANS/N/Nordic_Beat/Matrix/SID_Assault=1
 /MUSICIANS/N/Nordic_Beat/Matrix/Sky_Dance=11
-/MUSICIANS/N/Nordic_Beat/Matrix/Snake_or_Die=1111
+/MUSICIANS/N/Nordic_Beat/Matrix/Snake_or_Die=1111111111111111
 /MUSICIANS/N/Nordic_Beat/Matrix/Space_Invaders=1
 /MUSICIANS/N/Nordic_Beat/Matrix/Sven-Bennys_Dansband=1
 /MUSICIANS/N/Nordic_Beat/Matrix/Vixen_Theme=1
@@ -40225,11 +40582,13 @@
 /MUSICIANS/N/Nordic_Beat/Xpiose=1101
 /MUSICIANS/N/Nordic_Beat/Zybernix=1
 /MUSICIANS/N/Nordischsound/30_Years_Excess=1
+/MUSICIANS/N/Nordischsound/8-bit_Swag=1
 /MUSICIANS/N/Nordischsound/A-Team=1
 /MUSICIANS/N/Nordischsound/A_Pirates_Life_for_Me=1
 /MUSICIANS/N/Nordischsound/Aerzte-Schrei_nach_Liebe=1
 /MUSICIANS/N/Nordischsound/Airwolf_2026=1
 /MUSICIANS/N/Nordischsound/All_Your_Base_Are_Belong_to_Us=1
+/MUSICIANS/N/Nordischsound/Angry_Video_Game_Nerd=1
 /MUSICIANS/N/Nordischsound/Arcane_Intro_Enemy=1
 /MUSICIANS/N/Nordischsound/At_Dooms_Gate_E1M1=1
 /MUSICIANS/N/Nordischsound/Atlantis_Rising=1
@@ -40298,6 +40657,7 @@
 /MUSICIANS/N/Nordischsound/Danger_Zone=1
 /MUSICIANS/N/Nordischsound/Dark_Future=1
 /MUSICIANS/N/Nordischsound/Dark_Future_Vinyl_Tribute=1
+/MUSICIANS/N/Nordischsound/Das_Boot_2SID=1
 /MUSICIANS/N/Nordischsound/Day-O_The_Banana_Boat_Song=1
 /MUSICIANS/N/Nordischsound/Der_Dritte_Raum=1
 /MUSICIANS/N/Nordischsound/Deus_Ex-DuClare_Chateau=1
@@ -40358,6 +40718,7 @@
 /MUSICIANS/N/Nordischsound/Good_Old_Times=1
 /MUSICIANS/N/Nordischsound/Gothic_2-Nature_Theme=1
 /MUSICIANS/N/Nordischsound/Great_Commandment=1
+/MUSICIANS/N/Nordischsound/Gymnopedie_No_1_2SID=1
 /MUSICIANS/N/Nordischsound/Halloween_Intro=1
 /MUSICIANS/N/Nordischsound/Happy_Season=0
 /MUSICIANS/N/Nordischsound/Happypiano_Loop=11111111
@@ -40365,6 +40726,7 @@
 /MUSICIANS/N/Nordischsound/Highway_to_Hell=1
 /MUSICIANS/N/Nordischsound/Hillbilly_High_on_Banjo=1
 /MUSICIANS/N/Nordischsound/Hope_in_Dystopia=1
+/MUSICIANS/N/Nordischsound/I_Love_It=1
 /MUSICIANS/N/Nordischsound/Il_pranzo_e_servito=1
 /MUSICIANS/N/Nordischsound/Indiana_Jones=1
 /MUSICIANS/N/Nordischsound/Into_the_Hive=1
@@ -40373,6 +40735,7 @@
 /MUSICIANS/N/Nordischsound/Jump_2SID=1
 /MUSICIANS/N/Nordischsound/Jurassic_Park=1
 /MUSICIANS/N/Nordischsound/Just_Cant_Get_Enough=1
+/MUSICIANS/N/Nordischsound/Keeping_Up_with_the_Commodore=1
 /MUSICIANS/N/Nordischsound/Kling_Gloeckchen_Klingelingeling=1
 /MUSICIANS/N/Nordischsound/Knight_Rider=1
 /MUSICIANS/N/Nordischsound/Kodamas=1
@@ -40380,6 +40743,8 @@
 /MUSICIANS/N/Nordischsound/Lady_Gaga-Abracadabra=1
 /MUSICIANS/N/Nordischsound/Lands_of_Lore-Opinwood=1
 /MUSICIANS/N/Nordischsound/Leisure_Suit_Larry_demo=1
+/MUSICIANS/N/Nordischsound/Lemmings_Reloaded=1111
+/MUSICIANS/N/Nordischsound/Let_It_Go=1
 /MUSICIANS/N/Nordischsound/Letzte_Nacht_im_Norden=1
 /MUSICIANS/N/Nordischsound/Like_Black=1
 /MUSICIANS/N/Nordischsound/Like_Ice_in_the_Sunshine=1
@@ -40410,6 +40775,7 @@
 /MUSICIANS/N/Nordischsound/Metroid_64=10
 /MUSICIANS/N/Nordischsound/Michael_Jackson-Thriller=1
 /MUSICIANS/N/Nordischsound/Mii_Channel=0
+/MUSICIANS/N/Nordischsound/Misery=1
 /MUSICIANS/N/Nordischsound/Monkey_Island-LeChuck=1
 /MUSICIANS/N/Nordischsound/Monkey_Island_2-Bone_Song=1
 /MUSICIANS/N/Nordischsound/Monkey_Island_2-Intro=1
@@ -40444,6 +40810,7 @@
 /MUSICIANS/N/Nordischsound/Robots_Rule_the_Streets=1
 /MUSICIANS/N/Nordischsound/Running_Up_That_Hill=1
 /MUSICIANS/N/Nordischsound/Running_to_Cosmo_Canyon=0
+/MUSICIANS/N/Nordischsound/SID_Island_Resort=1
 /MUSICIANS/N/Nordischsound/SID_on_Fire=1
 /MUSICIANS/N/Nordischsound/SIDs_in_America=1
 /MUSICIANS/N/Nordischsound/Scumm_Bar=1
@@ -40454,6 +40821,8 @@
 /MUSICIANS/N/Nordischsound/Smalltown_Boy=1
 /MUSICIANS/N/Nordischsound/Smash_Brothers_Ultimate=1
 /MUSICIANS/N/Nordischsound/Something_Epic=1
+/MUSICIANS/N/Nordischsound/Sonic_2-Chemical_Plant_Zone=1
+/MUSICIANS/N/Nordischsound/Space_Debris_2SID=1
 /MUSICIANS/N/Nordischsound/Spectre=1
 /MUSICIANS/N/Nordischsound/Speedy=1
 /MUSICIANS/N/Nordischsound/Speedy_Speedboy=1
@@ -40618,10 +40987,17 @@
 /MUSICIANS/O/OPM/Rockmonitor_5_Demosong=0
 /MUSICIANS/O/OPM/Sid_Slam=1
 /MUSICIANS/O/OPM/Zoolook=0
+/MUSICIANS/O/Obliterator918/Panama_2SID=1
+/MUSICIANS/O/Obliterator918/Phosphor_Advance=1
+/MUSICIANS/O/Obliterator918/Procul_Este=1
+/MUSICIANS/O/Obliterator918/Profani_Gaudemus=1
+/MUSICIANS/O/Obliterator918/Rasterjack_NTSC=1111
+/MUSICIANS/O/Obliterator918/Rasterjack_PAL=1111
 /MUSICIANS/O/Ocean/Agent_of_Lies=1
 /MUSICIANS/O/Ocean/Analoque_2SID=1
 /MUSICIANS/O/Ocean/Get_Me_Eternal_2SID=1
 /MUSICIANS/O/Ocean/Lotions=1
+/MUSICIANS/O/Ocean/Poltergroove=1
 /MUSICIANS/O/Ocean/Tide_and_Time=1
 /MUSICIANS/O/Odi/A_Groovy_Night=1
 /MUSICIANS/O/Odi/Ancient_Property=11
@@ -40858,6 +41234,8 @@
 /MUSICIANS/O/Ogurlu_Bekir/Real_Shit=1
 /MUSICIANS/O/Ogurlu_Bekir/Remember=1
 /MUSICIANS/O/Ogurlu_Bekir/Remember_v2=1
+/MUSICIANS/O/Ogurlu_Bekir/Reset_01_intro=1
+/MUSICIANS/O/Ogurlu_Bekir/Reset_01_last_page=1
 /MUSICIANS/O/Ogurlu_Bekir/Return_to_Home=1
 /MUSICIANS/O/Ogurlu_Bekir/Rising=1
 /MUSICIANS/O/Ogurlu_Bekir/Rules=1
@@ -41063,6 +41441,7 @@
 /MUSICIANS/O/Onebitman/Zerozillion/Some_Wavejam=0
 /MUSICIANS/O/Onebitman/Zerozillion/StriveOn=1
 /MUSICIANS/O/Onebitman/Zerozillion/Wasted_80s=1
+/MUSICIANS/O/Onosendai/Adelaide=1
 /MUSICIANS/O/Onosendai/Cosmos=1
 /MUSICIANS/O/Onosendai/Rising_Sun=1
 /MUSICIANS/O/Onosendai/Travel=1
@@ -41948,6 +42327,7 @@
 /MUSICIANS/P/Parviainen_Jani/Knight_Trap=0000
 /MUSICIANS/P/Parviainen_Jani/Laserscape=0000000000000
 /MUSICIANS/P/Parviainen_Jani/Santas_Workout_2=0000
+/MUSICIANS/P/Parviainen_Jani/Santas_Workout_6=0000000
 /MUSICIANS/P/Pasthor/4_NP4_Music_Compo=1
 /MUSICIANS/P/Pasthor/Anysonuray_1=0
 /MUSICIANS/P/Pasthor/Black_Desert=1
@@ -41960,6 +42340,9 @@
 /MUSICIANS/P/Pat_Boon/No_Mercy_part_12=1
 /MUSICIANS/P/Pat_Boon/Speedy_Pat=1
 /MUSICIANS/P/Pat_Boon/Swiss_National_Hymn=0
+/MUSICIANS/P/Patemathic/Sim_Lohja_1989_tune_1=1
+/MUSICIANS/P/Patemathic/Sim_Lohja_1989_tune_2=1
+/MUSICIANS/P/Patemathic/Whats_That_Smell=0
 /MUSICIANS/P/Pater_Pi/701=1
 /MUSICIANS/P/Pater_Pi/Andante_Nr_1_in_C_Major=1
 /MUSICIANS/P/Pater_Pi/Arabian_Ship=1
@@ -42700,6 +43083,9 @@
 /MUSICIANS/P/Polonus/Lords_of_Sonics_Mini-Mix=1
 /MUSICIANS/P/Polonus/Posh_Demo_Part_2=1
 /MUSICIANS/P/Polonus/Umba_Umbaaa_Part_1=1
+/MUSICIANS/P/Polynomy/35_Years=1
+/MUSICIANS/P/Polynomy/Empty_Promises=1
+/MUSICIANS/P/Polynomy/Memories_and_Remedies=1
 /MUSICIANS/P/Pontonius/Dark_Song=1
 /MUSICIANS/P/Pontonius/Electric_Goblin=0
 /MUSICIANS/P/Pontonius/Electro_Magnetic_Pulse=0
@@ -43102,6 +43488,8 @@
 /MUSICIANS/P/Prosonix/Pedersen_Stein/Spaceship_Cleopatra=1
 /MUSICIANS/P/Prosonix/Pedersen_Stein/Starships=1
 /MUSICIANS/P/Prosonix/Pedersen_Stein/Submerged=1
+/MUSICIANS/P/Prosonix/Pedersen_Stein/Supa_Nova_Boss_Theme=1
+/MUSICIANS/P/Prosonix/Pedersen_Stein/Supa_Nova_Boss_Theme_short=1
 /MUSICIANS/P/Prosonix/Pedersen_Stein/Teltale=1
 /MUSICIANS/P/Prosonix/Pedersen_Stein/Theme_from_Save_Truckstop_Alaska_part_1=0
 /MUSICIANS/P/Prosonix/Pedersen_Stein/This_Is_Not_the_End=1
@@ -43390,6 +43778,7 @@
 /MUSICIANS/P/Proton/True_Survivor=1
 /MUSICIANS/P/Proton/Unrolled_Long_Division=1
 /MUSICIANS/P/Proton/Up_Around_the_Bend=1
+/MUSICIANS/P/Proton/Upsidedown=1
 /MUSICIANS/P/Proton/Vertical_Limit=1
 /MUSICIANS/P/Proton/Walk_of_Life=1
 /MUSICIANS/P/Proton/We_Will_Rock_You=1
@@ -43465,6 +43854,7 @@
 /MUSICIANS/P/Psych858o/Decrunch=1
 /MUSICIANS/P/Psych858o/Depressing_Time=1
 /MUSICIANS/P/Psych858o/Dirty_Loop=1
+/MUSICIANS/P/Psych858o/Dollhouse=1
 /MUSICIANS/P/Psych858o/Down_the_Town=1
 /MUSICIANS/P/Psych858o/Dreamland_09=1
 /MUSICIANS/P/Psych858o/Driving_Home_for_Xmas_chill=1
@@ -43486,6 +43876,7 @@
 /MUSICIANS/P/Psych858o/Funk_Under_the_Trunk=1
 /MUSICIANS/P/Psych858o/Funky_Witch=1
 /MUSICIANS/P/Psych858o/Funky_as_Fuck=1
+/MUSICIANS/P/Psych858o/Game_of_Chance=1
 /MUSICIANS/P/Psych858o/Global_Domination=1
 /MUSICIANS/P/Psych858o/Go_Easy_On=1
 /MUSICIANS/P/Psych858o/Goatic=1
@@ -43493,6 +43884,7 @@
 /MUSICIANS/P/Psych858o/Grass_Between_Toes=1
 /MUSICIANS/P/Psych858o/Gubbson=1
 /MUSICIANS/P/Psych858o/Half_a_Year_Later=1
+/MUSICIANS/P/Psych858o/Hallow_Jingle=0
 /MUSICIANS/P/Psych858o/Hang_Drum=1
 /MUSICIANS/P/Psych858o/Hardcore=1
 /MUSICIANS/P/Psych858o/Harmony_Pillars=1
@@ -43557,6 +43949,7 @@
 /MUSICIANS/P/Psych858o/Out_There_Again=1
 /MUSICIANS/P/Psych858o/Paint_Me_Blue=1
 /MUSICIANS/P/Psych858o/Pappa_Lucido=1
+/MUSICIANS/P/Psych858o/Parasites=1
 /MUSICIANS/P/Psych858o/Particles=1
 /MUSICIANS/P/Psych858o/Party_Maker=1
 /MUSICIANS/P/Psych858o/Pierce_the_Gravity=1
@@ -43588,6 +43981,7 @@
 /MUSICIANS/P/Psych858o/Rust_intro=1
 /MUSICIANS/P/Psych858o/Rust_outro=1
 /MUSICIANS/P/Psych858o/SID8580=1
+/MUSICIANS/P/Psych858o/Sabre_Wulf_Remastered=1110
 /MUSICIANS/P/Psych858o/Sabre_Wulf_Remastered_Preview=11
 /MUSICIANS/P/Psych858o/Saturday=1
 /MUSICIANS/P/Psych858o/Schizeralize_version_1=1
@@ -43789,6 +44183,7 @@
 /MUSICIANS/Q/Qdor/O-Tech_People_III_intro=1
 /MUSICIANS/Q/Qdor/Obey_the_Dragon=1
 /MUSICIANS/Q/Qdor/Oceans_of_Time=1
+/MUSICIANS/Q/Qdor/On_a_Boat=1
 /MUSICIANS/Q/Qdor/Retro=1
 /MUSICIANS/Q/Qdor/SIDharta_Goes_Trauma=1
 /MUSICIANS/Q/Qdor/Sockerbeat=1
@@ -43928,6 +44323,7 @@
 /MUSICIANS/R/Radiantx/All_Our_Friends=1
 /MUSICIANS/R/Radiantx/All_for_Naught=1
 /MUSICIANS/R/Radiantx/Allegoria=1
+/MUSICIANS/R/Radiantx/Anafylaktisk_Sjakk=1
 /MUSICIANS/R/Radiantx/Ascetic=1
 /MUSICIANS/R/Radiantx/Auto-Injector=1
 /MUSICIANS/R/Radiantx/Barcode=1
@@ -43987,6 +44383,7 @@
 /MUSICIANS/R/Radiantx/Metrograd_Station_part_2=1
 /MUSICIANS/R/Radiantx/Minedroid=1
 /MUSICIANS/R/Radiantx/Moving_Cars_plus_Cityscape=1
+/MUSICIANS/R/Radiantx/My_Streaming_Service_Nebula=1
 /MUSICIANS/R/Radiantx/Natural_Constructor=1
 /MUSICIANS/R/Radiantx/Neon_Chrome_Interstate=1
 /MUSICIANS/R/Radiantx/One_Last_Chance=1
@@ -44556,6 +44953,7 @@
 /MUSICIANS/R/Ray_Manta/LVLLVLtro_tune_3=0
 /MUSICIANS/R/Ray_Manta/LVLLVLtro_tune_9=1
 /MUSICIANS/R/Ray_Manta/Mechanique=0
+/MUSICIANS/R/Ray_Manta/PETSCII_TV_3SID=1
 /MUSICIANS/R/Ray_Manta/Random_Stockphoto_Officeworker_Zoomer=1
 /MUSICIANS/R/Ray_Manta/Robovalken=0
 /MUSICIANS/R/Rayden/1970s_style_Hammond_Organ=0
@@ -45691,6 +46089,7 @@
 /MUSICIANS/R/Rock/Ice-cold_part_2=10
 /MUSICIANS/R/Rock/Ice-cold_part_3=10
 /MUSICIANS/R/Rock/Intermezzo_No_1=1
+/MUSICIANS/R/Rock/Into_Oblivion=1
 /MUSICIANS/R/Rock/Into_the_Groove=1
 /MUSICIANS/R/Rock/Ive_Got_Hangover=0
 /MUSICIANS/R/Rock/Jaeaekaerihumppa=1
@@ -45767,6 +46166,7 @@
 /MUSICIANS/R/Rock/SOS=1
 /MUSICIANS/R/Rock/Samstagtanzen=1
 /MUSICIANS/R/Rock/Sleepwalk=1
+/MUSICIANS/R/Rock/Slipstream=1
 /MUSICIANS/R/Rock/Snakepit_end=1
 /MUSICIANS/R/Rock/Snikkare=1
 /MUSICIANS/R/Rock/Sober_Days=1
@@ -46050,11 +46450,13 @@
 /MUSICIANS/R/Roly/Electronic_Downscale=0
 /MUSICIANS/R/Roly/Freeway_703=1
 /MUSICIANS/R/Roly/Greaties_tune_3=1
+/MUSICIANS/R/Roly/Hit_the_Ground=1
 /MUSICIANS/R/Roly/Hoofraver=1
 /MUSICIANS/R/Roly/Hudba_Lupinky=1
 /MUSICIANS/R/Roly/Hudba_Lupinky_LP_Version=1
 /MUSICIANS/R/Roly/Intersid=1
 /MUSICIANS/R/Roly/Invader26=1
+/MUSICIANS/R/Roly/Kalter_Broiler_Auffe_Heimfahrt=1
 /MUSICIANS/R/Roly/Loop_54=0
 /MUSICIANS/R/Roly/Melby=1
 /MUSICIANS/R/Roly/Metaphor=1
@@ -46064,6 +46466,7 @@
 /MUSICIANS/R/Roly/Partly_Pieces_XT=0
 /MUSICIANS/R/Roly/Pernilles_Blomster=1
 /MUSICIANS/R/Roly/Prochaine_Station_Village_de_Untz=1
+/MUSICIANS/R/Roly/Red_Zora_meets_da_Jones=1
 /MUSICIANS/R/Roly/Respect_the_Dreck=1
 /MUSICIANS/R/Roly/Signality=1
 /MUSICIANS/R/Roly/Six_Trees_on_the_Run=1
@@ -46137,6 +46540,7 @@
 /MUSICIANS/R/Rorschach/Walking_By=1
 /MUSICIANS/R/Rorschach/Weekend_World_note=1
 /MUSICIANS/R/Rorschach/Y2K-Ending=1
+/MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Beat_SID=1
 /MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Bullet_in_the_Head=1
 /MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Computer_System=1
 /MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Flat_Beat_25_Years_Flat_Eric=1
@@ -46228,6 +46632,7 @@
 /MUSICIANS/R/Rosenstiel_Joerg/Ire_Straits=1
 /MUSICIANS/R/Rosenstiel_Joerg/Ironman=1
 /MUSICIANS/R/Rosenstiel_Joerg/Its_a_Sin=1
+/MUSICIANS/R/Rosenstiel_Joerg/Its_a_Sin_digi=1
 /MUSICIANS/R/Rosenstiel_Joerg/Its_a_Sin_remix=1
 /MUSICIANS/R/Rosenstiel_Joerg/Its_a_Sin_remix_2=1
 /MUSICIANS/R/Rosenstiel_Joerg/Leavin_the_Highway=1
@@ -46694,6 +47099,11 @@
 /MUSICIANS/S/SFR/Worktunes/105=1
 /MUSICIANS/S/SFR/Worktunes/106=1
 /MUSICIANS/S/SFR/Worktunes/107=1
+/MUSICIANS/S/SIDrock/Beyond_Time_and_Space=1
+/MUSICIANS/S/SIDrock/Moon_Landing_72=1
+/MUSICIANS/S/SIDrock/Pentagorat_II=111101
+/MUSICIANS/S/SIDrock/Spray_Paint=0
+/MUSICIANS/S/SIDrock/Twenty_Years=1
 /MUSICIANS/S/SIDwave/12th_Dimension=1
 /MUSICIANS/S/SIDwave/1st_Sphere=1
 /MUSICIANS/S/SIDwave/25_Years_into_the_SIDwave=1
@@ -46702,9 +47112,11 @@
 /MUSICIANS/S/SIDwave/Airwolf_Extended_Version=1
 /MUSICIANS/S/SIDwave/Algoritme=1
 /MUSICIANS/S/SIDwave/Alice_in_Wonderland=1
+/MUSICIANS/S/SIDwave/Alien_Fury=00
 /MUSICIANS/S/SIDwave/All_the_Souls_of_C64=1
 /MUSICIANS/S/SIDwave/Alterations_2SID=1
 /MUSICIANS/S/SIDwave/Amazon_Warrior=0
+/MUSICIANS/S/SIDwave/Amazon_Womanizer=1
 /MUSICIANS/S/SIDwave/Amiga_Noid=0
 /MUSICIANS/S/SIDwave/Amiga_Noid_Intro=1
 /MUSICIANS/S/SIDwave/Angels_Never_Lie=1
@@ -46726,6 +47138,7 @@
 /MUSICIANS/S/SIDwave/Billie_Jean_8bit_Style=1
 /MUSICIANS/S/SIDwave/Black_Drone_Chaos=1
 /MUSICIANS/S/SIDwave/Blades_of_Destiny=1
+/MUSICIANS/S/SIDwave/Bleeding_Heart=0
 /MUSICIANS/S/SIDwave/Blue_Monday=0
 /MUSICIANS/S/SIDwave/Blues_Brother_Jam=1
 /MUSICIANS/S/SIDwave/Bonus_Level=1
@@ -46738,6 +47151,7 @@
 /MUSICIANS/S/SIDwave/Broken_Mind=0
 /MUSICIANS/S/SIDwave/Bunnytro=1
 /MUSICIANS/S/SIDwave/Caffeine_Control=1
+/MUSICIANS/S/SIDwave/Call_to_War=1
 /MUSICIANS/S/SIDwave/Camp=111010000000111
 /MUSICIANS/S/SIDwave/Can_Can_Dance=1
 /MUSICIANS/S/SIDwave/Chakra_Force=1
@@ -46755,9 +47169,12 @@
 /MUSICIANS/S/SIDwave/Crying_Out=0
 /MUSICIANS/S/SIDwave/Curse_of_the_Pharao=111001
 /MUSICIANS/S/SIDwave/Cyber_Rock=0
+/MUSICIANS/S/SIDwave/Cybergirl_Soundtrack=1
+/MUSICIANS/S/SIDwave/Danas_Garden_2SID=1
 /MUSICIANS/S/SIDwave/Dark_Front=1
 /MUSICIANS/S/SIDwave/Dark_Rainstorms_in_My_Heart=1
 /MUSICIANS/S/SIDwave/Darkness=1
+/MUSICIANS/S/SIDwave/Dead_Heroes=0
 /MUSICIANS/S/SIDwave/Deathpulse=1
 /MUSICIANS/S/SIDwave/Deep_Space_Exploration=1
 /MUSICIANS/S/SIDwave/Depression=1
@@ -46766,6 +47183,7 @@
 /MUSICIANS/S/SIDwave/Do_the_Mip=1
 /MUSICIANS/S/SIDwave/Dont_Be_Late=1
 /MUSICIANS/S/SIDwave/Dreamland=0
+/MUSICIANS/S/SIDwave/Dreamloop=1
 /MUSICIANS/S/SIDwave/Dreamscapes=1
 /MUSICIANS/S/SIDwave/Druid_2_Counterpoint_Remix=1
 /MUSICIANS/S/SIDwave/Drums_at_Night=1
@@ -46773,6 +47191,7 @@
 /MUSICIANS/S/SIDwave/Duke_Doom=1
 /MUSICIANS/S/SIDwave/Dungeons_and_Dragons=1
 /MUSICIANS/S/SIDwave/Dunker=1
+/MUSICIANS/S/SIDwave/Eighties_Quest=1
 /MUSICIANS/S/SIDwave/Electric_Dancer_2SID=1
 /MUSICIANS/S/SIDwave/Electro_Lolita=1
 /MUSICIANS/S/SIDwave/Electro_Mechanica=1
@@ -46832,6 +47251,7 @@
 /MUSICIANS/S/SIDwave/Hollywood_Drive=1
 /MUSICIANS/S/SIDwave/Horus_Eye_in_the_Sky=1
 /MUSICIANS/S/SIDwave/Hot_Wheels=1
+/MUSICIANS/S/SIDwave/Hubbard_Soundtest=1
 /MUSICIANS/S/SIDwave/Hyper_Reality=1
 /MUSICIANS/S/SIDwave/Hypnotize_ZZAP69=1
 /MUSICIANS/S/SIDwave/IRQ=1
@@ -46840,6 +47260,8 @@
 /MUSICIANS/S/SIDwave/I_Am_Spacewave=1
 /MUSICIANS/S/SIDwave/I_Like_Choroid=1
 /MUSICIANS/S/SIDwave/I_Was_Born_in_1969=1
+/MUSICIANS/S/SIDwave/Imploader=1
+/MUSICIANS/S/SIDwave/In_Memory_of_TSN=1
 /MUSICIANS/S/SIDwave/Inception=1
 /MUSICIANS/S/SIDwave/Indian_Walk=0
 /MUSICIANS/S/SIDwave/Inner_Space=11
@@ -46848,14 +47270,17 @@
 /MUSICIANS/S/SIDwave/Interleave_2=1
 /MUSICIANS/S/SIDwave/Interstellar_Space=1
 /MUSICIANS/S/SIDwave/Into_Cosmos=1
+/MUSICIANS/S/SIDwave/Into_Future=1
 /MUSICIANS/S/SIDwave/Introspanker=1
 /MUSICIANS/S/SIDwave/Intrusic=0
 /MUSICIANS/S/SIDwave/Invasion=0
 /MUSICIANS/S/SIDwave/Irish_Flower=1
+/MUSICIANS/S/SIDwave/JT_Soundtest=1
 /MUSICIANS/S/SIDwave/Jacked_up_2SID=1
 /MUSICIANS/S/SIDwave/Jackson_One=1
 /MUSICIANS/S/SIDwave/Jamtime=1
 /MUSICIANS/S/SIDwave/Jans_Ballad=1
+/MUSICIANS/S/SIDwave/Jans_Ballad_2_2SID=1
 /MUSICIANS/S/SIDwave/Jarre_Dreams=0
 /MUSICIANS/S/SIDwave/Jeet_Kune_Do=1
 /MUSICIANS/S/SIDwave/Jungle_Hunt=1
@@ -46869,6 +47294,7 @@
 /MUSICIANS/S/SIDwave/Legend_of_Follin=1
 /MUSICIANS/S/SIDwave/Legend_of_Galway=1
 /MUSICIANS/S/SIDwave/Legend_of_Rambo_Lee=1
+/MUSICIANS/S/SIDwave/Legendary=1
 /MUSICIANS/S/SIDwave/Legends_of_Time=0
 /MUSICIANS/S/SIDwave/Life_Goes_On=1
 /MUSICIANS/S/SIDwave/Life_Is_a_Dream=1
@@ -46894,6 +47320,8 @@
 /MUSICIANS/S/SIDwave/Metropolis=1
 /MUSICIANS/S/SIDwave/Mind_Over_Matter=1
 /MUSICIANS/S/SIDwave/Mixed_Emotions=0
+/MUSICIANS/S/SIDwave/Monocrome_Tales=1
+/MUSICIANS/S/SIDwave/Moody_Road=1
 /MUSICIANS/S/SIDwave/Movements=1
 /MUSICIANS/S/SIDwave/Multiple_Dreams=0
 /MUSICIANS/S/SIDwave/Music_Theory=1
@@ -46914,11 +47342,18 @@
 /MUSICIANS/S/SIDwave/Ode_to_Laxity=11
 /MUSICIANS/S/SIDwave/Offbeat_Loop=0
 /MUSICIANS/S/SIDwave/Old_Habits_Never_Die=0
+/MUSICIANS/S/SIDwave/Olympic_Loader=1
+/MUSICIANS/S/SIDwave/Once_a_Breakdancer=1
+/MUSICIANS/S/SIDwave/Once_a_Breakdancer_filterfixed=1
 /MUSICIANS/S/SIDwave/Only_My_Heart=1
 /MUSICIANS/S/SIDwave/Open_the_Box_2SID=1
 /MUSICIANS/S/SIDwave/Organism_X=1
 /MUSICIANS/S/SIDwave/Parsons_Escape=1
 /MUSICIANS/S/SIDwave/Passion_of_Time=1
+/MUSICIANS/S/SIDwave/Path_of_Amenti=111011
+/MUSICIANS/S/SIDwave/Path_of_Amenti_Loader=1
+/MUSICIANS/S/SIDwave/Pentagenic=1
+/MUSICIANS/S/SIDwave/Perfect_Ending_2SID=1
 /MUSICIANS/S/SIDwave/Performance_in_the_Storm=1
 /MUSICIANS/S/SIDwave/Phantom=1
 /MUSICIANS/S/SIDwave/Phoenix_Overdrive=1
@@ -46940,6 +47375,7 @@
 /MUSICIANS/S/SIDwave/Reflections=1
 /MUSICIANS/S/SIDwave/Relativity=1
 /MUSICIANS/S/SIDwave/Resolute=10
+/MUSICIANS/S/SIDwave/Retro_Intro=1
 /MUSICIANS/S/SIDwave/Return_to_the_Source=1
 /MUSICIANS/S/SIDwave/Riff_Raff=1
 /MUSICIANS/S/SIDwave/Robolift=1
@@ -46970,6 +47406,7 @@
 /MUSICIANS/S/SIDwave/Soul_Wanderer=1
 /MUSICIANS/S/SIDwave/Sound_Shocker=1
 /MUSICIANS/S/SIDwave/Space_Alien=1
+/MUSICIANS/S/SIDwave/Space_Punk=1
 /MUSICIANS/S/SIDwave/Spaceships=1
 /MUSICIANS/S/SIDwave/Spacewave=1
 /MUSICIANS/S/SIDwave/Spammer_Construct=1
@@ -46987,23 +47424,32 @@
 /MUSICIANS/S/SIDwave/Stairways=0
 /MUSICIANS/S/SIDwave/Stargate_Overture=1
 /MUSICIANS/S/SIDwave/Still_Rolling_2=1
+/MUSICIANS/S/SIDwave/Street_Dance=1
 /MUSICIANS/S/SIDwave/Structural_Damage=1
 /MUSICIANS/S/SIDwave/Subway_Jam=1
 /MUSICIANS/S/SIDwave/Sunny_Morning_Blues=1
 /MUSICIANS/S/SIDwave/Sunset_Road=1
 /MUSICIANS/S/SIDwave/Sunshine=1
+/MUSICIANS/S/SIDwave/Super_Trooper_2SID=1
 /MUSICIANS/S/SIDwave/Supercrazy=1
 /MUSICIANS/S/SIDwave/Suzuki_Method=11
 /MUSICIANS/S/SIDwave/Swampy_Beat=0
 /MUSICIANS/S/SIDwave/Synthgirl_64_teaser=1
 /MUSICIANS/S/SIDwave/System_Failure=1
+/MUSICIANS/S/SIDwave/THX_Intro=1
+/MUSICIANS/S/SIDwave/TSN_Intro=0
+/MUSICIANS/S/SIDwave/TSNs_Gateway_in_Heaven=1
 /MUSICIANS/S/SIDwave/T_H_S_X=1
 /MUSICIANS/S/SIDwave/Taipan_sfx=01000
 /MUSICIANS/S/SIDwave/Taurus=1
 /MUSICIANS/S/SIDwave/Technopirat=1
+/MUSICIANS/S/SIDwave/Teknologic=1
 /MUSICIANS/S/SIDwave/Terminator_Blues=1
+/MUSICIANS/S/SIDwave/Tetris=1
+/MUSICIANS/S/SIDwave/They_Say_His_Name_2SID=1
 /MUSICIANS/S/SIDwave/Time_Capsule=1
 /MUSICIANS/S/SIDwave/Time_Strings=1
+/MUSICIANS/S/SIDwave/Timescape=1
 /MUSICIANS/S/SIDwave/To_A_Friend=1
 /MUSICIANS/S/SIDwave/To_My_Friend_Wallie=1
 /MUSICIANS/S/SIDwave/Total_Autism=1
@@ -47033,6 +47479,7 @@
 /MUSICIANS/S/SIDwave/Who_Said_War=0
 /MUSICIANS/S/SIDwave/Wild_West_Rider=1
 /MUSICIANS/S/SIDwave/Words_Cannot_Describe_It=1
+/MUSICIANS/S/SIDwave/World_of_Ozak=0
 /MUSICIANS/S/SIDwave/X-Iterations=1
 /MUSICIANS/S/SIDwave/X-Theme_1=1
 /MUSICIANS/S/SIDwave/X-Theme_2=1
@@ -47159,6 +47606,7 @@
 /MUSICIANS/S/SMC/Shit_Addybook_12=1
 /MUSICIANS/S/SMC/Shorty=1
 /MUSICIANS/S/SMC/Sidmas_Chill=1
+/MUSICIANS/S/SMC/Skulls=1
 /MUSICIANS/S/SMC/Soede_2=1
 /MUSICIANS/S/SMC/Soede_3=0
 /MUSICIANS/S/SMC/Soede_4=0
@@ -47471,6 +47919,7 @@
 /MUSICIANS/S/Saimo/MAH=000000000000000000
 /MUSICIANS/S/Saimo/MAH-FTWN=0
 /MUSICIANS/S/Saimo/QUOD_INIT_EXIT_IIm=0000
+/MUSICIANS/S/Saimo/QUOD_INIT_EXIT_IIo=0000000000000000011111111
 /MUSICIANS/S/Saimo/QUOD_INIT_EXIT_IIo_preview=0000
 /MUSICIANS/S/Salomonsson_Tobias/Jamaica_2=1
 /MUSICIANS/S/Salomonsson_Tobias/Jamaica_3=1
@@ -47539,8 +47988,10 @@
 /MUSICIANS/S/Samplr/After_All=1
 /MUSICIANS/S/Samplr/Atomic=0
 /MUSICIANS/S/Samplr/Back_in_1986=1
+/MUSICIANS/S/Samplr/Bubsy=1
 /MUSICIANS/S/Samplr/Critical_Wound=1
 /MUSICIANS/S/Samplr/Cruisin=1
+/MUSICIANS/S/Samplr/Divided=0
 /MUSICIANS/S/Samplr/Dream_Plug=0
 /MUSICIANS/S/Samplr/Friendly=1
 /MUSICIANS/S/Samplr/Jogeir-Nearly_There=1
@@ -47557,6 +48008,7 @@
 /MUSICIANS/S/Samplr/Tao-Breath=0
 /MUSICIANS/S/Samplr/Tiny_One=0
 /MUSICIANS/S/Samplr/Trainer4=1
+/MUSICIANS/S/Samplr/Wild_West_World_Jazz_Remake=11
 /MUSICIANS/S/Sampox/2nd_Ikari_Partydemo_tune_1=0
 /MUSICIANS/S/Sampox/Anal_Terror_tune_1=1
 /MUSICIANS/S/Sampox/Anal_Terror_tune_2=1
@@ -48411,6 +48863,9 @@
 /MUSICIANS/S/Sgw32/This_Is_a_Truth=1
 /MUSICIANS/S/Sgw32/Time_Goes_Forward=1
 /MUSICIANS/S/Sgw32/Waiting_for_Problems=1
+/MUSICIANS/S/Shad0wfax/Crocketts_Theme_8SID=1
+/MUSICIANS/S/Shad0wfax/Mega_Chase=11010001
+/MUSICIANS/S/Shad0wfax/Mega_Chase_Theme_4SID=1
 /MUSICIANS/S/Shade/Apricot=1
 /MUSICIANS/S/Shade/Audiobeat=1
 /MUSICIANS/S/Shade/Babygang_End=1
@@ -48705,6 +49160,7 @@
 /MUSICIANS/S/Shock/Defense_Yourself=0
 /MUSICIANS/S/Shock/Dont_Cry=0
 /MUSICIANS/S/Shock/Drum_my_Life=1
+/MUSICIANS/S/Shock/Extent_Intro=1
 /MUSICIANS/S/Shock/Forest=1
 /MUSICIANS/S/Shock/Friday=1
 /MUSICIANS/S/Shock/Funny_Zak=1
@@ -48767,6 +49223,7 @@
 /MUSICIANS/S/Shogoon/Beat_Cut=1
 /MUSICIANS/S/Shogoon/Bilinski=1
 /MUSICIANS/S/Shogoon/Bossa_in_Do_2SID=1
+/MUSICIANS/S/Shogoon/Can_You_Dig_It=1
 /MUSICIANS/S/Shogoon/Chaos_Note=0
 /MUSICIANS/S/Shogoon/Cheezzy_Top_3SID=1
 /MUSICIANS/S/Shogoon/Cheezzy_Top_Fixed_3SID=1
@@ -48791,6 +49248,7 @@
 /MUSICIANS/S/Shogoon/Eine_Kleine_11_Musik=1
 /MUSICIANS/S/Shogoon/Eternal=11111
 /MUSICIANS/S/Shogoon/First_Chords_2SID=1
+/MUSICIANS/S/Shogoon/Fish=1
 /MUSICIANS/S/Shogoon/For_Astoria_6=1
 /MUSICIANS/S/Shogoon/For_ESM_and_Antia_Party=1
 /MUSICIANS/S/Shogoon/Fruitmania=11011111111
@@ -48799,6 +49257,7 @@
 /MUSICIANS/S/Shogoon/Goorale_part_2=1
 /MUSICIANS/S/Shogoon/Goorale_part_3=1
 /MUSICIANS/S/Shogoon/Griffin_Score=1111
+/MUSICIANS/S/Shogoon/Hand=1
 /MUSICIANS/S/Shogoon/Headline_News=11
 /MUSICIANS/S/Shogoon/Heavyweight=1
 /MUSICIANS/S/Shogoon/Hedgehog_the_Hero=000
@@ -48865,6 +49324,7 @@
 /MUSICIANS/S/Shogoon/Shogoon-Rave=1
 /MUSICIANS/S/Shogoon/Silent_Night=1
 /MUSICIANS/S/Shogoon/Sky_Surfer=1
+/MUSICIANS/S/Shogoon/Slime=1
 /MUSICIANS/S/Shogoon/Sling=1
 /MUSICIANS/S/Shogoon/Soldiers-Passacaglia=1
 /MUSICIANS/S/Shogoon/Something_to_Eat=1
@@ -49934,10 +50394,17 @@
 /MUSICIANS/S/Slash/Tensta=1
 /MUSICIANS/S/Slash/Triace40=1
 /MUSICIANS/S/Slaxx/Aliens_Calling=0
+/MUSICIANS/S/Slaxx/Asphalt_Outlaw=1111
 /MUSICIANS/S/Slaxx/Azzurro=1
 /MUSICIANS/S/Slaxx/Bad_Apple=1
 /MUSICIANS/S/Slaxx/Bassloop=1
 /MUSICIANS/S/Slaxx/Budbrain_Megademo_Loader_Tribute=1
+/MUSICIANS/S/Slaxx/Dark_Shooter=111
+/MUSICIANS/S/Slaxx/Dark_Shooter-Title=1
+/MUSICIANS/S/Slaxx/Dark_Shooter_II-Iron_Rain=111
+/MUSICIANS/S/Slaxx/Dark_Shooter_III-Abyss=111
+/MUSICIANS/S/Slaxx/Digi_Funk_Machine=1
+/MUSICIANS/S/Slaxx/Digi_House_Nation=1
 /MUSICIANS/S/Slaxx/Doomy=1
 /MUSICIANS/S/Slaxx/Im_Alive=1
 /MUSICIANS/S/Slaxx/IntroFronty=0
@@ -49950,6 +50417,7 @@
 /MUSICIANS/S/Slaxx/Lotus_Esprit_Turbo_Challenge=11111
 /MUSICIANS/S/Slaxx/Lullaby=0
 /MUSICIANS/S/Slaxx/Mad_Max_Tribute=0
+/MUSICIANS/S/Slaxx/Monster_Awakens=1
 /MUSICIANS/S/Slaxx/Mr_Roboto=0
 /MUSICIANS/S/Slaxx/Nordisch_by_Nature=1
 /MUSICIANS/S/Slaxx/Nordlicht_2018=1
@@ -49959,6 +50427,8 @@
 /MUSICIANS/S/Slaxx/Pinky_and_the_Brain_Theme=1
 /MUSICIANS/S/Slaxx/Popcorn=1
 /MUSICIANS/S/Slaxx/Short_1=1
+/MUSICIANS/S/Slaxx/Solar_Voyage_2SID=1
+/MUSICIANS/S/Slaxx/Together_We_Hunt=1
 /MUSICIANS/S/Slaxx/Tripods_TV_Theme=1
 /MUSICIANS/S/Slayer/Anti_War_Song=1
 /MUSICIANS/S/Slayer/Born_in_Love=1
@@ -50124,6 +50594,7 @@
 /MUSICIANS/S/Slimex/Foncused_2_0=1
 /MUSICIANS/S/Slimex/Frogsystem=11
 /MUSICIANS/S/Slimex/Funky_as_Frank=1
+/MUSICIANS/S/Slimex/Going_Loco=1
 /MUSICIANS/S/Slimex/Hec-tic=1
 /MUSICIANS/S/Slimex/Hokutopus_Force=1
 /MUSICIANS/S/Slimex/Hot_Teachers_from_Outer_Space=1
@@ -50169,6 +50640,7 @@
 /MUSICIANS/S/Slyspy/Dark_Side=1
 /MUSICIANS/S/Slyspy/Dreams_Remain=1
 /MUSICIANS/S/Slyspy/Fuenfzig=1
+/MUSICIANS/S/Slyspy/Grass_50=1
 /MUSICIANS/S/Slyspy/Keresztmetszet=1
 /MUSICIANS/S/Slyspy/Robotpop=1
 /MUSICIANS/S/Slyspy/Starfleet_Academy_End_Theme=1
@@ -50425,6 +50897,7 @@
 /MUSICIANS/S/Sonic/Riff_Raff=1
 /MUSICIANS/S/Sonic/Scribble_Waves=1
 /MUSICIANS/S/Sonic/Scrolly=1
+/MUSICIANS/S/Sonic/Seytan_Groove=1
 /MUSICIANS/S/Sonic/Shorty_short_cut=1
 /MUSICIANS/S/Sonic/Side-Kick_salamander_mix=1
 /MUSICIANS/S/Sonic/Situations=1
@@ -51156,6 +51629,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Action_Biker_Tune_2_Study=1
 /MUSICIANS/S/Spider_Jerusalem/Action_Level=1
 /MUSICIANS/S/Spider_Jerusalem/AfD_Kaputt_Schlagen-TOT=1
+/MUSICIANS/S/Spider_Jerusalem/Alter_Shice=0
 /MUSICIANS/S/Spider_Jerusalem/Am_I_Melodic_2SID=1
 /MUSICIANS/S/Spider_Jerusalem/Ami_47_tune_2=0
 /MUSICIANS/S/Spider_Jerusalem/And_Now_for_Something_Different=1
@@ -51166,6 +51640,8 @@
 /MUSICIANS/S/Spider_Jerusalem/Be_Careful_What_You_Wish_for_Toggle=1
 /MUSICIANS/S/Spider_Jerusalem/Beat_Broken_Quit=1
 /MUSICIANS/S/Spider_Jerusalem/Bella_Ciao_Extended=1
+/MUSICIANS/S/Spider_Jerusalem/Bells_Hells=1
+/MUSICIANS/S/Spider_Jerusalem/BlingBlingBaxter=1
 /MUSICIANS/S/Spider_Jerusalem/Blues_Again=1
 /MUSICIANS/S/Spider_Jerusalem/Breastfeeding_in_a_Vegan_Bar=1
 /MUSICIANS/S/Spider_Jerusalem/Broken_Beauty=1
@@ -51181,6 +51657,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Cat_Fell_on_Keyboard=1
 /MUSICIANS/S/Spider_Jerusalem/Cat_on_the_Keys_Again=1
 /MUSICIANS/S/Spider_Jerusalem/Cheesetro_Tune=0
+/MUSICIANS/S/Spider_Jerusalem/Choppa=1
 /MUSICIANS/S/Spider_Jerusalem/Connect_Me=1
 /MUSICIANS/S/Spider_Jerusalem/Crack_Outro_Tune=0
 /MUSICIANS/S/Spider_Jerusalem/Cracks_in_the_Ceiling=11
@@ -51212,6 +51689,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Fallen_Heroes=1
 /MUSICIANS/S/Spider_Jerusalem/Fallen_Stars=1
 /MUSICIANS/S/Spider_Jerusalem/Fallen_Stars_note=1
+/MUSICIANS/S/Spider_Jerusalem/Family_Safe_Entertainment=1
 /MUSICIANS/S/Spider_Jerusalem/Final_Boss_Defeated=1
 /MUSICIANS/S/Spider_Jerusalem/First_SW18_Song=111
 /MUSICIANS/S/Spider_Jerusalem/Flott-O-Mat=1
@@ -51240,6 +51718,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Happy_New_Year_1989=1
 /MUSICIANS/S/Spider_Jerusalem/Heroic_Final=1
 /MUSICIANS/S/Spider_Jerusalem/Homage_to_Taky=0
+/MUSICIANS/S/Spider_Jerusalem/Honky=0
 /MUSICIANS/S/Spider_Jerusalem/Horror_Level=1
 /MUSICIANS/S/Spider_Jerusalem/Hugs_from_Above=1
 /MUSICIANS/S/Spider_Jerusalem/ICD-10-F31=1
@@ -51254,6 +51733,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Island_Quereleien=0
 /MUSICIANS/S/Spider_Jerusalem/Its_Oh_So_Sad=1
 /MUSICIANS/S/Spider_Jerusalem/JansVielGedudel=1
+/MUSICIANS/S/Spider_Jerusalem/Ka-Ling=1
 /MUSICIANS/S/Spider_Jerusalem/Kack_n_Geh_n=1
 /MUSICIANS/S/Spider_Jerusalem/KaeseKacker=1
 /MUSICIANS/S/Spider_Jerusalem/Kaputtzenpulli=1
@@ -51340,6 +51820,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Tutti_Frutti_64=111111
 /MUSICIANS/S/Spider_Jerusalem/Tutti_Frutti_64_Intro=1
 /MUSICIANS/S/Spider_Jerusalem/Two_Reds_for_One_Blues=0
+/MUSICIANS/S/Spider_Jerusalem/Ultomato=0
 /MUSICIANS/S/Spider_Jerusalem/Undecided=1
 /MUSICIANS/S/Spider_Jerusalem/Vergiftetes_Ohrenbonbon=1
 /MUSICIANS/S/Spider_Jerusalem/Vermaledeit4K=1
@@ -51358,9 +51839,11 @@
 /MUSICIANS/S/Spider_Jerusalem/Zombies_SB_2022=1
 /MUSICIANS/S/Spider_Jerusalem/Zu_Spaet=0
 /MUSICIANS/S/Spiikki/Alku=1
+/MUSICIANS/S/Spiikki/Bistro_Tuhero=1
 /MUSICIANS/S/Spiikki/Dancer=1
 /MUSICIANS/S/Spiikki/Mahti_Siibs=0
 /MUSICIANS/S/Spiikki/MarskiRoeck_2016=0
+/MUSICIANS/S/Spiikki/Syssymyssy=1
 /MUSICIANS/S/Spiikki/Third_Ninja=1
 /MUSICIANS/S/Spiikki/Tosi_Koz_Mos=0
 /MUSICIANS/S/Spiikki/Zookeeper=1
@@ -51735,6 +52218,7 @@
 /MUSICIANS/S/Stainless_Steel/Hawkeyed=1
 /MUSICIANS/S/Stainless_Steel/Hold_the_Line=1
 /MUSICIANS/S/Stainless_Steel/Hunters_Mix=1
+/MUSICIANS/S/Stainless_Steel/Hypnotic_Hippos=1
 /MUSICIANS/S/Stainless_Steel/In_the_Air_2_Night_remix=1
 /MUSICIANS/S/Stainless_Steel/Intoxication=1
 /MUSICIANS/S/Stainless_Steel/Island_Capers_Remix=1
@@ -51906,6 +52390,7 @@
 /MUSICIANS/S/Steel/Party_Pirates_Part_One=1
 /MUSICIANS/S/Steel/Party_Pirates_Part_Two=1
 /MUSICIANS/S/Steel/Press_Space_Immediately_Mofo=11
+/MUSICIANS/S/Steel/Pumpkin_Interlude=1
 /MUSICIANS/S/Steel/R-Type=1
 /MUSICIANS/S/Steel/Razorsharp=1
 /MUSICIANS/S/Steel/ResurreXXXion=1
@@ -51913,14 +52398,17 @@
 /MUSICIANS/S/Steel/Santa_Dean=1
 /MUSICIANS/S/Steel/Santa_Martin=1
 /MUSICIANS/S/Steel/Shadows_of_Life=1
+/MUSICIANS/S/Steel/Shining_Demo_Version=1
 /MUSICIANS/S/Steel/Shithead=1
 /MUSICIANS/S/Steel/Simple_as_That-Loop_Version=1
 /MUSICIANS/S/Steel/Slow=1
 /MUSICIANS/S/Steel/So_What=1
+/MUSICIANS/S/Steel/Spider_Interlude=1
 /MUSICIANS/S/Steel/Spindle_Splash=1
 /MUSICIANS/S/Steel/Starburst=1111111111111111000000000000
 /MUSICIANS/S/Steel/Starter=0
 /MUSICIANS/S/Steel/Teardrop=1
+/MUSICIANS/S/Steel/Torch_Interlude=1
 /MUSICIANS/S/Steel/Tudors_Theme_Cover=1
 /MUSICIANS/S/Steel/U_Got_Me_Laxin=1
 /MUSICIANS/S/Steel/Visitors=1
@@ -52209,24 +52697,32 @@
 /MUSICIANS/S/Stoff/Werktag_Day_in_the_Factory=1
 /MUSICIANS/S/Stoff/intro_freeze=1
 /MUSICIANS/S/Stone_James/A_Final_Hyperbase_2SID=1
+/MUSICIANS/S/Stone_James/Abstract_Lines=1
 /MUSICIANS/S/Stone_James/Azimuth=1
 /MUSICIANS/S/Stone_James/Back_to_the_80s=1
 /MUSICIANS/S/Stone_James/Blazon_Intro=1
 /MUSICIANS/S/Stone_James/Blazon_Jack=0
 /MUSICIANS/S/Stone_James/Blazon_Outro=1
+/MUSICIANS/S/Stone_James/Bluespoon=1
 /MUSICIANS/S/Stone_James/Born_to_Be_Wild=1
 /MUSICIANS/S/Stone_James/Bubbles=1
+/MUSICIANS/S/Stone_James/Chronologie_4_2SID=1
 /MUSICIANS/S/Stone_James/Dawn_of_the_Oval_Hordes=1
 /MUSICIANS/S/Stone_James/Dawn_of_the_Oval_Hordes_2SID=1
 /MUSICIANS/S/Stone_James/Death_in_Rome=10000
+/MUSICIANS/S/Stone_James/Distance=1
 /MUSICIANS/S/Stone_James/Driving_Hard=1
 /MUSICIANS/S/Stone_James/Freeez=1
 /MUSICIANS/S/Stone_James/Frog_at_Trench=1
+/MUSICIANS/S/Stone_James/Hans_and_Greta_tune_1=1
+/MUSICIANS/S/Stone_James/Hans_and_Greta_tune_5=1
 /MUSICIANS/S/Stone_James/Hideout=1
 /MUSICIANS/S/Stone_James/Jack_Your_Body=1
 /MUSICIANS/S/Stone_James/Jax_Music_Demo=10011
+/MUSICIANS/S/Stone_James/Kickback=1
 /MUSICIANS/S/Stone_James/Panik64=1
 /MUSICIANS/S/Stone_James/Rudeldiere=1
+/MUSICIANS/S/Stone_James/Shelter=1
 /MUSICIANS/S/Stone_James/Spaceflight=0
 /MUSICIANS/S/Stone_James/Still_Standing_note=1
 /MUSICIANS/S/Stone_James/Still_Standing_tune_10=1
@@ -53149,6 +53645,7 @@
 /MUSICIANS/T/TLF/Nothing=1
 /MUSICIANS/T/TLF/Oh_Fucking_Hell=0
 /MUSICIANS/T/TLF/Oh_Fucking_Hell_v2=1
+/MUSICIANS/T/TLF/Oooh_Dano=101
 /MUSICIANS/T/TLF/Out_of_Key=1
 /MUSICIANS/T/TLF/Parrashit=1
 /MUSICIANS/T/TLF/Peddlar=1
@@ -53193,6 +53690,7 @@
 /MUSICIANS/T/TLF/Strawberry_Split=1
 /MUSICIANS/T/TLF/Superleague_Final_ET=1
 /MUSICIANS/T/TLF/Superleague_for_TMR=1
+/MUSICIANS/T/TLF/T64_Invite_2026=1
 /MUSICIANS/T/TLF/T64_Toggle_Lofi=11
 /MUSICIANS/T/TLF/Take_Crap=1
 /MUSICIANS/T/TLF/Tav=1
@@ -53260,6 +53758,7 @@
 /MUSICIANS/T/TSM/QGame=1
 /MUSICIANS/T/TSM/Space_Crap_3=1
 /MUSICIANS/T/TSM/Speedy_Gonzales_2SID=1
+/MUSICIANS/T/TSM/Tyrian-The_Level_2SID=1
 /MUSICIANS/T/TSM/Vieni_avanti_cretino=1
 /MUSICIANS/T/TSM/Willow=0
 /MUSICIANS/T/Tadpole/Groovy=1
@@ -53421,6 +53920,7 @@
 /MUSICIANS/T/Tankard_Paul/Suburban_Commando=000000
 /MUSICIANS/T/Tape/Imperial_March=0
 /MUSICIANS/T/Tape/Lootuskukka=1
+/MUSICIANS/T/Tape/Slits_note=1
 /MUSICIANS/T/Tape/Sokeriluumu_BASIC=1
 /MUSICIANS/T/Target/Infinity=0
 /MUSICIANS/T/Target/Mendrakes_Ranks=0
@@ -53868,6 +54368,7 @@
 /MUSICIANS/T/TheK/End=1
 /MUSICIANS/T/TheK/Fuldans=1
 /MUSICIANS/T/TheK/Guitar_by_the_Fire=1
+/MUSICIANS/T/TheK/Hackers_Delight=1
 /MUSICIANS/T/TheK/Happy_Birthday=1
 /MUSICIANS/T/TheK/Jump_2SID=1
 /MUSICIANS/T/TheK/JustDaft=1
@@ -53888,6 +54389,7 @@
 /MUSICIANS/T/TheK/Rubber_Leaf=1
 /MUSICIANS/T/TheK/Sticky_Sock=1
 /MUSICIANS/T/TheK/Thir_s_ty=1
+/MUSICIANS/T/TheK/Transportal=1
 /MUSICIANS/T/TheK/Use_your_Imagination_2SID=1
 /MUSICIANS/T/TheK/Wabbit_Wampage=1
 /MUSICIANS/T/TheK/Whos_the_Boss_a_Now_a=1
@@ -54012,6 +54514,7 @@
 /MUSICIANS/T/The_Dungeon_Master/A-minor_Quintett=0
 /MUSICIANS/T/The_Dungeon_Master/A_Snowflake_Fell=1
 /MUSICIANS/T/The_Dungeon_Master/Adnan_the_Nose_Specialist=0
+/MUSICIANS/T/The_Dungeon_Master/Adrian_and_a_Friend_in_Need=10101111111
 /MUSICIANS/T/The_Dungeon_Master/Akhnaten=1
 /MUSICIANS/T/The_Dungeon_Master/Anna=1
 /MUSICIANS/T/The_Dungeon_Master/Any_Way_the_Wind_Blows=1
@@ -54079,6 +54582,7 @@
 /MUSICIANS/T/The_Dungeon_Master/I_Am_the_Walrus=1
 /MUSICIANS/T/The_Dungeon_Master/I_Want_to_Love_You_Tender=1
 /MUSICIANS/T/The_Dungeon_Master/Inbread=1111
+/MUSICIANS/T/The_Dungeon_Master/Jungle_Snake_Janet=111
 /MUSICIANS/T/The_Dungeon_Master/Karelinen=1
 /MUSICIANS/T/The_Dungeon_Master/Knight_n_Grail=111001111
 /MUSICIANS/T/The_Dungeon_Master/Knight_n_Grail_2_preview=1
@@ -54300,6 +54804,14 @@
 /MUSICIANS/T/The_Last_Dragon/Its_Me_Again_intro=1
 /MUSICIANS/T/The_Last_Dragon/Snorunner=1
 /MUSICIANS/T/The_Last_Dragon/Swing_It=1
+/MUSICIANS/T/The_Last_Hero/Axel_F=1
+/MUSICIANS/T/The_Last_Hero/Blue_Monday_1988=0
+/MUSICIANS/T/The_Last_Hero/Dragonworld_88=0
+/MUSICIANS/T/The_Last_Hero/Hymn=0
+/MUSICIANS/T/The_Last_Hero/Its_a_Sin=0
+/MUSICIANS/T/The_Last_Hero/Mule_Pairing_Megamix=0
+/MUSICIANS/T/The_Last_Hero/Oriental_Force=0
+/MUSICIANS/T/The_Last_Hero/Untitled=0
 /MUSICIANS/T/The_Mad_Axeman/Death_Trap=1
 /MUSICIANS/T/The_Mad_Axeman/London_Kid=1
 /MUSICIANS/T/The_Mad_Axeman/No_Way_Out=1
@@ -54529,6 +55041,7 @@
 /MUSICIANS/T/The_Syndrom/Forever_21=0
 /MUSICIANS/T/The_Syndrom/Franks_Birthday=1
 /MUSICIANS/T/The_Syndrom/Free_Flight=1
+/MUSICIANS/T/The_Syndrom/Freiheit_fuer_die_Fuesse=1
 /MUSICIANS/T/The_Syndrom/Frozen_Energy=1
 /MUSICIANS/T/The_Syndrom/Funeral_54=1
 /MUSICIANS/T/The_Syndrom/Funk_Junk=1
@@ -54549,6 +55062,7 @@
 /MUSICIANS/T/The_Syndrom/Headache=1
 /MUSICIANS/T/The_Syndrom/Hearts=1
 /MUSICIANS/T/The_Syndrom/Heat_of_the_Day=1
+/MUSICIANS/T/The_Syndrom/Hidden_Part=1
 /MUSICIANS/T/The_Syndrom/Hitmen_Intro=1
 /MUSICIANS/T/The_Syndrom/Home_of_Lazyness=1
 /MUSICIANS/T/The_Syndrom/Hoppsasa=1
@@ -54557,6 +55071,7 @@
 /MUSICIANS/T/The_Syndrom/I_Hate_Techkkno=1
 /MUSICIANS/T/The_Syndrom/Iketa=11011
 /MUSICIANS/T/The_Syndrom/Ikkiuchi=11
+/MUSICIANS/T/The_Syndrom/Immor_t_al_Bond=1
 /MUSICIANS/T/The_Syndrom/In_the_Line=1
 /MUSICIANS/T/The_Syndrom/In_the_Morning=1
 /MUSICIANS/T/The_Syndrom/In_the_Night=1
@@ -54647,6 +55162,7 @@
 /MUSICIANS/T/The_Syndrom/Sound_Effects=1
 /MUSICIANS/T/The_Syndrom/Space_Bubbles_2=1
 /MUSICIANS/T/The_Syndrom/Spaghetti-Song=1
+/MUSICIANS/T/The_Syndrom/Sparks=1
 /MUSICIANS/T/The_Syndrom/Speech=1
 /MUSICIANS/T/The_Syndrom/Split_Intro=1
 /MUSICIANS/T/The_Syndrom/Starburst=1111
@@ -55249,6 +55765,7 @@
 /MUSICIANS/T/Toggle/Cheers_and_Tributes=1
 /MUSICIANS/T/Toggle/Cryosleepers_Lullaby=1
 /MUSICIANS/T/Toggle/Cute_Bundle_of_Fluff=1
+/MUSICIANS/T/Toggle/Dano_En_La_Pintura=1
 /MUSICIANS/T/Toggle/Defier_of_Deadlines=1
 /MUSICIANS/T/Toggle/Dont_Hassel_De_Hoof=1
 /MUSICIANS/T/Toggle/Euphoria=1
@@ -55256,6 +55773,7 @@
 /MUSICIANS/T/Toggle/Fireflies=1
 /MUSICIANS/T/Toggle/Flowing_Slowly=0
 /MUSICIANS/T/Toggle/Flowing_Slowly_extended=0
+/MUSICIANS/T/Toggle/Frankys_Midnight_Magic=1
 /MUSICIANS/T/Toggle/Glacial_Blues=1
 /MUSICIANS/T/Toggle/Gray_Matter=1
 /MUSICIANS/T/Toggle/Homecoming=1
@@ -55358,15 +55876,22 @@
 /MUSICIANS/T/Tomcat/Gfx_Plus_Zak=1
 /MUSICIANS/T/Tomcat/Now_Im_Mad_tune_1=1
 /MUSICIANS/T/Tomcat/Now_Im_Mad_tune_2=0
+/MUSICIANS/T/Tommy/40_Year_Old_Loony_Bin=0
 /MUSICIANS/T/Tommy/Aleppologies_for_the_Brief_Coup=1
 /MUSICIANS/T/Tommy/Cancer_Culture=1
 /MUSICIANS/T/Tommy/Decent_Descent=1
 /MUSICIANS/T/Tommy/Get_Two_for_the_Price_of_Three=1
 /MUSICIANS/T/Tommy/Hapsicordial_Salutations_2SID=1
 /MUSICIANS/T/Tommy/I_Can_Jam_a_Jamaican=1
+/MUSICIANS/T/Tommy/Julimust=1
+/MUSICIANS/T/Tommy/Kebabdrulle=1
 /MUSICIANS/T/Tommy/Ol_Fools_Oldschool_Drool=1
+/MUSICIANS/T/Tommy/Pipes_n_Lines_Part_1-3=1
+/MUSICIANS/T/Tommy/Pipes_n_Lines_Part_4=1
+/MUSICIANS/T/Tommy/Pipes_n_Lines_Teaser=1
 /MUSICIANS/T/Tommy/Pulse_Width_Modulated_Heatwaves=1
 /MUSICIANS/T/Tommy/Squeak_up=1
+/MUSICIANS/T/Tommy/Thrill_of_Your_First_Trill=1
 /MUSICIANS/T/Tonal_Kaos/Cavemania=11111
 /MUSICIANS/T/Tonal_Kaos/Moontorc=00
 /MUSICIANS/T/Tonal_Kaos/Skatin_USA=00000
@@ -55480,6 +56005,7 @@
 /MUSICIANS/T/Tork_and_Torky/Circus_Games=1111111
 /MUSICIANS/T/Tork_and_Torky/Crimbop=1
 /MUSICIANS/T/Tork_and_Torky/PuPuPuPulsar=1
+/MUSICIANS/T/Tork_and_Torky/Pulsar=111
 /MUSICIANS/T/Tork_and_Torky/Pulsar_Intro=1
 /MUSICIANS/T/Tork_and_Torky/Thalamusik_Remix=1
 /MUSICIANS/T/Torvi/5_Sec_Techno=0
@@ -55509,6 +56035,12 @@
 /MUSICIANS/T/Tout_Frank/Sammy_the_Slug_BASIC=0
 /MUSICIANS/T/Tout_Frank/Scramble_BASIC=0
 /MUSICIANS/T/Tout_Frank/Zenith=0
+/MUSICIANS/T/Toxic_Avenger/Bubblepop_the_Sea=1111111
+/MUSICIANS/T/Toxic_Avenger/Fartknockers_Lament=1
+/MUSICIANS/T/Toxic_Avenger/Halloween_2026_tune_1=0
+/MUSICIANS/T/Toxic_Avenger/Halloween_2026_tune_2=1
+/MUSICIANS/T/Toxic_Avenger/Halloween_2026_tune_3=1
+/MUSICIANS/T/Toxic_Avenger/Halloween_2026_tune_4=0
 /MUSICIANS/T/Toy/BrumBrum=000
 /MUSICIANS/T/Toy/Frozen_Bytes_part_3=0
 /MUSICIANS/T/Toy/Hektic_II=010
@@ -55611,6 +56143,7 @@
 /MUSICIANS/T/Triace/Happy_Yummy_Bear=0
 /MUSICIANS/T/Triace/How_up_Do_High_Knee=1
 /MUSICIANS/T/Triace/Hurry_Up=1
+/MUSICIANS/T/Trident/A_Basic_Flow_for_the_Everyday_Man_25=1
 /MUSICIANS/T/Trident/A_Mix=1
 /MUSICIANS/T/Trident/A_Short_One=1
 /MUSICIANS/T/Trident/Acrise=1
@@ -55647,6 +56180,7 @@
 /MUSICIANS/T/Trident/Domination=1
 /MUSICIANS/T/Trident/Double_Breakout=1
 /MUSICIANS/T/Trident/Dreamland=1
+/MUSICIANS/T/Trident/Edges=1
 /MUSICIANS/T/Trident/Edvin=1
 /MUSICIANS/T/Trident/Elysoun=1
 /MUSICIANS/T/Trident/Erastide=1
@@ -55970,6 +56504,7 @@
 /MUSICIANS/U/Uctumi/4Kindness=1
 /MUSICIANS/U/Uctumi/A_Dog_in_My_Doorstep_short_version=1
 /MUSICIANS/U/Uctumi/A_Felicidade=1
+/MUSICIANS/U/Uctumi/A_Miameee_nera=1
 /MUSICIANS/U/Uctumi/A_Simple_Day=1
 /MUSICIANS/U/Uctumi/Amigo=1
 /MUSICIANS/U/Uctumi/Amor_clasificado=1
@@ -56099,6 +56634,7 @@
 /MUSICIANS/U/Uneksija/Ambient_Core=1
 /MUSICIANS/U/Uneksija/Bring_Back_Beltram=1
 /MUSICIANS/U/Uneksija/Ducks_from_Mars=1
+/MUSICIANS/U/Uneksija/First_Ninja=1
 /MUSICIANS/U/Uneksija/Heavy_Metal_Rain=0
 /MUSICIANS/U/Uneksija/I_Died_Defending_the_Mothership=1
 /MUSICIANS/U/Uneksija/Johnny_Rocket=1
@@ -56414,9 +56950,13 @@
 /MUSICIANS/V/Van_Styer/Super_Sonic_Dance_Attack=0
 /MUSICIANS/V/Van_Styer/World_Goes=1
 /MUSICIANS/V/Van_Styer/Yeaah=0
+/MUSICIANS/V/Vandahlia/6581_Ways_to_Rave=1
 /MUSICIANS/V/Vandahlia/8-Bit_Invasion=1
+/MUSICIANS/V/Vandahlia/Abomination=1
+/MUSICIANS/V/Vandahlia/Abstract=0
 /MUSICIANS/V/Vandahlia/Abstract_Loader_2=0
 /MUSICIANS/V/Vandahlia/Abstract_Loader_4=1
+/MUSICIANS/V/Vandahlia/Ancient_Scrolls=1
 /MUSICIANS/V/Vandahlia/Ashes_2SID=0
 /MUSICIANS/V/Vandahlia/Battle_Stations=0
 /MUSICIANS/V/Vandahlia/Breadbin_Bop=1
@@ -56428,25 +56968,43 @@
 /MUSICIANS/V/Vandahlia/Cowabunga=0
 /MUSICIANS/V/Vandahlia/Dingbats=0
 /MUSICIANS/V/Vandahlia/Dust_to_Dust=0
+/MUSICIANS/V/Vandahlia/End_of_Summer=1
 /MUSICIANS/V/Vandahlia/Flashy_Party=1
 /MUSICIANS/V/Vandahlia/Flechette=0
+/MUSICIANS/V/Vandahlia/Forza=1
+/MUSICIANS/V/Vandahlia/Golden_Remix=1
+/MUSICIANS/V/Vandahlia/Green_Bananas=1
 /MUSICIANS/V/Vandahlia/Greets=1
 /MUSICIANS/V/Vandahlia/Halo_Remix=1
+/MUSICIANS/V/Vandahlia/Hans_and_Greta_tune_2=1
+/MUSICIANS/V/Vandahlia/Hans_and_Greta_tune_3=1
 /MUSICIANS/V/Vandahlia/High_Five=0
+/MUSICIANS/V/Vandahlia/I_Feel_Love_Rhythm_Only=1
 /MUSICIANS/V/Vandahlia/Iced_Tea=0
 /MUSICIANS/V/Vandahlia/Jabberwocky=0
 /MUSICIANS/V/Vandahlia/Kool_Beatz=0
 /MUSICIANS/V/Vandahlia/Laser_Light=1
+/MUSICIANS/V/Vandahlia/Lazy_Days_2SID=0
 /MUSICIANS/V/Vandahlia/Leather_Jacket=1
+/MUSICIANS/V/Vandahlia/Lounge=1
+/MUSICIANS/V/Vandahlia/Mechanism=1
 /MUSICIANS/V/Vandahlia/Milk_and_Cookies=0
+/MUSICIANS/V/Vandahlia/Molybdenum=0
 /MUSICIANS/V/Vandahlia/Moo_Goo_Gai_Pan=0
+/MUSICIANS/V/Vandahlia/Moxie=1
+/MUSICIANS/V/Vandahlia/Nibbit=1100000100
+/MUSICIANS/V/Vandahlia/Nybbles=1
+/MUSICIANS/V/Vandahlia/Party_Time=1
 /MUSICIANS/V/Vandahlia/Paws=0
 /MUSICIANS/V/Vandahlia/Peppermint_2SID=0
 /MUSICIANS/V/Vandahlia/Pogo_Stick_Rave=0
+/MUSICIANS/V/Vandahlia/Power_Disco=1
 /MUSICIANS/V/Vandahlia/Quests_and_Adventures=0
 /MUSICIANS/V/Vandahlia/Quince=1
 /MUSICIANS/V/Vandahlia/Rave_Alert=0
 /MUSICIANS/V/Vandahlia/Raveodore_64=1
+/MUSICIANS/V/Vandahlia/Scary_Bits=1
+/MUSICIANS/V/Vandahlia/Shinobi_no_Mono=1
 /MUSICIANS/V/Vandahlia/Smash=0
 /MUSICIANS/V/Vandahlia/Speedboat=1
 /MUSICIANS/V/Vandahlia/Speedboat_II=1
@@ -56454,6 +57012,8 @@
 /MUSICIANS/V/Vandahlia/Tek=1
 /MUSICIANS/V/Vandahlia/Twizzle=1
 /MUSICIANS/V/Vandahlia/Viciously_SID=1
+/MUSICIANS/V/Vandahlia/Vortex=0
+/MUSICIANS/V/Vandahlia/X-Men_Animated_Theme_remix=1
 /MUSICIANS/V/Vanderaart_John/Anonimus=0
 /MUSICIANS/V/Vanderaart_John/Co_and_Co=0
 /MUSICIANS/V/Vanderaart_John/Dr_J=00
@@ -56623,7 +57183,9 @@
 /MUSICIANS/V/Vincenzo/A_Boot_and_a_Leg=1
 /MUSICIANS/V/Vincenzo/A_Boot_and_a_Leg_short=1
 /MUSICIANS/V/Vincenzo/AddyBook_30_Intro=1
+/MUSICIANS/V/Vincenzo/Adventus=1
 /MUSICIANS/V/Vincenzo/Amundsen18_Partytrack=1
+/MUSICIANS/V/Vincenzo/Angry_Dental_Drill=1
 /MUSICIANS/V/Vincenzo/Arok_2025_Invit=1
 /MUSICIANS/V/Vincenzo/Arok_Party_7=0
 /MUSICIANS/V/Vincenzo/Arpeggio_Is_Underrated=1
@@ -56638,6 +57200,7 @@
 /MUSICIANS/V/Vincenzo/Boboland=1
 /MUSICIANS/V/Vincenzo/Bogyo_Dance=1
 /MUSICIANS/V/Vincenzo/Broken_Tractorbeam=1
+/MUSICIANS/V/Vincenzo/Budapest_Micro_Vol4_Invitation=1
 /MUSICIANS/V/Vincenzo/Bug_Invasion_V1_5_plus=0
 /MUSICIANS/V/Vincenzo/Bump_It_Up=1
 /MUSICIANS/V/Vincenzo/Bumpy_Road_Ahead=1
@@ -56675,6 +57238,7 @@
 /MUSICIANS/V/Vincenzo/Fragmented_Inverse_Mirror=1
 /MUSICIANS/V/Vincenzo/FreeFall=1
 /MUSICIANS/V/Vincenzo/Fun_Factory=1
+/MUSICIANS/V/Vincenzo/Funk-O-Ween=1
 /MUSICIANS/V/Vincenzo/Funked_Up_Slightly=1
 /MUSICIANS/V/Vincenzo/Funtastic=1
 /MUSICIANS/V/Vincenzo/Gamers_Suxx=1
@@ -56701,6 +57265,7 @@
 /MUSICIANS/V/Vincenzo/Kindergarten_Boogie_C64=1
 /MUSICIANS/V/Vincenzo/Kisfroeccs=1
 /MUSICIANS/V/Vincenzo/Lazy_Ass_Jam=1
+/MUSICIANS/V/Vincenzo/Lethtris=1
 /MUSICIANS/V/Vincenzo/Lets_Be_Creative=11111111
 /MUSICIANS/V/Vincenzo/Lichtwerbung=1
 /MUSICIANS/V/Vincenzo/Lichtwerbung_Visage_50_ver=1
@@ -56715,6 +57280,7 @@
 /MUSICIANS/V/Vincenzo/Maximum_Overdoze=1
 /MUSICIANS/V/Vincenzo/Median=1
 /MUSICIANS/V/Vincenzo/Men_Against_Firewalls=1
+/MUSICIANS/V/Vincenzo/Micro_Beat=1
 /MUSICIANS/V/Vincenzo/Mirrored_Inverse_Fragments=1
 /MUSICIANS/V/Vincenzo/Modern_Remedy=1
 /MUSICIANS/V/Vincenzo/Mononucleoidismus=1
@@ -56733,6 +57299,7 @@
 /MUSICIANS/V/Vincenzo/One_More_Night=1
 /MUSICIANS/V/Vincenzo/Out_Oof_Time=1
 /MUSICIANS/V/Vincenzo/Overcooked_Chrome=1
+/MUSICIANS/V/Vincenzo/PETSCII_Dungeons_and_Droids=1111111100000000
 /MUSICIANS/V/Vincenzo/Partymade_Song=1
 /MUSICIANS/V/Vincenzo/Pimasz=1
 /MUSICIANS/V/Vincenzo/Pink_Shuriken_Part_1=0
@@ -57326,6 +57893,10 @@
 /MUSICIANS/W/Walbeehm_Benjamin/Fanfare=1
 /MUSICIANS/W/Walbeehm_Benjamin/Goddesses=0
 /MUSICIANS/W/Walbeehm_Benjamin/Middleages=1
+/MUSICIANS/W/Walker_Evans/Estimated_Lunch_Time=1
+/MUSICIANS/W/Walker_Evans/Lrrrr-Rlr_of_You_Know_What=1
+/MUSICIANS/W/Walker_Evans/Sufficient_Mental_Terror=1
+/MUSICIANS/W/Walker_Evans/Tree_Times_3=1
 /MUSICIANS/W/Walker_Martin/Aggressor_Theme=0
 /MUSICIANS/W/Walker_Martin/Altered_Beast=000000
 /MUSICIANS/W/Walker_Martin/Armalyte=0000
@@ -57568,6 +58139,7 @@
 /MUSICIANS/W/Warlord/Backdrift=1
 /MUSICIANS/W/Warlord/Battle_Against_Fatigue=1
 /MUSICIANS/W/Warlord/Battle_Scars=0
+/MUSICIANS/W/Warlord/Beerrican=1
 /MUSICIANS/W/Warlord/Cold_Coffee=1
 /MUSICIANS/W/Warlord/Congabonga=0
 /MUSICIANS/W/Warlord/Cosmic_Interstate=1
@@ -57671,14 +58243,18 @@
 /MUSICIANS/W/Warnock/Were_Board_Intro=0
 /MUSICIANS/W/Warp_8/Airfield=1
 /MUSICIANS/W/Warp_8/Alphadrop=0
+/MUSICIANS/W/Warp_8/Alzenaux=1
 /MUSICIANS/W/Warp_8/Ampfire=0
 /MUSICIANS/W/Warp_8/Androgit=1
+/MUSICIANS/W/Warp_8/Baba_Yaga_2SID=1
 /MUSICIANS/W/Warp_8/Baremetal_Jacket=1
 /MUSICIANS/W/Warp_8/Bass_Inference=1
 /MUSICIANS/W/Warp_8/Bassminer=1
 /MUSICIANS/W/Warp_8/Beamforming_2SID=1
 /MUSICIANS/W/Warp_8/Bob_Johnson=1
 /MUSICIANS/W/Warp_8/Boilerplate=1
+/MUSICIANS/W/Warp_8/Bydlo_2SID=1
+/MUSICIANS/W/Warp_8/Catacombae_2SID=1
 /MUSICIANS/W/Warp_8/Child_in_Time_Dub_Purple_Remix=1
 /MUSICIANS/W/Warp_8/Cold_Colors=1
 /MUSICIANS/W/Warp_8/Commodore_Midlife_Crisis=1
@@ -57696,25 +58272,37 @@
 /MUSICIANS/W/Warp_8/Floorgrinder=1
 /MUSICIANS/W/Warp_8/Get_Up_Now=1
 /MUSICIANS/W/Warp_8/Ghost_in_the_Noise=1
+/MUSICIANS/W/Warp_8/Gnomus_2SID=1
+/MUSICIANS/W/Warp_8/Great_Gate_II_2SID=1
+/MUSICIANS/W/Warp_8/Great_Gate_I_2SID=1
 /MUSICIANS/W/Warp_8/Hotel_Breakfast=1
 /MUSICIANS/W/Warp_8/Iillinois3=1
 /MUSICIANS/W/Warp_8/Industray=1
 /MUSICIANS/W/Warp_8/Industrial_Underwear_2SID=1
 /MUSICIANS/W/Warp_8/Init_4_the_Breaks=1
+/MUSICIANS/W/Warp_8/Ithaka_2SID=1
 /MUSICIANS/W/Warp_8/Jack_Voicebreaker=0
 /MUSICIANS/W/Warp_8/Jam_n_Flute=1
+/MUSICIANS/W/Warp_8/Limoges_2SID=1
 /MUSICIANS/W/Warp_8/Loris_Riff=1
 /MUSICIANS/W/Warp_8/M0n0melvin=0
 /MUSICIANS/W/Warp_8/Minimalprinzip=1
 /MUSICIANS/W/Warp_8/Money_for_Nothing_595_dollars_Remix=1
 /MUSICIANS/W/Warp_8/Nachdruck=1
+/MUSICIANS/W/Warp_8/Old_Castle_2SID=1
 /MUSICIANS/W/Warp_8/Onomatopoeia=1
 /MUSICIANS/W/Warp_8/Pickup=1
+/MUSICIANS/W/Warp_8/Promenade_III_2SID=1
+/MUSICIANS/W/Warp_8/Promenade_II_2SID=1
+/MUSICIANS/W/Warp_8/Promenade_IV_2SID=1
+/MUSICIANS/W/Warp_8/Promenade_I_2SID=1
+/MUSICIANS/W/Warp_8/Promenade_V_2SID=1
 /MUSICIANS/W/Warp_8/Promofiepen=1
 /MUSICIANS/W/Warp_8/Radiation_Control=1
 /MUSICIANS/W/Warp_8/Raggarage_2SID=1
 /MUSICIANS/W/Warp_8/Random_Access_Memory=1
 /MUSICIANS/W/Warp_8/Redundance=1
+/MUSICIANS/W/Warp_8/Samuel_Goldenberg_2SID=1
 /MUSICIANS/W/Warp_8/Secam=1
 /MUSICIANS/W/Warp_8/Seroto9=1
 /MUSICIANS/W/Warp_8/Sh4ke=0
@@ -57725,7 +58313,9 @@
 /MUSICIANS/W/Warp_8/Sunriser=1
 /MUSICIANS/W/Warp_8/T3llme=0
 /MUSICIANS/W/Warp_8/Triphace=1
+/MUSICIANS/W/Warp_8/Tuileries_2SID=1
 /MUSICIANS/W/Warp_8/Ueberschall=1
+/MUSICIANS/W/Warp_8/Unhatched_Chicks_2SID=1
 /MUSICIANS/W/Warp_8/Weirdosc=0
 /MUSICIANS/W/Warp_8/Wicked_Game_Lo-Fi_Love_Remix=1
 /MUSICIANS/W/Warp_8/Wonkaphunk_2SID=1
@@ -57834,6 +58424,7 @@
 /MUSICIANS/W/Waz/Insectophobia=1
 /MUSICIANS/W/Waz/Its_Dark_in_Here=1
 /MUSICIANS/W/Waz/Its_Dark_in_Here_7_mix=1
+/MUSICIANS/W/Waz/Its_My_80s_Party=1
 /MUSICIANS/W/Waz/Its_Pingu=1
 /MUSICIANS/W/Waz/Jon_Dunn_Megamix=1
 /MUSICIANS/W/Waz/Key=1
@@ -57932,6 +58523,7 @@
 /MUSICIANS/W/Waz/Worktunes/Kino_96=0
 /MUSICIANS/W/Waz/Worktunes/Mega_Aspecalypse_preview=0
 /MUSICIANS/W/Waz/Worktunes/Nebulus=1
+/MUSICIANS/W/Waz/Worktunes/Not_a_Tune=1
 /MUSICIANS/W/Waz/Worktunes/Purple_Haze=1
 /MUSICIANS/W/Waz/Worktunes/Quadraped_Tearaways_beta=111111
 /MUSICIANS/W/Waz/Worktunes/State_of_the_Nation=1
@@ -58169,6 +58761,8 @@
 /MUSICIANS/W/Wells_Jon/X_Files_Menu=0
 /MUSICIANS/W/Wemyss_Chris/1stattempt=0
 /MUSICIANS/W/Wemyss_Chris/Beyond_Voyage=1
+/MUSICIANS/W/Wemyss_Chris/Bomberman-Forest=1
+/MUSICIANS/W/Wemyss_Chris/Crystal-TDK=1
 /MUSICIANS/W/Wemyss_Chris/Darkchip=1
 /MUSICIANS/W/Wemyss_Chris/EclipseDemo=1
 /MUSICIANS/W/Wemyss_Chris/Emmerdale=1
@@ -58454,6 +59048,7 @@
 /MUSICIANS/W/Wijnhoven_Joachim/Glassworks_Opening_Closing=1
 /MUSICIANS/W/Wijnhoven_Joachim/Goofy_Doofy=1
 /MUSICIANS/W/Wijnhoven_Joachim/Gray_Runner=1
+/MUSICIANS/W/Wijnhoven_Joachim/Gryzor_Title_Deluxe_2SID=1
 /MUSICIANS/W/Wijnhoven_Joachim/Gryzor_Title_Revisited=1
 /MUSICIANS/W/Wijnhoven_Joachim/Honey_Bee=111111
 /MUSICIANS/W/Wijnhoven_Joachim/Infinity=1
@@ -59259,9 +59854,14 @@
 /MUSICIANS/W/Wolk/Rong=11111
 /MUSICIANS/W/Wolk/Rong_Preview_1=00
 /MUSICIANS/W/Wolk/Rooftop_Scruggs_Remix=1
+/MUSICIANS/W/Wolk/SOS_40_Years_of_Brainrot_tune_1=1
+/MUSICIANS/W/Wolk/SOS_40_Years_of_Brainrot_tune_2=1
+/MUSICIANS/W/Wolk/SOS_40_Years_of_Brainrot_tune_3=1
+/MUSICIANS/W/Wolk/SOS_40_Years_of_Brainrot_tune_4=1
 /MUSICIANS/W/Wolk/SOS_Intro=0
 /MUSICIANS/W/Wolk/SOS_Intro_2=1
 /MUSICIANS/W/Wolk/Smelly_Cat=1
+/MUSICIANS/W/Wolk/Spectre_in_the_Smurf_Cat_Meme=1
 /MUSICIANS/W/Wolk/Star_Trek_tune_1=1
 /MUSICIANS/W/Wolk/Star_Trek_tune_2=1
 /MUSICIANS/W/Wolk/Star_Trek_tune_3=0
@@ -59583,6 +60183,7 @@
 /MUSICIANS/X/XPO/Tune_End=0
 /MUSICIANS/X/XPO/World_of_Fresh=1
 /MUSICIANS/X/XPO/Xpose=1
+/MUSICIANS/X/Xai/Babysteps=1
 /MUSICIANS/X/Xai/Minimal=1
 /MUSICIANS/X/Xai/Rough=0
 /MUSICIANS/X/Xai/Two_Things=0
@@ -59611,7 +60212,9 @@
 /MUSICIANS/X/Xiny6581/Ballistic=1
 /MUSICIANS/X/Xiny6581/Beyond_Tellerrand_2018_plus_1=1
 /MUSICIANS/X/Xiny6581/Biometahydrol=1
+/MUSICIANS/X/Xiny6581/Blood_Red_Playboy=1
 /MUSICIANS/X/Xiny6581/Bombo=1
+/MUSICIANS/X/Xiny6581/Bothy_Door=1
 /MUSICIANS/X/Xiny6581/Brain_Splicer=1
 /MUSICIANS/X/Xiny6581/Breadizer_Bullets_over_Vegas_edition=1
 /MUSICIANS/X/Xiny6581/Breaking_Loose=1
@@ -59620,6 +60223,7 @@
 /MUSICIANS/X/Xiny6581/Carbondioxide=1
 /MUSICIANS/X/Xiny6581/Carbondioxide_II=1
 /MUSICIANS/X/Xiny6581/Carbondioxide_III=1
+/MUSICIANS/X/Xiny6581/Chainsaw=1
 /MUSICIANS/X/Xiny6581/Coin_n_Up=1
 /MUSICIANS/X/Xiny6581/Consumation_Floating_Remix=1
 /MUSICIANS/X/Xiny6581/Cortex=1
@@ -59662,6 +60266,7 @@
 /MUSICIANS/X/Xiny6581/Grannys_Toothpaste_on_Drugs=1
 /MUSICIANS/X/Xiny6581/Grilled_Until_Dead=1
 /MUSICIANS/X/Xiny6581/Hard_Crack_Intro_Tune=0
+/MUSICIANS/X/Xiny6581/Hellow_Bells=1
 /MUSICIANS/X/Xiny6581/Hexaflower=1
 /MUSICIANS/X/Xiny6581/High-Score_2020=1
 /MUSICIANS/X/Xiny6581/Honcho_d=1
@@ -59695,6 +60300,7 @@
 /MUSICIANS/X/Xiny6581/Monster_Boy=1
 /MUSICIANS/X/Xiny6581/My_Girlfriends_Girlfriend=1
 /MUSICIANS/X/Xiny6581/Never_Said_Granny_Was_a_Cringe=1
+/MUSICIANS/X/Xiny6581/Night_of_the_Chords=1
 /MUSICIANS/X/Xiny6581/Nightingale=1
 /MUSICIANS/X/Xiny6581/Notes_Sometimes_Do_Bend=1
 /MUSICIANS/X/Xiny6581/Nouveau_Beauty=1
@@ -59702,8 +60308,10 @@
 /MUSICIANS/X/Xiny6581/Perishable_Vega_Bloom=1
 /MUSICIANS/X/Xiny6581/Pirates_Blade=1
 /MUSICIANS/X/Xiny6581/Pirates_Blade_II=1
+/MUSICIANS/X/Xiny6581/Planetarium_Drift=1
 /MUSICIANS/X/Xiny6581/Pro_Patria_tune_2=1
 /MUSICIANS/X/Xiny6581/Pump_and_Pumpkins=1
+/MUSICIANS/X/Xiny6581/Pumpkids=11
 /MUSICIANS/X/Xiny6581/Purple_Pusher_2=1
 /MUSICIANS/X/Xiny6581/Rally_Racer=1
 /MUSICIANS/X/Xiny6581/Renaissance_Intermezzo_Fugaliuz=1
@@ -60051,6 +60659,7 @@
 /MUSICIANS/Y/Yuro/Satel=1
 /MUSICIANS/Y/Yzi/Abrels_Napen=1
 /MUSICIANS/Y/Yzi/Beisikki_Demo_BASIC=0
+/MUSICIANS/Y/Yzi/Echoes_II=0
 /MUSICIANS/Y/Yzi/Filtterikokeilu=1
 /MUSICIANS/Y/Yzi/Kaiho=0
 /MUSICIANS/Y/Yzi/Korjaamo=1
@@ -60112,6 +60721,7 @@
 /MUSICIANS/Z/Zagor/Visitors=0
 /MUSICIANS/Z/Zagor/Zagor_04=1
 /MUSICIANS/Z/Zandelin_Ola/Egg_Feud=1111111111111111111111
+/MUSICIANS/Z/Zandelin_Ola/Joan_of_Arc=1111111111
 /MUSICIANS/Z/Zandelin_Ola/Musketeer=00000000000
 /MUSICIANS/Z/Zandelin_Ola/Sherwood=1111111111111111111111111111111111111111
 /MUSICIANS/Z/Zandelin_Ola/Space_Towers=1
@@ -60190,6 +60800,7 @@
 /MUSICIANS/Z/Zardax/In_Style_of_20CC=0
 /MUSICIANS/Z/Zardax/Insomnia=1
 /MUSICIANS/Z/Zardax/Intro_Tune=1
+/MUSICIANS/Z/Zardax/Intro_of_the_Year=1
 /MUSICIANS/Z/Zardax/Jingle=1
 /MUSICIANS/Z/Zardax/Jotting=1
 /MUSICIANS/Z/Zardax/Just_Cry_Hard=1
@@ -60204,6 +60815,7 @@
 /MUSICIANS/Z/Zardax/Martinism=1
 /MUSICIANS/Z/Zardax/Megademo_tune_3=1
 /MUSICIANS/Z/Zardax/Missed_Call_final=1
+/MUSICIANS/Z/Zardax/Mode_Coder=1
 /MUSICIANS/Z/Zardax/Monarchy=1
 /MUSICIANS/Z/Zardax/Monastery=1
 /MUSICIANS/Z/Zardax/Montantenna=1
@@ -60317,6 +60929,7 @@
 /MUSICIANS/Z/ZeHa/2_Cool_4_Nu_Skool=1
 /MUSICIANS/Z/ZeHa/Brain_Bricks=0
 /MUSICIANS/Z/ZeHa/Breakdance=00
+/MUSICIANS/Z/ZeHa/Heart_2_Heart=0
 /MUSICIANS/Z/ZeHa/Journey_into_Space=0
 /MUSICIANS/Z/ZeHa/Lost_Vikings_Mockup=0
 /MUSICIANS/Z/ZeHa/Magic_Math=00
@@ -60555,8 +61168,10 @@
 /MUSICIANS/Z/Zlew/Jam_Fam_Zone_16s=1
 /MUSICIANS/Z/Zlew/Stop_the_Sock_Tyranny=0
 /MUSICIANS/Z/Zlew/Why_Not_3_Channels=1
+/MUSICIANS/Z/Zmolk/Blz-mixtape1_intro=1
 /MUSICIANS/Z/Zmolk/Cubetro=1
 /MUSICIANS/Z/Zmolk/Droid_Sprites_Cracktro=1
+/MUSICIANS/Z/Zmolk/Hans_and_Greta_tune_4=1
 /MUSICIANS/Z/Zmolk/Moonrise_Intro=1
 /MUSICIANS/Z/Zmolk/More_Than_Sweet=0
 /MUSICIANS/Z/Zmolk/Still_Standing_tune_6=1
@@ -61079,6 +61694,7 @@
 /MUSICIANS/Z/Zyron/Zombie_Attack=1
 /MUSICIANS/Z/Zyron/Zyrons_Jam=0
 /MUSICIANS/Z/Zzap69/3th_Dimention=0
+/MUSICIANS/Z/Zzap69/Adipositivity=1
 /MUSICIANS/Z/Zzap69/Akiim_Is_on_Eeee=1
 /MUSICIANS/Z/Zzap69/Alive_25=1
 /MUSICIANS/Z/Zzap69/Amreps_And=1

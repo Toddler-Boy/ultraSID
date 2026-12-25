@@ -173,6 +173,10 @@ CCC_Editor
  RELEASED: 1987 Commodore Cracking Crew
 REFERENCE: https://csdb.dk/release/?id=149128
 
+Cantus/Obliterator
+   AUTHOR: Brandon Staggs (Obliterator918)
+  COMMENT: Unreleased tracker for private use only.
+
 Censor_8bit_Digi_1
    AUTHOR: Fredrik Ternell (Swallow)
   COMMENT: Uses the same technique to play 8-bit samples as in OxyMod/THCM.
@@ -265,9 +269,6 @@ REFERENCE: https://csdb.dk/release/?id=6663
   COMMENT: Created with the CyberTracker Executable Maker
 
 Cycleburner_Digi
-   AUTHOR: Even Scharning (Cycleburner)
-
-Cycleburner_Digi_2
    AUTHOR: Even Scharning (Cycleburner)
 
 Dane
@@ -573,6 +574,13 @@ GoatTracker_V2/Mini
 GoatTracker_V2/Mini2
    AUTHOR: Lasse Öörni (Cadaver)
  RELEASED: 2021 Covert Bitops
+
+(GoatFM)
+     NAME: GoatFM
+   AUTHOR: Mr.Mouse
+ RELEASED: 2026 XeNTaX
+REFERENCE: https://www.xentax.org/index.php/goatfm
+  COMMENT: GoatTracker V2 fork with an FM-YAM (OPL2) playback routine
 
 GRG
    AUTHOR: Glenn Rune Gallefoss (GRG)
@@ -881,6 +889,11 @@ Madhacker_Digi
 
 Maduplec
    AUTHOR: Martin Arentoft (Maduplec)
+
+MagSID
+   AUTHOR: Magnar Harestad
+ RELEASED: 2026 Censor Design
+REFERENCE: https://csdb.dk/release/?id=264551
 
 Mah_Tracker
    AUTHOR: AnnoyedArt1256
@@ -1367,6 +1380,11 @@ REFERENCE: https://csdb.dk/release/?id=199203
 Sidbang64_2/Warp8
    AUTHOR: Sebastian Abel (Warp8)
   COMMENT: Probably an internal/unpublished version
+
+SIDbase
+   AUTHOR: Kenneth Mutka (Slaygon)
+ RELEASED: 2026 Slaygon
+REFERENCE: https://sidbase.music/
 
 SidFactory/Laxity
    AUTHOR: Thomas Egeskov Petersen (Laxity)

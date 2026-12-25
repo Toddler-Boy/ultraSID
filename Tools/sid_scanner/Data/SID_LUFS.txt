@@ -10,6 +10,7 @@
 /DEMOS/0-9/1_45_Tune=-23.9/-34.5
 /DEMOS/0-9/1st_Chaff=-24.1/-32.0
 /DEMOS/0-9/1st_Sound=-17.5/-28.0
+/DEMOS/0-9/2762_Bytes=-19.5/-30.5
 /DEMOS/0-9/2Pac_Intro=-20.9/-30.0
 /DEMOS/0-9/2_Hours_NOT_Enough=-20.5/-30.9
 /DEMOS/0-9/2hero=-21.1/-29.7
@@ -22,6 +23,7 @@
 /DEMOS/0-9/3_Oversample=-17.9/-27.6
 /DEMOS/0-9/3rd_intro=-16.3/-25.5
 /DEMOS/0-9/4PIT=-21.8/-30.3
+/DEMOS/0-9/4_Years=-16.3/-25.0
 /DEMOS/0-9/4checkers=-22.8/-33.6
 /DEMOS/0-9/4kefrenzy=-19.9/-29.2
 /DEMOS/0-9/53_Miles_West_of_Venus=-18.1/-26.5
@@ -180,6 +182,7 @@
 /DEMOS/A-F/Blasty_Pwn2own_Cracktro=-22.4/-31.5
 /DEMOS/A-F/Blizzard=-17.3/-96.0
 /DEMOS/A-F/Block_n_Roll=-19.6/-29.5
+/DEMOS/A-F/Blocky_Trance=-21.9/-33.3
 /DEMOS/A-F/Bloodpit=-20.8/-29.7
 /DEMOS/A-F/Blue_Gnerk=-24.2/-30.8
 /DEMOS/A-F/Blue_Matter=-20.1/-29.1
@@ -190,14 +193,17 @@
 /DEMOS/A-F/Blueseczka=-19.6/-26.0
 /DEMOS/A-F/Bob_01=-19.0/-28.1
 /DEMOS/A-F/Bob_02=-14.6/-25.1
+/DEMOS/A-F/Bob_Zedong=-16.1/-27.9
 /DEMOS/A-F/Bohemian_Rhapsody_part_1=-22.7/-31.0
 /DEMOS/A-F/Bohemian_Rhapsody_part_2=-23.2/-31.6
+/DEMOS/A-F/Bolsonabo=-26.5/-34.6
 /DEMOS/A-F/Boogie_Drugaine=-19.1/-29.1
 /DEMOS/A-F/Boz_Hubbard=-15.2/-23.6
 /DEMOS/A-F/Brain_Wash=-23.0/-35.1
 /DEMOS/A-F/Brak_2_part_3=-23.9/-35.9
 /DEMOS/A-F/Brandenburg_BASIC=-20.7/-26.9
 /DEMOS/A-F/Breadtronic=-20.4/-33.7
+/DEMOS/A-F/Breakout=-19.7/-29.0
 /DEMOS/A-F/Breathless_part_2=-17.2/-29.1
 /DEMOS/A-F/Brillant_Tune=-20.4/-29.9
 /DEMOS/A-F/Brilliant=-22.6/-30.3
@@ -234,6 +240,7 @@
 /DEMOS/A-F/Cat_Demo_I=-14.5/-22.9
 /DEMOS/A-F/Catalysis=-14.8/-23.3
 /DEMOS/A-F/Cathode_Chaos=-14.9/-23.1
+/DEMOS/A-F/Catya_Dancing_Queen_tune_1=-26.6/-36.6
 /DEMOS/A-F/Cavalry_March=-19.0/-29.5
 /DEMOS/A-F/Chameleon=-25.4/-34.6
 /DEMOS/A-F/Chaser_01=-17.6/-26.6
@@ -266,6 +273,7 @@
 /DEMOS/A-F/City_of_New_Orleans=-17.8/-23.9
 /DEMOS/A-F/Clockbeat=-27.2/-38.3
 /DEMOS/A-F/Clowns_Fart=-21.3/-30.6
+/DEMOS/A-F/Codex=-24.0/-34.6
 /DEMOS/A-F/Coffin_Dance=-21.2/-30.0
 /DEMOS/A-F/Cologne=-20.8/-30.7
 /DEMOS/A-F/Colourbar_Designer_tune_2=-16.7/-27.7
@@ -316,6 +324,7 @@
 /DEMOS/A-F/Damn_Fine_Digi=-19.8/-27.2
 /DEMOS/A-F/Dance_Mix=-23.8/-31.5
 /DEMOS/A-F/Dance_at_Night_Remix=-18.2/-27.1
+/DEMOS/A-F/Dance_of_the_Sugar_Plum_Fairy_10SID=-23.8/-31.6
 /DEMOS/A-F/Dancing_with_SID=-18.1/-29.3
 /DEMOS/A-F/Danger=-17.5/-29.1
 /DEMOS/A-F/Daniel=-21.4/-30.1
@@ -378,7 +387,9 @@
 /DEMOS/A-F/Disky_01=-18.5/-29.8
 /DEMOS/A-F/Dismembered=-23.3/-35.7
 /DEMOS/A-F/Dive=-17.1/-25.0
+/DEMOS/A-F/Divine=-17.6/-26.6
 /DEMOS/A-F/Diving_into_You=-19.8/-29.5
+/DEMOS/A-F/Dixie=-20.3/-31.3
 /DEMOS/A-F/Dixie_on_My_Mind=-19.9/-28.6
 /DEMOS/A-F/Dizzy_Miss_Lizzy=-12.0/-21.8
 /DEMOS/A-F/DnB64=-26.5/-39.6
@@ -392,6 +403,7 @@
 /DEMOS/A-F/Dont_Tell_Me_You_Love_Me=-14.2/-21.2
 /DEMOS/A-F/Dont_You=-15.6/-25.2
 /DEMOS/A-F/Dont_You_Want_Me=-21.4/-31.7
+/DEMOS/A-F/Donut=-18.5/-27.0
 /DEMOS/A-F/Dopocalino_tune_4=-17.3/-27.2
 /DEMOS/A-F/Dorabian_Night=-14.6/-23.3
 /DEMOS/A-F/Dossier_Demo_tune_1=-19.0/-27.3
@@ -431,6 +443,7 @@
 /DEMOS/A-F/Egg_in_Space_remix=-20.5/-29.1
 /DEMOS/A-F/Eight_lo=-15.5/-29.4
 /DEMOS/A-F/Eighties_Megahit=-17.9/-26.9
+/DEMOS/A-F/Ein_Rose=-18.2/-26.4
 /DEMOS/A-F/Eine_Kleine=-20.6/-27.7
 /DEMOS/A-F/Ektune=-23.7/-33.9
 /DEMOS/A-F/El-Shaddai_BASIC=-20.5/-32.6
@@ -458,6 +471,7 @@
 /DEMOS/A-F/Euphoria=-20.2/-28.2
 /DEMOS/A-F/Every_Breath_You_Take=-18.7/-24.8
 /DEMOS/A-F/Everybody_Read=-21.6/-32.6
+/DEMOS/A-F/Everybody_in_the_Place_BASIC=-15.7/-29.0
 /DEMOS/A-F/Evolution_end=-21.6/-33.7
 /DEMOS/A-F/Exact_Intro=-18.4/-26.8
 /DEMOS/A-F/Exalt_01=-20.2/-28.1
@@ -480,6 +494,7 @@
 /DEMOS/A-F/Face2face=-20.4/-31.6
 /DEMOS/A-F/Faces=-18.1/-28.6
 /DEMOS/A-F/Faces_Intro=-17.3/-26.1
+/DEMOS/A-F/Faded_Polaroids=-17.6/-25.5
 /DEMOS/A-F/Faderik=-18.8/-26.0
 /DEMOS/A-F/Fading_Lights=-18.2/-30.2
 /DEMOS/A-F/Fallen_Down_Reprise=-18.5/-26.9
@@ -655,6 +670,7 @@
 /DEMOS/G-L/Hangover_part_1=-18.5/-26.1
 /DEMOS/G-L/Hangover_part_3=-18.4/-29.9
 /DEMOS/G-L/Hangover_part_7=-22.6/-31.2
+/DEMOS/G-L/Happy_Chap=-18.9/-28.7
 /DEMOS/G-L/Happy_Day=-20.2/-28.1
 /DEMOS/G-L/Happy_Honksdays=-19.3/-28.0
 /DEMOS/G-L/Happy_New_Kong=-22.0/-30.9
@@ -673,6 +689,7 @@
 /DEMOS/G-L/Hell=-17.0/-23.6
 /DEMOS/G-L/Hell_Machine_part_1=-14.0/-25.0
 /DEMOS/G-L/Hello=-20.6/-29.0
+/DEMOS/G-L/Hello_Peace_Peace_Hello=-20.2/-29.5
 /DEMOS/G-L/Helloween_tune_2=-14.6/-24.2
 /DEMOS/G-L/Hells_Gate_tune_1=-17.7/-27.4
 /DEMOS/G-L/Helou_Melou=-19.3/-29.6
@@ -707,6 +724,7 @@
 /DEMOS/G-L/Hymna_CCCP_BASIC=-18.0/-23.9
 /DEMOS/G-L/Hyperman-Demo=-18.8/-27.3
 /DEMOS/G-L/Hypodermic=-19.4/-30.1
+/DEMOS/G-L/Hysteria=-18.9/-29.3
 /DEMOS/G-L/I2_Bass_Loop=-22.1/-34.3
 /DEMOS/G-L/I_Am_the_Walrus=-16.8/-25.6
 /DEMOS/G-L/I_Dont_Know=-15.1/-24.3
@@ -846,6 +864,7 @@
 /DEMOS/G-L/Lady_Luck_end=-14.4/-21.2
 /DEMOS/G-L/Lady_Madonna=-20.2/-32.2
 /DEMOS/G-L/Lady_with_the_Red_Dress=-17.2/-25.9
+/DEMOS/G-L/Lagrange_Point_NES_VRC7_FM=-26.0/-33.5 -27.4/-37.2 -27.0/-36.5 -28.4/-36.2 -30.7/-38.5 -29.1/-37.3 -29.0/-37.3 -29.3/-39.5 -30.4/-39.3 -27.9/-38.1 -28.7/-38.2 -28.0/-36.2 -28.0/-34.8 -29.5/-37.0 -27.7/-37.1 -28.6/-37.6 -27.1/-36.7 -27.7/-35.4 -26.9/-36.4 -27.9/-37.4 -26.2/-34.3 -27.9/-34.8 -29.2/-35.6 -27.3/-35.2 -25.9/-33.0 -31.3/-37.8 -30.8/-38.2 -26.3/-38.1 -29.4/-35.9 -26.0/-41.4 -26.9/-36.1
 /DEMOS/G-L/Lambada=-18.3/-26.4
 /DEMOS/G-L/Lambada_Intro=-15.3/-24.5
 /DEMOS/G-L/Lame_Shit=-21.9/-96.0
@@ -927,6 +946,7 @@
 /DEMOS/M-R/Marks_First=-20.7/-28.9
 /DEMOS/M-R/Mars_Lander_2048=-20.9/-37.0
 /DEMOS/M-R/Mary_Had_a_Little_Blam=-19.0/-27.4
+/DEMOS/M-R/Masik_V=-18.8/-26.7
 /DEMOS/M-R/Massive_Intro=-22.9/-33.3
 /DEMOS/M-R/MasterComposer_sample=-17.9/-25.9
 /DEMOS/M-R/Master_Demo_I=-20.1/-29.1
@@ -938,6 +958,7 @@
 /DEMOS/M-R/Max_Richter_Vivaldi-Summer_3=-20.0/-29.5
 /DEMOS/M-R/Maxell_01=-21.8/-30.8
 /DEMOS/M-R/Maybe_Next_Time=-21.0/-30.9
+/DEMOS/M-R/Me_das_cada_dia_mas=-18.2/-27.0
 /DEMOS/M-R/Media_Demo_tune_1=-18.5/-26.1
 /DEMOS/M-R/Medieval_Party=-18.5/-26.4
 /DEMOS/M-R/Meet_the_Snowball=-19.8/-30.1
@@ -966,7 +987,7 @@
 /DEMOS/M-R/Methane_01=-20.7/-31.6
 /DEMOS/M-R/Methane_02=-18.3/-25.1
 /DEMOS/M-R/Mici_Mod=-21.7/-32.7
-/DEMOS/M-R/Mid_Term=-31.3/-41.1
+/DEMOS/M-R/Mid_Term=-31.4/-41.4
 /DEMOS/M-R/Midnight_Drive=-18.2/-26.4
 /DEMOS/M-R/Midsummer_2021=-17.0/-27.3
 /DEMOS/M-R/Might_tune_2=-18.1/-27.4
@@ -978,6 +999,7 @@
 /DEMOS/M-R/Mini_Digi_Drum_512_bytes_BASIC=-23.3/-32.2
 /DEMOS/M-R/Mini_Mania_tune_4=-21.0/-32.7
 /DEMOS/M-R/Minimal_Bip=-24.3/-35.5
+/DEMOS/M-R/Minor_Place=-13.3/-26.2
 /DEMOS/M-R/Minuette=-24.1/-32.2
 /DEMOS/M-R/Miracle_Witch_Cassava=-22.8/-30.1
 /DEMOS/M-R/Mis_001_Intro=-17.9/-29.3
@@ -1000,6 +1022,7 @@
 /DEMOS/M-R/Mr_Wendal=-22.7/-31.2
 /DEMOS/M-R/Muh=-13.8/-20.4
 /DEMOS/M-R/Multi-media_Massagre=-17.9/-27.8
+/DEMOS/M-R/Muse=-19.1/-28.5
 /DEMOS/M-R/Music-Demo_BASIC=-21.2/-31.6
 /DEMOS/M-R/Music_1=-19.1/-27.2
 /DEMOS/M-R/Music_2=-22.0/-31.1
@@ -1132,6 +1155,7 @@
 /DEMOS/M-R/Palladium_2_intro=-19.9/-29.5
 /DEMOS/M-R/Palle_01=-20.1/-30.6
 /DEMOS/M-R/Panama=-14.6/-23.9
+/DEMOS/M-R/Panic_Intro=-20.0/-39.0
 /DEMOS/M-R/Panos-Tuotto=-21.5/-31.5 -21.5/-32.4
 /DEMOS/M-R/Papathanassious_Descent=-22.1/-32.7
 /DEMOS/M-R/Paperboy=-17.9/-26.7
@@ -1139,6 +1163,7 @@
 /DEMOS/M-R/Parallaxative=-26.0/-35.1
 /DEMOS/M-R/Paranoja_part_2=-19.2/-31.4
 /DEMOS/M-R/Pari_e_Dispari=-15.6/-25.8
+/DEMOS/M-R/Parodius_NES_FM_2SID=-19.7/-29.0 -19.2/-25.6 -18.9/-28.1 -19.1/-27.8 -19.1/-27.9 -18.8/-27.6 -19.2/-27.7 -19.0/-26.9 -19.4/-27.5 -19.4/-28.3 -19.5/-28.9 -19.1/-28.0 -19.2/-28.0 -19.0/-28.3 -19.4/-28.8 -19.2/-28.5 -18.7/-29.6 -19.3/-28.0 -19.1/-27.6 -21.5/-29.2 -20.3/-26.4 -18.3/-26.7
 /DEMOS/M-R/Parsecs_Away_from_Home_2SID=-35.3/-43.1
 /DEMOS/M-R/Party_Songs=-13.3/-23.6 -22.8/-33.2 -17.3/-26.1 -24.7/-33.4 -16.3/-25.5 -15.7/-26.1 -20.7/-30.7 -16.9/-27.4 -19.2/-34.9 -14.1/-23.1 -16.8/-27.1 -24.2/-39.0 -17.8/-26.7 -25.3/-34.7 -21.1/-30.0 -19.5/-34.4 -16.5/-27.5 -23.3/-37.9 -22.0/-36.3 -16.5/-26.9
 /DEMOS/M-R/Patman-Isqatsi=-20.0/-29.2
@@ -1164,6 +1189,7 @@
 /DEMOS/M-R/Plastic_Hand=-19.3/-27.4
 /DEMOS/M-R/Pleasure_of_Tension=-22.6/-35.7
 /DEMOS/M-R/Plus_Triad=-12.7/-21.8
+/DEMOS/M-R/Poison_Muzax=-19.1/-28.6
 /DEMOS/M-R/Poison_Rip_06=-16.4/-24.5
 /DEMOS/M-R/Pojedynek_z_Blizniakami=-15.4/-27.8
 /DEMOS/M-R/Poland=-18.2/-29.5
@@ -1171,7 +1197,9 @@
 /DEMOS/M-R/Polka_of_Death=-14.5/-24.7
 /DEMOS/M-R/Poop_Nukem_3D=-17.8/-29.8
 /DEMOS/M-R/Popcorn=-24.6/-34.3
+/DEMOS/M-R/Possujuna=-21.0/-33.3
 /DEMOS/M-R/Pot-Pourri=-17.1/-25.6
+/DEMOS/M-R/Pottermore=-19.4/-27.4
 /DEMOS/M-R/Pouvoir_II_tune_2=-18.5/-27.9
 /DEMOS/M-R/Power=-14.2/-23.3
 /DEMOS/M-R/Power_of_Lard_part_11=-17.0/-28.9
@@ -1281,6 +1309,7 @@
 /DEMOS/M-R/Rotation=-17.4/-25.7
 /DEMOS/M-R/Roundabout=-21.5/-30.9
 /DEMOS/M-R/Roundo=-21.7/-27.6
+/DEMOS/M-R/Royaha=-17.9/-27.0
 /DEMOS/M-R/Run=-19.2/-27.9
 /DEMOS/M-R/Run_Runaway_BASIC=-16.9/-26.4
 /DEMOS/M-R/Running_from_a_Ghost=-24.6/-33.1
@@ -1289,6 +1318,7 @@
 /DEMOS/M-R/Rybnik_Compo_1_Sam=-21.4/-31.8
 /DEMOS/M-R/Rybnik_Compo_2_Grendel=-27.2/-33.9
 /DEMOS/M-R/Rybnik_Compo_2_Sam=-20.6/-28.7
+/DEMOS/S-Z/S-Xpress_Are_Back=-19.8/-28.6
 /DEMOS/S-Z/S1=-21.4/-33.3
 /DEMOS/S-Z/SCI_Music_1=-16.4/-26.0
 /DEMOS/S-Z/SETI_Scroll=-29.3/-38.2
@@ -1365,6 +1395,7 @@
 /DEMOS/S-Z/Singed=-19.3/-28.4
 /DEMOS/S-Z/Sipilae=-21.9/-30.4
 /DEMOS/S-Z/Sirs_Mistake=-15.9/-25.5
+/DEMOS/S-Z/Sister_Location=-15.6/-26.7
 /DEMOS/S-Z/Sizzl_n=-20.4/-32.0
 /DEMOS/S-Z/Skeme_Joke=-24.7/-34.2
 /DEMOS/S-Z/Ski_Jumper_from_the_Ashes_tune_1=-27.4/-34.2
@@ -1396,6 +1427,7 @@
 /DEMOS/S-Z/Soon_Coming_tune_1=-23.6/-35.9
 /DEMOS/S-Z/Soon_Coming_tune_2=-20.9/-31.6
 /DEMOS/S-Z/Soothe_as_a=-19.5/-27.7
+/DEMOS/S-Z/Sotet_Alfold=-18.3/-28.5
 /DEMOS/S-Z/Soul_Sieve=-17.9/-27.2
 /DEMOS/S-Z/Sound_5_1=-20.8/-32.7
 /DEMOS/S-Z/Sound_Mix=-16.4/-26.2
@@ -1461,6 +1493,7 @@
 /DEMOS/S-Z/Summer_Will_End=-18.7/-28.1
 /DEMOS/S-Z/Sun_is_Shining_on_Vreden=-17.3/-30.4
 /DEMOS/S-Z/Sun_of_Japan=-20.7/-29.3
+/DEMOS/S-Z/Sun_of_a_Beach=-15.8/-25.5
 /DEMOS/S-Z/Sundrench_and_Tidal_Extasy=-21.9/-31.5 -20.8/-30.2
 /DEMOS/S-Z/Sunflowers=-23.7/-33.2
 /DEMOS/S-Z/Sunnuntaikalastaja=-18.2/-26.9
@@ -1530,6 +1563,7 @@
 /DEMOS/S-Z/Time_to_Kill_tune_2=-15.7/-24.2
 /DEMOS/S-Z/Time_to_Swim=-19.7/-28.6
 /DEMOS/S-Z/Titus-Fuck=-20.2/-30.9
+/DEMOS/S-Z/Tivoli_Intro=-28.4/-37.3
 /DEMOS/S-Z/Tktune=-24.4/-34.9
 /DEMOS/S-Z/To_Be_Continued_tune_3=-17.1/-28.4
 /DEMOS/S-Z/To_Be_on_Top_Remix=-19.6/-28.8
@@ -1551,6 +1585,7 @@
 /DEMOS/S-Z/Tre_Fluer=-16.1/-26.0
 /DEMOS/S-Z/Treble_tune_3=-21.6/-30.0
 /DEMOS/S-Z/Trek_Theme_BASIC=-16.3/-24.1
+/DEMOS/S-Z/Tremendous_Demo=-19.3/-28.1
 /DEMOS/S-Z/Trevor_Baileys_Music_Demo=-18.5/-27.5 -13.5/-23.7 -14.9/-24.0 -15.8/-23.6 -13.1/-21.3 -14.5/-24.7 -11.9/-20.3
 /DEMOS/S-Z/Tribute=-21.2/-30.5
 /DEMOS/S-Z/Tribute_to_Chris_Huelsbeck=-18.3/-28.3
@@ -1589,6 +1624,7 @@
 /DEMOS/S-Z/Unheimlich=-16.3/-27.2
 /DEMOS/S-Z/Unholy_01=-17.5/-26.4
 /DEMOS/S-Z/Unipacker_v1=-19.3/-26.8
+/DEMOS/S-Z/Unison_Stops=-20.6/-28.7
 /DEMOS/S-Z/Unjust_Life=-18.6/-26.9
 /DEMOS/S-Z/Unknown_Sound_2=-17.5/-24.6
 /DEMOS/S-Z/Unknown_Space=-19.5/-30.2
@@ -1602,6 +1638,7 @@
 /DEMOS/S-Z/Vaeliaikamerkki=-26.8/-36.6
 /DEMOS/S-Z/Vandalism_News_48_intro=-24.3/-32.9
 /DEMOS/S-Z/Vanila=-17.4/-28.2
+/DEMOS/S-Z/Varmuuden_Vuo=-21.5/-33.0
 /DEMOS/S-Z/Verfahren_1337=-19.5/-33.3
 /DEMOS/S-Z/Verschlimmbesserung=-21.4/-32.2
 /DEMOS/S-Z/Vertical_Smiley=-16.5/-25.4
@@ -1652,12 +1689,14 @@
 /DEMOS/S-Z/Wolfman_Rock_Theme=-20.5/-29.2
 /DEMOS/S-Z/Wonderfull_Days=-15.4/-24.7
 /DEMOS/S-Z/Wonderland_IV_part_4=-21.0/-28.9
+/DEMOS/S-Z/Woohooo=-18.9/-28.8
 /DEMOS/S-Z/Workaholic=-18.8/-29.9
 /DEMOS/S-Z/Worldcup_90_Arcade_Soccer_loader=-14.4/-22.2
 /DEMOS/S-Z/Wretched=-16.6/-24.5
 /DEMOS/S-Z/Writer_Demo=-17.4/-26.8
 /DEMOS/S-Z/X-Factor_Intro=-16.5/-25.4
 /DEMOS/S-Z/X-Ray_Intro=-22.1/-31.1
+/DEMOS/S-Z/X-Tunnel_Scene_1=-17.8/-26.0
 /DEMOS/S-Z/XAKK-Mix_1=-16.3/-27.9
 /DEMOS/S-Z/XAKK-Mix_2=-18.6/-28.4
 /DEMOS/S-Z/Xantirox=-23.3/-32.5
@@ -1671,6 +1710,7 @@
 /DEMOS/S-Z/YYZ=-16.5/-26.2
 /DEMOS/S-Z/Yahoo_Music_Collection=-20.3/-28.3
 /DEMOS/S-Z/Yahoo_Music_Collection_2=-18.0/-25.6
+/DEMOS/S-Z/Yakkity_Sax=-23.0/-33.3
 /DEMOS/S-Z/Yardies_Intro=-16.7/-27.7
 /DEMOS/S-Z/Yeah=-21.3/-28.8
 /DEMOS/S-Z/Yellow_Submarine_BASIC=-16.0/-22.0
@@ -1789,6 +1829,7 @@
 /DEMOS/UNKNOWN/Boogie_Woogie=-15.2/-26.7
 /DEMOS/UNKNOWN/Booooooo0ooring=-15.0/-23.5
 /DEMOS/UNKNOWN/Borderline=-16.7/-25.3
+/DEMOS/UNKNOWN/Boredom=-15.1/-26.1
 /DEMOS/UNKNOWN/Bransle=-20.2/-26.4
 /DEMOS/UNKNOWN/Break_the_Walls=-16.9/-25.3
 /DEMOS/UNKNOWN/Breda_Hub=-16.5/-25.0
@@ -1833,6 +1874,7 @@
 /DEMOS/UNKNOWN/Compo_Tune=-17.3/-24.8
 /DEMOS/UNKNOWN/Computer_Blues_BASIC=-15.0/-28.0
 /DEMOS/UNKNOWN/Conquer=-14.6/-23.1
+/DEMOS/UNKNOWN/Contact_Addyss=-16.9/-26.7
 /DEMOS/UNKNOWN/Contact_Bad=-13.0/-20.7
 /DEMOS/UNKNOWN/Contact_Browbeat=-20.9/-33.5
 /DEMOS/UNKNOWN/Contact_Demo=-13.8/-24.0
@@ -1864,6 +1906,9 @@
 /DEMOS/UNKNOWN/Days_of_Rain=-18.4/-28.0
 /DEMOS/UNKNOWN/Deeence=-17.5/-27.0
 /DEMOS/UNKNOWN/Delta-Music=-13.7/-20.4
+/DEMOS/UNKNOWN/Demo1=-16.5/-23.9 -20.8/-30.9 -17.5/-26.8 -18.4/-28.7 -19.4/-30.6 -13.3/-18.4 -16.6/-24.4 -18.9/-28.1 -15.2/-20.9 -22.5/-30.9 -22.1/-39.1 -15.3/-23.3 -11.7/-19.6
+/DEMOS/UNKNOWN/Demo3=-17.3/-24.8
+/DEMOS/UNKNOWN/Demo4=-19.6/-27.1
 /DEMOS/UNKNOWN/Demo_Against_SCC=-18.4/-27.8
 /DEMOS/UNKNOWN/Demo_Demon_tune_0=-13.9/-23.5
 /DEMOS/UNKNOWN/Demo_Demon_tune_8=-13.8/-20.5
@@ -1908,12 +1953,14 @@
 /DEMOS/UNKNOWN/ET_Flame=-19.3/-30.2
 /DEMOS/UNKNOWN/Eelco=-18.5/-25.8
 /DEMOS/UNKNOWN/Egyptian=-14.4/-21.8
+/DEMOS/UNKNOWN/Eizuu=-18.5/-27.9
 /DEMOS/UNKNOWN/Eko_Music_2=-18.2/-27.7
 /DEMOS/UNKNOWN/Elite=-26.6/-39.0
 /DEMOS/UNKNOWN/Elizabet=-9.9/-18.0
 /DEMOS/UNKNOWN/En_Lille_Melodi=-24.6/-35.9
 /DEMOS/UNKNOWN/Encore_1_1_intro=-16.1/-25.0
 /DEMOS/UNKNOWN/EnsKerrallaOtetaanSittenKatriHelenakinMukaan=-17.6/-28.6
+/DEMOS/UNKNOWN/Entertainer=-13.0/-20.7
 /DEMOS/UNKNOWN/Entertainer_BASIC=-24.6/-36.5
 /DEMOS/UNKNOWN/Entertainer_Theme=-17.2/-25.6
 /DEMOS/UNKNOWN/Equator=-16.0/-26.0
@@ -1941,6 +1988,7 @@
 /DEMOS/UNKNOWN/First_Dream=-17.8/-27.4
 /DEMOS/UNKNOWN/Flippy=-17.5/-26.7
 /DEMOS/UNKNOWN/Floppy_Disk_Construction_Set=-19.3/-31.0
+/DEMOS/UNKNOWN/Flow_of_Ripples=-25.0/-36.3
 /DEMOS/UNKNOWN/Flute=-23.6/-30.2
 /DEMOS/UNKNOWN/Flute_BASIC=-11.8/-19.9
 /DEMOS/UNKNOWN/Flying_Ball=-15.4/-24.4
@@ -2606,13 +2654,14 @@
 /DEMOS/UNKNOWN/Mini_Mania_4_intro=-21.0/-30.0
 /DEMOS/UNKNOWN/Minuet_BASIC=-23.8/-31.9
 /DEMOS/UNKNOWN/Minuet_in_G=-14.6/-23.5
-/DEMOS/UNKNOWN/Misc_Tune_05=-16.2/-24.4 -17.2/-26.1
+/DEMOS/UNKNOWN/Misc_Tune_05=-16.3/-24.5 -17.2/-26.3
 /DEMOS/UNKNOWN/Mission_Impossible=-14.0/-24.0
 /DEMOS/UNKNOWN/Mix_88=-14.6/-25.7
 /DEMOS/UNKNOWN/Mixin_Mania_menu=-14.2/-21.8
 /DEMOS/UNKNOWN/Mixtures=-20.3/-28.9
 /DEMOS/UNKNOWN/Mod_by_Phobos=-29.0/-38.0
 /DEMOS/UNKNOWN/Moody_Git=-21.6/-30.1
+/DEMOS/UNKNOWN/Moonlight=-13.7/-20.0
 /DEMOS/UNKNOWN/Mork_and_Mindy_Theme=-17.9/-30.1
 /DEMOS/UNKNOWN/Morning_has_Broken=-17.3/-26.1
 /DEMOS/UNKNOWN/Movie_Monster_Instructions=-16.6/-25.1
@@ -2868,6 +2917,7 @@
 /DEMOS/UNKNOWN/Rockmonitor_6_Rezz=-20.8/-96.0
 /DEMOS/UNKNOWN/Rockmonitor_V7=-15.9/-24.9
 /DEMOS/UNKNOWN/Ruelps_Construction_Kit_intro=-18.9/-29.1
+/DEMOS/UNKNOWN/S_H_E_60_percent=-17.9/-27.6
 /DEMOS/UNKNOWN/Salsbury=-24.6/-31.2
 /DEMOS/UNKNOWN/Saltwater=-15.1/-24.1
 /DEMOS/UNKNOWN/Sanctus=-21.6/-30.3
@@ -2908,6 +2958,7 @@
 /DEMOS/UNKNOWN/Spacers=-14.5/-23.8
 /DEMOS/UNKNOWN/Spec-Wonder=-20.6/-29.0
 /DEMOS/UNKNOWN/Special_Delivery=-13.4/-23.1
+/DEMOS/UNKNOWN/Spell=-19.4/-29.0 -16.5/-27.3 -19.8/-26.0
 /DEMOS/UNKNOWN/Spik_i_Foten_3_part_10=-17.2/-26.1
 /DEMOS/UNKNOWN/Spik_i_Foten_3_part_15=-19.2/-31.8
 /DEMOS/UNKNOWN/Spinning_Song_BASIC=-15.0/-25.4
@@ -2936,6 +2987,7 @@
 /DEMOS/UNKNOWN/Techno-Mix_V1=-18.4/-27.5
 /DEMOS/UNKNOWN/Techtron=-16.6/-25.1
 /DEMOS/UNKNOWN/Telemann=-24.5/-31.9
+/DEMOS/UNKNOWN/Tenochca_Music=-17.2/-26.6 -18.8/-29.3 -15.6/-24.6
 /DEMOS/UNKNOWN/Terminated=-14.2/-21.1
 /DEMOS/UNKNOWN/Testinger=-23.1/-33.2
 /DEMOS/UNKNOWN/Theme_001=-22.6/-30.7
@@ -2951,6 +3003,7 @@
 /DEMOS/UNKNOWN/Timelord=-18.9/-27.4
 /DEMOS/UNKNOWN/Trans_Axel=-14.4/-24.5
 /DEMOS/UNKNOWN/Transition=-17.6/-26.0
+/DEMOS/UNKNOWN/Tribute_to_the_Coach=-28.1/-35.7
 /DEMOS/UNKNOWN/Tune_2_BASIC=-20.0/-28.7
 /DEMOS/UNKNOWN/Tune_BASIC=-19.9/-27.4
 /DEMOS/UNKNOWN/Turbo-Roach=-18.8/-27.4
@@ -3028,6 +3081,7 @@
 /DEMOS/UNKNOWN/Vivaldi=-15.7/-25.1
 /DEMOS/UNKNOWN/Vivaldi_Concerto=-17.4/-26.7
 /DEMOS/UNKNOWN/Voicemonitor_1=-17.4/-24.9
+/DEMOS/UNKNOWN/Vroom_and_Dreesmann_Demo=-16.5/-26.0
 /DEMOS/UNKNOWN/WOW_and_IRS_Intro=-16.0/-26.9
 /DEMOS/UNKNOWN/Wanderer_german_version=-16.8/-22.7
 /DEMOS/UNKNOWN/Warning_Demo=-20.3/-30.1
@@ -3039,7 +3093,7 @@
 /DEMOS/UNKNOWN/Waveworld_90_tune_5=-15.8/-24.4
 /DEMOS/UNKNOWN/We_Are_Maya=-22.5/-31.3
 /DEMOS/UNKNOWN/We_Rulez=-19.2/-28.9
-/DEMOS/UNKNOWN/Wham=-19.9/-29.6
+/DEMOS/UNKNOWN/Wham=-19.9/-29.5
 /DEMOS/UNKNOWN/What_a_Drama=-17.6/-25.2
 /DEMOS/UNKNOWN/Wheel2=-21.9/-30.4
 /DEMOS/UNKNOWN/When_the_Saints=-17.7/-27.4
@@ -3131,6 +3185,7 @@
 /GAMES/A-F/Angry_Ninja_BASIC=-14.8/-26.2 -17.2/-28.3
 /GAMES/A-F/Animated_Strip_Poker=-21.9/-27.9 -22.8/-28.7
 /GAMES/A-F/Another_Sex_Adventure=-20.6/-31.2
+/GAMES/A-F/Ant_Attack=-34.4/-40.5 -33.8/-41.3 -32.8/-39.2
 /GAMES/A-F/Antics=-24.5/-30.9
 /GAMES/A-F/Apache_Strike=-18.5/-26.0
 /GAMES/A-F/Apartment_of_Mystery_BASIC=-14.9/-23.0
@@ -3148,7 +3203,7 @@
 /GAMES/A-F/Arctic_Shipwreck=-20.2/-30.1 -21.0/-29.8 -20.4/-29.9 -30.7/-43.9 -24.1/-33.4 -23.7/-33.5 -25.6/-33.4 -23.3/-31.8 -20.4/-28.8
 /GAMES/A-F/Arex=-26.1/-38.4
 /GAMES/A-F/Argos_Expedition=-21.3/-29.9
-/GAMES/A-F/Arithmetician=-19.6/-27.2 -18.9/-28.1 -21.2/-30.8 -24.2/-37.2 -23.0/-33.2 -23.2/-33.0 -18.5/-28.2 -22.0/-32.0 -13.8/-22.7 -27.8/-35.7
+/GAMES/A-F/Arithmetician=-19.6/-27.2 -18.8/-28.1 -21.2/-30.8 -24.2/-37.2 -23.0/-33.2 -23.2/-32.9 -18.4/-28.2 -22.0/-32.0 -13.7/-22.7 -27.8/-35.8 -20.2/-31.0 -20.9/-33.1 -19.8/-30.2
 /GAMES/A-F/Asteroid_Run=-22.1/-29.1
 /GAMES/A-F/Asteroid_War=-15.4/-24.0
 /GAMES/A-F/Asteroids=-18.4/-27.0
@@ -3240,6 +3295,7 @@
 /GAMES/A-F/Bod_Squad=-17.5/-27.8 -15.5/-26.0
 /GAMES/A-F/Boing=-16.0/-24.6 -16.8/-24.8 -14.0/-95.0
 /GAMES/A-F/Bomb_Catch=-19.4/-29.9
+/GAMES/A-F/Bomb_Jack=-16.6/-26.3 -15.5/-22.9 -16.7/-23.9 -16.4/-24.2 -18.4/-26.4 -14.7/-22.3 -22.2/-28.7 -14.3/-19.3 -16.9/-22.4 -18.8/-27.5 -13.0/-18.9 -18.6/-26.4 -18.8/-25.7 -18.9/-25.7
 /GAMES/A-F/Bomb_Mania=-21.5/-32.2 -20.5/-33.5 -21.2/-31.8 -20.3/-29.7 -21.6/-32.2
 /GAMES/A-F/Bonzo=-25.1/-35.9 -24.0/-38.1 -22.4/-37.1
 /GAMES/A-F/Booga-Boo_the_Flea=-19.5/-26.8 -18.6/-26.0
@@ -3271,6 +3327,7 @@
 /GAMES/A-F/Brick_Out_64_BASIC=-29.2/-38.7
 /GAMES/A-F/Brickout_BASIC=-23.3/-32.1
 /GAMES/A-F/Bride_of_Frankenstein=-20.9/-30.2
+/GAMES/A-F/Brightmoor=-19.7/-28.8 -20.3/-29.2 -21.2/-32.1 -19.7/-27.6 -19.9/-28.9 -17.1/-24.9 -17.5/-26.4 -18.8/-27.9 -17.0/-24.4 -19.5/-29.3 -16.9/-24.8 -18.7/-26.4
 /GAMES/A-F/Bristles=-18.5/-28.8 -19.5/-30.5 -17.9/-28.5 -17.7/-27.5
 /GAMES/A-F/Broker=-21.5/-29.9
 /GAMES/A-F/Brunhilde_Loves_Bruno_BASIC=-19.1/-29.9 -16.9/-24.4 -15.3/-30.3 -14.9/-22.2
@@ -3382,6 +3439,7 @@
 /GAMES/A-F/Comet=-16.5/-27.6 -17.2/-24.3 -16.1/-23.7 -17.1/-25.3
 /GAMES/A-F/Complete_Computer_Fireworks_Celebration_Kit=-15.6/-24.3 -21.7/-31.0 -23.4/-31.5 -21.3/-30.1 -21.2/-32.5 -15.5/-23.7 -19.9/-27.7 -17.2/-23.6 -23.4/-31.7 -24.7/-34.7 -21.8/-29.6 -20.5/-29.7 -20.7/-30.3 -20.4/-29.4 -21.3/-30.7 -22.7/-32.3 -21.8/-30.9 -18.5/-28.1 -21.0/-31.3 -20.7/-28.6
 /GAMES/A-F/Computrivia=-18.3/-27.4
+/GAMES/A-F/Conflict_in_Vietnam=-22.7/-31.7
 /GAMES/A-F/Congo_Bongo=-25.0/-36.7 -16.4/-38.1 -23.5/-35.5 -16.0/-34.1 -16.4/-36.1
 /GAMES/A-F/Congo_Bongo_version_2=-29.4/-34.4 -32.8/-42.5 -33.3/-44.4 -31.7/-43.2 -16.3/-25.2 -22.9/-30.5 -24.4/-32.8 -31.5/-49.4 -28.7/-37.4 -36.6/-44.7
 /GAMES/A-F/Continental_Circus=-14.5/-23.5 -14.1/-24.8 -16.1/-24.9 -14.6/-22.8 -13.5/-21.7 -14.0/-22.7 -13.4/-21.7 -12.7/-21.0 -16.0/-23.4 -13.9/-21.0 -12.7/-20.3 -20.3/-28.6 -12.8/-20.1
@@ -3433,6 +3491,7 @@
 /GAMES/A-F/Davy-King_of_the_Wild_Frontier=-26.8/-34.7 -17.0/-22.2 -17.2/-23.4 -14.5/-20.2 -15.2/-20.8 -16.5/-23.0 -16.4/-22.9 -15.6/-21.2
 /GAMES/A-F/Days_of_Thunder=-25.3/-36.1
 /GAMES/A-F/Deactivators=-16.2/-23.3 -16.8/-28.2 -16.3/-26.4 -15.9/-24.7 -16.1/-25.1 -18.8/-29.8 -19.6/-30.9 -29.9/-46.5 -37.4/-52.4 -12.6/-21.1 -14.1/-23.1 -33.7/-42.2 -15.4/-26.4 -14.6/-25.0 -34.1/-52.0
+/GAMES/A-F/Deadlight=-22.3/-35.1 -23.4/-35.1
 /GAMES/A-F/Deadzone=-19.8/-30.5
 /GAMES/A-F/Death_Blow_preview=-17.3/-26.6
 /GAMES/A-F/Death_Knights_of_Krynn=-21.4/-31.3
@@ -3490,6 +3549,7 @@
 /GAMES/A-F/Drol=-21.7/-30.8
 /GAMES/A-F/Dropper=-17.2/-29.7
 /GAMES/A-F/Duel=-25.8/-33.1
+/GAMES/A-F/Dune_2=-24.5/-33.4 -20.5/-31.6
 /GAMES/A-F/Dungeon=-16.6/-24.9
 /GAMES/A-F/Dungeon_Blaster=-25.3/-36.1 -25.3/-37.9 -25.0/-36.3
 /GAMES/A-F/Dungeons_of_Doom=-19.1/-28.8 -18.5/-28.4 -16.6/-28.0 -19.1/-29.1 -18.7/-28.6 -17.1/-26.8 -18.0/-29.5 -18.8/-28.9 -18.5/-29.2 -17.0/-27.5 -16.5/-27.1 -16.8/-27.8 -18.5/-28.7 -15.6/-24.9 -23.7/-31.0 -18.4/-28.7 -16.4/-27.1 -17.4/-27.0 -20.1/-29.0 -18.6/-28.4 -18.4/-27.8 -17.4/-27.4 -19.0/-28.0 -19.7/-29.4 -17.4/-27.2 -18.6/-27.7 -19.6/-28.0 -17.0/-26.7 -20.1/-29.5 -17.8/-28.9 -16.6/-25.8 -18.1/-27.1 -16.4/-26.7 -16.8/-26.6 -16.6/-27.0 -17.7/-27.7 -19.5/-29.5 -16.5/-28.0 -17.1/-26.9 -17.0/-27.3 -17.0/-29.1
@@ -3558,6 +3618,7 @@
 /GAMES/A-F/Florida_Man_Saves_the_World=-22.2/-34.0 -24.8/-37.5 -24.3/-38.0 -20.2/-32.6 -18.9/-30.5
 /GAMES/A-F/Flower_Man=-19.2/-28.2
 /GAMES/A-F/Floyd_of_the_Jungle=-18.2/-30.3 -18.2/-30.4 -14.9/-24.5
+/GAMES/A-F/Flunky=-28.3/-36.4 -28.7/-36.5 -28.9/-36.8 -28.7/-36.6 -28.7/-36.5
 /GAMES/A-F/Flying_Shark=-20.8/-27.7 -18.8/-28.4 -19.6/-27.2 -18.4/-25.4 -16.5/-24.6 -17.0/-24.4 -20.6/-27.1 -19.3/-27.3
 /GAMES/A-F/Flying_Shark_preview=-20.8/-27.5 -20.5/-27.0 -20.9/-28.0
 /GAMES/A-F/Forbidden_Fruit=-28.5/-36.4 -21.6/-28.1 -22.0/-30.1 -25.8/-37.0
@@ -3582,6 +3643,7 @@
 /GAMES/A-F/Frogger_Parker_Bros=-23.7/-33.1 -17.9/-29.2 -25.1/-35.6 -23.0/-31.8 -18.5/-30.6 -22.5/-35.0 -16.9/-27.5 -16.4/-26.2 -15.2/-25.4
 /GAMES/A-F/Frogs_and_Flies=-17.0/-26.3 -18.7/-34.7 -20.2/-32.7 -20.7/-31.1
 /GAMES/A-F/Frospi=-25.6/-33.9
+/GAMES/A-F/Fruit_RSI=-18.1/-26.9 -15.0/-22.0 -16.0/-23.8 -19.1/-29.3
 /GAMES/A-F/Fugger=-15.0/-22.7 -22.6/-31.2
 /GAMES/A-F/Fumar=-19.2/-26.0
 /GAMES/A-F/Fussball_preview=-22.9/-34.2
@@ -3628,6 +3690,8 @@
 /GAMES/G-L/Grand_Slam_Baseball=-13.2/-23.0
 /GAMES/G-L/Gravitrix=-16.8/-26.8 -21.5/-31.5 -21.4/-30.2 -21.8/-33.6
 /GAMES/G-L/Great_Escape=-26.2/-96.0
+/GAMES/G-L/Greatest_American_Hero_V1=-19.3/-27.7
+/GAMES/G-L/Greatest_American_Hero_V2=-17.9/-27.5
 /GAMES/G-L/Gremlins=-20.7/-29.8 -20.8/-29.9 -25.0/-33.8 -28.7/-38.7 -27.4/-36.9 -29.2/-35.4 -29.5/-33.8 -29.9/-40.5 -31.5/-41.8 -28.3/-39.9 -31.0/-45.3 -30.2/-37.8 -23.4/-28.7 -37.7/-49.5 -28.7/-42.0 -25.6/-44.6 -34.5/-47.8 -30.5/-47.3 -29.2/-38.4 -27.1/-34.5
 /GAMES/G-L/Greyfell=-21.4/-27.6
 /GAMES/G-L/Gridtrap=-19.3/-27.9
@@ -3778,6 +3842,8 @@
 /GAMES/G-L/Jurl=-15.5/-28.8
 /GAMES/G-L/Kaiser=-17.5/-27.3
 /GAMES/G-L/Kaktus=-23.4/-38.0
+/GAMES/G-L/Kalevala=-22.5/-31.6 -25.0/-34.3
+/GAMES/G-L/Kalevala_2SID=-21.9/-31.5 -24.4/-32.6
 /GAMES/G-L/Kami-Kaze=-27.6/-38.4
 /GAMES/G-L/Kane=-18.3/-27.6
 /GAMES/G-L/Kane_II=-15.1/-25.0 -21.1/-26.6
@@ -3820,6 +3886,7 @@
 /GAMES/G-L/Krypton=-21.5/-35.6
 /GAMES/G-L/Krystals_of_Zong=-18.1/-37.1 -17.4/-30.5 -17.7/-30.1 -20.2/-29.1 -19.5/-27.4 -20.3/-29.0 -20.6/-29.5
 /GAMES/G-L/Kuhala-Adventure=-18.3/-26.4 -18.6/-25.1 -22.8/-29.5 -17.0/-22.1 -23.0/-28.5
+/GAMES/G-L/Kumite=-17.6/-27.9
 /GAMES/G-L/Kung-Fu_Master=-25.8/-35.5 -27.4/-37.1 -29.8/-38.8 -25.5/-36.3 -25.4/-36.0
 /GAMES/G-L/Kye=-20.5/-29.2
 /GAMES/G-L/L_Test=-23.6/-39.2
@@ -3836,6 +3903,7 @@
 /GAMES/G-L/Land_of_Neverwhere=-18.8/-27.5 -18.9/-29.2
 /GAMES/G-L/Lapis_Philosophorum=-19.0/-28.3
 /GAMES/G-L/Laser_Legion=-21.4/-96.0
+/GAMES/G-L/Last_Relic_preview=-14.0/-21.0 -15.6/-23.7 -16.3/-26.4 -19.2/-26.5
 /GAMES/G-L/Laurel_and_Hardy=-21.5/-29.9
 /GAMES/G-L/Lazer_Maze=-13.3/-23.2
 /GAMES/G-L/Leaping_Larry=-18.6/-27.3
@@ -3985,7 +4053,7 @@
 /GAMES/M-R/Mr_Wiz=-22.7/-32.7 -22.6/-33.2 -22.4/-32.8 -21.8/-29.5
 /GAMES/M-R/Ms_Pacman=-12.3/-20.3 -13.0/-22.5 -12.8/-20.7 -13.3/-21.4
 /GAMES/M-R/Munch=-18.6/-28.1
-/GAMES/M-R/Munch_Load=-20.9/-30.3 -20.5/-30.1
+/GAMES/M-R/Munch_Load=-20.9/-30.2 -20.5/-30.1
 /GAMES/M-R/Munch_Mania=-22.9/-31.0
 /GAMES/M-R/Muncher=-21.7/-31.5 -26.8/-43.5 -28.3/-39.3 -27.7/-38.1 -35.0/-47.5 -22.3/-31.8 -20.9/-36.2 -19.8/-28.5 -26.8/-35.2 -24.5/-36.6 -36.2/-43.2 -28.1/-36.7 -25.9/-31.6 -38.9/-45.1 -23.9/-40.0 -31.4/-42.2 -26.2/-34.1 -25.9/-32.7 -25.4/-38.7 -32.2/-41.7
 /GAMES/M-R/Murder_on_the_Atlantic=-17.4/-24.8
@@ -4022,11 +4090,13 @@
 /GAMES/M-R/Niterider=-21.4/-28.0
 /GAMES/M-R/Nosferatu_the_Vampyre=-18.4/-30.7
 /GAMES/M-R/Novaload_loader=-19.1/-26.6
+/GAMES/M-R/Nox_Atra=-17.2/-28.0
 /GAMES/M-R/Nucleus=-15.8/-24.9
 /GAMES/M-R/Number_Bowling=-24.9/-32.3
 /GAMES/M-R/Number_Quest_BASIC=-20.8/-29.1 -21.7/-29.0 -22.2/-33.3 -20.4/-26.9
 /GAMES/M-R/Number_Tumbler=-16.6/-26.6 -16.9/-28.3 -17.2/-28.0 -17.2/-28.6
 /GAMES/M-R/Nutcraka=-25.3/-35.8 -52.5/-66.5 -26.7/-34.7 -27.1/-34.7
+/GAMES/M-R/Nybble_and_Nibble=-16.9/-24.9 -16.8/-24.7 -17.2/-24.6 -16.8/-24.4 -16.8/-24.5 -17.0/-24.1 -16.2/-24.6
 /GAMES/M-R/O_Rileys_Mine=-17.1/-28.9 -17.4/-29.7
 /GAMES/M-R/Obsternte=-22.3/-28.3 -23.4/-31.0
 /GAMES/M-R/Ocean_Conqueror=-24.7/-31.4 -23.1/-32.0 -19.7/-26.5
@@ -4050,9 +4120,11 @@
 /GAMES/M-R/Orion=-19.8/-30.4
 /GAMES/M-R/Orm_and_Cheep-Narrow_Squeaks=-19.3/-29.2 -19.4/-29.6
 /GAMES/M-R/Othello_BASIC=-16.5/-25.3 -17.4/-26.1 -23.6/-37.2 -23.8/-31.4
+/GAMES/M-R/Ouroboros=-22.1/-32.9 -24.9/-36.0 -22.1/-32.0 -21.6/-33.9 -21.0/-30.8 -16.9/-26.1
 /GAMES/M-R/Out_on_a_Limb=-15.4/-22.3 -19.2/-26.6 -19.6/-25.7 -19.0/-25.5 -18.9/-26.3 -19.1/-26.0 -18.8/-25.4 -19.5/-26.3 -20.5/-26.6
 /GAMES/M-R/Outbreak=-18.6/-28.9
 /GAMES/M-R/Outlaw=-18.5/-25.6
+/GAMES/M-R/Outski=-18.2/-27.3
 /GAMES/M-R/PREX=-20.8/-30.9 -19.5/-28.6 -30.0/-38.1 -32.6/-39.9 -22.6/-33.1 -24.9/-36.5 -24.9/-34.8 -20.8/-38.7 -25.8/-40.8
 /GAMES/M-R/Pac-Man=-20.4/-28.7
 /GAMES/M-R/Pacboy=-21.1/-30.3
@@ -4111,6 +4183,7 @@
 /GAMES/M-R/Plumbers_Smile_preview=-24.6/-36.5 -24.0/-31.8 -25.0/-35.6
 /GAMES/M-R/Pocket_Rockets=-21.3/-30.0 -22.3/-32.3 -19.4/-29.0 -20.3/-30.7
 /GAMES/M-R/Pogotron=-20.4/-26.6
+/GAMES/M-R/Point_Blank=-19.5/-29.6 -19.4/-28.6
 /GAMES/M-R/Poker=-24.2/-35.0
 /GAMES/M-R/Pole_Position=-16.9/-27.4 -16.2/-25.9 -19.1/-30.4 -19.0/-36.2 -22.3/-32.1 -22.3/-35.8 -19.5/-29.1 -33.7/-43.6 -30.2/-37.8 -29.0/-45.6
 /GAMES/M-R/Pole_Position_II=-20.7/-34.9 -22.3/-36.3 -11.8/-17.5 -24.2/-34.9 -20.4/-34.6 -25.3/-40.0 -13.6/-21.1 -22.1/-35.8 -17.6/-26.5 -15.6/-25.1 -23.5/-35.7
@@ -4120,6 +4193,7 @@
 /GAMES/M-R/Pooyan=-20.1/-35.3 -20.3/-31.5 -28.2/-42.3 -33.2/-46.1 -21.0/-28.0 -18.0/-29.9 -30.9/-44.7 -23.6/-33.8 -21.7/-28.7 -25.9/-38.3 -29.2/-37.5 -19.5/-28.2
 /GAMES/M-R/Popeye=-24.3/-37.7 -41.9/-55.0 -20.2/-33.9 -21.3/-34.8 -22.6/-36.1 -21.3/-30.6 -20.5/-31.2 -21.8/-31.3 -21.2/-29.5 -20.9/-28.3 -20.0/-27.7 -20.6/-28.1 -22.6/-33.4 -19.3/-27.5 -19.0/-26.1 -19.4/-27.6 -15.8/-25.6 -15.1/-23.1 -16.5/-25.2 -14.1/-22.0 -16.1/-24.7 -14.0/-24.2
 /GAMES/M-R/Poppem=-20.3/-26.1
+/GAMES/M-R/Pow=-22.8/-32.6
 /GAMES/M-R/Power_of_Black_Bandit=-20.8/-29.6 -23.3/-31.8 -18.9/-26.8 -24.8/-33.2 -30.0/-44.6 -25.6/-42.4 -23.9/-35.0 -28.4/-42.2 -29.8/-46.0 -34.1/-48.7 -32.1/-45.7 -27.4/-40.5 -22.9/-35.2
 /GAMES/M-R/Powerplay_The_Game_of_the_Gods=-22.5/-32.9 -24.0/-37.2 -23.8/-37.9 -24.1/-37.9 -24.2/-38.0 -26.0/-36.7 -25.6/-35.6 -40.3/-43.2 -44.0/-63.9 -14.0/-95.0
 /GAMES/M-R/Powers_of_Gloom=-16.8/-24.2 -16.3/-24.1 -24.1/-40.2 -21.6/-31.8 -26.6/-34.7 -18.1/-31.4 -18.1/-21.9 -34.9/-46.6 -22.1/-27.1 -18.5/-29.8 -20.6/-27.9 -18.0/-25.8 -19.3/-29.7 -22.9/-32.5 -19.0/-29.7 -19.3/-38.6 -25.0/-40.7 -27.8/-49.2
@@ -4182,6 +4256,7 @@
 /GAMES/M-R/Return_of_the_Jedi=-19.0/-26.9 -17.0/-25.6
 /GAMES/M-R/Return_of_the_Space_Warriors=-29.6/-39.0
 /GAMES/M-R/Revelation=-25.7/-39.9
+/GAMES/M-R/Revenge_on_School=-16.7/-24.3
 /GAMES/M-R/Reversi=-19.3/-29.3
 /GAMES/M-R/Reversi_BASIC=-14.9/-25.0
 /GAMES/M-R/Rhymes_and_Riddles=-18.4/-28.2
@@ -4243,6 +4318,8 @@
 /GAMES/S-Z/Schotter=-19.4/-28.8
 /GAMES/S-Z/Scooby_Doo=-20.0/-28.7 -15.9/-24.9 -21.0/-32.9 -22.0/-36.9 -21.9/-34.5 -13.5/-23.1
 /GAMES/S-Z/Scotti=-29.7/-40.2
+/GAMES/S-Z/Scrapyard=-21.1/-33.1 -25.6/-35.2 -26.1/-35.2 -27.5/-37.4 -21.6/-34.3 -21.9/-34.2 -21.5/-34.0
+/GAMES/S-Z/Scrapyard_II-Meltdown=-23.5/-32.7 -25.5/-35.1 -26.9/-36.8 -25.5/-34.8 -26.7/-35.9 -26.4/-35.5 -26.8/-49.5
 /GAMES/S-Z/Scrilling_BASIC=-16.2/-27.6
 /GAMES/S-Z/Scruples=-20.3/-29.6 -20.5/-28.5 -26.4/-37.0
 /GAMES/S-Z/Secret_of_Monkey_Island_tune_5=-21.5/-32.2
@@ -4287,6 +4364,7 @@
 /GAMES/S-Z/Skull=-15.4/-24.9 -19.9/-29.8 -23.4/-32.1 -18.6/-30.4 -12.2/-21.2 -28.1/-35.4 -21.9/-29.5 -18.2/-24.2 -22.3/-40.0 -20.1/-37.2
 /GAMES/S-Z/Sky_Runner=-16.1/-24.9
 /GAMES/S-Z/Slapshot=-14.6/-21.4 -14.1/-20.6 -13.5/-19.7
+/GAMES/S-Z/Slop_Beetle=-20.2/-29.2
 /GAMES/S-Z/Slotshot=-21.6/-31.6 -25.3/-31.3 -21.6/-28.3
 /GAMES/S-Z/Smartie_on_the_Trip=-17.6/-26.6
 /GAMES/S-Z/Smash=-19.9/-28.7 -21.5/-30.1
@@ -4408,6 +4486,7 @@
 /GAMES/S-Z/System_65595_BASIC=-18.3/-25.9
 /GAMES/S-Z/T-Rex_64=-20.6/-31.3 -21.0/-30.6 -20.8/-31.8 -20.1/-32.7 -19.8/-28.1
 /GAMES/S-Z/T-Rex_64_Preview=-22.5/-31.9 -16.9/-28.6 -19.7/-30.8 -20.7/-30.6
+/GAMES/S-Z/TULT_64=-26.2/-36.7
 /GAMES/S-Z/Tag=-19.8/-35.9
 /GAMES/S-Z/Tag_Team_Wrestling=-22.8/-40.3 -23.2/-40.2 -19.9/-37.2 -21.0/-39.3
 /GAMES/S-Z/Take_Down=-20.7/-28.5 -23.3/-32.3 -21.0/-29.8
@@ -4441,12 +4520,14 @@
 /GAMES/S-Z/Thrust_II=-20.1/-29.4 -17.4/-28.2
 /GAMES/S-Z/Thunder_Blade=-21.6/-30.1 -19.8/-28.5
 /GAMES/S-Z/Tilt=-17.6/-26.2 -16.5/-26.4 -18.4/-27.2 -21.9/-31.7 -17.6/-28.0 -26.0/-38.6 -31.2/-41.1 -29.2/-41.3 -28.5/-41.0 -32.6/-39.5 -32.3/-38.8 -38.8/-49.5
+/GAMES/S-Z/Tiltrune=-15.8/-23.5 -16.1/-23.9 -13.9/-21.7
 /GAMES/S-Z/Time_Crystal_preview=-13.8/-23.8 -22.3/-31.6 -30.1/-39.2
 /GAMES/S-Z/Time_Puzzle=-16.3/-26.1 -16.2/-24.9 -16.5/-24.8 -20.3/-29.4
 /GAMES/S-Z/Time_Runner=-22.7/-33.8 -26.3/-42.4 -22.6/-36.5
 /GAMES/S-Z/Time_Tunnel=-25.4/-34.5 -24.6/-32.7 -26.1/-34.4 -25.2/-33.8 -25.4/-34.8 -28.2/-36.9
 /GAMES/S-Z/Time_Zero=-17.1/-27.5
 /GAMES/S-Z/Timezone=-18.4/-24.6
+/GAMES/S-Z/Titan_Fall=-17.3/-26.2
 /GAMES/S-Z/Titanic-The_Adventure_Begins=-20.8/-29.7
 /GAMES/S-Z/Titans=-26.6/-35.2
 /GAMES/S-Z/Toccata=-24.1/-31.3 -22.9/-30.1
@@ -4601,7 +4682,9 @@
 /GAMES/S-Z/Zenji=-17.8/-28.4 -20.3/-31.1 -19.8/-30.5 -19.4/-30.0
 /GAMES/S-Z/Zenon=-20.4/-33.0
 /GAMES/S-Z/Zero-X_preview=-16.3/-24.6
+/GAMES/S-Z/Zero_Polarity=-18.5/-27.7 -17.9/-25.6 -16.9/-23.2
 /GAMES/S-Z/Zeus_preview=-23.1/-34.1
+/GAMES/S-Z/Zezito_and_the_Lost_Stars=-20.2/-28.6 -18.3/-26.1 -20.8/-31.1
 /GAMES/S-Z/Zilch=-20.3/-29.4 -26.3/-39.3 -26.2/-38.9 -21.5/-34.0 -21.2/-34.6
 /GAMES/S-Z/Zilvervloot_BASIC=-25.7/-36.0
 /GAMES/S-Z/Zinj_Complex=-22.4/-32.1
@@ -4752,6 +4835,7 @@
 /MUSICIANS/0-9/2NY/2NY_01=-20.6/-32.8
 /MUSICIANS/0-9/2NY/Heavy-Beat=-16.4/-22.7
 /MUSICIANS/0-9/2NY/Plague_part_3=-19.4/-29.9
+/MUSICIANS/0-9/4-Mat/7_Voice_Demo=-17.6/-28.2
 /MUSICIANS/0-9/4-Mat/AY_Tester=-17.3/-25.5
 /MUSICIANS/0-9/4-Mat/All_in_the_Past=-18.5/-26.9
 /MUSICIANS/0-9/4-Mat/And_Again=-17.8/-26.6
@@ -4771,8 +4855,13 @@
 /MUSICIANS/0-9/4-Mat/Complete=-18.3/-25.9
 /MUSICIANS/0-9/4-Mat/Cosine_Theme=-16.4/-24.8
 /MUSICIANS/0-9/4-Mat/Cyberwing-Loader=-17.8/-26.1
+/MUSICIANS/0-9/4-Mat/Decline_FM=-18.2/-27.3
 /MUSICIANS/0-9/4-Mat/Elf_Caper=-18.9/-27.9 -18.9/-28.1
 /MUSICIANS/0-9/4-Mat/Empty_512_bytes=-20.2/-28.7
+/MUSICIANS/0-9/4-Mat/Endless_FM=-20.5/-28.0
+/MUSICIANS/0-9/4-Mat/FMSid_1_3_FM=-12.6/-20.2
+/MUSICIANS/0-9/4-Mat/FMSid_FM=-13.8/-21.7
+/MUSICIANS/0-9/4-Mat/FMX_Demo_FM=-16.0/-25.5
 /MUSICIANS/0-9/4-Mat/Femtotro_2=-20.5/-30.8
 /MUSICIANS/0-9/4-Mat/Filter=-17.0/-24.9
 /MUSICIANS/0-9/4-Mat/Final_Boss=-21.4/-30.0
@@ -5409,12 +5498,15 @@
 /MUSICIANS/A/Abynx/Hybris_Tribute=-14.3/-22.9 -16.9/-26.1
 /MUSICIANS/A/Abynx/International_Karate_RT=-13.3/-19.7
 /MUSICIANS/A/Abynx/Lightforce_Filter_Friendly=-16.4/-24.1
+/MUSICIANS/A/Abynx/Magazines_Pt_II=-17.8/-26.1
 /MUSICIANS/A/Abynx/Maple=-15.3/-22.1
 /MUSICIANS/A/Abynx/Pumpkin_Spice_NTSC=-15.8/-23.8
 /MUSICIANS/A/Abynx/Pumpkin_Spice_PAL=-16.4/-24.3
 /MUSICIANS/A/Abynx/Signals=-13.6/-22.4
+/MUSICIANS/A/Abynx/Sometimes=-16.7/-25.2
 /MUSICIANS/A/Abynx/SpaceFight=-13.8/-23.0 -14.9/-24.2
 /MUSICIANS/A/Abynx/Star_Snake=-17.4/-26.1
+/MUSICIANS/A/Abynx/Wavemotion=-15.6/-24.0
 /MUSICIANS/A/Abynx/Wizball_Hiscore_Remake=-20.6/-29.2
 /MUSICIANS/A/Abynx/Xmas25=-15.6/-23.2
 /MUSICIANS/A/Accused/Graffiti_part_1=-17.3/-27.5
@@ -5711,6 +5803,7 @@
 /MUSICIANS/A/Agemixer/Tarzan-lento=-26.7/-34.9
 /MUSICIANS/A/Agemixer/Tiny_Heart_In_Farct_remix=-19.9/-29.9
 /MUSICIANS/A/Agemixer/Tired_2_Love=-21.0/-30.4
+/MUSICIANS/A/Agemixer/TranceMission64=-21.7/-33.7
 /MUSICIANS/A/Agemixer/Triblet_One=-18.8/-28.3
 /MUSICIANS/A/Agemixer/Tropical_Seaside=-26.0/-35.8
 /MUSICIANS/A/Agemixer/Turbo_Flight=-22.5/-33.4
@@ -5720,6 +5813,7 @@
 /MUSICIANS/A/Agemixer/Vulcanus=-14.2/-23.4
 /MUSICIANS/A/Agemixer/Wader_2=-19.8/-29.2
 /MUSICIANS/A/Agemixer/Wader_Shores=-23.3/-32.7
+/MUSICIANS/A/Agemixer/What_Samples=-23.2/-32.9
 /MUSICIANS/A/Agemixer/Whats_This=-17.2/-25.0
 /MUSICIANS/A/Agemixer/Wild_Summer=-23.2/-33.1
 /MUSICIANS/A/Agemixer/X-Files_remix=-23.7/-34.2
@@ -6511,6 +6605,7 @@
 /MUSICIANS/A/AnnoyedArt1256/Frodigi-ish_Test_Toms_Diner=-22.4/-32.5
 /MUSICIANS/A/AnnoyedArt1256/Intromatic=-14.5/-23.7
 /MUSICIANS/A/AnnoyedArt1256/Mah_Tracker_Carillon_Cover_Test=-17.6/-26.2
+/MUSICIANS/A/AnnoyedArt1256/SID_Tracker_Migration=-15.0/-24.3
 /MUSICIANS/A/Ant1/Algae_tune_2=-21.7/-36.9
 /MUSICIANS/A/Ant1/Camelopard=-26.1/-46.0
 /MUSICIANS/A/Ant1/LVLLVLtro_tune_2=-21.7/-32.5
@@ -6617,6 +6712,8 @@
 /MUSICIANS/A/Apollyon/Still_Here=-15.8/-26.2
 /MUSICIANS/A/Apollyon/Tres_Horas=-16.4/-27.6
 /MUSICIANS/A/Apollyon/Valmis=-18.7/-29.3
+/MUSICIANS/A/Apollyon/Where_to_Go=-22.5/-33.5
+/MUSICIANS/A/Apollyon/Writers_Block=-18.2/-28.8
 /MUSICIANS/A/Apollyon/Yesteryears=-19.9/-28.3
 /MUSICIANS/A/Archmage/Arcade_Hustlers=-18.2/-29.0
 /MUSICIANS/A/Archmage/Crack_of_Dawn=-19.0/-28.4
@@ -8580,6 +8677,7 @@
 /MUSICIANS/B/Barracuda/Dreamy=-24.2/-34.4
 /MUSICIANS/B/Barracuda/Durum_and_Basta=-24.8/-33.9
 /MUSICIANS/B/Barracuda/Elon_Mush=-22.0/-32.7
+/MUSICIANS/B/Barracuda/Emergency=-25.9/-37.9
 /MUSICIANS/B/Barracuda/Enlightmentos=-24.1/-34.2
 /MUSICIANS/B/Barracuda/Epa_ahina=-19.3/-33.3
 /MUSICIANS/B/Barracuda/Even_Funk_Die=-26.5/-35.2
@@ -8766,6 +8864,7 @@
 /MUSICIANS/B/Bauernfeind_Andreas/Brektwon-The_Curse_of_the_Key=-17.3/-29.4
 /MUSICIANS/B/Bauernfeind_Andreas/Girlguard=-23.9/-34.0 -18.9/-29.8
 /MUSICIANS/B/Bauernfeind_Andreas/Jupple_Dust=-25.0/-42.7
+/MUSICIANS/B/Bauernfeind_Andreas/Rust_N_Steel_Reboot=-18.7/-28.8
 /MUSICIANS/B/Bauernfeind_Andreas/Underland=-20.8/-30.5 -19.4/-31.5
 /MUSICIANS/B/Bauernfeind_Andreas/Vault_of_Seraphim=-20.7/-29.8
 /MUSICIANS/B/Bauernfeind_Andreas/Wizerior=-16.0/-27.2
@@ -8998,6 +9097,7 @@
 /MUSICIANS/B/Bayliss_Richard/Biblet_Dance=-18.0/-28.9
 /MUSICIANS/B/Bayliss_Richard/Biblet_Land=-16.9/-28.6
 /MUSICIANS/B/Bayliss_Richard/Biblet_Techno=-20.0/-28.7
+/MUSICIANS/B/Bayliss_Richard/Big_Ball_Back_Breaker=-16.2/-24.9 -16.4/-25.7 -16.6/-25.0 -17.0/-26.9 -16.2/-26.4 -16.3/-25.1 -16.7/-26.5
 /MUSICIANS/B/Bayliss_Richard/Big_Gun_Loader=-16.2/-24.0
 /MUSICIANS/B/Bayliss_Richard/Big_Mech_Alpha=-16.5/-26.2
 /MUSICIANS/B/Bayliss_Richard/Binary_Zone=-20.3/-29.0
@@ -9040,6 +9140,7 @@
 /MUSICIANS/B/Bayliss_Richard/Border_Blast_3=-16.8/-24.4
 /MUSICIANS/B/Bayliss_Richard/Border_Blast_3_enhanced=-17.1/-25.5 -16.2/-27.4 -17.0/-25.4 -16.4/-24.5 -16.5/-23.8 -16.3/-24.8 -16.0/-23.7
 /MUSICIANS/B/Bayliss_Richard/Bottom=-17.0/-27.7
+/MUSICIANS/B/Bayliss_Richard/Bouncing_Bytes=-17.4/-25.6
 /MUSICIANS/B/Bayliss_Richard/Brain_Smasher=-16.3/-26.4
 /MUSICIANS/B/Bayliss_Richard/Break_the_Raster=-17.6/-25.3
 /MUSICIANS/B/Bayliss_Richard/Breakaway=-16.4/-25.6
@@ -9065,6 +9166,7 @@
 /MUSICIANS/B/Bayliss_Richard/Carribean_Trip=-18.0/-27.1
 /MUSICIANS/B/Bayliss_Richard/Cats_Can_Fly=-15.0/-24.5
 /MUSICIANS/B/Bayliss_Richard/Cauldron=-19.4/-28.9
+/MUSICIANS/B/Bayliss_Richard/Cavernario=-16.6/-25.5 -16.4/-25.2 -18.2/-27.2 -18.3/-27.8
 /MUSICIANS/B/Bayliss_Richard/Celebratory_Drink=-15.9/-23.8 -21.3/-30.7
 /MUSICIANS/B/Bayliss_Richard/Ceti_21=-17.2/-27.0
 /MUSICIANS/B/Bayliss_Richard/Ceti_22=-16.2/-24.3 -14.8/-23.3 -15.6/-24.0 -15.7/-23.7
@@ -9193,6 +9295,7 @@
 /MUSICIANS/B/Bayliss_Richard/Disconnected=-19.0/-28.2
 /MUSICIANS/B/Bayliss_Richard/Discovery_Trip=-15.8/-23.6
 /MUSICIANS/B/Bayliss_Richard/Disko_Time=-17.2/-28.0
+/MUSICIANS/B/Bayliss_Richard/Distant_Dimension=-18.1/-26.7
 /MUSICIANS/B/Bayliss_Richard/Division_by_Zero=-17.0/-27.4
 /MUSICIANS/B/Bayliss_Richard/Dodos_Deep_Doo-Doo=-16.7/-28.1 -16.8/-27.0 -18.6/-28.1 -17.0/-29.2 -20.6/-30.0
 /MUSICIANS/B/Bayliss_Richard/Dogstar=-13.8/-25.1
@@ -9325,6 +9428,7 @@
 /MUSICIANS/B/Bayliss_Richard/Friendship_2001=-19.3/-28.0
 /MUSICIANS/B/Bayliss_Richard/Friendship_Designs_Intro=-17.7/-27.8
 /MUSICIANS/B/Bayliss_Richard/Frisbee=-16.4/-27.5
+/MUSICIANS/B/Bayliss_Richard/Froggetts_Run=-17.8/-26.1
 /MUSICIANS/B/Bayliss_Richard/Froggy_Goes_Splat=-18.6/-27.8
 /MUSICIANS/B/Bayliss_Richard/Frontier=-16.1/-22.9
 /MUSICIANS/B/Bayliss_Richard/Frontpage_18_Remix=-18.4/-27.1
@@ -9382,6 +9486,7 @@
 /MUSICIANS/B/Bayliss_Richard/Great_Escape_V2=-19.5/-27.8
 /MUSICIANS/B/Bayliss_Richard/Great_Giana_Sisters_Castle_Remix=-19.5/-28.0
 /MUSICIANS/B/Bayliss_Richard/Green_Beret_Dance_Mix=-16.8/-26.0
+/MUSICIANS/B/Bayliss_Richard/Green_Demo_tune_5=-15.6/-23.8
 /MUSICIANS/B/Bayliss_Richard/Grid_Zone=-16.9/-25.6 -16.1/-25.0 -23.8/-34.5 -27.2/-38.7 -29.1/-36.5 -18.6/-30.5 -22.8/-33.7 -16.9/-28.9
 /MUSICIANS/B/Bayliss_Richard/Grid_Zone_Remix=-15.9/-24.0 -16.1/-24.3 -16.2/-25.2 -19.8/-30.0 -23.9/-30.8 -29.5/-38.0 -16.3/-24.9 -23.9/-36.7
 /MUSICIANS/B/Bayliss_Richard/Grid_Zone_Remix_loader=-17.2/-26.1
@@ -9409,6 +9514,7 @@
 /MUSICIANS/B/Bayliss_Richard/Hi-Score_Harmony=-19.7/-27.6
 /MUSICIANS/B/Bayliss_Richard/Hidden_Heart=-15.3/-25.3
 /MUSICIANS/B/Bayliss_Richard/Hidden_Planet=-15.9/-24.5
+/MUSICIANS/B/Bayliss_Richard/High_Pointed_Star=-16.9/-25.7
 /MUSICIANS/B/Bayliss_Richard/High_Speed=-17.9/-27.8
 /MUSICIANS/B/Bayliss_Richard/High_Voltage_Trance=-18.9/-26.8
 /MUSICIANS/B/Bayliss_Richard/Highest_Fall=-16.7/-25.4
@@ -9418,6 +9524,7 @@
 /MUSICIANS/B/Bayliss_Richard/Hit_That_Bass=-17.5/-28.2
 /MUSICIANS/B/Bayliss_Richard/Hit_and_Run=-17.6/-26.2
 /MUSICIANS/B/Bayliss_Richard/Hitsong_Remix=-18.2/-26.6
+/MUSICIANS/B/Bayliss_Richard/Holcan_Game_Tune=-17.3/-26.4
 /MUSICIANS/B/Bayliss_Richard/Honesty_and_Love=-17.8/-27.9
 /MUSICIANS/B/Bayliss_Richard/Honey_Bee_loader=-19.4/-26.2
 /MUSICIANS/B/Bayliss_Richard/Horizon=-17.1/-25.9
@@ -9488,6 +9595,7 @@
 /MUSICIANS/B/Bayliss_Richard/Jihad=-18.2/-28.4 -17.1/-29.5 -17.8/-29.5
 /MUSICIANS/B/Bayliss_Richard/Jingle_Bells=-16.3/-26.0
 /MUSICIANS/B/Bayliss_Richard/Jingle_Bells_v2=-18.8/-28.5
+/MUSICIANS/B/Bayliss_Richard/Jingle_for_SWO_36=-17.6/-27.2
 /MUSICIANS/B/Bayliss_Richard/Joystick_Port_2=-16.5/-25.8 -19.7/-28.7
 /MUSICIANS/B/Bayliss_Richard/Just_Another_Hazy_Summer=-17.1/-25.0
 /MUSICIANS/B/Bayliss_Richard/Just_Like_to_Fart=-17.3/-27.8 -16.4/-25.7
@@ -9499,6 +9607,7 @@
 /MUSICIANS/B/Bayliss_Richard/Kill_Hill-The_Game=-16.7/-25.5
 /MUSICIANS/B/Bayliss_Richard/Killer_Saucers=-16.6/-25.9 -16.3/-24.2
 /MUSICIANS/B/Bayliss_Richard/Killer_Virus_Trance_2020=-18.7/-29.8
+/MUSICIANS/B/Bayliss_Richard/Kinetika=-22.0/-30.4
 /MUSICIANS/B/Bayliss_Richard/Knightshift=-16.1/-24.7 -15.7/-24.3 -16.4/-27.5 -16.4/-30.7
 /MUSICIANS/B/Bayliss_Richard/Koala_2_Frame_Picture=-20.4/-29.8
 /MUSICIANS/B/Bayliss_Richard/Koma=-20.0/-30.3 -19.3/-29.6
@@ -9614,11 +9723,13 @@
 /MUSICIANS/B/Bayliss_Richard/Moodswings=-18.4/-29.3
 /MUSICIANS/B/Bayliss_Richard/Moon_Madness=-19.6/-29.0
 /MUSICIANS/B/Bayliss_Richard/Moon_Madness-Episode_II=-16.1/-25.0
+/MUSICIANS/B/Bayliss_Richard/Moon_Skimmer=-16.9/-26.0
 /MUSICIANS/B/Bayliss_Richard/Moon_Strike=-15.3/-24.5
 /MUSICIANS/B/Bayliss_Richard/More_Gray=-16.2/-25.4
 /MUSICIANS/B/Bayliss_Richard/More_Please=-16.1/-26.6
 /MUSICIANS/B/Bayliss_Richard/More_and_More=-14.7/-22.4
 /MUSICIANS/B/Bayliss_Richard/Motorway_Crash=-17.4/-26.2
+/MUSICIANS/B/Bayliss_Richard/Munchy_Worm=-20.8/-28.3
 /MUSICIANS/B/Bayliss_Richard/Music_43=-16.9/-26.5
 /MUSICIANS/B/Bayliss_Richard/Music_Match_2-The_Revenge=-16.9/-25.9 -18.4/-27.6 -19.1/-28.0 -15.9/-23.9
 /MUSICIANS/B/Bayliss_Richard/Music_Match_3=-20.6/-30.0 -18.1/-28.1 -17.7/-24.7
@@ -9843,6 +9954,7 @@
 /MUSICIANS/B/Bayliss_Richard/Rockit=-17.3/-26.5 -19.5/-32.2 -18.7/-30.5
 /MUSICIANS/B/Bayliss_Richard/Rogue_Ninja=-17.2/-26.1 -19.5/-28.1
 /MUSICIANS/B/Bayliss_Richard/Rolling_On=-17.6/-28.5
+/MUSICIANS/B/Bayliss_Richard/Rotor_Repeat=-19.8/-28.2 -20.3/-28.5 -17.0/-26.1 -19.9/-28.2 -17.4/-27.6 -16.6/-24.6 -15.7/-23.8
 /MUSICIANS/B/Bayliss_Richard/Rudolph_Jazz=-17.5/-26.6
 /MUSICIANS/B/Bayliss_Richard/Run_Demon_Run=-15.4/-25.2 -15.4/-23.8 -15.4/-24.1 -14.9/-23.9
 /MUSICIANS/B/Bayliss_Richard/Run_and_Gun=-16.2/-24.9
@@ -9862,6 +9974,7 @@
 /MUSICIANS/B/Bayliss_Richard/Scene_Invasion=-18.1/-25.9
 /MUSICIANS/B/Bayliss_Richard/Scene_World_35_Fanfare=-16.0/-24.7
 /MUSICIANS/B/Bayliss_Richard/Scene_World_35_Intro=-15.7/-25.4
+/MUSICIANS/B/Bayliss_Richard/Scene_World_36_Intro=-15.9/-24.5
 /MUSICIANS/B/Bayliss_Richard/Sceptre=-17.6/-27.0
 /MUSICIANS/B/Bayliss_Richard/Scoff=-17.4/-26.1
 /MUSICIANS/B/Bayliss_Richard/Scorched_Like_an_Intro=-16.2/-24.9
@@ -9969,6 +10082,7 @@
 /MUSICIANS/B/Bayliss_Richard/Star_Mig=-15.1/-25.9
 /MUSICIANS/B/Bayliss_Richard/Star_Phoenix=-18.6/-27.4
 /MUSICIANS/B/Bayliss_Richard/Star_Signal=-16.2/-24.2
+/MUSICIANS/B/Bayliss_Richard/Star_Skimmer=-14.7/-23.7 -15.0/-24.2 -14.8/-23.6 -15.1/-23.9 -14.7/-23.5 -15.9/-26.2 -15.7/-25.4
 /MUSICIANS/B/Bayliss_Richard/Star_Toast=-15.7/-24.3
 /MUSICIANS/B/Bayliss_Richard/Star_Wars_Dance_Mix=-16.1/-24.9
 /MUSICIANS/B/Bayliss_Richard/Starfysh=-15.1/-23.7 -17.3/-26.2 -17.1/-25.5 -16.1/-25.3 -17.6/-27.3 -16.7/-26.5
@@ -9985,6 +10099,7 @@
 /MUSICIANS/B/Bayliss_Richard/Strike_Team_Delta=-17.9/-25.5 -17.8/-26.4 -18.5/-26.3 -18.2/-26.6 -18.1/-25.8
 /MUSICIANS/B/Bayliss_Richard/Strip_Darts=-20.6/-29.5 -27.2/-36.4 -20.6/-34.4
 /MUSICIANS/B/Bayliss_Richard/Strobestorm=-17.0/-25.9
+/MUSICIANS/B/Bayliss_Richard/Stylish_FLD_Intro=-17.2/-25.6
 /MUSICIANS/B/Bayliss_Richard/Sub_Duel=-16.7/-24.8 -17.1/-26.0 -16.7/-25.5 -17.8/-27.1 -16.9/-26.2 -16.4/-26.5
 /MUSICIANS/B/Bayliss_Richard/Sub_Hunter_preview=-16.8/-26.2 -17.0/-25.7
 /MUSICIANS/B/Bayliss_Richard/Sub_Hunter_prototype=-20.0/-28.4
@@ -10021,6 +10136,7 @@
 /MUSICIANS/B/Bayliss_Richard/TND_Intro_2009=-18.5/-28.0
 /MUSICIANS/B/Bayliss_Richard/TND_Intro_2017_v2=-16.8/-26.5
 /MUSICIANS/B/Bayliss_Richard/TND_Intro_2020=-17.2/-25.8
+/MUSICIANS/B/Bayliss_Richard/TND_Intro_2026=-22.7/-33.4 -24.4/-35.0 -21.1/-28.2
 /MUSICIANS/B/Bayliss_Richard/TND_Loader_2013=-17.7/-27.8 -18.1/-27.7
 /MUSICIANS/B/Bayliss_Richard/TND_Loader_2020=-17.2/-25.6
 /MUSICIANS/B/Bayliss_Richard/TND_Loader_V3=-16.1/-25.7
@@ -10049,7 +10165,7 @@
 /MUSICIANS/B/Bayliss_Richard/Tea_Please=-17.2/-26.0
 /MUSICIANS/B/Bayliss_Richard/Tears=-18.3/-27.2
 /MUSICIANS/B/Bayliss_Richard/Tears_for_Fears=-17.8/-28.1
-/MUSICIANS/B/Bayliss_Richard/Tech_Melody=-17.3/-26.7
+/MUSICIANS/B/Bayliss_Richard/Tech_Melody=-17.3/-26.7 -20.1/-28.0 -18.8/-29.8
 /MUSICIANS/B/Bayliss_Richard/Technix=-18.2/-26.5
 /MUSICIANS/B/Bayliss_Richard/Techno-Matic=-19.4/-30.5
 /MUSICIANS/B/Bayliss_Richard/Techno_2=-16.9/-28.1
@@ -10891,7 +11007,7 @@
 /MUSICIANS/B/Bjerregaard_Johannes/Spacegame_Music=-14.7/-22.6
 /MUSICIANS/B/Bjerregaard_Johannes/Special_Agent=-16.5/-23.7 -14.0/-24.7 -24.7/-34.0 -14.0/-26.6 -20.6/-30.6 -23.1/-32.2 -19.0/-24.9 -28.4/-37.2 -23.1/-33.0
 /MUSICIANS/B/Bjerregaard_Johannes/Spy_vs_Spy_III=-15.2/-23.4
-/MUSICIANS/B/Bjerregaard_Johannes/Stormlord=-23.7/-33.2 -19.4/-28.0 -20.1/-28.0 -25.5/-35.5 -22.9/-32.2
+/MUSICIANS/B/Bjerregaard_Johannes/Stormlord=-25.2/-34.3 -19.4/-28.0 -20.1/-28.0 -25.5/-35.5 -22.9/-32.2
 /MUSICIANS/B/Bjerregaard_Johannes/Stormlord_V2=-17.5/-26.9
 /MUSICIANS/B/Bjerregaard_Johannes/Street_Cred_Boxing=-18.9/-27.6 -18.4/-27.8
 /MUSICIANS/B/Bjerregaard_Johannes/Sweet=-19.1/-27.8
@@ -11358,6 +11474,7 @@
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/N0s_Intro_83=-17.5/-26.1
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/N0s_Intro_84=-17.9/-26.2
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/N0s_Intro_85=-15.9/-24.6
+/MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/N0s_Intro_86=-16.4/-24.8
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/N0s_TapeCart_Intro=-24.1/-31.7
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Napalm=-19.0/-30.2
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Nasty_Hombre=-20.7/-29.6
@@ -12283,6 +12400,7 @@
 /MUSICIANS/B/Boased/Bunnybop=-18.5/-29.1
 /MUSICIANS/B/Boased/Forever_Revisited=-20.0/-30.5
 /MUSICIANS/B/Bobbi_Towers/Adio_Kerida=-23.7/-32.1
+/MUSICIANS/B/Bobbi_Towers/Bach_Chaconne=-20.2/-29.0
 /MUSICIANS/B/Bobbi_Towers/Beethoven_Piano_Sonata_No_1=-22.2/-30.5
 /MUSICIANS/B/Bobbi_Towers/Beggin=-19.4/-31.2
 /MUSICIANS/B/Bobbi_Towers/Breathe_into_the_Night=-22.8/-33.1
@@ -12660,7 +12778,7 @@
 /MUSICIANS/B/Brandt_Georg/Werner-Mach_hin=-16.6/-28.0 -14.0/-95.0 -14.0/-95.0 -14.0/-95.0 -14.0/-95.0 -40.8/-50.7 -19.1/-32.9 -20.5/-30.3 -14.0/-95.0 -14.0/-95.0 -46.6/-71.0 -55.4/-74.5 -53.7/-79.2 -14.0/-95.0 -37.3/-46.0 -39.0/-44.2 -14.0/-95.0 -53.6/-66.8 -53.0/-66.0 -31.1/-42.7 -36.4/-49.8 -14.0/-95.0 -14.0/-95.0 -49.3/-61.4 -14.0/-95.0 -27.5/-35.3 -14.0/-95.0 -42.8/-49.3 -53.4/-69.2 -21.8/-31.5 -50.2/-62.4 -29.5/-36.4 -31.5/-39.1 -14.0/-95.0 -19.1/-27.6
 /MUSICIANS/B/Brennan_Neil/Asterix_and_the_Magic_Cauldron=-16.7/-25.9 -19.6/-28.5 -18.8/-27.3 -18.8/-26.9
 /MUSICIANS/B/Brennan_Neil/Bazooka_Bill=-17.2/-25.0 -17.1/-24.5 -21.4/-31.1
-/MUSICIANS/B/Brennan_Neil/Bedlam=-16.8/-25.5
+/MUSICIANS/B/Brennan_Neil/Bedlam=-22.6/-30.9 -35.2/-40.9 -24.4/-43.3 -25.3/-33.5 -25.5/-30.2 -20.6/-28.5 -14.0/-95.0 -23.1/-27.8 -26.2/-36.3 -25.8/-39.6 -18.8/-23.9 -32.3/-42.5 -26.7/-37.4 -31.0/-36.7 -29.3/-41.4 -14.0/-26.8 -14.0/-39.2 -19.3/-26.9 -16.9/-25.5
 /MUSICIANS/B/Brennan_Neil/Bop_n_Rumble=-18.5/-28.4 -18.3/-28.1 -18.7/-28.5 -18.6/-28.6 -18.2/-27.8 -18.6/-28.4 -18.5/-28.3 -18.7/-28.4 -18.7/-28.3 -19.4/-29.2 -18.7/-28.7 -18.1/-27.8 -18.7/-28.5 -18.1/-27.8 -18.9/-28.8 -18.8/-28.6 -18.9/-28.7 -18.5/-27.9 -18.5/-27.9 -22.3/-30.1 -18.3/-28.0 -18.9/-28.5 -18.7/-28.3
 /MUSICIANS/B/Brennan_Neil/Castle_of_Terror=-22.2/-33.7 -18.3/-27.8 -15.2/-25.2 -17.9/-30.0 -16.9/-30.4 -15.5/-24.6 -13.2/-21.5 -21.0/-31.5
 /MUSICIANS/B/Brennan_Neil/Doc_the_Destroyer=-21.3/-29.2
@@ -12919,6 +13037,7 @@
 /MUSICIANS/B/Brizz/Short_House=-22.2/-34.3
 /MUSICIANS/B/Brizz/Snyderdome_note=-21.4/-31.1
 /MUSICIANS/B/Brizz/Sonic_Impression=-22.9/-34.7
+/MUSICIANS/B/Brizz/Statisticum_002=-21.5/-33.6
 /MUSICIANS/B/Brizz/Think_Why=-20.2/-29.5
 /MUSICIANS/B/Brizz/Threestone=-21.9/-31.7
 /MUSICIANS/B/Brizz/Tune_for_Da_Capo=-17.5/-28.3
@@ -13595,6 +13714,7 @@
 /MUSICIANS/C/Cadaver/Soldiers_of_Satan=-18.8/-29.0
 /MUSICIANS/C/Cadaver/Space_Metroidvania_83=-18.1/-27.3
 /MUSICIANS/C/Cadaver/Steel_Ranger=-19.8/-28.3 -20.1/-28.7 -19.8/-28.6 -18.8/-27.2 -20.4/-29.4 -21.0/-30.2 -19.5/-28.3 -18.7/-26.9 -20.6/-28.8 -20.6/-29.3 -19.6/-27.6 -20.4/-29.3 -18.2/-27.6 -20.5/-31.0 -20.5/-28.8 -20.4/-30.2 -21.4/-31.4 -20.0/-31.9 -20.4/-29.2 -23.1/-35.6 -19.5/-28.7 -19.1/-28.6 -19.9/-30.3 -20.0/-28.6 -21.0/-32.1 -19.8/-29.1
+/MUSICIANS/C/Cadaver/Steel_Ranger_2=-19.0/-28.7 -17.0/-26.2 -18.6/-27.8 -19.1/-28.4 -20.1/-29.0 -19.7/-30.0 -20.4/-29.9 -19.2/-28.2 -19.1/-28.1 -18.8/-29.6 -17.8/-27.4 -18.3/-27.8 -18.1/-27.4 -18.6/-27.2 -18.8/-27.7 -20.2/-29.0 -20.7/-30.5 -20.0/-29.3 -19.1/-28.5 -19.7/-28.7 -19.3/-28.6 -18.8/-28.3 -17.9/-27.1 -17.0/-26.5 -16.9/-26.2 -18.4/-27.8 -18.0/-27.0
 /MUSICIANS/C/Cadaver/Stereotest_2SID=-18.4/-28.5
 /MUSICIANS/C/Cadaver/Storming_Through_Pink_Clouds=-19.2/-28.3
 /MUSICIANS/C/Cadaver/Tarantula=-19.2/-28.1
@@ -13918,6 +14038,7 @@
 /MUSICIANS/C/Cerror/Sunstreak=-23.6/-36.0
 /MUSICIANS/C/Cerror/Superchip2_plus_xtra=-18.0/-25.9 -18.9/-27.1
 /MUSICIANS/C/Cerror/Xmas_Sux=-18.3/-26.5
+/MUSICIANS/C/Chabee/8bit_Tales=-16.1/-24.3
 /MUSICIANS/C/Chabee/Angry_Birds=-16.6/-25.0
 /MUSICIANS/C/Chabee/Delicious_Pudding=-16.8/-25.2
 /MUSICIANS/C/Chabee/Electric_Raindrops=-18.3/-26.8
@@ -13967,6 +14088,9 @@
 /MUSICIANS/C/Charnetski_Joseph/Silver_Bells_BASIC=-25.9/-32.7
 /MUSICIANS/C/Charnetski_Joseph/White_Christmas_BASIC=-23.6/-28.6
 /MUSICIANS/C/Charnetski_Joseph/Winter_Wonderland_BASIC=-23.9/-30.1
+/MUSICIANS/C/Chavez/R2D2_Phone_Home=-26.5/-39.2
+/MUSICIANS/C/Chavez/Slits_tune_1=-19.9/-36.6
+/MUSICIANS/C/Chavez/Slits_tune_2=-21.2/-37.4
 /MUSICIANS/C/Chesser/Blaz-On_GFX_Collection=-18.8/-27.6
 /MUSICIANS/C/Chesser/Blaz-On_GFX_Collection_credits=-29.1/-41.3
 /MUSICIANS/C/Chesser/Blaz-On_GFX_Collection_note=-25.2/-34.6
@@ -14014,6 +14138,7 @@
 /MUSICIANS/C/Chiummo_Aldo/Planet_Golf=-17.3/-25.4 -18.1/-26.7 -17.8/-25.7 -18.4/-25.9 -18.8/-25.6 -18.6/-26.9 -19.2/-26.2 -14.8/-23.1 -15.6/-23.1 -19.1/-33.0
 /MUSICIANS/C/Chiummo_Aldo/Planet_Golf_preview=-18.1/-26.7 -17.8/-25.7
 /MUSICIANS/C/Chiummo_Aldo/Re-Alienator=-20.8/-29.0
+/MUSICIANS/C/Chiummo_Aldo/Roc_n_Rope=-20.6/-29.6 -19.8/-29.6 -18.7/-27.9 -19.2/-30.1 -17.7/-27.1 -15.7/-25.7 -17.3/-25.6 -13.4/-23.7
 /MUSICIANS/C/Chiummo_Aldo/Rocky_Memphis_Preview_2_intro=-19.0/-26.1
 /MUSICIANS/C/Chiummo_Aldo/SNK_vs_CAPCOM_V2-Part_1=-16.6/-24.0 -16.9/-25.9 -17.1/-24.2 -16.5/-24.8 -21.1/-29.9 -18.9/-28.4 -18.0/-27.6 -19.0/-27.0 -18.3/-26.3 -20.2/-29.4 -19.0/-26.8 -15.6/-25.5 -18.8/-29.2 -17.7/-25.0 -18.4/-28.3 -16.4/-25.3
 /MUSICIANS/C/Chiummo_Aldo/SNK_vs_CAPCOM_V2-Part_2=-18.9/-28.8 -20.7/-29.0 -19.7/-28.4 -19.3/-30.0 -19.2/-27.7 -16.4/-25.0 -19.0/-30.5 -20.3/-27.5 -18.6/-27.9 -21.5/-27.9 -15.6/-24.0 -17.7/-26.6
@@ -14044,6 +14169,7 @@
 /MUSICIANS/C/Chiummo_Gaetano/Dreamworld=-18.4/-27.2
 /MUSICIANS/C/Chiummo_Gaetano/Edelin_Tales_Theme_3SID=-19.0/-26.8
 /MUSICIANS/C/Chiummo_Gaetano/Enchanted_Forest_3SID=-20.4/-27.4
+/MUSICIANS/C/Chiummo_Gaetano/Escape_from_Callisto=-18.8/-26.1 -20.5/-31.6 -20.1/-29.0 -20.5/-31.3
 /MUSICIANS/C/Chiummo_Gaetano/Filtered_Feelings=-17.1/-26.1
 /MUSICIANS/C/Chiummo_Gaetano/Flappy_Night=-22.0/-29.1
 /MUSICIANS/C/Chiummo_Gaetano/Happy_New_Wave_3SID=-20.0/-28.9
@@ -14167,6 +14293,7 @@
 /MUSICIANS/C/Chris-Do/Pippi_Langstrumpf=-18.7/-26.0
 /MUSICIANS/C/Chris-Do/Spring_64=-15.6/-23.3
 /MUSICIANS/C/Chris-Do/Techyes_No_2=-18.9/-25.7
+/MUSICIANS/C/Chris-Do/Thunder_in_Paradise_end=-19.5/-27.3
 /MUSICIANS/C/Chris-Do/Tom_and_Jerry=-18.5/-25.9
 /MUSICIANS/C/Chris-Do/Wonderful_64days_hard_edit=-16.6/-24.8
 /MUSICIANS/C/Chris-Do/Wonderful_Dream=-17.9/-26.6
@@ -14509,9 +14636,12 @@
 /MUSICIANS/C/Codex/H0yspenning_part_3=-17.2/-25.7
 /MUSICIANS/C/Codex/Ready_for_Destruction_2=-16.0/-22.8
 /MUSICIANS/C/Codex/Telephone=-18.4/-26.6
+/MUSICIANS/C/Codey/America_250=-20.8/-31.3
 /MUSICIANS/C/Codey/Codeys_Tune=-18.3/-28.0
 /MUSICIANS/C/Codey/Neon_Intro=-24.7/-34.2
 /MUSICIANS/C/Codey/Paper_Toss=-22.6/-30.7
+/MUSICIANS/C/Codey/Pumpkin_Pie_NTSC=-20.1/-28.9
+/MUSICIANS/C/Codey/Pumpkin_Pie_PAL=-20.4/-29.1
 /MUSICIANS/C/Codey/Summer_Breeze=-21.4/-28.5
 /MUSICIANS/C/Coelus_Bart/Acorn-Tree=-21.0/-28.8
 /MUSICIANS/C/Coelus_Bart/Acorn_01=-19.0/-30.5
@@ -14955,6 +15085,7 @@
 /MUSICIANS/C/Connolly_Sean/Ninja_Rabbits=-16.1/-25.1 -17.4/-27.4
 /MUSICIANS/C/Connolly_Sean/Noisy_Pillars=-14.8/-22.7
 /MUSICIANS/C/Connolly_Sean/Nuts_n_Bolts=-14.3/-22.2
+/MUSICIANS/C/Connolly_Sean/OutRun_PETSCII=-16.5/-23.9 -18.9/-26.7 -18.1/-26.8 -18.3/-26.2 -23.5/-28.5 -20.7/-29.1
 /MUSICIANS/C/Connolly_Sean/Outer_Space=-16.1/-25.1
 /MUSICIANS/C/Connolly_Sean/Oxygene_4=-17.8/-26.2
 /MUSICIANS/C/Connolly_Sean/Paradigm=-17.4/-26.4
@@ -15145,6 +15276,9 @@
 /MUSICIANS/C/Cosowi/Wild_Child=-20.6/-27.2
 /MUSICIANS/C/Cosowi/World_Wide_Message_Tribe=-19.9/-30.5
 /MUSICIANS/C/Cosowi/World_Wide_Message_Tribe_remix=-20.2/-31.2
+/MUSICIANS/C/Covitz_Frank/Maxs_Hammer=-19.0/-28.6
+/MUSICIANS/C/Covitz_Frank/Sinfonia_1=-21.0/-29.6
+/MUSICIANS/C/Covitz_Frank/Sinfonia_2=-20.3/-29.3
 /MUSICIANS/C/Cox_Chris/A_Fistful_of_Bucks=-18.0/-28.0 -17.8/-27.9 -18.2/-28.2
 /MUSICIANS/C/Cox_Chris/Aquanaut=-17.8/-28.0 -20.5/-29.5
 /MUSICIANS/C/Cox_Chris/Burger_Time=-20.6/-29.3
@@ -15182,6 +15316,9 @@
 /MUSICIANS/C/Crabtree_Ian/Total_Eclipse=-14.4/-21.9
 /MUSICIANS/C/Crabtree_Ian/Warhawk_Music=-12.8/-19.0
 /MUSICIANS/C/Crabtree_Ian/Youre_Next=-12.6/-19.1 -13.6/-20.9 -12.7/-18.7
+/MUSICIANS/C/Crain/Flappity=-23.5/-32.3
+/MUSICIANS/C/Crain/Gravity_Snake=-22.0/-30.1 -24.3/-33.4
+/MUSICIANS/C/Crain/Nicos_Run=-20.8/-29.9
 /MUSICIANS/C/Cranksy/I_Dont_Know_What_I_Am_Doing=-18.6/-28.7
 /MUSICIANS/C/Cranksy/Maximus=-20.7/-30.2
 /MUSICIANS/C/Cranksy/Zerodust=-19.1/-30.0
@@ -15290,7 +15427,9 @@
 /MUSICIANS/C/Criminal/Seek_and_Destroy=-18.0/-26.7
 /MUSICIANS/C/Criminal/Turn_It_Up=-17.2/-27.6
 /MUSICIANS/C/Crisps/Ball_and_Chain=-19.2/-28.4 -17.4/-25.8 -16.6/-25.0 -16.5/-26.4 -17.0/-27.9 -19.2/-26.1
+/MUSICIANS/C/Crisps/Beltrunner=-18.2/-24.3 -21.9/-29.9 -13.8/-23.4 -18.8/-28.7 -15.7/-22.4 -16.5/-24.9 -17.9/-24.3
 /MUSICIANS/C/Crisps/Broken_Altars=-21.1/-30.1 -20.5/-29.0 -20.8/-30.6 -22.5/-30.9 -22.5/-34.5
+/MUSICIANS/C/Crisps/Comchinko=-16.5/-24.1
 /MUSICIANS/C/Crisps/Corescape=-16.6/-24.2 -16.9/-26.5 -17.5/-27.4 -15.8/-25.6 -16.7/-26.4 -21.9/-36.3 -15.7/-25.3
 /MUSICIANS/C/Crisps/Metal_Mayhem=-16.3/-24.5 -17.0/-25.5 -16.9/-26.1 -18.5/-28.1 -16.3/-24.3 -16.8/-25.8
 /MUSICIANS/C/Crisps/Mineshaft_Gap=-17.0/-29.4 -21.9/-27.0 -16.5/-28.5 -15.8/-28.4 -18.0/-29.6
@@ -15414,6 +15553,7 @@
 /MUSICIANS/C/Cross_Saul/Let_It_Slide=-24.8/-32.2
 /MUSICIANS/C/Cross_Saul/Little_Guy_SID_Cover=-26.5/-36.6
 /MUSICIANS/C/Cross_Saul/Magnetic_Fields_2=-22.5/-31.2 -21.7/-29.9
+/MUSICIANS/C/Cross_Saul/Mappy=-24.8/-35.1 -24.7/-34.2 -23.2/-32.7 -24.1/-36.1 -24.5/-35.4 -25.6/-35.9 -24.7/-35.9 -25.9/-35.4 -25.2/-35.9 -23.9/-35.1 -25.9/-37.8 -23.4/-34.3
 /MUSICIANS/C/Cross_Saul/Marble_Machine=-26.7/-35.2
 /MUSICIANS/C/Cross_Saul/Mid_83=-20.9/-32.1
 /MUSICIANS/C/Cross_Saul/Mid_83_V2=-22.9/-34.9
@@ -15429,6 +15569,7 @@
 /MUSICIANS/C/Cross_Saul/Platman=-22.6/-31.1 -24.3/-32.1 -21.4/-28.2
 /MUSICIANS/C/Cross_Saul/Platman_Worlds=-22.6/-31.0 -24.2/-31.9 -21.3/-27.9 -25.7/-32.3 -25.6/-36.8 -24.8/-32.0 -24.9/-33.0 -21.2/-29.5 -23.6/-32.2
 /MUSICIANS/C/Cross_Saul/Politicemon_2016_OST=-21.2/-27.4 -22.2/-28.5 -22.0/-29.5 -25.3/-34.4 -23.5/-31.5 -23.8/-32.9 -21.2/-27.9 -21.2/-27.7 -23.0/-31.0 -21.0/-30.6 -21.9/-30.8 -25.4/-32.8 -21.4/-26.7 -23.4/-30.4 -22.0/-28.1 -21.7/-28.6 -23.3/-31.1 -21.1/-26.7 -22.0/-27.8 -23.5/-30.3 -24.4/-31.3
+/MUSICIANS/C/Cross_Saul/Pressure_Cooker=-20.0/-26.1 -21.5/-27.8 -21.4/-27.7 -18.7/-25.4 -18.5/-25.8
 /MUSICIANS/C/Cross_Saul/Princess=-31.1/-37.9
 /MUSICIANS/C/Cross_Saul/Quad=-26.0/-35.8
 /MUSICIANS/C/Cross_Saul/Quad_2=-23.1/-30.3 -22.7/-31.3
@@ -15485,6 +15626,7 @@
 /MUSICIANS/C/Cross_Saul/Tyrians_Towers=-22.1/-30.6 -24.2/-33.2 -24.7/-32.8 -25.0/-34.1 -25.1/-40.2 -23.1/-31.1 -25.3/-35.1 -24.9/-35.0 -23.9/-33.2 -23.1/-34.7 -25.5/-35.2 -22.9/-32.0 -21.8/-30.0
 /MUSICIANS/C/Cross_Saul/Unshine=-24.8/-32.7
 /MUSICIANS/C/Cross_Saul/Unstable_92_Seconds_Loop=-27.3/-36.8
+/MUSICIANS/C/Cross_Saul/Van_Helsing=-28.3/-37.1 -26.8/-37.3 -25.1/-36.1 -26.4/-34.9 -30.2/-43.2 -34.1/-45.8 -33.2/-53.1
 /MUSICIANS/C/Cross_Saul/Vandalismic=-22.2/-31.0
 /MUSICIANS/C/Cross_Saul/Vandalistic=-23.6/-32.2
 /MUSICIANS/C/Cross_Saul/Very_Very_Twang=-24.8/-33.7
@@ -16097,12 +16239,15 @@
 /MUSICIANS/D/DJ_Space/Conformer=-17.0/-26.8 -19.4/-29.0 -18.0/-27.5 -17.5/-27.7 -20.2/-29.7 -14.0/-95.0 -14.0/-95.0 -20.7/-26.5 -24.1/-34.5 -24.4/-31.6 -25.9/-34.4 -23.7/-35.7 -23.5/-31.3 -24.3/-39.2 -24.8/-44.8 -14.0/-95.0 -25.3/-37.5 -14.0/-95.0 -14.0/-95.0 -26.5/-34.5 -14.0/-95.0 -14.0/-95.0 -14.0/-95.0
 /MUSICIANS/D/DJ_Space/Contra_Jungle_Theme=-15.5/-24.2
 /MUSICIANS/D/DJ_Space/Daisys_Nightmare=-18.7/-29.5
+/MUSICIANS/D/DJ_Space/Dancing_with_Ghosts_2SID=-19.6/-29.9
 /MUSICIANS/D/DJ_Space/Deadpool=-18.7/-28.7
 /MUSICIANS/D/DJ_Space/DooM_Medley=-18.7/-30.3
 /MUSICIANS/D/DJ_Space/Doom_in_Chains=-16.5/-26.4
 /MUSICIANS/D/DJ_Space/Ducktales=-21.9/-29.6
 /MUSICIANS/D/DJ_Space/Dynasty=-20.3/-28.1
+/MUSICIANS/D/DJ_Space/Enorme=-16.8/-28.0
 /MUSICIANS/D/DJ_Space/Espana_Cani_Remix=-16.7/-25.2
+/MUSICIANS/D/DJ_Space/Even_Numbers=-15.6/-25.6
 /MUSICIANS/D/DJ_Space/Everything_I_Do=-17.1/-26.3
 /MUSICIANS/D/DJ_Space/Fear_Not=-20.1/-30.4
 /MUSICIANS/D/DJ_Space/Fearless_Astronaut=-16.8/-26.1
@@ -16117,6 +16262,7 @@
 /MUSICIANS/D/DJ_Space/Halloween_1984=-18.4/-27.7
 /MUSICIANS/D/DJ_Space/Hellas_Guys=-15.6/-24.0
 /MUSICIANS/D/DJ_Space/Hunchback_Enhanced=-16.0/-25.8
+/MUSICIANS/D/DJ_Space/Ill_Wait=-16.3/-26.1
 /MUSICIANS/D/DJ_Space/In_the_Hall_of_Miner_Willy=-16.8/-27.7
 /MUSICIANS/D/DJ_Space/Inadmissibles=-18.9/-32.8
 /MUSICIANS/D/DJ_Space/Inside_My_Mind=-16.6/-25.3
@@ -16136,6 +16282,7 @@
 /MUSICIANS/D/DJ_Space/Moonlight_Sonata=-18.0/-26.5
 /MUSICIANS/D/DJ_Space/Neon_Glow=-17.8/-27.7
 /MUSICIANS/D/DJ_Space/Ninja_Gaiden_4-2=-16.3/-24.4
+/MUSICIANS/D/DJ_Space/Ocean_Reload_2SID=-17.8/-27.2
 /MUSICIANS/D/DJ_Space/Out_of_Space=-18.1/-26.3
 /MUSICIANS/D/DJ_Space/Penthouse=-17.2/-26.2
 /MUSICIANS/D/DJ_Space/Petscii_Drink=-17.5/-26.5
@@ -16145,12 +16292,15 @@
 /MUSICIANS/D/DJ_Space/Ride=-16.1/-24.7
 /MUSICIANS/D/DJ_Space/Right_in_the_Night=-18.4/-29.1
 /MUSICIANS/D/DJ_Space/SIDstorm=-19.5/-28.0
+/MUSICIANS/D/DJ_Space/Sadeness_2SID=-22.0/-35.6
 /MUSICIANS/D/DJ_Space/Scatman=-16.9/-25.5
 /MUSICIANS/D/DJ_Space/Searching_for_Peace=-16.5/-26.1
 /MUSICIANS/D/DJ_Space/Self_Control=-16.8/-26.1
+/MUSICIANS/D/DJ_Space/Separate_Ways=-14.3/-24.6
 /MUSICIANS/D/DJ_Space/Sky_is_the_Limit=-17.0/-26.1
 /MUSICIANS/D/DJ_Space/SmurfSCII_Way=-16.7/-25.5
 /MUSICIANS/D/DJ_Space/Step_On=-16.8/-24.5
+/MUSICIANS/D/DJ_Space/Step_by_Step=-16.3/-26.5
 /MUSICIANS/D/DJ_Space/Stranger_Things=-19.2/-30.5
 /MUSICIANS/D/DJ_Space/Streets_of_Rage=-18.6/-31.4
 /MUSICIANS/D/DJ_Space/Streets_of_Rage_2=-18.7/-29.4
@@ -16219,6 +16369,7 @@
 /MUSICIANS/D/DOS/Metamorphosis_8_note_2=-17.8/-27.9
 /MUSICIANS/D/DOS/Microtune=-20.5/-30.6
 /MUSICIANS/D/DOS/Mistery_Arts_Intro=-20.9/-29.2
+/MUSICIANS/D/DOS/Mystery_Arts_Intro=-20.9/-29.3
 /MUSICIANS/D/DOS/Promised_Land_loader=-20.5/-29.5
 /MUSICIANS/D/DOS/Pursuit=-21.5/-32.7
 /MUSICIANS/D/DOS/Reflect=-23.4/-31.7 -25.4/-36.5 -23.7/-31.1
@@ -16537,6 +16688,8 @@
 /MUSICIANS/D/DRAX/Loaded=-21.0/-28.7
 /MUSICIANS/D/DRAX/Loading=-25.5/-33.7
 /MUSICIANS/D/DRAX/Looort=-18.5/-28.4
+/MUSICIANS/D/DRAX/Loose_CTRL_part_1=-19.0/-28.2
+/MUSICIANS/D/DRAX/Loose_CTRL_part_2=-18.5/-28.0
 /MUSICIANS/D/DRAX/Lost=-17.1/-26.7
 /MUSICIANS/D/DRAX/Lost_Inside_a_Dream=-18.9/-29.4
 /MUSICIANS/D/DRAX/Lumbago=-16.9/-27.8
@@ -16574,6 +16727,7 @@
 /MUSICIANS/D/DRAX/NATO_Intro=-20.5/-31.6
 /MUSICIANS/D/DRAX/Natural_Cause_of_Death=-13.6/-22.7
 /MUSICIANS/D/DRAX/Neckbanger=-17.4/-26.8
+/MUSICIANS/D/DRAX/Neonpulse=-17.8/-25.7
 /MUSICIANS/D/DRAX/Neurosis=-19.0/-28.1
 /MUSICIANS/D/DRAX/New_Version=-17.8/-27.1
 /MUSICIANS/D/DRAX/Nibbly_92=-19.0/-28.9 -26.8/-34.4 -19.8/-33.8 -19.1/-29.1 -17.1/-27.9
@@ -17296,16 +17450,20 @@
 /MUSICIANS/D/DRAX/Zybery=-16.8/-26.5
 /MUSICIANS/D/DRAX/Zynaps=-19.5/-29.9
 /MUSICIANS/D/D_V/3SID_Test_3SID=-20.8/-29.0
+/MUSICIANS/D/D_V/4_Times_the_Juice=-15.9/-25.1
 /MUSICIANS/D/D_V/Castle_of_8_Bits=-20.9/-33.0
 /MUSICIANS/D/D_V/Filet_of_Filters=-19.8/-33.6
 /MUSICIANS/D/D_V/Filteries=-18.0/-28.9
 /MUSICIANS/D/D_V/Fun_Times=-15.3/-26.2
 /MUSICIANS/D/D_V/Gooberz_in_da_Scene=-17.6/-30.0
+/MUSICIANS/D/D_V/How_So_2SID=-15.2/-21.1
+/MUSICIANS/D/D_V/Just_Small_Enough_to_Fit=-18.2/-31.1
 /MUSICIANS/D/D_V/Mah_Tracker_Test=-20.4/-34.8
 /MUSICIANS/D/D_V/Next_Time_Youll_Get_It=-20.4/-31.2
 /MUSICIANS/D/D_V/ShortTune3=-15.8/-24.2
 /MUSICIANS/D/D_V/Take_Away_Food_2SID=-17.9/-29.1
 /MUSICIANS/D/D_V/Tomato_Freakshow=-27.3/-37.4
+/MUSICIANS/D/D_V/Triplet_End_2SID=-19.0/-29.3
 /MUSICIANS/D/D_V/Unimaginable=-21.6/-32.9
 /MUSICIANS/D/D_V/Untitled=-17.7/-28.8
 /MUSICIANS/D/DaFunk/3-Speed=-18.7/-28.9
@@ -17391,6 +17549,7 @@
 /MUSICIANS/D/Da_Blondie/Brain_Damage=-16.2/-25.2
 /MUSICIANS/D/Da_Blondie/Cheese_Overdose=-23.6/-31.9
 /MUSICIANS/D/Da_Blondie/Chill_n_Beer=-19.2/-28.3
+/MUSICIANS/D/Da_Blondie/Cozy_Headbanging=-20.7/-31.2
 /MUSICIANS/D/Da_Blondie/Day=-14.8/-24.5
 /MUSICIANS/D/Da_Blondie/Death=-14.3/-22.9
 /MUSICIANS/D/Da_Blondie/Early_Spring=-19.7/-27.2
@@ -17407,6 +17566,7 @@
 /MUSICIANS/D/Da_Blondie/Happy_Music=-15.4/-23.6
 /MUSICIANS/D/Da_Blondie/In_the_Pub=-18.5/-28.4
 /MUSICIANS/D/Da_Blondie/Inspiration=-17.6/-27.2
+/MUSICIANS/D/Da_Blondie/Kaizenschmarn=-19.9/-29.7
 /MUSICIANS/D/Da_Blondie/Kempelen=-23.2/-33.4
 /MUSICIANS/D/Da_Blondie/La_Linea_of_Me=-20.8/-30.7
 /MUSICIANS/D/Da_Blondie/Lions_Birthday=-20.2/-30.1
@@ -17622,6 +17782,7 @@
 /MUSICIANS/D/Dalezy/Becsi_szelet_reggelire=-21.3/-31.7
 /MUSICIANS/D/Dalezy/Bewitched_preview=-21.9/-32.3
 /MUSICIANS/D/Dalezy/Boszorkanyhaz=-18.1/-29.2
+/MUSICIANS/D/Dalezy/Bozsi_neni_itt_a_dobszereles=-16.4/-31.4
 /MUSICIANS/D/Dalezy/Chantal_No_5=-18.3/-29.2
 /MUSICIANS/D/Dalezy/Circadin_tune_2=-18.2/-27.9
 /MUSICIANS/D/Dalezy/Circadin_tune_3=-21.3/-28.8
@@ -17634,6 +17795,7 @@
 /MUSICIANS/D/Dalezy/Fekete_Fem=-18.4/-28.8
 /MUSICIANS/D/Dalezy/Feny_es_varazslat_2SID=-18.0/-30.1
 /MUSICIANS/D/Dalezy/Fulbemaszo=-17.9/-27.3
+/MUSICIANS/D/Dalezy/Future_Sound_of_Friedrichshain=-16.2/-26.9
 /MUSICIANS/D/Dalezy/Helicopter_Attack_preview=-17.9/-27.6
 /MUSICIANS/D/Dalezy/Howdy_Hackers=-19.6/-30.2
 /MUSICIANS/D/Dalezy/Inside=-16.1/-27.4
@@ -17862,6 +18024,7 @@
 /MUSICIANS/D/Danko_Tomas/Big_Eddie=-21.3/-29.6
 /MUSICIANS/D/Danko_Tomas/Big_Funk=-19.0/-27.9
 /MUSICIANS/D/Danko_Tomas/Big_Funk_plus_FX=-27.9/-35.5 -19.0/-27.9
+/MUSICIANS/D/Danko_Tomas/Binky-Frozen_in_Time=-17.1/-27.8 -19.2/-27.3 -17.0/-27.2 -19.1/-26.4 -19.2/-30.5 -15.7/-25.6
 /MUSICIANS/D/Danko_Tomas/Birdwatching=-16.9/-24.6
 /MUSICIANS/D/Danko_Tomas/Blast_Off=-15.0/-22.4
 /MUSICIANS/D/Danko_Tomas/Blind_Test=-19.7/-28.2
@@ -17899,6 +18062,8 @@
 /MUSICIANS/D/Danko_Tomas/Dont_Give_Up=-20.1/-27.6
 /MUSICIANS/D/Danko_Tomas/Dont_Stop=-16.8/-24.6
 /MUSICIANS/D/Danko_Tomas/Dopemixx=-16.2/-24.7
+/MUSICIANS/D/Danko_Tomas/Druid_II=-21.5/-32.6
+/MUSICIANS/D/Danko_Tomas/Druid_II_Cracktro=-19.7/-29.3
 /MUSICIANS/D/Danko_Tomas/Druid_II_Remix=-15.9/-31.0
 /MUSICIANS/D/Danko_Tomas/Dual_Crew_Introtune=-19.3/-29.3
 /MUSICIANS/D/Danko_Tomas/Eastcoast=-18.4/-30.7
@@ -18101,6 +18266,7 @@
 /MUSICIANS/D/Danko_Tomas/Tapeloader=-18.6/-27.5
 /MUSICIANS/D/Danko_Tomas/That_Was_That=-16.5/-26.1
 /MUSICIANS/D/Danko_Tomas/There_Was=-20.1/-29.4
+/MUSICIANS/D/Danko_Tomas/Thin_Ice=-17.3/-27.8 -19.1/-31.8 -16.3/-30.6 -17.2/-26.2 -15.9/-26.5 -23.4/-42.6 -26.8/-35.0 -16.8/-28.6
 /MUSICIANS/D/Danko_Tomas/To_All_My_Friends=-18.0/-25.8
 /MUSICIANS/D/Danko_Tomas/Tracking=-21.2/-28.4
 /MUSICIANS/D/Danko_Tomas/Transatlantix=-19.2/-27.7
@@ -18275,6 +18441,7 @@
 /MUSICIANS/D/Dave_Sidnify/Son_of_a_Gun=-17.0/-26.4
 /MUSICIANS/D/Dave_Sidnify/Squad_Signal=-17.5/-27.0
 /MUSICIANS/D/Dave_Sidnify/Taming_the_Fire=-19.1/-31.3
+/MUSICIANS/D/Dave_Sidnify/When_Grudges_Come_and_Go=-17.1/-27.8
 /MUSICIANS/D/Davies_Colin/Bad_Toon=-17.1/-26.7
 /MUSICIANS/D/Davies_Colin/Remix_Toon=-17.5/-25.2
 /MUSICIANS/D/Davies_Colin/Very_Naff=-21.1/-32.5
@@ -18406,6 +18573,17 @@
 /MUSICIANS/D/Deadman/Ubik-Musik_Collection_VII=-16.9/-26.0 -21.3/-28.8 -23.2/-34.5 -19.1/-27.7
 /MUSICIANS/D/Deadman/Vaptune=-18.4/-26.6
 /MUSICIANS/D/Deadman/W_A_R_Remix=-17.0/-24.3
+/MUSICIANS/D/Deal_Liz/Aria=-20.2/-30.6
+/MUSICIANS/D/Deal_Liz/Canary_Jig=-20.2/-30.5
+/MUSICIANS/D/Deal_Liz/Cat=-18.9/-27.0
+/MUSICIANS/D/Deal_Liz/Daphne=-17.8/-29.0
+/MUSICIANS/D/Deal_Liz/Gavotte=-20.0/-28.4
+/MUSICIANS/D/Deal_Liz/Goose=-19.9/-28.8
+/MUSICIANS/D/Deal_Liz/Hen=-21.2/-34.3
+/MUSICIANS/D/Deal_Liz/Minuet=-21.4/-29.6
+/MUSICIANS/D/Deal_Liz/Musette=-19.3/-31.8
+/MUSICIANS/D/Deal_Liz/Prelude_1=-23.4/-33.8
+/MUSICIANS/D/Deal_Liz/Watkins_Ale=-21.7/-31.3
 /MUSICIANS/D/Dealer/Tune_1=-18.5/-26.5
 /MUSICIANS/D/Dealer/Tune_2=-18.6/-28.0
 /MUSICIANS/D/Dealer/Tune_3=-18.3/-26.4
@@ -18699,7 +18877,7 @@
 /MUSICIANS/D/Deek/Time_Passes_By=-18.9/-26.5
 /MUSICIANS/D/Deek/Toccata=-20.0/-30.6
 /MUSICIANS/D/Deek/Torrapgib=-22.2/-32.4
-/MUSICIANS/D/Deek/Tribute_to_MON=-21.1/-30.8
+/MUSICIANS/D/Deek/Tribute_to_MON=-21.1/-30.7
 /MUSICIANS/D/Deek/Trip_Thru_Time=-16.4/-24.3
 /MUSICIANS/D/Deek/Tune_Eight=-17.8/-26.5
 /MUSICIANS/D/Deek/Tune_Eleven=-18.1/-26.4
@@ -18782,6 +18960,7 @@
 /MUSICIANS/D/Deetsay/Despacito=-18.5/-27.9
 /MUSICIANS/D/Deetsay/Elaein=-22.9/-32.5
 /MUSICIANS/D/Deetsay/FOTFDMAO=-24.3/-31.9
+/MUSICIANS/D/Deetsay/Gravity_Battery=-20.9/-29.0
 /MUSICIANS/D/Deetsay/Great_Hirmu_Sisters=-21.7/-29.6
 /MUSICIANS/D/Deetsay/Haven_367=-22.3/-30.4
 /MUSICIANS/D/Deetsay/Hold_That_Thought=-18.5/-26.3
@@ -19093,6 +19272,7 @@
 /MUSICIANS/D/Detert_Thomas/Game_On_1990_02=-17.7/-27.1
 /MUSICIANS/D/Detert_Thomas/Game_On_1990_07=-18.5/-26.1
 /MUSICIANS/D/Detert_Thomas/Game_On_1991_01=-18.0/-26.2
+/MUSICIANS/D/Detert_Thomas/Game_On_1991_02=-17.7/-27.1
 /MUSICIANS/D/Detert_Thomas/Game_On_1991_04=-16.9/-25.7
 /MUSICIANS/D/Detert_Thomas/Game_On_1991_05=-16.5/-24.7
 /MUSICIANS/D/Detert_Thomas/Game_On_1991_08=-15.8/-24.0
@@ -19729,6 +19909,7 @@
 /MUSICIANS/D/Dobek_Eric/Empty_Town=-18.3/-28.9
 /MUSICIANS/D/Dobek_Eric/Enigma_Force_2022=-14.3/-23.3
 /MUSICIANS/D/Dobek_Eric/Forbidden_Forest_Movie_Mix=-16.7/-28.2
+/MUSICIANS/D/Dobek_Eric/Founders_Folly=-16.8/-26.7
 /MUSICIANS/D/Dobek_Eric/Fox-Tune_2024=-16.3/-26.2
 /MUSICIANS/D/Dobek_Eric/Future_Games=-18.8/-27.9
 /MUSICIANS/D/Dobek_Eric/G_U_T_Z_2=-13.6/-22.9
@@ -19916,6 +20097,7 @@
 /MUSICIANS/D/Donovan/A_Piece_of_Noice=-15.2/-22.4
 /MUSICIANS/D/Donovan/Always_Hungry=-16.7/-25.4
 /MUSICIANS/D/Donovan/Argh_Lovely=-17.5/-25.5
+/MUSICIANS/D/Donovan/Awesome_Slam_Sibs_Infinite=-18.1/-27.0 -18.4/-28.6 -25.5/-33.2 -24.8/-35.2 -25.6/-33.4 -26.5/-34.8 -17.6/-27.8 -18.7/-27.2 -16.9/-25.3 -17.9/-27.9 -21.3/-31.6 -21.6/-33.5 -29.4/-33.7 -38.2/-44.9 -18.5/-27.3 -18.7/-27.8 -20.3/-30.1 -21.0/-31.5
 /MUSICIANS/D/Donovan/Awesome_Slam_Sibs_preview=-20.3/-30.1 -20.9/-31.6
 /MUSICIANS/D/Donovan/Burps_Bodega=-17.9/-27.1
 /MUSICIANS/D/Donovan/Death_Struggle=-17.7/-25.4
@@ -20261,6 +20443,7 @@
 /MUSICIANS/D/Dr_Silence/Trott_og_Sliten_part_3=-17.0/-25.0
 /MUSICIANS/D/Dr_Terrorz/Advanced_Pet_Dragons=-21.1/-33.0
 /MUSICIANS/D/Dr_Terrorz/Digiloi=-24.6/-34.6
+/MUSICIANS/D/Dr_Terrorz/Domain_83=-21.5/-29.6 -26.9/-38.0
 /MUSICIANS/D/Dr_Terrorz/Force4=-20.5/-34.2
 /MUSICIANS/D/Dr_Terrorz/Fort_Django_V1_1=-27.7/-38.7 -23.7/-35.3 -28.1/-39.6 -22.9/-35.1
 /MUSICIANS/D/Dr_Terrorz/Lancess_Priya=-19.7/-29.2
@@ -20307,6 +20490,7 @@
 /MUSICIANS/D/Dr_Voice/Sit_in_My_Underwear_Drinking_Pepsi=-20.0/-31.0
 /MUSICIANS/D/Dr_Voice/Stars=-19.2/-28.5
 /MUSICIANS/D/Dr_Voice/Things_before=-21.8/-32.7
+/MUSICIANS/D/Dr_Voice/Voyager=-17.7/-26.2
 /MUSICIANS/D/Dr_Voice/Years=-18.6/-28.6
 /MUSICIANS/D/Dr_Zoom/1764=-18.1/-27.2
 /MUSICIANS/D/Dr_Zoom/Acid_Power=-21.9/-33.3 -22.5/-31.5 -20.3/-33.5 -26.6/-34.0 -18.1/-33.7
@@ -20470,6 +20654,7 @@
 /MUSICIANS/D/Drumtex/Screwdriver=-16.4/-24.6
 /MUSICIANS/D/Drumtex/Self_Control=-13.4/-23.3
 /MUSICIANS/D/Drumtex/Shortie=-16.3/-26.3
+/MUSICIANS/D/Drumtex/Slicks_64=-24.6/-34.4
 /MUSICIANS/D/Drumtex/Spikes=-22.5/-31.6 -20.0/-32.2 -22.8/-30.9
 /MUSICIANS/D/Drumtex/Strange_Dod=-19.3/-28.6
 /MUSICIANS/D/Drumtex/Tacky=-17.5/-28.8 -17.7/-26.8 -18.2/-27.9
@@ -20531,6 +20716,7 @@
 /MUSICIANS/D/Duck_LaRock/One_Bad_Duck=-18.9/-27.3
 /MUSICIANS/D/Duck_LaRock/One_Year_Camelot_3_part_6=-19.2/-28.4
 /MUSICIANS/D/Duck_LaRock/Paranormal_Hoax=-18.0/-28.7
+/MUSICIANS/D/Duck_LaRock/Rise_of_the_Camels=-17.3/-27.1
 /MUSICIANS/D/Duck_LaRock/Skofabrik=-21.5/-31.2
 /MUSICIANS/D/Duck_LaRock/Smasher=-21.8/-30.4
 /MUSICIANS/D/Duck_LaRock/Starless=-14.3/-25.9
@@ -20785,6 +20971,7 @@
 /MUSICIANS/E/Eclipse/Ambition=-16.7/-25.8
 /MUSICIANS/E/Eclipse/Anywhere=-16.5/-26.0
 /MUSICIANS/E/Eclipse/Bad_Day=-19.8/-29.0
+/MUSICIANS/E/Eclipse/Bellatrix=-18.9/-29.3
 /MUSICIANS/E/Eclipse/Codey_Turns_50=-18.5/-28.7
 /MUSICIANS/E/Eclipse/Compomusic_97=-39.1/-46.7
 /MUSICIANS/E/Eclipse/Cube1=-26.1/-34.8
@@ -20800,6 +20987,7 @@
 /MUSICIANS/E/Eclipse/Fancy_1=-19.1/-27.1
 /MUSICIANS/E/Eclipse/Farewell=-19.4/-29.4
 /MUSICIANS/E/Eclipse/Feeling=-17.0/-27.1
+/MUSICIANS/E/Eclipse/Fire=-16.9/-27.6
 /MUSICIANS/E/Eclipse/Flash=-19.0/-29.2
 /MUSICIANS/E/Eclipse/Flight=-19.4/-28.4
 /MUSICIANS/E/Eclipse/Flower=-22.9/-33.5
@@ -20814,16 +21002,19 @@
 /MUSICIANS/E/Eclipse/Intro_24=-20.3/-29.8
 /MUSICIANS/E/Eclipse/Lost=-19.9/-27.5
 /MUSICIANS/E/Eclipse/Melancorie=-18.6/-24.3
-/MUSICIANS/E/Eclipse/Night=-22.4/-32.4
+/MUSICIANS/E/Eclipse/Night=-22.4/-32.5
 /MUSICIANS/E/Eclipse/No_Name=-15.9/-23.8
 /MUSICIANS/E/Eclipse/No_Name_V2=-15.5/-23.1
 /MUSICIANS/E/Eclipse/Nova=-19.6/-29.5
+/MUSICIANS/E/Eclipse/Orionids=-18.6/-28.2
 /MUSICIANS/E/Eclipse/Osmium=-20.2/-31.3
 /MUSICIANS/E/Eclipse/Osmium_V1_1=-20.1/-31.2
 /MUSICIANS/E/Eclipse/Pardeylikeits1988=-18.8/-28.6
 /MUSICIANS/E/Eclipse/Peace=-17.2/-25.6
+/MUSICIANS/E/Eclipse/Plasma=-22.8/-32.6
 /MUSICIANS/E/Eclipse/Q_Intro_Zak=-21.2/-31.7
 /MUSICIANS/E/Eclipse/Rail=-19.3/-27.1
+/MUSICIANS/E/Eclipse/Rambonak=-17.8/-27.3
 /MUSICIANS/E/Eclipse/Raster_Split_Fun=-25.8/-35.7
 /MUSICIANS/E/Eclipse/Remember=-16.5/-24.8
 /MUSICIANS/E/Eclipse/Sadness=-13.6/-22.0
@@ -20841,6 +21032,7 @@
 /MUSICIANS/E/Eclipse/Virus=-21.5/-29.0
 /MUSICIANS/E/Eclipse/Void_tune_1=-19.0/-28.2
 /MUSICIANS/E/Eclipse/Void_tune_2=-18.7/-29.0
+/MUSICIANS/E/Eclipse/Walk=-17.8/-27.4
 /MUSICIANS/E/Eclipse/Weekend=-16.8/-26.2
 /MUSICIANS/E/Eclipse/Winner=-17.3/-25.1
 /MUSICIANS/E/Eclipse/Winner_intro_version=-16.9/-24.7
@@ -21156,6 +21348,7 @@
 /MUSICIANS/E/Eeben_Aleksi/Greenrunner=-19.1/-28.1 -24.6/-34.7 -24.5/-34.2 -19.8/-28.2 -19.7/-30.3 -19.7/-28.9 -19.2/-28.0 -20.6/-29.4 -19.8/-28.7 -19.9/-28.0 -19.8/-28.0
 /MUSICIANS/E/Eeben_Aleksi/Ground_Expansion=-22.8/-32.8
 /MUSICIANS/E/Eeben_Aleksi/Invitation=-18.5/-26.6
+/MUSICIANS/E/Eeben_Aleksi/Islands=-21.6/-31.5
 /MUSICIANS/E/Eeben_Aleksi/Jinxs_Birthday_Demo=-19.0/-27.4
 /MUSICIANS/E/Eeben_Aleksi/Jinxs_Intro_1=-17.3/-24.8
 /MUSICIANS/E/Eeben_Aleksi/Jinxs_Intro_2=-13.5/-20.1
@@ -21200,6 +21393,7 @@
 /MUSICIANS/E/Ekaitis_Joe/Maple_Leaf_Rag=-15.6/-22.5
 /MUSICIANS/E/Ekaitis_Joe/Telstar=-15.1/-23.8
 /MUSICIANS/E/El_Topo/Bacon_Thief=-20.5/-31.2
+/MUSICIANS/E/El_Topo/Cydonian_Faces=-24.0/-35.4
 /MUSICIANS/E/El_Topo/Nova_nekropola=-33.6/-42.0
 /MUSICIANS/E/El_Topo/Shaking_Robert_Theme=-24.0/-35.6
 /MUSICIANS/E/El_Topo/Wanderer=-20.5/-40.0
@@ -21384,6 +21578,7 @@
 /MUSICIANS/E/Emotional_Mozes/We_Are_Chillin_tune_1=-18.9/-29.5
 /MUSICIANS/E/Emotional_Mozes/We_Need_the_Dope=-20.2/-29.9
 /MUSICIANS/E/Emotional_Mozes/Xmas_88_Mix=-19.0/-27.3
+/MUSICIANS/E/Emu/Artventure=-24.0/-32.4
 /MUSICIANS/E/Emu/Boxed_Away=-24.0/-31.4 -25.8/-33.9 -25.1/-30.5 -21.7/-29.7 -21.2/-31.9 -21.6/-32.4 -23.8/-35.2
 /MUSICIANS/E/Emu/Eternal_Flamingo_Love=-19.0/-30.4 -24.2/-32.0
 /MUSICIANS/E/Emu/Tritopia_V1_1=-23.8/-38.1 -23.2/-32.3 -22.9/-30.5 -25.1/-35.8 -26.1/-34.0
@@ -21434,10 +21629,15 @@
 /MUSICIANS/E/Enzoottobit/8_Bit_Winter=-22.3/-34.0
 /MUSICIANS/E/Enzoottobit/Alien_Message=-20.4/-30.3
 /MUSICIANS/E/Enzoottobit/Boundaries_of_the_Universe=-18.9/-30.6
+/MUSICIANS/E/Enzoottobit/Caos_2SID=-20.8/-31.6
 /MUSICIANS/E/Enzoottobit/Disco_China=-14.6/-22.5
 /MUSICIANS/E/Enzoottobit/Hello_Doraemon=-20.6/-33.7
 /MUSICIANS/E/Enzoottobit/My_Face=-20.4/-34.4
+/MUSICIANS/E/Enzoottobit/Sweet_Aro_2SID=-18.0/-28.2
 /MUSICIANS/E/Enzoottobit/Tribalism=-22.2/-34.8
+/MUSICIANS/E/Enzoottobit/Vincent_Aro2_2SID=-17.0/-29.0
+/MUSICIANS/E/Enzoottobit/Vincent_Aro_2SID=-18.6/-27.7
+/MUSICIANS/E/Enzoottobit/Voyager_2SID=-17.2/-29.7
 /MUSICIANS/E/Eprom/1581_Swappers=-18.2/-27.3
 /MUSICIANS/E/Eprom/2_x_600_Watt_tune_6=-21.0/-30.2
 /MUSICIANS/E/Eprom/Careless_Whisper=-13.7/-22.6
@@ -21524,6 +21724,7 @@
 /MUSICIANS/E/Et1999cc/Flowerguys_Pool_Party_2SID=-18.7/-29.0
 /MUSICIANS/E/Et1999cc/Freedom_2SID=-19.0/-28.4
 /MUSICIANS/E/Et1999cc/Gusty_Garden_Galaxy=-15.9/-28.0
+/MUSICIANS/E/Et1999cc/Hipofruta=-16.9/-31.8 -16.5/-29.8 -16.9/-29.2 -19.9/-33.6 -17.8/-30.0 -20.1/-33.8
 /MUSICIANS/E/Et1999cc/Hipofruta_Preview=-16.9/-31.8 -16.7/-29.9 -16.9/-29.2 -19.7/-33.3 -17.8/-30.0 -20.2/-34.0
 /MUSICIANS/E/Et1999cc/Just_to_Funk=-17.7/-28.0
 /MUSICIANS/E/Et1999cc/LED_Storm-InGame_2=-18.7/-27.6
@@ -21976,6 +22177,7 @@
 /MUSICIANS/F/Fanta/Natural_Wonders=-19.2/-29.0
 /MUSICIANS/F/Fanta/Natural_Wonders_2=-17.7/-27.8
 /MUSICIANS/F/Fanta/Nestle=-20.3/-30.7
+/MUSICIANS/F/Fanta/Next_Round_tune_7=-14.3/-29.2
 /MUSICIANS/F/Fanta/Nightwalk=-23.4/-32.0
 /MUSICIANS/F/Fanta/No_Limits=-18.0/-29.4
 /MUSICIANS/F/Fanta/Numero_1=-16.1/-26.3
@@ -22232,6 +22434,7 @@
 /MUSICIANS/F/Fegolhuzz/80s_Ad=-19.0/-28.8
 /MUSICIANS/F/Fegolhuzz/A_Bunch_of_Notes=-18.7/-27.6
 /MUSICIANS/F/Fegolhuzz/Al_Gore_Rythm=-16.3/-26.3
+/MUSICIANS/F/Fegolhuzz/Ammo_for_a_Gunslingers_Colt=-16.1/-28.1
 /MUSICIANS/F/Fegolhuzz/Another_Time=-18.7/-28.3
 /MUSICIANS/F/Fegolhuzz/Antikrundan_Allstars=-16.6/-27.2
 /MUSICIANS/F/Fegolhuzz/Aslaang_paa_Skansen=-17.3/-27.1
@@ -22324,6 +22527,7 @@
 /MUSICIANS/F/Fegolhuzz/Prop_Notch=-16.7/-27.4
 /MUSICIANS/F/Fegolhuzz/Psytrance=-19.0/-34.7
 /MUSICIANS/F/Fegolhuzz/Psytrance_III=-19.1/-32.4
+/MUSICIANS/F/Fegolhuzz/Pun_Stop=-15.8/-27.5
 /MUSICIANS/F/Fegolhuzz/Raster_Linie_Aquavit=-16.3/-27.7
 /MUSICIANS/F/Fegolhuzz/Release_the_Rastersplits=-14.4/-28.6
 /MUSICIANS/F/Fegolhuzz/Rom_o_Carola=-15.9/-27.0
@@ -22467,11 +22671,14 @@
 /MUSICIANS/F/Ferrara/I_Was_the_Saboteur=-20.0/-30.0
 /MUSICIANS/F/Ferrara/Kikkomen=-24.7/-35.4
 /MUSICIANS/F/Ferrara/Lo-Fiction_c64_edit=-18.3/-30.0
+/MUSICIANS/F/Ferrara/Mayan_Fighters=-22.1/-32.8
 /MUSICIANS/F/Ferrara/Party_Pumpkin_and_the_Cauldron_of_Zoo=-20.9/-33.0
 /MUSICIANS/F/Ferrara/Pinball_Dreams_Table_4_Title=-20.1/-30.8
 /MUSICIANS/F/Ferrara/Retrospect_130=-23.2/-34.5
 /MUSICIANS/F/Ferrara/Rusketusraidat_C64_edit=-17.3/-26.7
+/MUSICIANS/F/Ferrara/Shuriken_Sent_Me=-21.5/-31.3
 /MUSICIANS/F/Ferrara/Sister_of_the_Last_Ninja=-20.0/-29.5
+/MUSICIANS/F/Ferrara/Sugarwater_Adventure_87=-21.6/-30.8
 /MUSICIANS/F/Ferrara/Taas_arkipaeivaeh=-22.8/-32.2
 /MUSICIANS/F/Ferrara/Thermos_Terrorist=-19.7/-31.3
 /MUSICIANS/F/Ferrara/Way_of_the_Exploding_Wrist=-16.8/-27.4
@@ -22701,6 +22908,7 @@
 /MUSICIANS/F/Flotsam/Bob_n_Wobble=-19.1/-35.8
 /MUSICIANS/F/Flotsam/Break_Force=-15.8/-24.4
 /MUSICIANS/F/Flotsam/Burnout=-19.8/-31.7 -28.4/-36.6
+/MUSICIANS/F/Flotsam/Changing_Tracks=-20.8/-32.9
 /MUSICIANS/F/Flotsam/Chase=-15.1/-23.8
 /MUSICIANS/F/Flotsam/Chased=-16.3/-26.4
 /MUSICIANS/F/Flotsam/Christmas_Leftovers=-20.3/-35.0 -22.3/-35.4
@@ -22729,6 +22937,7 @@
 /MUSICIANS/F/Flotsam/Escherian_Stairwell=-15.8/-30.5
 /MUSICIANS/F/Flotsam/Escherian_Stairwell_Frantic_Mix=-16.9/-33.5 -18.9/-36.0 -16.5/-33.4
 /MUSICIANS/F/Flotsam/Evoluer=-20.6/-39.0
+/MUSICIANS/F/Flotsam/First_Connect=-25.9/-36.3
 /MUSICIANS/F/Flotsam/Follow_the_Night=-15.2/-23.5
 /MUSICIANS/F/Flotsam/Fusion=-20.4/-30.3
 /MUSICIANS/F/Flotsam/Generations=-16.8/-30.4
@@ -23106,6 +23315,9 @@
 /MUSICIANS/F/Franz_koopa/Paisajes_de_la_Ciudad_Futurista=-20.2/-29.7
 /MUSICIANS/F/Franz_koopa/Pirate_Domination=-21.5/-30.9
 /MUSICIANS/F/Franz_koopa/Vers_de_Nouvelles_Aventures=-22.5/-32.7
+/MUSICIANS/F/Freaky_DNA/128_Byte_Blues_BASIC=-19.5/-28.2
+/MUSICIANS/F/Freaky_DNA/Cranes_and_Me=-19.7/-29.1
+/MUSICIANS/F/Freaky_DNA/Zoopedia=-19.7/-27.5
 /MUSICIANS/F/FrederikC1/Aftermath=-20.9/-31.3
 /MUSICIANS/F/FrederikC1/Eclipse=-19.8/-28.6
 /MUSICIANS/F/FrederikC1/Ocean=-16.7/-25.4
@@ -23737,6 +23949,7 @@
 /MUSICIANS/G/G-Fellow/Cool_X-Mas=-20.2/-30.6
 /MUSICIANS/G/G-Fellow/Cooler_Cant_Be=-16.4/-27.6
 /MUSICIANS/G/G-Fellow/Cooler_Cant_Be_v2=-16.1/-27.7
+/MUSICIANS/G/G-Fellow/Cosmically=-16.9/-27.5
 /MUSICIANS/G/G-Fellow/Cracker_Nostalgic=-12.5/-22.5
 /MUSICIANS/G/G-Fellow/Cracker_Nostalgic_2024=-14.7/-25.7
 /MUSICIANS/G/G-Fellow/Crackers_Delight=-15.7/-27.5
@@ -24369,7 +24582,7 @@
 /MUSICIANS/G/Gillies_Ewen/Insinuanity=-16.4/-27.0
 /MUSICIANS/G/Gillies_Ewen/Kuevar_preview=-19.7/-31.6
 /MUSICIANS/G/Gillies_Ewen/Mindmaze=-16.5/-26.2
-/MUSICIANS/G/Gillies_Ewen/Most_Evil_Dream_tune_1=-17.0/-26.7
+/MUSICIANS/G/Gillies_Ewen/Most_Evil_Dream_tune_1=-17.0/-26.7 -18.7/-27.0 -16.8/-26.5
 /MUSICIANS/G/Gillies_Ewen/Most_Evil_Dream_tune_2=-18.7/-28.4
 /MUSICIANS/G/Gillies_Ewen/Musical_Joke=-16.1/-24.4
 /MUSICIANS/G/Gillies_Ewen/News_Press_05_intro=-15.7/-28.1
@@ -24806,6 +25019,7 @@
 /MUSICIANS/G/Gouafhg/Mele_Kalikimaka=-20.3/-29.7
 /MUSICIANS/G/Gouafhg/Rudolph_the_Rednosed_Reindeer=-18.5/-28.8
 /MUSICIANS/G/Gouafhg/Sequel=-21.7/-29.9
+/MUSICIANS/G/Gouafhg/Western_Greetro=-24.8/-35.2
 /MUSICIANS/G/Gourd_Jonathan/Duelling_Banjos=-22.2/-29.7
 /MUSICIANS/G/Gourd_Jonathan/Quadrophenia_part_1=-17.9/-26.7
 /MUSICIANS/G/Gourd_Jonathan/Quadrophenia_part_2=-18.6/-27.1
@@ -25095,6 +25309,7 @@
 /MUSICIANS/G/Gregfeel/Happy_Song=-15.7/-25.0
 /MUSICIANS/G/Gregfeel/Hearts_of_Stars=-22.5/-31.0
 /MUSICIANS/G/Gregfeel/Hearts_of_Stars_V2=-19.8/-29.9
+/MUSICIANS/G/Gregfeel/High_Voltage=-16.4/-29.6
 /MUSICIANS/G/Gregfeel/Holiday_Train=-16.5/-25.7
 /MUSICIANS/G/Gregfeel/Holiday_Train_credits=-22.7/-32.7
 /MUSICIANS/G/Gregfeel/Hollywood_Nights=-17.8/-26.8
@@ -25108,11 +25323,13 @@
 /MUSICIANS/G/Gregfeel/Impatients=-20.8/-32.7
 /MUSICIANS/G/Gregfeel/In_My_Dreams=-22.7/-35.6
 /MUSICIANS/G/Gregfeel/In_This_Moment=-21.7/-31.6
+/MUSICIANS/G/Gregfeel/Insert_Coin=-14.9/-24.8
 /MUSICIANS/G/Gregfeel/Its_Springs=-19.3/-28.3
 /MUSICIANS/G/Gregfeel/Its_Time_to_Go=-22.6/-34.5
 /MUSICIANS/G/Gregfeel/Janosik_Song=-23.1/-32.8
 /MUSICIANS/G/Gregfeel/Ka-Boom=-17.4/-27.7
 /MUSICIANS/G/Gregfeel/Kiss_the_Night=-23.4/-35.1
+/MUSICIANS/G/Gregfeel/Last_Lap=-16.6/-26.7
 /MUSICIANS/G/Gregfeel/Last_Winter=-16.5/-24.4
 /MUSICIANS/G/Gregfeel/Leila=-18.6/-28.1
 /MUSICIANS/G/Gregfeel/Lemon_Tree=-20.7/-29.9
@@ -25133,6 +25350,7 @@
 /MUSICIANS/G/Gregfeel/My_Lovly=-30.4/-42.8
 /MUSICIANS/G/Gregfeel/My_New_Live=-18.2/-28.8
 /MUSICIANS/G/Gregfeel/Never_Ending_Story=-19.1/-29.0
+/MUSICIANS/G/Gregfeel/New_Delhi_Market=-18.2/-30.5
 /MUSICIANS/G/Gregfeel/Newman_Born=-23.0/-32.1
 /MUSICIANS/G/Gregfeel/NoName_World=-24.9/-33.5
 /MUSICIANS/G/Gregfeel/No_Cry_Aga=-21.7/-31.4
@@ -25170,6 +25388,7 @@
 /MUSICIANS/G/Gregfeel/Technologic=-19.0/-25.7
 /MUSICIANS/G/Gregfeel/Teen_Minutes=-22.6/-31.8
 /MUSICIANS/G/Gregfeel/Time_F_Croc=-23.1/-32.6
+/MUSICIANS/G/Gregfeel/Time_Machine=-14.5/-26.5
 /MUSICIANS/G/Gregfeel/Top=-21.7/-29.4
 /MUSICIANS/G/Gregfeel/Top_Gun_Theme=-22.6/-33.3
 /MUSICIANS/G/Gregfeel/Two_Heatrs=-23.4/-33.8
@@ -25297,6 +25516,10 @@
 /MUSICIANS/G/Groms/We_Are_Demo_tune_3=-21.6/-37.3
 /MUSICIANS/G/Groo/Axel_F=-10.5/-21.5
 /MUSICIANS/G/Groo/Broken_Limits=-14.4/-23.6
+/MUSICIANS/G/Groo/Danger_IV_tune_3=-15.4/-22.6
+/MUSICIANS/G/Groo/Danger_IV_tune_4=-14.5/-22.4
+/MUSICIANS/G/Groo/Danger_IV_tune_5=-15.8/-24.1
+/MUSICIANS/G/Groo/Danger_IV_tune_6=-17.2/-28.5
 /MUSICIANS/G/Groo/Freelogy=-16.9/-25.3
 /MUSICIANS/G/Groo/Holiday_Morning_Remix=-16.8/-26.4
 /MUSICIANS/G/Groo/Mechanix_Introtune=-11.3/-21.8
@@ -25327,6 +25550,7 @@
 /MUSICIANS/G/GuyGavin/Disco_Zax_Cover=-15.5/-23.8
 /MUSICIANS/G/GuyGavin/Evoke-Report_2=-15.2/-25.6
 /MUSICIANS/G/GuyGavin/Follin_N_Rolling=-16.2/-25.0
+/MUSICIANS/G/GuyGavin/Gremlins_2_Name_Entry=-18.8/-27.7
 /MUSICIANS/G/GuyGavin/Homer_the_Runzi=-19.7/-28.4
 /MUSICIANS/G/GuyGavin/Intro_Number_33=-16.6/-25.0
 /MUSICIANS/G/GuyGavin/Led_Storm_Checkpoint_Cover=-18.8/-27.1
@@ -25339,6 +25563,7 @@
 /MUSICIANS/G/GuyGavin/R2-D2_Unit_Defence=-22.8/-32.5
 /MUSICIANS/G/GuyGavin/Sbd_Beat=-13.8/-24.8
 /MUSICIANS/G/GuyGavin/Tiger_Mission_High-Score=-15.4/-23.9
+/MUSICIANS/G/GuyGavin/Tiny_TNC=-18.1/-28.0
 /MUSICIANS/G/Gwildor/Muzax_01=-20.4/-30.2
 /MUSICIANS/G/Gwildor/Muzax_02=-17.7/-27.0
 /MUSICIANS/G/Gwildor/Muzax_03=-17.7/-28.5
@@ -25491,23 +25716,28 @@
 /MUSICIANS/H/Haas_Eric/Swan_Lake_BASIC=-18.6/-27.5
 /MUSICIANS/H/Hairdog/100lat_Yugorin=-21.3/-31.6
 /MUSICIANS/H/Hairdog/Abduction=-18.7/-30.4
+/MUSICIANS/H/Hairdog/Antares_Trip=-18.8/-30.4
 /MUSICIANS/H/Hairdog/Basic_Invitation=-23.5/-32.5
 /MUSICIANS/H/Hairdog/Be_Kind=-17.9/-28.8
+/MUSICIANS/H/Hairdog/Betelgeuse_Trip=-20.3/-30.6
 /MUSICIANS/H/Hairdog/Blow_the_Party=-21.6/-31.6
 /MUSICIANS/H/Hairdog/Boom_Party_2025=-16.6/-31.5
 /MUSICIANS/H/Hairdog/Boom_Party_2025_invitation=-16.7/-30.3
 /MUSICIANS/H/Hairdog/Boomtro=-22.8/-34.3
 /MUSICIANS/H/Hairdog/Broken_Bulb=-18.2/-33.1
 /MUSICIANS/H/Hairdog/Bunch_of_Puppies=-18.1/-30.2
+/MUSICIANS/H/Hairdog/Catya_Dancing_Queen_tune_2=-17.9/-30.0
 /MUSICIANS/H/Hairdog/Catyas_Birthday=-21.3/-31.5
 /MUSICIANS/H/Hairdog/Chicken_Coop=-17.9/-29.2
 /MUSICIANS/H/Hairdog/Christmas_Wishes=-18.2/-29.0
 /MUSICIANS/H/Hairdog/Copporn=-20.0/-30.9
 /MUSICIANS/H/Hairdog/Czolgi=-21.1/-32.1 -18.6/-30.7 -20.7/-31.7 -21.1/-32.1 -22.0/-32.5
+/MUSICIANS/H/Hairdog/Daimyo=-19.8/-31.7 -22.9/-35.8 -20.1/-32.3
 /MUSICIANS/H/Hairdog/Dinasours_Attack=-19.8/-30.1
 /MUSICIANS/H/Hairdog/Disco_n_Derlando=-17.9/-30.4
 /MUSICIANS/H/Hairdog/Ducks_25Hz=-27.9/-37.7
 /MUSICIANS/H/Hairdog/Eighth_Wonder=-18.3/-34.4
+/MUSICIANS/H/Hairdog/Endless_Runner=-20.6/-31.7
 /MUSICIANS/H/Hairdog/Fafkulce=-18.9/-30.1
 /MUSICIANS/H/Hairdog/Forever_Friends=-19.5/-31.8
 /MUSICIANS/H/Hairdog/Funeral_tune_1=-22.7/-33.4
@@ -25521,6 +25751,7 @@
 /MUSICIANS/H/Hairdog/Just_Wesolych=-20.4/-30.3
 /MUSICIANS/H/Hairdog/March_of_Independent_Ants=-24.0/-34.0
 /MUSICIANS/H/Hairdog/Mascot=-24.8/-35.4
+/MUSICIANS/H/Hairdog/Miko_Mission_Terminator=-17.6/-29.7
 /MUSICIANS/H/Hairdog/Myrna=-18.2/-30.7
 /MUSICIANS/H/Hairdog/Nocne_Retro_Granie_2023=-17.7/-28.5
 /MUSICIANS/H/Hairdog/November_Disco=-21.3/-30.4
@@ -25627,6 +25858,8 @@
 /MUSICIANS/H/Hannula_Antti/Belmondo=-21.5/-30.6
 /MUSICIANS/H/Hannula_Antti/Beyond_Grave=-21.5/-30.5
 /MUSICIANS/H/Hannula_Antti/Bisquit=-18.2/-29.4
+/MUSICIANS/H/Hannula_Antti/Bliss_Machine_Side_1=-15.2/-29.8
+/MUSICIANS/H/Hannula_Antti/Bliss_Machine_Side_2=-16.7/-32.7
 /MUSICIANS/H/Hannula_Antti/Bomba=-16.2/-28.3
 /MUSICIANS/H/Hannula_Antti/Brutopian_Schlager=-17.4/-28.7
 /MUSICIANS/H/Hannula_Antti/Bubble_Wobble_Intro=-15.8/-29.2
@@ -25741,6 +25974,7 @@
 /MUSICIANS/H/Hannula_Antti/Reflection=-24.7/-32.6
 /MUSICIANS/H/Hannula_Antti/Rob_to_the_Rescue=-16.8/-25.1
 /MUSICIANS/H/Hannula_Antti/Rockin_Knockin=-17.9/-27.0
+/MUSICIANS/H/Hannula_Antti/Routines_Ending=-16.6/-27.5
 /MUSICIANS/H/Hannula_Antti/Russian=-17.4/-24.9
 /MUSICIANS/H/Hannula_Antti/Sad_Song_2SID=-17.6/-27.1
 /MUSICIANS/H/Hannula_Antti/Scorpion_50_Years=-16.5/-27.2
@@ -25751,6 +25985,7 @@
 /MUSICIANS/H/Hannula_Antti/Space_Debris=-17.5/-27.4
 /MUSICIANS/H/Hannula_Antti/Spark_in_Me=-17.7/-29.4
 /MUSICIANS/H/Hannula_Antti/Special_Tape=-15.3/-28.8
+/MUSICIANS/H/Hannula_Antti/Spectrumize_Zoo_Invitation_26=-16.2/-29.6
 /MUSICIANS/H/Hannula_Antti/Star_Striker=-15.7/-24.4
 /MUSICIANS/H/Hannula_Antti/Stardust=-17.3/-27.8
 /MUSICIANS/H/Hannula_Antti/Starfall_Remix=-16.3/-26.1
@@ -25789,6 +26024,7 @@
 /MUSICIANS/H/Hannula_Janne/Electrostatic=-19.8/-31.2
 /MUSICIANS/H/Hannula_Janne/Futurology=-18.9/-31.7
 /MUSICIANS/H/Hannula_Janne/Genetrix=-17.4/-31.5
+/MUSICIANS/H/Hannula_Janne/Hyperspace=-20.5/-33.1
 /MUSICIANS/H/Hannula_Janne/Nyt_Tanssitaan=-16.8/-27.0
 /MUSICIANS/H/Hansford_Graham/Caverns_of_Sillahc=-16.1/-23.1 -26.8/-33.7 -28.3/-37.6 -26.2/-34.2 -26.9/-35.6
 /MUSICIANS/H/Hansford_Graham/Micro_Load=-21.4/-28.9
@@ -26180,6 +26416,7 @@
 /MUSICIANS/H/Havoc/Sound=-15.8/-23.6
 /MUSICIANS/H/Havoc/Staccata=-13.6/-24.8
 /MUSICIANS/H/Havoc/Stay_Silence=-22.6/-31.5
+/MUSICIANS/H/Havoc/Sundergroove=-19.9/-29.1
 /MUSICIANS/H/Havoc/Take5=-18.4/-27.2
 /MUSICIANS/H/Havoc/Time_for_Ever=-15.4/-25.2
 /MUSICIANS/H/Havoc/Tuning_BB=-15.6/-22.8
@@ -26397,6 +26634,7 @@
 /MUSICIANS/H/Henne/Animatron=-18.5/-29.1
 /MUSICIANS/H/Henne/Beeing_at_UC13=-17.5/-29.2
 /MUSICIANS/H/Henne/Bunker_2009_Invtro=-20.2/-29.5
+/MUSICIANS/H/Henne/Demo_Nights_with_Quiet_Starfields=-24.9/-33.2
 /MUSICIANS/H/Henne/Dont_Start_Dont_Stop=-21.2/-32.4
 /MUSICIANS/H/Henne/Doppelpack=-21.5/-29.8
 /MUSICIANS/H/Henne/Downstream=-18.3/-27.6
@@ -26422,6 +26660,7 @@
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_1_3SID=-17.3/-28.5
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_2=-19.9/-30.6
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_3=-19.5/-31.0
+/MUSICIANS/H/Hermit/4SID_Example-Tune_4SID=-16.9/-29.8
 /MUSICIANS/H/Hermit/4_Emelet=-20.4/-34.3
 /MUSICIANS/H/Hermit/A_Nevem_Villany_Leo=-17.7/-25.6
 /MUSICIANS/H/Hermit/Acting_Up=-19.2/-26.9
@@ -26491,6 +26730,7 @@
 /MUSICIANS/H/Hermit/Magyar_Nepzenek=-20.8/-27.2 -20.8/-27.2 -20.8/-27.2 -20.8/-27.2 -20.8/-27.2
 /MUSICIANS/H/Hermit/MajomTanc=-24.6/-34.2
 /MUSICIANS/H/Hermit/Majorzak=-17.1/-26.9
+/MUSICIANS/H/Hermit/Mehet_bele_minden=-18.5/-28.8
 /MUSICIANS/H/Hermit/Mendegel_A_Mandarin=-20.3/-29.3
 /MUSICIANS/H/Hermit/Ne_stirold_a_seggem=-19.5/-27.7
 /MUSICIANS/H/Hermit/Noise_Music=-22.2/-31.8
@@ -26940,6 +27180,7 @@
 /MUSICIANS/H/Holt_Hein/1989=-18.4/-27.6
 /MUSICIANS/H/Holt_Hein/A_Jellyfish=-20.1/-31.6
 /MUSICIANS/H/Holt_Hein/A_Juicy_Doodle=-20.1/-29.4
+/MUSICIANS/H/Holt_Hein/A_Monocle_for_Two_Eyes_2SID=-18.1/-28.5
 /MUSICIANS/H/Holt_Hein/A_New_Haircut=-19.7/-30.1
 /MUSICIANS/H/Holt_Hein/A_Strange_Dream=-18.1/-29.1
 /MUSICIANS/H/Holt_Hein/A_Tune=-21.9/-32.4
@@ -27168,6 +27409,7 @@
 /MUSICIANS/H/Howlin_Mad/Into_the_Eagles_Nest_USA=-13.1/-22.3
 /MUSICIANS/H/Howlin_Mad/Swamp_Fever=-13.6/-23.6
 /MUSICIANS/H/Hubbard_Rob/5_Title_Tunes=-17.9/-25.3 -18.5/-24.1 -15.9/-22.6 -18.4/-25.6 -16.4/-23.8
+/MUSICIANS/H/Hubbard_Rob/ACE_2=-17.4/-26.2
 /MUSICIANS/H/Hubbard_Rob/ACE_II=-17.4/-26.2
 /MUSICIANS/H/Hubbard_Rob/Action_Biker=-22.4/-29.2 -18.2/-25.8 -16.3/-23.6
 /MUSICIANS/H/Hubbard_Rob/After_8=-21.2/-29.2
@@ -27380,6 +27622,7 @@
 /MUSICIANS/H/Hulten_Jonas/Cosmos=-23.4/-32.9
 /MUSICIANS/H/Hulten_Jonas/SCK_Intro=-25.2/-36.7
 /MUSICIANS/H/Hulten_Jonas/Sound_Expander_Intro=-26.4/-35.1
+/MUSICIANS/H/Hulten_Jonas/Sound_Expander_Intro_FM=-20.1/-33.9
 /MUSICIANS/H/Hulten_Jonas/Trailblazer_Square_Root_2=-29.1/-34.5
 /MUSICIANS/H/Hultink_Gerard/1941=-27.0/-36.4
 /MUSICIANS/H/Hultink_Gerard/2_Track_also=-22.8/-32.7
@@ -27552,6 +27795,7 @@
 /MUSICIANS/H/Hyperunknown/Brown_Bice=-16.1/-25.6
 /MUSICIANS/H/Hyperunknown/Great_Goatsby=-17.2/-26.1
 /MUSICIANS/H/Hyperunknown/My_First_SID_WAT=-18.2/-28.5
+/MUSICIANS/H/Hyperunknown/PaugaDautaSID=-13.9/-23.3
 /MUSICIANS/I/IGP/64K_Cigarettes=-19.1/-28.0
 /MUSICIANS/I/IGP/Acid_Lounge=-25.9/-37.0
 /MUSICIANS/I/IGP/Anal_SID=-17.6/-27.1
@@ -28690,6 +28934,7 @@
 /MUSICIANS/J/JLD/Reggae=-19.0/-28.3
 /MUSICIANS/J/JLD/Reggae_2=-18.6/-28.4
 /MUSICIANS/J/JLD/Return=-22.4/-31.3
+/MUSICIANS/J/JLD/Ride_the_wav_e=-18.4/-28.5
 /MUSICIANS/J/JLD/Shit_Music=-18.0/-27.9
 /MUSICIANS/J/JLD/Smells_Like_Zoo_Spirit=-19.8/-29.7
 /MUSICIANS/J/JLD/Trade_of_Shit=-19.1/-29.0
@@ -28838,6 +29083,7 @@
 /MUSICIANS/J/JVD/Liefde_Op_Het_Eerste_Gezicht=-24.1/-32.7
 /MUSICIANS/J/JVD/Magnitude=-20.4/-29.8
 /MUSICIANS/J/JVD/Maniax_Music=-24.0/-32.4
+/MUSICIANS/J/JVD/Mendip=-23.7/-31.6
 /MUSICIANS/J/JVD/Mendip_Tune=-20.0/-29.8
 /MUSICIANS/J/JVD/Mindless_tune_2=-22.1/-30.1
 /MUSICIANS/J/JVD/Mindless_tune_4=-20.5/-31.6
@@ -29045,6 +29291,7 @@
 /MUSICIANS/J/Jammer/Awesawme_or_Saw_I_Heard=-20.2/-28.6
 /MUSICIANS/J/Jammer/Aye_Contact=-15.9/-27.7
 /MUSICIANS/J/Jammer/BBC_2SID=-16.3/-26.4
+/MUSICIANS/J/Jammer/Back_to_the_Roots=-17.8/-27.6
 /MUSICIANS/J/Jammer/Bad_Coords=-13.3/-24.5
 /MUSICIANS/J/Jammer/Bakakaj=-24.4/-36.5
 /MUSICIANS/J/Jammer/Balatro=-19.2/-31.0
@@ -29053,7 +29300,7 @@
 /MUSICIANS/J/Jammer/Blast_em_All=-16.2/-24.9
 /MUSICIANS/J/Jammer/Blend_with_Green=-18.5/-28.8
 /MUSICIANS/J/Jammer/Blueberry_Forrest=-16.0/-27.1
-/MUSICIANS/J/Jammer/Boileroom_2SID=-15.6/-26.5
+/MUSICIANS/J/Jammer/Boileroom_2SID=-15.6/-26.2
 /MUSICIANS/J/Jammer/Broken=-14.8/-28.9
 /MUSICIANS/J/Jammer/Broken_Circuits_Part_1=-15.5/-25.1
 /MUSICIANS/J/Jammer/Broken_Circuits_Part_1_short=-15.2/-24.7
@@ -29097,6 +29344,7 @@
 /MUSICIANS/J/Jammer/E2IRA=-18.3/-26.4
 /MUSICIANS/J/Jammer/Eager_to_Play=-15.5/-23.6
 /MUSICIANS/J/Jammer/Easy_Going=-17.9/-26.6
+/MUSICIANS/J/Jammer/Ed_in_His_Lib_FM=-13.0/-23.4
 /MUSICIANS/J/Jammer/El_Loco_Challenge=-15.9/-26.9 -16.4/-28.4 -15.8/-30.0 -16.2/-29.6 -14.9/-30.3 -16.5/-32.9 -19.7/-32.9 -18.4/-29.5 -22.4/-34.1 -20.7/-31.9 -27.0/-32.7 -39.2/-55.4 -27.6/-38.1 -28.1/-38.7 -30.4/-50.1
 /MUSICIANS/J/Jammer/El_Loco_Challenge_intro=-18.7/-29.7
 /MUSICIANS/J/Jammer/Elektro_Klacz=-17.5/-27.4
@@ -29292,6 +29540,7 @@
 /MUSICIANS/J/Jammer/Teloman=-15.8/-24.3
 /MUSICIANS/J/Jammer/Thin_Lines=-24.7/-33.9
 /MUSICIANS/J/Jammer/Tillax=-14.6/-24.9
+/MUSICIANS/J/Jammer/Tomorrow_Never_Knows=-16.2/-26.5
 /MUSICIANS/J/Jammer/Too_Many_Happy_Sunsets=-21.2/-31.3
 /MUSICIANS/J/Jammer/Torture_Song=-18.3/-30.8
 /MUSICIANS/J/Jammer/Trapped_Again_tune_1=-30.8/-40.7 -26.5/-41.0
@@ -29619,6 +29868,7 @@
 /MUSICIANS/J/Jellica/Retrotech_Romance_hidden_tune_2=-23.6/-33.6
 /MUSICIANS/J/Jellica/Sack=-27.5/-38.2
 /MUSICIANS/J/Jellica/Talotoo_2SID=-24.9/-34.4
+/MUSICIANS/J/Jellica/Techno_Video=-23.3/-37.8
 /MUSICIANS/J/Jellica/Teilmins2_2SID=-25.2/-32.1
 /MUSICIANS/J/Jellica/Trape3_2SID=-28.3/-39.9
 /MUSICIANS/J/Jellica/Triboscusx1_2SID=-26.3/-35.4
@@ -29744,6 +29994,7 @@
 /MUSICIANS/J/Joe/Summernight_Surprise_tune_2=-13.9/-23.6
 /MUSICIANS/J/Joe/Tilt_note=-16.5/-25.7
 /MUSICIANS/J/Joe/Tilt_part_4=-14.0/-22.3
+/MUSICIANS/J/Joe/Together_tune_3=-18.0/-28.9
 /MUSICIANS/J/Joeli_Jani/4matted=-20.0/-29.0
 /MUSICIANS/J/Joeli_Jani/Empty=-23.5/-33.0
 /MUSICIANS/J/Joeli_Jani/Gubber_Eye_Joe=-20.0/-31.3
@@ -29914,6 +30165,7 @@
 /MUSICIANS/J/Jucke/Where_Is_Dino=-20.0/-30.3
 /MUSICIANS/J/Juice/Acne=-18.4/-29.5
 /MUSICIANS/J/Juice/Chat=-21.2/-31.8
+/MUSICIANS/J/Juice/Misho=-20.5/-30.0
 /MUSICIANS/J/Juice/PETSCII_Trip=-23.3/-33.4
 /MUSICIANS/J/Juice/Pipeline=-19.7/-27.9
 /MUSICIANS/J/Juice/Snowfall=-22.6/-34.0
@@ -30020,9 +30272,13 @@
 /MUSICIANS/J/Juzdie/Miss_You=-22.1/-33.7
 /MUSICIANS/J/Juzdie/Night_Ride=-21.5/-33.4
 /MUSICIANS/J/Juzdie/One_More_Dime=-28.5/-38.6
+/MUSICIANS/J/Juzdie/Rave-N=-26.0/-34.9
+/MUSICIANS/J/Juzdie/Routines_tune_1=-23.1/-32.3
+/MUSICIANS/J/Juzdie/Routines_tune_2=-18.8/-30.0
 /MUSICIANS/J/Juzdie/Saab_69=-22.3/-33.2
 /MUSICIANS/J/Juzdie/Sour_and_Salty=-21.2/-33.2
 /MUSICIANS/J/Juzdie/Step_Acide=-29.0/-42.6
+/MUSICIANS/J/Juzdie/Sunglasses=-25.0/-33.8
 /MUSICIANS/J/Juzdie/Those_Were_the_Days=-18.8/-28.7
 /MUSICIANS/J/Juzdie/Whisk_It=-26.9/-37.9
 /MUSICIANS/K/KB/1_67_Years_T_O_M_intro=-15.4/-23.9 -17.0/-27.9
@@ -31290,6 +31546,7 @@
 /MUSICIANS/K/Kompositkrut/Rain_of_Castamere=-17.1/-26.3
 /MUSICIANS/K/Kompositkrut/Slow_and_Chill=-17.8/-25.4
 /MUSICIANS/K/Kompositkrut/Sweet_Flow=-14.4/-23.8
+/MUSICIANS/K/Kompositkrut/Vandraren=-19.2/-31.2
 /MUSICIANS/K/Kompositkrut/Wedding_Waltz=-14.8/-23.5
 /MUSICIANS/K/Koops_Jeroen/Awkward=-13.9/-24.1
 /MUSICIANS/K/Koops_Jeroen/Beating_Baboon=-14.7/-24.1
@@ -31774,6 +32031,7 @@
 /MUSICIANS/K/Kyd_Jesper/Zargon_02=-14.5/-22.3
 /MUSICIANS/L/LDX40/Anal_Log=-22.4/-33.0
 /MUSICIANS/L/LDX40/Armalyte=-19.3/-31.4
+/MUSICIANS/L/LDX40/Bendin_Da_Scene=-15.1/-26.5
 /MUSICIANS/L/LDX40/Blood_on_the_CPU=-17.0/-27.7
 /MUSICIANS/L/LDX40/Clock_Four=-23.8/-36.5
 /MUSICIANS/L/LDX40/Delta=-17.9/-29.0
@@ -31870,6 +32128,7 @@
 /MUSICIANS/L/LMan/Take_a_Chance_on_Me=-18.0/-26.1
 /MUSICIANS/L/LMan/The_Tuneful_Eight_8SID=-19.6/-27.9
 /MUSICIANS/L/LMan/Tribute_to_Vangelis_tune_2=-18.7/-28.6
+/MUSICIANS/L/LMan/Tuneful_Eight_8SID=-19.5/-27.9
 /MUSICIANS/L/LMan/Tuneful_Eight_tune_1_2SID=-23.1/-37.3
 /MUSICIANS/L/LMan/Tuneful_Eight_tune_2_2SID=-27.1/-35.3
 /MUSICIANS/L/LMan/Tuneful_Eight_tune_3_2SID=-25.8/-32.5
@@ -31878,6 +32137,7 @@
 /MUSICIANS/L/LMan/Vandalissimo_Max=-23.7/-32.2
 /MUSICIANS/L/LMan/Venus_Falling=-23.2/-34.8
 /MUSICIANS/L/LMan/Venus_Falling_SCC_Extended=-23.3/-34.9
+/MUSICIANS/L/LMan/Viva_Las_Vegas_tune_1=-19.9/-29.2
 /MUSICIANS/L/LMan/Vortex=-24.1/-35.9
 /MUSICIANS/L/LMan/Who_Do_You_Think_You_Are=-16.0/-24.8
 /MUSICIANS/L/LMan/Wowzer=-24.1/-37.5
@@ -31956,13 +32216,17 @@
 /MUSICIANS/L/Laurikka/Congratulatheme=-16.3/-27.2
 /MUSICIANS/L/Laurikka/Greetings_from_Ectocosmos=-21.3/-29.3
 /MUSICIANS/L/Laurikka/Haptic_Cembalo=-22.5/-31.5
+/MUSICIANS/L/Laurikka/Helloheart=-17.0/-26.7
 /MUSICIANS/L/Laurikka/Interceptor_Cracktro_Remix=-20.8/-32.0
 /MUSICIANS/L/Laurikka/Irjala_Takaisin=-22.8/-32.8
+/MUSICIANS/L/Laurikka/Kairamo=-18.0/-27.6
 /MUSICIANS/L/Laurikka/Kantama=-29.8/-44.8
 /MUSICIANS/L/Laurikka/Medulla21=-19.1/-26.9
 /MUSICIANS/L/Laurikka/Neupolar=-24.2/-39.7
+/MUSICIANS/L/Laurikka/Parahulda=-20.1/-29.1
 /MUSICIANS/L/Laurikka/Robust_Condor=-19.9/-30.5
 /MUSICIANS/L/Laurikka/Rubber_Capricorn=-19.0/-30.2
+/MUSICIANS/L/Laurikka/Skrolli_Meets_Skraappa=-18.9/-29.6
 /MUSICIANS/L/Laurikka/Views_from_Elevation=-17.4/-25.1
 /MUSICIANS/L/Laxity/1983_Sauna_Tango=-20.8/-27.1
 /MUSICIANS/L/Laxity/2000_A_D=-16.8/-24.6
@@ -32000,6 +32264,7 @@
 /MUSICIANS/L/Laxity/Broom_Tycoon=-21.1/-31.7
 /MUSICIANS/L/Laxity/Broware=-19.9/-31.5
 /MUSICIANS/L/Laxity/C20H25N30=-21.1/-40.8
+/MUSICIANS/L/Laxity/Chariots_of_Halloween=-18.0/-29.9
 /MUSICIANS/L/Laxity/Close_to_You=-16.6/-27.3
 /MUSICIANS/L/Laxity/Cocktail_to_Go_tune_1=-18.4/-26.9
 /MUSICIANS/L/Laxity/Cocktail_to_Go_tune_2=-17.5/-29.1
@@ -32091,6 +32356,7 @@
 /MUSICIANS/L/Laxity/Intro_3=-20.4/-29.4
 /MUSICIANS/L/Laxity/Intro_4=-17.2/-26.6
 /MUSICIANS/L/Laxity/Introtune=-15.4/-25.5
+/MUSICIANS/L/Laxity/Is_that_Max=-22.8/-33.7
 /MUSICIANS/L/Laxity/Its_Funky=-18.2/-27.2
 /MUSICIANS/L/Laxity/JB_Go_Home=-15.6/-24.5
 /MUSICIANS/L/Laxity/James_Bond_Theme_Remix=-15.1/-23.4
@@ -32132,6 +32398,7 @@
 /MUSICIANS/L/Laxity/No_Nothing=-18.0/-26.4
 /MUSICIANS/L/Laxity/No_System-Part_2=-17.6/-25.9
 /MUSICIANS/L/Laxity/No_Way=-20.5/-30.0
+/MUSICIANS/L/Laxity/Notes_of_Fire=-18.2/-27.8
 /MUSICIANS/L/Laxity/Nowhere=-19.9/-31.2
 /MUSICIANS/L/Laxity/Numb=-23.0/-33.3
 /MUSICIANS/L/Laxity/O-solo-mip=-18.4/-26.9
@@ -32255,8 +32522,13 @@
 /MUSICIANS/L/Lead/No_Women_Allowed=-22.1/-35.1
 /MUSICIANS/L/Lead/Paradise=-17.7/-31.6
 /MUSICIANS/L/Lead/Poing=-18.7/-32.1
+/MUSICIANS/L/Leaf/A_Bit_Too_Much=-19.1/-28.9
+/MUSICIANS/L/Leaf/All_Your_SIDbase_Are_Belong_to_Us=-16.1/-27.0
 /MUSICIANS/L/Leaf/Bear_Tracking=-18.4/-27.7
+/MUSICIANS/L/Leaf/Fool_Me_Once=-19.3/-28.8
+/MUSICIANS/L/Leaf/In_the_Weeds=-17.8/-27.6
 /MUSICIANS/L/Leaf/Leaf_No_Trace=-19.0/-28.4
+/MUSICIANS/L/Leaf/Push_Through=-20.5/-32.4
 /MUSICIANS/L/Leaf/Screaming_Whispers=-16.8/-26.5
 /MUSICIANS/L/Leaf/Take_It_Easy=-20.9/-30.8
 /MUSICIANS/L/Leaf/Take_it_or_Leaf_it=-19.6/-28.9
@@ -32296,7 +32568,7 @@
 /MUSICIANS/L/Leitch_Barry/Arcanum=-17.2/-25.0 -12.5/-19.3 -17.2/-24.4 -18.0/-29.1
 /MUSICIANS/L/Leitch_Barry/Axel_F=-18.0/-25.9
 /MUSICIANS/L/Leitch_Barry/B_in_B=-16.1/-25.4
-/MUSICIANS/L/Leitch_Barry/Back_to_the_Future_III=-15.8/-25.3 -15.9/-24.2 -18.3/-28.8 -16.3/-24.5 -19.9/-27.9 -16.9/-28.3 -16.5/-23.0 -15.0/-22.9 -16.3/-22.4 -18.2/-28.1 -16.5/-26.7 -18.3/-27.8 -14.5/-24.3 -19.2/-28.6
+/MUSICIANS/L/Leitch_Barry/Back_to_the_Future_III=-15.8/-24.5 -15.9/-24.1 -18.3/-28.8 -16.3/-24.5 -19.9/-27.8 -17.0/-28.3 -16.5/-23.0 -15.2/-24.0 -16.4/-22.5 -18.2/-28.1 -16.3/-26.3 -18.3/-27.8 -14.1/-23.7 -19.2/-28.4
 /MUSICIANS/L/Leitch_Barry/Back_to_the_Future_III_sfx=-29.7/-37.4 -20.1/-29.2 -24.4/-29.9 -20.0/-25.8 -16.8/-22.8 -22.1/-30.1 -20.2/-26.0 -31.2/-35.8 -33.7/-49.4 -21.1/-29.2 -25.1/-35.8 -22.5/-30.6 -21.1/-28.1 -21.1/-29.7 -21.5/-29.1
 /MUSICIANS/L/Leitch_Barry/Bat_5=-15.7/-23.8
 /MUSICIANS/L/Leitch_Barry/Battle_Tune=-15.1/-24.6
@@ -32426,6 +32698,10 @@
 /MUSICIANS/L/Leming/Storm=-18.7/-28.5
 /MUSICIANS/L/Leming/VNews_Tune=-19.6/-31.4
 /MUSICIANS/L/Leming/Wspomnienie_Kutasa=-20.8/-35.3
+/MUSICIANS/L/Lemonade/Hallowed=-17.6/-26.9
+/MUSICIANS/L/Lemonade/Synthetic_Intelligence_Decay=-18.7/-29.0
+/MUSICIANS/L/Lemonade/Wizard_of_MOS=-20.9/-30.1
+/MUSICIANS/L/Lemonade/Zootrope=-20.9/-32.3
 /MUSICIANS/L/Lester/First_Time_2_part_4=-19.5/-30.4
 /MUSICIANS/L/Lester/First_Time_tune_1=-16.8/-25.5
 /MUSICIANS/L/Lester/Mad_Music_3=-16.9/-24.9
@@ -32447,9 +32723,11 @@
 /MUSICIANS/L/Lft/Dishwasher_Groove=-21.4/-28.7
 /MUSICIANS/L/Lft/Dithered_Island=-22.1/-28.5
 /MUSICIANS/L/Lft/Elvendance=-21.0/-27.7
+/MUSICIANS/L/Lft/Endscroller=-19.7/-27.0
 /MUSICIANS/L/Lft/Euclid_Was_Here=-18.1/-25.9
 /MUSICIANS/L/Lft/Fargo=-19.5/-27.2
 /MUSICIANS/L/Lft/Fjaellevator_Music=-22.0/-29.3
+/MUSICIANS/L/Lft/Foerklaedd_Gud_7SID=-17.5/-27.5
 /MUSICIANS/L/Lft/Foerklaedd_Gud_alpha=-31.6/-45.8
 /MUSICIANS/L/Lft/Foerklaedd_Gud_beta=-23.0/-33.8
 /MUSICIANS/L/Lft/Foerklaedd_Gud_delta=-20.1/-31.1
@@ -33846,6 +34124,7 @@
 /MUSICIANS/M/MSK/Pling=-19.0/-30.2
 /MUSICIANS/M/MSK/Plutonium=-19.3/-30.2
 /MUSICIANS/M/MSK/Pornoxo=-22.5/-33.9
+/MUSICIANS/M/MSK/Purrrplexity=-19.5/-30.7
 /MUSICIANS/M/MSK/Rain=-21.7/-32.4
 /MUSICIANS/M/MSK/Rain_Title=-19.8/-29.2
 /MUSICIANS/M/MSK/Raster-Eating=-21.4/-33.3
@@ -33868,6 +34147,7 @@
 /MUSICIANS/M/Maak/Aisyuu_Breakthrough=-15.4/-25.7
 /MUSICIANS/M/Maak/Delightful_B_B=-13.3/-26.4
 /MUSICIANS/M/Maak/Digital_Odyssey=-16.6/-25.8
+/MUSICIANS/M/Maak/Feel_That_Pulse=-16.9/-26.0
 /MUSICIANS/M/Maak/Illuminate=-17.8/-27.0
 /MUSICIANS/M/Maak/Illuminate_Patchwork_Edit=-19.6/-29.8
 /MUSICIANS/M/Maak/Neuron_Activator=-18.3/-28.2
@@ -33940,6 +34220,9 @@
 /MUSICIANS/M/Macabros/Muzak_7=-19.9/-30.8
 /MUSICIANS/M/Macabros/Remix_3=-22.3/-30.7
 /MUSICIANS/M/Macabros/Second_Tune=-17.0/-27.5
+/MUSICIANS/M/Macc/Gravity_Falls_Main_Themes=-17.0/-28.0
+/MUSICIANS/M/Macc/Jules_Gaia-Break_Fast=-20.4/-29.5
+/MUSICIANS/M/Macc/Max_Richter_Vivaldi-Summer_3=-20.0/-29.5
 /MUSICIANS/M/Mace/Band_in_the_Rain=-15.4/-25.0
 /MUSICIANS/M/Mace/Brainpop_I=-16.1/-24.0
 /MUSICIANS/M/Mace/Cantina-Band=-19.9/-27.7
@@ -34121,11 +34404,20 @@
 /MUSICIANS/M/Magic_Man/Mamba_Tune_plus_Digi=-16.8/-25.4
 /MUSICIANS/M/Magic_Man/Mamba_issue_15=-19.9/-29.0
 /MUSICIANS/M/Magic_Man/Sensor=-17.6/-28.1 -17.7/-28.6
+/MUSICIANS/M/Magic_The_Efficient/Christmas_Song=-20.0/-29.2
+/MUSICIANS/M/Magic_The_Efficient/Dreamwaves=-17.8/-25.4
+/MUSICIANS/M/Magic_The_Efficient/Enlightenment=-17.7/-25.4
+/MUSICIANS/M/Magic_The_Efficient/Fear_Remix=-17.7/-26.0
+/MUSICIANS/M/Magic_The_Efficient/Invade_Jupiter=-17.9/-25.7
+/MUSICIANS/M/Magic_The_Efficient/Lovelorn=-18.7/-29.4
+/MUSICIANS/M/Magic_The_Efficient/Ravenflight=-18.2/-28.2
+/MUSICIANS/M/Magic_The_Efficient/Remarks=-17.6/-27.6
 /MUSICIANS/M/Magnar/20CC_Style=-18.9/-28.7
 /MUSICIANS/M/Magnar/2_Days=-17.4/-26.6
 /MUSICIANS/M/Magnar/3_Game_Tunes=-18.3/-27.7 -19.9/-29.7 -19.1/-29.2
 /MUSICIANS/M/Magnar/3_Tunes=-22.3/-30.2 -24.2/-35.0 -23.4/-33.7
 /MUSICIANS/M/Magnar/A_Flock_of_Seagulls=-21.6/-30.9
+/MUSICIANS/M/Magnar/Airstrike=-18.4/-28.1
 /MUSICIANS/M/Magnar/Airwolf_Remix=-18.2/-27.8
 /MUSICIANS/M/Magnar/Alice_in_Wonderland=-17.4/-26.1
 /MUSICIANS/M/Magnar/Aliens_in_Wonderland_Flipdisk=-19.2/-30.6
@@ -34136,6 +34428,7 @@
 /MUSICIANS/M/Magnar/Axels_Magic_Hammer=-16.9/-26.2
 /MUSICIANS/M/Magnar/BYG_Dotz=-15.8/-28.0
 /MUSICIANS/M/Magnar/Bella_Ciao=-20.9/-30.8
+/MUSICIANS/M/Magnar/Bella_Ciao_V2=-20.5/-29.7
 /MUSICIANS/M/Magnar/Beyond=-16.5/-24.5
 /MUSICIANS/M/Magnar/Birdle=-17.3/-27.6
 /MUSICIANS/M/Magnar/Bitgang=-15.6/-26.6
@@ -34145,6 +34438,7 @@
 /MUSICIANS/M/Magnar/Censor_Intro_ICC26=-15.8/-26.1
 /MUSICIANS/M/Magnar/Cherry_Pepsi_NTSC=-19.5/-29.7
 /MUSICIANS/M/Magnar/Cherry_Pepsi_PAL=-19.4/-29.7
+/MUSICIANS/M/Magnar/City_Bomber_4k_Megastyle=-18.2/-31.2
 /MUSICIANS/M/Magnar/City_Bomber_4k_v1_1=-16.1/-28.5 -21.6/-34.4
 /MUSICIANS/M/Magnar/Clone=-22.3/-30.9
 /MUSICIANS/M/Magnar/Code=-17.0/-27.1
@@ -34161,6 +34455,8 @@
 /MUSICIANS/M/Magnar/Dreaming_of_Italy=-16.0/-28.4
 /MUSICIANS/M/Magnar/Electron=-19.1/-30.2
 /MUSICIANS/M/Magnar/Entry_Denied=-21.9/-31.9
+/MUSICIANS/M/Magnar/Expired=-16.6/-28.2
+/MUSICIANS/M/Magnar/Fairlighty=-22.5/-36.8
 /MUSICIANS/M/Magnar/Fantasmolytic_tune_1=-17.6/-25.7
 /MUSICIANS/M/Magnar/Far_from_Home=-18.4/-28.2
 /MUSICIANS/M/Magnar/Fight=-16.4/-29.3
@@ -34192,6 +34488,7 @@
 /MUSICIANS/M/Magnar/Kalle_Kloakk_part_12=-20.9/-29.5
 /MUSICIANS/M/Magnar/Lash_tune_1=-18.5/-26.5
 /MUSICIANS/M/Magnar/Last_Night_Redux_Stinsen=-16.2/-28.3
+/MUSICIANS/M/Magnar/Lightforce=-16.3/-24.9
 /MUSICIANS/M/Magnar/Lo-Sync=-17.2/-25.8 -21.8/-32.6
 /MUSICIANS/M/Magnar/Love=-17.0/-25.6
 /MUSICIANS/M/Magnar/Magic_Techno=-19.5/-33.4
@@ -34207,9 +34504,11 @@
 /MUSICIANS/M/Magnar/Moonshine=-16.5/-27.6
 /MUSICIANS/M/Magnar/Multiverse_tune_2=-15.1/-26.3
 /MUSICIANS/M/Magnar/Multiverse_tune_4=-15.0/-25.9
+/MUSICIANS/M/Magnar/MysData2026-Clarity=-18.2/-30.9
 /MUSICIANS/M/Magnar/Nostalgi=-19.7/-27.6
 /MUSICIANS/M/Magnar/Note_Tune=-19.3/-28.8
 /MUSICIANS/M/Magnar/Out_Run=-18.8/-28.8
+/MUSICIANS/M/Magnar/Outlaws=-16.0/-29.1
 /MUSICIANS/M/Magnar/Partycrasher=-19.9/-28.5
 /MUSICIANS/M/Magnar/Penetration=-15.2/-26.9
 /MUSICIANS/M/Magnar/Piece_of_Cake_2_part_6=-19.7/-27.6
@@ -34251,6 +34550,7 @@
 /MUSICIANS/M/Magnar/To_R_Ebus=-19.1/-28.3
 /MUSICIANS/M/Magnar/Today_Today=-16.4/-26.8
 /MUSICIANS/M/Magnar/Transactions=-19.0/-29.4
+/MUSICIANS/M/Magnar/Transfluid_Tut-Tut=-18.1/-30.1
 /MUSICIANS/M/Magnar/Tron_Legacy_Remix_NTSC=-15.7/-25.3
 /MUSICIANS/M/Magnar/Tron_Legacy_Remix_PAL=-15.6/-25.3
 /MUSICIANS/M/Magnar/Turdle=-18.8/-29.5
@@ -34258,6 +34558,7 @@
 /MUSICIANS/M/Magnar/Unit5=-23.6/-34.5
 /MUSICIANS/M/Magnar/Universal=-20.6/-31.3
 /MUSICIANS/M/Magnar/Violators-The_End=-18.4/-28.6
+/MUSICIANS/M/Magnar/Viva_Las_Vegas-The_End=-18.2/-30.9
 /MUSICIANS/M/Magnar/We_Are_Mature_tune_1=-22.6/-30.5
 /MUSICIANS/M/Magnar/We_Are_Mature_tune_5=-20.7/-27.6
 /MUSICIANS/M/Magnar/We_Are_New_tune_1=-20.7/-29.1
@@ -34315,9 +34616,11 @@
 /MUSICIANS/M/Mahoney/Wrong_Kind_of_Young=-25.4/-35.0
 /MUSICIANS/M/Mahoney/Zap=-19.9/-27.2 -15.1/-23.0 -17.1/-31.7 -17.4/-29.5
 /MUSICIANS/M/Majaniemi/Assimilation=-22.3/-31.6
+/MUSICIANS/M/Majaniemi/Interstellar_Terror=-23.2/-33.7
 /MUSICIANS/M/Majaniemi/Memories_Fade=-24.1/-33.4
 /MUSICIANS/M/Majaniemi/Multi_Dimensional_Meltdown_1989=-22.6/-31.1
 /MUSICIANS/M/Majaniemi/Pohjois-karjala_Cracktro=-21.3/-31.0
+/MUSICIANS/M/Majaniemi/Syn-ack-sthesia=-22.9/-35.6
 /MUSICIANS/M/Maktone/1992=-15.6/-24.4
 /MUSICIANS/M/Maktone/3_Ankare=-15.3/-23.5
 /MUSICIANS/M/Maktone/4way=-15.2/-23.6
@@ -34530,6 +34833,7 @@
 /MUSICIANS/M/Manganoid/Call_of_Magic-Nerevar_Rising=-15.3/-22.9
 /MUSICIANS/M/Manganoid/Candy_Candy=-20.4/-27.4
 /MUSICIANS/M/Manganoid/Capitan_Futuro=-17.7/-26.4
+/MUSICIANS/M/Manganoid/Carl_Finlow-Anomaly_2SID=-19.4/-30.2
 /MUSICIANS/M/Manganoid/Carma-Das_Omen_Teil_Zwo=-18.8/-28.4
 /MUSICIANS/M/Manganoid/Children_2SID=-20.4/-28.5
 /MUSICIANS/M/Manganoid/City_Ruins=-21.0/-29.4
@@ -34556,10 +34860,12 @@
 /MUSICIANS/M/Manganoid/Halloween_2023_HF=-12.4/-21.4
 /MUSICIANS/M/Manganoid/Helix_of_Justice=-18.1/-26.0
 /MUSICIANS/M/Manganoid/Hokuto_Forcer=-18.8/-29.9
+/MUSICIANS/M/Manganoid/Hypnodancer_2SID=-18.4/-29.5
 /MUSICIANS/M/Manganoid/In_My_Mind=-18.8/-29.0
 /MUSICIANS/M/Manganoid/Incredible=-17.3/-26.0
 /MUSICIANS/M/Manganoid/Indian_Summer=-18.3/-27.8
 /MUSICIANS/M/Manganoid/Iza_horizonta_2SID=-19.9/-26.8
+/MUSICIANS/M/Manganoid/Jarre_en_Sync_2SID=-21.5/-29.6
 /MUSICIANS/M/Manganoid/Kaneda_Akira_OST=-18.6/-28.1
 /MUSICIANS/M/Manganoid/Katchi=-18.4/-28.1
 /MUSICIANS/M/Manganoid/Ken_il_guerriero=-19.1/-26.5
@@ -34573,6 +34879,7 @@
 /MUSICIANS/M/Manganoid/Mahadeva_2SID=-19.0/-29.2
 /MUSICIANS/M/Manganoid/Makedonski_Narodni_Prikazni=-18.6/-26.8
 /MUSICIANS/M/Manganoid/Maneater=-20.8/-31.4
+/MUSICIANS/M/Manganoid/Max_and_Intro-Ostavi_sve_2SID=-19.3/-29.9
 /MUSICIANS/M/Manganoid/Meanie_2SID=-19.5/-29.2
 /MUSICIANS/M/Manganoid/Memories_of_Dust=-17.3/-26.2
 /MUSICIANS/M/Manganoid/Mess_Xpress=-20.1/-30.2
@@ -34607,6 +34914,7 @@
 /MUSICIANS/M/Manganoid/Robotech_Rick_Hunters_Theme=-17.2/-25.5
 /MUSICIANS/M/Manganoid/Rondo_Droidissimo_2SID=-18.0/-26.2
 /MUSICIANS/M/Manganoid/Saber_Rider=-16.0/-25.3
+/MUSICIANS/M/Manganoid/Sandstorm=-18.2/-28.3
 /MUSICIANS/M/Manganoid/Severance_2SID=-19.6/-27.7
 /MUSICIANS/M/Manganoid/Shooting_Stars=-16.5/-26.7
 /MUSICIANS/M/Manganoid/Shuffle_2SID=-19.9/-29.3
@@ -35470,6 +35778,7 @@
 /MUSICIANS/M/Mermaid/0ldsk00l_introtheme=-18.7/-27.4
 /MUSICIANS/M/Mermaid/1988_Pale_Gold=-21.0/-29.4
 /MUSICIANS/M/Mermaid/1_Raster_4_Scrap=-19.6/-28.3
+/MUSICIANS/M/Mermaid/2048_bytes_for_Scrap=-19.0/-29.4
 /MUSICIANS/M/Mermaid/22_Years=-22.3/-32.3
 /MUSICIANS/M/Mermaid/2K_Efrens=-22.4/-32.3
 /MUSICIANS/M/Mermaid/2nd_Try=-13.5/-22.8
@@ -35611,6 +35920,7 @@
 /MUSICIANS/M/Mermaid/IsterReport_tune_1=-22.7/-33.6
 /MUSICIANS/M/Mermaid/Isterboenni=-15.9/-27.4
 /MUSICIANS/M/Mermaid/Jaemtlandssaangen_Reprise=-26.7/-40.3
+/MUSICIANS/M/Mermaid/Jag_kaenner_kaerlek=-17.0/-26.9
 /MUSICIANS/M/Mermaid/Jam=-21.8/-32.2
 /MUSICIANS/M/Mermaid/Jolly=-18.2/-26.3
 /MUSICIANS/M/Mermaid/Jonathan=-19.7/-29.5
@@ -35630,6 +35940,7 @@
 /MUSICIANS/M/Mermaid/Loadertune_01=-18.9/-29.6 -21.8/-32.3
 /MUSICIANS/M/Mermaid/Love_and_Rockets=-20.8/-29.9 -22.9/-36.2 -22.8/-38.2
 /MUSICIANS/M/Mermaid/Love_and_Rockets_oblivion_mix=-17.8/-27.0
+/MUSICIANS/M/Mermaid/Machete_Woof=-22.9/-40.9
 /MUSICIANS/M/Mermaid/Madness_II=-24.0/-33.3
 /MUSICIANS/M/Mermaid/Magical=-25.4/-37.1 -24.8/-32.5
 /MUSICIANS/M/Mermaid/Magicians_Hat=-23.7/-32.3
@@ -36621,6 +36932,8 @@
 /MUSICIANS/M/Metal/Fifty_Loonies=-19.6/-30.1
 /MUSICIANS/M/Metal/Flaciied=-23.3/-32.5
 /MUSICIANS/M/Metal/Flopper_2=-20.6/-30.0
+/MUSICIANS/M/Metal/Fortuneteller=-17.6/-28.3
+/MUSICIANS/M/Metal/Fugeous=-15.3/-20.9
 /MUSICIANS/M/Metal/Funcommie=-21.7/-32.5
 /MUSICIANS/M/Metal/Fusion=-23.7/-34.9
 /MUSICIANS/M/Metal/Garrison=-18.9/-28.2
@@ -36629,6 +36942,7 @@
 /MUSICIANS/M/Metal/Ghost_n_Crack=-23.9/-41.2
 /MUSICIANS/M/Metal/Gravoel=-24.2/-33.7
 /MUSICIANS/M/Metal/Groovin_High=-18.4/-30.0
+/MUSICIANS/M/Metal/Gruk=-20.3/-27.9
 /MUSICIANS/M/Metal/Hiscore=-23.6/-33.7
 /MUSICIANS/M/Metal/Hooligan=-24.3/-36.8
 /MUSICIANS/M/Metal/Hotshot=-22.4/-32.7
@@ -36672,8 +36986,11 @@
 /MUSICIANS/M/Metal/Pornstar=-23.8/-33.4
 /MUSICIANS/M/Metal/Profile=-18.7/-27.5
 /MUSICIANS/M/Metal/Psykologic=-17.2/-24.4
+/MUSICIANS/M/Metal/Pumpkin_Bytes_Demo_Edit=-15.6/-27.0
+/MUSICIANS/M/Metal/Pumpkin_Bytes_Full=-16.0/-26.7
 /MUSICIANS/M/Metal/Ramloesa=-24.3/-36.0
 /MUSICIANS/M/Metal/Ray-Ban=-21.1/-32.2
+/MUSICIANS/M/Metal/Rejoined=-17.2/-25.4
 /MUSICIANS/M/Metal/Resigning=-25.0/-35.4
 /MUSICIANS/M/Metal/Revealed=-23.3/-33.4
 /MUSICIANS/M/Metal/S-Depress=-17.4/-27.4
@@ -36756,6 +37073,7 @@
 /MUSICIANS/M/Mibri/Brandy_and_Coke=-19.8/-29.0
 /MUSICIANS/M/Mibri/Brigade_Akin_Eco=-18.5/-28.2
 /MUSICIANS/M/Mibri/Brothers_in_Oscillators=-15.2/-24.2
+/MUSICIANS/M/Mibri/Burn_Now_Like_the_Sun_FM=-17.8/-27.7
 /MUSICIANS/M/Mibri/Burning=-14.8/-24.0
 /MUSICIANS/M/Mibri/Capitulation=-15.8/-25.9
 /MUSICIANS/M/Mibri/Catastrophe=-16.0/-22.1
@@ -36779,6 +37097,7 @@
 /MUSICIANS/M/Mibri/Ebisu=-18.4/-28.3
 /MUSICIANS/M/Mibri/Elegy=-17.8/-29.1
 /MUSICIANS/M/Mibri/Eleventh_Heaven=-22.4/-31.3
+/MUSICIANS/M/Mibri/Embukyaku_FM=-14.7/-26.2
 /MUSICIANS/M/Mibri/En_Otra_Vida=-19.6/-29.1
 /MUSICIANS/M/Mibri/Eroismo=-19.4/-29.6
 /MUSICIANS/M/Mibri/Failures_of_Infinity=-19.5/-27.1
@@ -36802,25 +37121,31 @@
 /MUSICIANS/M/Mibri/In_Surgery=-18.9/-28.6
 /MUSICIANS/M/Mibri/International_Lobster_Racing=-18.8/-26.6
 /MUSICIANS/M/Mibri/Kamishibai_Opening=-17.9/-28.0
+/MUSICIANS/M/Mibri/Katasukashi=-13.9/-21.3
 /MUSICIANS/M/Mibri/Kraked_by_Khamen=-18.2/-27.7
 /MUSICIANS/M/Mibri/Lala_Prologue=-20.6/-30.3 -21.2/-34.0 -18.5/-32.0 -18.8/-27.3
 /MUSICIANS/M/Mibri/Last_Night_Dream_Pop_Redux=-24.7/-33.7
+/MUSICIANS/M/Mibri/Lets_Scroll=-12.8/-21.0
 /MUSICIANS/M/Mibri/Lighthouse_in_a_Storm=-20.8/-30.1
 /MUSICIANS/M/Mibri/Little_One=-18.8/-28.2
 /MUSICIANS/M/Mibri/Long_Haul=-21.9/-32.8
 /MUSICIANS/M/Mibri/Lydia_on_Speed_Dial=-15.5/-24.6
 /MUSICIANS/M/Mibri/MOSH_Technology=-17.0/-26.6
+/MUSICIANS/M/Mibri/Melting_Bridges=-18.8/-29.4
 /MUSICIANS/M/Mibri/Merry_Xlantis=-22.0/-35.7
+/MUSICIANS/M/Mibri/Midnight_Kisses_FM=-16.9/-26.8
 /MUSICIANS/M/Mibri/Mintaka=-21.4/-30.2
 /MUSICIANS/M/Mibri/Morning_Fog_Lifting=-13.9/-24.6
 /MUSICIANS/M/Mibri/Moving_On=-17.9/-25.0
 /MUSICIANS/M/Mibri/Mythos_Cover=-22.3/-33.8
+/MUSICIANS/M/Mibri/Nemurenai=-15.6/-23.3
 /MUSICIANS/M/Mibri/Nineteen_Again=-19.3/-29.8
 /MUSICIANS/M/Mibri/Obscure_Alcopops=-23.4/-31.4
 /MUSICIANS/M/Mibri/Onamazu=-18.8/-27.8
 /MUSICIANS/M/Mibri/Onef1ler=-19.4/-28.2
 /MUSICIANS/M/Mibri/Out_for_Blood=-19.6/-29.6
 /MUSICIANS/M/Mibri/Pachinko_Wizard=-16.1/-26.1
+/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM=-15.5/-26.2
 /MUSICIANS/M/Mibri/Playa_de_los_Gatos=-23.6/-32.1
 /MUSICIANS/M/Mibri/Positron_Cannon=-18.4/-28.1
 /MUSICIANS/M/Mibri/Psychic_Carpet_Bombing=-15.0/-26.5
@@ -36831,6 +37156,7 @@
 /MUSICIANS/M/Mibri/Ramiel=-19.2/-28.2
 /MUSICIANS/M/Mibri/Riding_It_Out=-16.3/-24.2
 /MUSICIANS/M/Mibri/Riot_House=-16.7/-27.6
+/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM=-9.4/-14.6
 /MUSICIANS/M/Mibri/Saint_Goose=-18.3/-24.3
 /MUSICIANS/M/Mibri/Saiph=-19.0/-28.5
 /MUSICIANS/M/Mibri/Salvaged_Intro=-16.2/-22.6
@@ -36881,6 +37207,8 @@
 /MUSICIANS/M/Midas/Soundbooster_V1_mus6_remix=-16.0/-24.0
 /MUSICIANS/M/Midas/Soundbooster_V1_mus7=-17.2/-27.5
 /MUSICIANS/M/Mik/2112-The_Battle_for_Planet_Earth=-17.8/-27.2
+/MUSICIANS/M/Mik/Attack_of_the_Mutant_Ninja_Blueberries=-19.3/-29.2
+/MUSICIANS/M/Mik/Attack_of_the_Mutant_Ninja_Blueberries_II=-21.0/-31.8
 /MUSICIANS/M/Mik/Laser_Legion=-18.6/-27.5
 /MUSICIANS/M/Mik/Tau_Zero=-16.3/-24.9
 /MUSICIANS/M/Mike/Animantix=-15.1/-22.0
@@ -37354,6 +37682,7 @@
 /MUSICIANS/M/Moellpauk/Joda=-17.3/-32.9
 /MUSICIANS/M/Moellpauk/Leipaeae_laatikko=-18.5/-26.1
 /MUSICIANS/M/Moellpauk/Oblique=-16.0/-28.6
+/MUSICIANS/M/Moellpauk/So_Long=-16.0/-27.8
 /MUSICIANS/M/Moellpauk/Ten_Beers_After=-20.7/-29.9
 /MUSICIANS/M/Moellpauk/Too_Long_on_Disk=-17.8/-29.4
 /MUSICIANS/M/Moellpauk/X-Copy-The_Intro=-18.8/-33.4
@@ -37399,6 +37728,7 @@
 /MUSICIANS/M/Monopoly/As_Good_as_New=-17.3/-26.1
 /MUSICIANS/M/Monopoly/Kaerleken_Aer_Evig=-18.4/-28.9
 /MUSICIANS/M/Monopoly/Svindlande_Affaerer=-18.7/-29.3
+/MUSICIANS/M/Monte_Boyd/Infe2tation=-22.0/-32.5 -23.7/-32.6 -20.0/-30.7 -22.0/-32.9 -22.7/-33.4 -23.6/-32.9 -21.8/-32.4 -20.1/-31.7
 /MUSICIANS/M/Monte_Boyd/InfeZtation=-20.4/-33.3 -23.2/-36.1 -20.2/-30.9 -20.6/-33.1 -21.0/-31.8
 /MUSICIANS/M/Monte_Boyd/Knights_and_Slimes=-16.5/-26.9 -18.4/-29.7 -26.1/-36.5 -18.7/-30.4 -18.7/-38.5 -16.3/-26.3 -15.3/-26.4
 /MUSICIANS/M/Monte_Boyd/Snow_Wars=-20.5/-30.1
@@ -37433,6 +37763,7 @@
 /MUSICIANS/M/Moog/Bach_VC-41=-23.0/-32.0
 /MUSICIANS/M/Moog/Bach_VC-56=-21.4/-30.3
 /MUSICIANS/M/Moog/Bach_VC-7=-21.1/-30.2
+/MUSICIANS/M/Moog/Base_Invaders=-18.2/-28.1
 /MUSICIANS/M/Moog/Beverly_Hills_Cop=-21.1/-35.1
 /MUSICIANS/M/Moog/Blues_n_Bop=-19.6/-29.3
 /MUSICIANS/M/Moog/Boom=-20.9/-31.8
@@ -37449,6 +37780,7 @@
 /MUSICIANS/M/Moog/Delusion=-23.9/-33.7
 /MUSICIANS/M/Moog/Dervish_D=-16.8/-21.8
 /MUSICIANS/M/Moog/Disco_Rock=-15.9/-25.7
+/MUSICIANS/M/Moog/Dr_Funk_and_the_Vitamins=-20.5/-28.9
 /MUSICIANS/M/Moog/Dyna_Blaster=-21.3/-31.9 -21.6/-31.7 -23.5/-31.5 -22.2/-34.8 -22.9/-33.0 -21.6/-31.6 -21.6/-32.9
 /MUSICIANS/M/Moog/End_Music=-20.2/-31.6
 /MUSICIANS/M/Moog/Entertainer=-21.0/-31.1
@@ -37799,6 +38131,9 @@
 /MUSICIANS/M/Moraff/Constant_Repetition=-20.1/-30.1
 /MUSICIANS/M/Moraff/Coo_Per=-20.4/-29.4
 /MUSICIANS/M/Moraff/Cosmodrome_Teaser=-22.6/-35.8
+/MUSICIANS/M/Moraff/Cosmodrome_tune_1=-17.3/-26.7
+/MUSICIANS/M/Moraff/Cosmodrome_tune_2=-16.6/-25.7
+/MUSICIANS/M/Moraff/Cosmodrome_tune_3=-18.7/-29.0
 /MUSICIANS/M/Moraff/Digisauri=-40.6/-49.4
 /MUSICIANS/M/Moraff/Feelgood=-21.2/-31.8
 /MUSICIANS/M/Moraff/Fence_Around_the_Emptiness_2SID=-21.2/-31.1
@@ -37806,6 +38141,7 @@
 /MUSICIANS/M/Moraff/Hanka_Salmi=-14.3/-25.1
 /MUSICIANS/M/Moraff/Havukka=-20.2/-31.5
 /MUSICIANS/M/Moraff/Herrasmies=-21.3/-31.3
+/MUSICIANS/M/Moraff/Herrasmies_V2=-15.1/-23.7 -26.1/-34.4 -33.6/-44.5 -32.5/-42.8 -31.9/-43.6 -32.2/-40.1
 /MUSICIANS/M/Moraff/Hirvaskankaan_makkaivero=-16.1/-24.0
 /MUSICIANS/M/Moraff/Innerverse=-20.4/-31.8
 /MUSICIANS/M/Moraff/Kevyet_mullat=-23.5/-32.0
@@ -37828,6 +38164,7 @@
 /MUSICIANS/M/Moraff/Ripaskacha=-23.1/-36.7
 /MUSICIANS/M/Moraff/Ripaskacha_Intro=-29.6/-38.9
 /MUSICIANS/M/Moraff/Ripaskacha_in_Stereo_2SID=-24.5/-36.8
+/MUSICIANS/M/Moraff/Rujek=-16.8/-26.3
 /MUSICIANS/M/Moraff/Sparrow_on_Christmas_Morning=-17.8/-26.6
 /MUSICIANS/M/Moraff/Spoof_of_Concept=-19.0/-30.2
 /MUSICIANS/M/Moraff/Sweeping=-20.2/-30.6
@@ -37836,6 +38173,7 @@
 /MUSICIANS/M/Moraff/Too_Slow=-23.9/-33.4
 /MUSICIANS/M/Moraff/Ukkomehto=-16.8/-26.1
 /MUSICIANS/M/Moraff/Vilhula=-26.7/-36.2
+/MUSICIANS/M/Moraff/Virsi_64=-19.4/-34.0 -31.7/-39.1
 /MUSICIANS/M/Morra_Mario/Commodore_Connection=-19.2/-30.7
 /MUSICIANS/M/Morra_Mario/Flappy_Fairy=-19.3/-28.3 -22.0/-29.4 -22.7/-31.2
 /MUSICIANS/M/Morra_Mario/Kings_Valley=-19.7/-28.8 -22.3/-31.7 -26.4/-34.4 -26.4/-35.8 -20.1/-29.7 -22.1/-33.0 -20.8/-33.6
@@ -37965,6 +38303,7 @@
 /MUSICIANS/M/Morton_Adam/Turtle=-16.2/-25.3
 /MUSICIANS/M/Morton_Adam/USG_Digiplayer-Test_1=-17.9/-28.4
 /MUSICIANS/M/Morton_Adam/Vandalism_News_61_intro=-16.8/-25.1
+/MUSICIANS/M/Morton_Adam/What=-22.9/-32.5
 /MUSICIANS/M/Morton_Adam/Wierdo=-19.7/-29.4 -20.9/-33.0
 /MUSICIANS/M/Morton_Adam/Work-GameEffects_1=-17.3/-32.1 -17.3/-32.1 -23.4/-36.6 -23.2/-35.3 -21.6/-32.3 -28.5/-40.2 -20.7/-30.3 -21.9/-37.6 -23.0/-34.8 -20.5/-32.3
 /MUSICIANS/M/Morton_Adam/Yeah_Ok=-24.8/-37.1
@@ -38142,6 +38481,10 @@
 /MUSICIANS/M/Mr_Death/Vandalism_News=-22.2/-30.8
 /MUSICIANS/M/Mr_Death/Volvo_IT_Sponsored=-18.5/-28.2
 /MUSICIANS/M/Mr_Death/Wonders_of_the_World=-16.1/-24.7
+/MUSICIANS/M/Mr_Digital_76/Amegas_2026=-19.8/-31.3
+/MUSICIANS/M/Mr_Digital_76/Endtheme_2026=-17.5/-29.1
+/MUSICIANS/M/Mr_Digital_76/MegaForce_Demo_2=-22.1/-33.1
+/MUSICIANS/M/Mr_Digital_76/Pretend=-17.0/-25.4
 /MUSICIANS/M/Mr_Joe/All_or_Nothin=-19.6/-26.6
 /MUSICIANS/M/Mr_Joe/Beach_Song=-18.8/-27.0
 /MUSICIANS/M/Mr_Joe/Crossroad=-21.4/-28.2
@@ -38195,6 +38538,7 @@
 /MUSICIANS/M/Mr_Lonely/Woke_Up_with_Wood=-17.9/-27.6
 /MUSICIANS/M/Mr_Mouse/5Mixin=-17.5/-27.3
 /MUSICIANS/M/Mr_Mouse/Believe=-17.5/-28.0
+/MUSICIANS/M/Mr_Mouse/Casu_Quo_FM=-16.4/-25.1
 /MUSICIANS/M/Mr_Mouse/Compotune=-18.7/-28.0
 /MUSICIANS/M/Mr_Mouse/Conquer=-15.3/-25.0
 /MUSICIANS/M/Mr_Mouse/Crazy_Fly=-24.5/-34.3
@@ -38218,6 +38562,7 @@
 /MUSICIANS/M/Mr_Mouse/Ferdie_C=-17.9/-27.1
 /MUSICIANS/M/Mr_Mouse/Freakey=-16.6/-25.9
 /MUSICIANS/M/Mr_Mouse/Go_Go_Go=-21.2/-31.1
+/MUSICIANS/M/Mr_Mouse/Greatness_is_a_Vision_FM=-9.4/-14.6
 /MUSICIANS/M/Mr_Mouse/Hatched=-15.3/-25.0
 /MUSICIANS/M/Mr_Mouse/Illusie=-19.5/-28.5
 /MUSICIANS/M/Mr_Mouse/Implode=-17.8/-27.0
@@ -38280,6 +38625,7 @@
 /MUSICIANS/M/Mr_Mouse/Vampire_Killer_OST_Intro=-16.7/-25.6
 /MUSICIANS/M/Mr_Mouse/Wait_for_It=-24.9/-34.9
 /MUSICIANS/M/Mr_Mouse/We_Raw_Music=-17.6/-26.1
+/MUSICIANS/M/Mr_Mouse/What_Lovely_Feathers_You_Got_FM=-6.3/-11.4
 /MUSICIANS/M/Mr_Mouse/Wind_of_Change=-26.1/-34.8
 /MUSICIANS/M/Mr_Mouse/Yuntarc=-19.1/-28.6
 /MUSICIANS/M/Mr_Mouse/Zak_A=-20.6/-30.5
@@ -38403,6 +38749,9 @@
 /MUSICIANS/M/Mule/For_Beaty=-17.9/-25.8
 /MUSICIANS/M/Mule/Madonna=-20.2/-29.9
 /MUSICIANS/M/Mule/Tetra_Demo_tune_1=-20.7/-30.8
+/MUSICIANS/M/Mulperi/Lokakuu=-16.0/-24.4
+/MUSICIANS/M/Mulperi/New_Horizons=-16.1/-25.8
+/MUSICIANS/M/Mulperi/Unsaid=-17.6/-27.5
 /MUSICIANS/M/Mushroom_and_Pickle/All_Stood_Still=-15.9/-23.9
 /MUSICIANS/M/Mushroom_and_Pickle/Cherish=-17.2/-26.5
 /MUSICIANS/M/Mushroom_and_Pickle/Dont_Loose_Your_Head=-17.6/-25.9
@@ -38457,6 +38806,7 @@
 /MUSICIANS/M/Muson_Etienne/We_Wish_You_A_Merry_Christmas=-15.1/-25.4
 /MUSICIANS/M/Muson_Etienne/While_Shepards_Watched_Their=-16.6/-26.7
 /MUSICIANS/M/Muson_Etienne/Yesterday=-14.8/-24.3
+/MUSICIANS/M/Mutetus/8580_tegno_frosbytoelle=-21.9/-32.0
 /MUSICIANS/M/Mutetus/An_UFO_Attack_from_Space=-21.8/-30.2
 /MUSICIANS/M/Mutetus/Another_Qualiyt_Crack=-20.8/-29.3
 /MUSICIANS/M/Mutetus/Artificial_Idiocy=-20.9/-30.0
@@ -38514,6 +38864,7 @@
 /MUSICIANS/M/Mutetus/Table_Scraps=-22.4/-32.9
 /MUSICIANS/M/Mutetus/Tony-Born_for_Adventure_prv=-19.1/-28.4 -18.5/-27.8
 /MUSICIANS/M/Mutetus/Tooting_My_Own_Horn=-22.4/-32.3
+/MUSICIANS/M/Mutetus/Uusix=-18.6/-27.0
 /MUSICIANS/M/Mutetus/Welcome_to_the_Future=-19.0/-26.7
 /MUSICIANS/M/Mutetus/What_is_Puddle_of_Developer=-20.5/-27.8
 /MUSICIANS/M/Mutetus/Yeah_I_Got_it_Game_Over=-16.9/-26.4
@@ -38544,6 +38895,7 @@
 /MUSICIANS/M/Mythus/Enchanted=-18.1/-27.5
 /MUSICIANS/M/Mythus/Eternity=-17.2/-30.2
 /MUSICIANS/M/Mythus/Every_BIT_You_Take=-14.4/-26.5
+/MUSICIANS/M/Mythus/Exodus=-17.7/-28.7
 /MUSICIANS/M/Mythus/Falcons_Eye=-17.6/-28.7
 /MUSICIANS/M/Mythus/Figurehead=-20.0/-33.3
 /MUSICIANS/M/Mythus/Filterlicious=-19.2/-29.4
@@ -38872,6 +39224,7 @@
 /MUSICIANS/N/Nagie_Sascha/Rainy_Afternoon_2=-20.5/-30.7
 /MUSICIANS/N/Nagie_Sascha/Random=-17.8/-27.5
 /MUSICIANS/N/Nagie_Sascha/Reflexion=-21.9/-32.5
+/MUSICIANS/N/Nagie_Sascha/Reflexion_GOTU_2024_Mix=-21.9/-32.7
 /MUSICIANS/N/Nagie_Sascha/Reflexion_short_edit=-20.4/-30.6
 /MUSICIANS/N/Nagie_Sascha/Reset_Ability=-17.9/-27.4
 /MUSICIANS/N/Nagie_Sascha/Ride_on_My_Pride=-17.7/-26.7
@@ -40004,6 +40357,7 @@
 /MUSICIANS/N/No-XS/Ambient_Light=-21.8/-31.6
 /MUSICIANS/N/No-XS/Animo_tune_3=-20.5/-28.7
 /MUSICIANS/N/No-XS/Anna-Stiina=-24.0/-34.2
+/MUSICIANS/N/No-XS/Astral_Echoes=-18.9/-28.9
 /MUSICIANS/N/No-XS/Attitude=-17.2/-26.8 -19.1/-29.4
 /MUSICIANS/N/No-XS/Best_Compopic_Around=-19.8/-30.3
 /MUSICIANS/N/No-XS/Blade=-21.2/-32.3
@@ -40046,6 +40400,7 @@
 /MUSICIANS/N/No-XS/Hall_Probs_The_Monty_Paradox=-17.5/-27.0
 /MUSICIANS/N/No-XS/Her11=-25.2/-35.7
 /MUSICIANS/N/No-XS/Her_7=-19.8/-28.7
+/MUSICIANS/N/No-XS/Hoodlum=-19.7/-28.3
 /MUSICIANS/N/No-XS/Hope_and_Grief=-20.0/-29.1
 /MUSICIANS/N/No-XS/House_Note=-18.8/-28.9
 /MUSICIANS/N/No-XS/House_Party=-19.7/-29.0
@@ -40116,10 +40471,12 @@
 /MUSICIANS/N/No-XS/Under_the_Moon=-22.1/-30.3
 /MUSICIANS/N/No-XS/Uppers=-23.0/-33.0
 /MUSICIANS/N/No-XS/Van_Housen=-18.7/-26.6
+/MUSICIANS/N/No-XS/Vivid_Vision_tune_1=-20.9/-29.8
 /MUSICIANS/N/No-XS/Waves_Intro=-15.6/-29.3
 /MUSICIANS/N/No-XS/Way_up_High_tune_3=-18.7/-27.8
 /MUSICIANS/N/No-XS/Wednesday_Weirdness=-23.7/-34.7
 /MUSICIANS/N/No-XS/Welcome_to_the_Miami_Airport=-21.8/-31.5
+/MUSICIANS/N/No-XS/Whispering_Grove=-20.8/-31.6
 /MUSICIANS/N/No-XS/Who_Is_Jeroen_Tel=-16.4/-25.5
 /MUSICIANS/N/No-XS/World_Is_Awake=-17.1/-26.8
 /MUSICIANS/N/No_Sync/Abbra_Cadaver=-18.9/-29.1
@@ -40343,7 +40700,7 @@
 /MUSICIANS/N/Nordic_Beat/Matrix/Psychadelica=-21.3/-29.6
 /MUSICIANS/N/Nordic_Beat/Matrix/SID_Assault=-23.0/-30.4
 /MUSICIANS/N/Nordic_Beat/Matrix/Sky_Dance=-19.9/-29.5 -19.3/-27.5
-/MUSICIANS/N/Nordic_Beat/Matrix/Snake_or_Die=-22.5/-30.8 -21.0/-29.3 -17.5/-26.4 -20.5/-29.8
+/MUSICIANS/N/Nordic_Beat/Matrix/Snake_or_Die=-22.5/-30.8 -21.0/-29.2 -17.5/-26.5 -20.5/-29.8 -25.0/-32.2 -23.1/-29.7 -23.8/-30.8 -14.0/-37.1 -14.0/-35.8 -23.3/-30.9 -28.0/-37.7 -9.6/-14.1 -26.2/-38.2 -33.0/-45.5 -29.3/-38.6 -23.9/-33.4
 /MUSICIANS/N/Nordic_Beat/Matrix/Space_Invaders=-23.3/-34.9
 /MUSICIANS/N/Nordic_Beat/Matrix/Sven-Bennys_Dansband=-20.9/-29.2
 /MUSICIANS/N/Nordic_Beat/Matrix/Vixen_Theme=-22.5/-32.0
@@ -40373,11 +40730,13 @@
 /MUSICIANS/N/Nordic_Beat/Xpiose=-22.5/-32.0 -22.8/-30.5 -20.3/-32.4 -24.5/-32.2
 /MUSICIANS/N/Nordic_Beat/Zybernix=-20.2/-29.8
 /MUSICIANS/N/Nordischsound/30_Years_Excess=-15.2/-26.3
+/MUSICIANS/N/Nordischsound/8-bit_Swag=-15.9/-27.9
 /MUSICIANS/N/Nordischsound/A-Team=-14.5/-24.9
 /MUSICIANS/N/Nordischsound/A_Pirates_Life_for_Me=-16.0/-25.1
 /MUSICIANS/N/Nordischsound/Aerzte-Schrei_nach_Liebe=-15.2/-24.8
 /MUSICIANS/N/Nordischsound/Airwolf_2026=-15.1/-24.9
 /MUSICIANS/N/Nordischsound/All_Your_Base_Are_Belong_to_Us=-13.7/-22.8
+/MUSICIANS/N/Nordischsound/Angry_Video_Game_Nerd=-15.2/-24.7
 /MUSICIANS/N/Nordischsound/Arcane_Intro_Enemy=-14.2/-26.1
 /MUSICIANS/N/Nordischsound/At_Dooms_Gate_E1M1=-16.1/-28.4
 /MUSICIANS/N/Nordischsound/Atlantis_Rising=-13.3/-23.7
@@ -40447,6 +40806,7 @@
 /MUSICIANS/N/Nordischsound/Danger_Zone=-15.2/-25.8
 /MUSICIANS/N/Nordischsound/Dark_Future=-16.5/-26.9
 /MUSICIANS/N/Nordischsound/Dark_Future_Vinyl_Tribute=-16.3/-27.4
+/MUSICIANS/N/Nordischsound/Das_Boot_2SID=-15.1/-22.5
 /MUSICIANS/N/Nordischsound/Day-O_The_Banana_Boat_Song=-15.5/-32.5
 /MUSICIANS/N/Nordischsound/Der_Dritte_Raum=-17.0/-31.8
 /MUSICIANS/N/Nordischsound/Deus_Ex-DuClare_Chateau=-17.5/-29.8
@@ -40507,6 +40867,7 @@
 /MUSICIANS/N/Nordischsound/Good_Old_Times=-13.0/-22.6
 /MUSICIANS/N/Nordischsound/Gothic_2-Nature_Theme=-20.2/-30.7
 /MUSICIANS/N/Nordischsound/Great_Commandment=-15.7/-25.8
+/MUSICIANS/N/Nordischsound/Gymnopedie_No_1_2SID=-19.4/-32.0
 /MUSICIANS/N/Nordischsound/Halloween_Intro=-12.4/-23.5
 /MUSICIANS/N/Nordischsound/Happy_Season=-23.9/-36.0
 /MUSICIANS/N/Nordischsound/Happypiano_Loop=-14.4/-25.9 -12.1/-25.4 -13.4/-26.5 -12.9/-24.0 -14.8/-26.5 -14.0/-28.5 -12.1/-26.0 -14.1/-26.7
@@ -40514,6 +40875,7 @@
 /MUSICIANS/N/Nordischsound/Highway_to_Hell=-15.3/-25.3
 /MUSICIANS/N/Nordischsound/Hillbilly_High_on_Banjo=-20.1/-25.8
 /MUSICIANS/N/Nordischsound/Hope_in_Dystopia=-12.3/-23.8
+/MUSICIANS/N/Nordischsound/I_Love_It=-16.3/-27.7
 /MUSICIANS/N/Nordischsound/Il_pranzo_e_servito=-19.2/-26.2
 /MUSICIANS/N/Nordischsound/Indiana_Jones=-17.9/-28.3
 /MUSICIANS/N/Nordischsound/Into_the_Hive=-16.5/-26.3
@@ -40522,6 +40884,7 @@
 /MUSICIANS/N/Nordischsound/Jump_2SID=-17.8/-27.1
 /MUSICIANS/N/Nordischsound/Jurassic_Park=-13.2/-23.1
 /MUSICIANS/N/Nordischsound/Just_Cant_Get_Enough=-16.4/-26.7
+/MUSICIANS/N/Nordischsound/Keeping_Up_with_the_Commodore=-13.6/-26.2
 /MUSICIANS/N/Nordischsound/Kling_Gloeckchen_Klingelingeling=-14.0/-24.3
 /MUSICIANS/N/Nordischsound/Knight_Rider=-15.7/-26.4
 /MUSICIANS/N/Nordischsound/Kodamas=-24.0/-34.6
@@ -40529,6 +40892,8 @@
 /MUSICIANS/N/Nordischsound/Lady_Gaga-Abracadabra=-15.9/-27.5
 /MUSICIANS/N/Nordischsound/Lands_of_Lore-Opinwood=-17.4/-29.3
 /MUSICIANS/N/Nordischsound/Leisure_Suit_Larry_demo=-18.0/-31.4
+/MUSICIANS/N/Nordischsound/Lemmings_Reloaded=-25.9/-43.0 -14.7/-25.6 -15.9/-24.3 -12.9/-23.6
+/MUSICIANS/N/Nordischsound/Let_It_Go=-15.5/-25.5
 /MUSICIANS/N/Nordischsound/Letzte_Nacht_im_Norden=-20.7/-30.2
 /MUSICIANS/N/Nordischsound/Like_Black=-15.0/-24.6
 /MUSICIANS/N/Nordischsound/Like_Ice_in_the_Sunshine=-14.8/-24.6
@@ -40559,6 +40924,7 @@
 /MUSICIANS/N/Nordischsound/Metroid_64=-18.0/-29.8 -24.7/-33.5
 /MUSICIANS/N/Nordischsound/Michael_Jackson-Thriller=-15.2/-27.2
 /MUSICIANS/N/Nordischsound/Mii_Channel=-19.7/-32.0
+/MUSICIANS/N/Nordischsound/Misery=-14.8/-24.7
 /MUSICIANS/N/Nordischsound/Monkey_Island-LeChuck=-16.3/-28.2
 /MUSICIANS/N/Nordischsound/Monkey_Island_2-Bone_Song=-13.8/-25.5
 /MUSICIANS/N/Nordischsound/Monkey_Island_2-Intro=-16.3/-26.8
@@ -40593,6 +40959,7 @@
 /MUSICIANS/N/Nordischsound/Robots_Rule_the_Streets=-16.8/-26.7
 /MUSICIANS/N/Nordischsound/Running_Up_That_Hill=-16.1/-27.4
 /MUSICIANS/N/Nordischsound/Running_to_Cosmo_Canyon=-24.4/-31.8
+/MUSICIANS/N/Nordischsound/SID_Island_Resort=-15.1/-29.1
 /MUSICIANS/N/Nordischsound/SID_on_Fire=-14.0/-24.6
 /MUSICIANS/N/Nordischsound/SIDs_in_America=-17.0/-28.0
 /MUSICIANS/N/Nordischsound/Scumm_Bar=-20.4/-31.4
@@ -40603,6 +40970,8 @@
 /MUSICIANS/N/Nordischsound/Smalltown_Boy=-17.5/-27.1
 /MUSICIANS/N/Nordischsound/Smash_Brothers_Ultimate=-15.7/-25.1
 /MUSICIANS/N/Nordischsound/Something_Epic=-14.0/-25.0
+/MUSICIANS/N/Nordischsound/Sonic_2-Chemical_Plant_Zone=-14.9/-26.9
+/MUSICIANS/N/Nordischsound/Space_Debris_2SID=-16.4/-26.5
 /MUSICIANS/N/Nordischsound/Spectre=-14.8/-24.6
 /MUSICIANS/N/Nordischsound/Speedy=-16.3/-24.8
 /MUSICIANS/N/Nordischsound/Speedy_Speedboy=-15.8/-25.3
@@ -40768,10 +41137,17 @@
 /MUSICIANS/O/OPM/Rockmonitor_5_Demosong=-21.0/-28.6
 /MUSICIANS/O/OPM/Sid_Slam=-16.6/-24.6
 /MUSICIANS/O/OPM/Zoolook=-18.0/-24.9
+/MUSICIANS/O/Obliterator918/Panama_2SID=-21.6/-31.2
+/MUSICIANS/O/Obliterator918/Phosphor_Advance=-18.5/-29.3
+/MUSICIANS/O/Obliterator918/Procul_Este=-20.4/-30.5
+/MUSICIANS/O/Obliterator918/Profani_Gaudemus=-19.3/-28.9
+/MUSICIANS/O/Obliterator918/Rasterjack_NTSC=-26.9/-42.7 -27.7/-42.5 -27.4/-42.7 -27.3/-42.7
+/MUSICIANS/O/Obliterator918/Rasterjack_PAL=-26.5/-41.8 -27.2/-41.8 -27.0/-41.9 -26.9/-42.0
 /MUSICIANS/O/Ocean/Agent_of_Lies=-18.7/-29.6
 /MUSICIANS/O/Ocean/Analoque_2SID=-21.9/-30.0
 /MUSICIANS/O/Ocean/Get_Me_Eternal_2SID=-18.8/-28.0
 /MUSICIANS/O/Ocean/Lotions=-19.8/-29.1
+/MUSICIANS/O/Ocean/Poltergroove=-18.8/-27.2
 /MUSICIANS/O/Ocean/Tide_and_Time=-18.6/-28.5
 /MUSICIANS/O/Odi/A_Groovy_Night=-18.9/-27.5
 /MUSICIANS/O/Odi/Ancient_Property=-17.1/-25.8 -16.9/-24.8
@@ -41008,6 +41384,8 @@
 /MUSICIANS/O/Ogurlu_Bekir/Real_Shit=-16.4/-27.3
 /MUSICIANS/O/Ogurlu_Bekir/Remember=-18.7/-28.8
 /MUSICIANS/O/Ogurlu_Bekir/Remember_v2=-22.0/-29.9
+/MUSICIANS/O/Ogurlu_Bekir/Reset_01_intro=-15.7/-25.7
+/MUSICIANS/O/Ogurlu_Bekir/Reset_01_last_page=-22.1/-32.8
 /MUSICIANS/O/Ogurlu_Bekir/Return_to_Home=-19.0/-27.1
 /MUSICIANS/O/Ogurlu_Bekir/Rising=-21.9/-30.9
 /MUSICIANS/O/Ogurlu_Bekir/Rules=-20.5/-28.3
@@ -41213,6 +41591,7 @@
 /MUSICIANS/O/Onebitman/Zerozillion/Some_Wavejam=-22.8/-31.8
 /MUSICIANS/O/Onebitman/Zerozillion/StriveOn=-22.1/-30.0
 /MUSICIANS/O/Onebitman/Zerozillion/Wasted_80s=-23.9/-34.1
+/MUSICIANS/O/Onosendai/Adelaide=-19.4/-28.7
 /MUSICIANS/O/Onosendai/Cosmos=-18.2/-29.3
 /MUSICIANS/O/Onosendai/Rising_Sun=-18.2/-27.8
 /MUSICIANS/O/Onosendai/Travel=-20.7/-30.1
@@ -42100,6 +42479,7 @@
 /MUSICIANS/P/Parviainen_Jani/Knight_Trap=-25.4/-42.0 -21.0/-33.7 -25.8/-41.1 -24.7/-39.0
 /MUSICIANS/P/Parviainen_Jani/Laserscape=-19.7/-28.8 -18.9/-29.2 -28.8/-47.0 -25.1/-37.4 -19.3/-27.7 -19.7/-31.2 -18.9/-30.9 -32.4/-42.6 -30.7/-40.2 -31.0/-38.9 -30.5/-38.9 -28.8/-36.8 -28.0/-35.8
 /MUSICIANS/P/Parviainen_Jani/Santas_Workout_2=-27.7/-40.7 -23.9/-38.6 -25.7/-34.2 -26.9/-35.9
+/MUSICIANS/P/Parviainen_Jani/Santas_Workout_6=-28.4/-35.4 -24.2/-34.2 -20.4/-29.0 -19.3/-28.7 -20.2/-30.1 -23.1/-35.4 -26.3/-36.3
 /MUSICIANS/P/Pasthor/4_NP4_Music_Compo=-21.4/-31.4
 /MUSICIANS/P/Pasthor/Anysonuray_1=-11.3/-19.6
 /MUSICIANS/P/Pasthor/Black_Desert=-21.4/-33.8
@@ -42112,6 +42492,9 @@
 /MUSICIANS/P/Pat_Boon/No_Mercy_part_12=-14.4/-23.3
 /MUSICIANS/P/Pat_Boon/Speedy_Pat=-18.9/-28.2
 /MUSICIANS/P/Pat_Boon/Swiss_National_Hymn=-12.9/-21.3
+/MUSICIANS/P/Patemathic/Sim_Lohja_1989_tune_1=-23.5/-33.2
+/MUSICIANS/P/Patemathic/Sim_Lohja_1989_tune_2=-24.0/-33.4
+/MUSICIANS/P/Patemathic/Whats_That_Smell=-23.1/-30.8
 /MUSICIANS/P/Pater_Pi/701=-23.8/-44.3
 /MUSICIANS/P/Pater_Pi/Andante_Nr_1_in_C_Major=-17.4/-26.8
 /MUSICIANS/P/Pater_Pi/Arabian_Ship=-20.5/-30.5
@@ -42853,6 +43236,9 @@
 /MUSICIANS/P/Polonus/Lords_of_Sonics_Mini-Mix=-18.5/-27.8
 /MUSICIANS/P/Polonus/Posh_Demo_Part_2=-18.7/-28.5
 /MUSICIANS/P/Polonus/Umba_Umbaaa_Part_1=-21.8/-33.4
+/MUSICIANS/P/Polynomy/35_Years=-22.9/-33.8
+/MUSICIANS/P/Polynomy/Empty_Promises=-19.4/-29.6
+/MUSICIANS/P/Polynomy/Memories_and_Remedies=-23.2/-34.0
 /MUSICIANS/P/Pontonius/Dark_Song=-21.5/-31.4
 /MUSICIANS/P/Pontonius/Electric_Goblin=-17.8/-28.0
 /MUSICIANS/P/Pontonius/Electro_Magnetic_Pulse=-21.4/-30.7
@@ -43256,6 +43642,8 @@
 /MUSICIANS/P/Prosonix/Pedersen_Stein/Spaceship_Cleopatra=-19.7/-28.7
 /MUSICIANS/P/Prosonix/Pedersen_Stein/Starships=-15.7/-24.8
 /MUSICIANS/P/Prosonix/Pedersen_Stein/Submerged=-17.4/-28.4
+/MUSICIANS/P/Prosonix/Pedersen_Stein/Supa_Nova_Boss_Theme=-15.3/-25.2
+/MUSICIANS/P/Prosonix/Pedersen_Stein/Supa_Nova_Boss_Theme_short=-15.2/-25.0
 /MUSICIANS/P/Prosonix/Pedersen_Stein/Teltale=-17.9/-27.0
 /MUSICIANS/P/Prosonix/Pedersen_Stein/Theme_from_Save_Truckstop_Alaska_part_1=-28.0/-40.5
 /MUSICIANS/P/Prosonix/Pedersen_Stein/This_Is_Not_the_End=-17.4/-26.7
@@ -43545,6 +43933,7 @@
 /MUSICIANS/P/Proton/True_Survivor=-19.4/-27.6
 /MUSICIANS/P/Proton/Unrolled_Long_Division=-20.0/-29.3
 /MUSICIANS/P/Proton/Up_Around_the_Bend=-16.0/-21.2
+/MUSICIANS/P/Proton/Upsidedown=-20.6/-30.4
 /MUSICIANS/P/Proton/Vertical_Limit=-17.9/-28.8
 /MUSICIANS/P/Proton/Walk_of_Life=-17.1/-24.5
 /MUSICIANS/P/Proton/We_Will_Rock_You=-16.5/-24.6
@@ -43620,6 +44009,7 @@
 /MUSICIANS/P/Psych858o/Decrunch=-16.2/-24.4
 /MUSICIANS/P/Psych858o/Depressing_Time=-24.4/-35.7
 /MUSICIANS/P/Psych858o/Dirty_Loop=-22.6/-34.4
+/MUSICIANS/P/Psych858o/Dollhouse=-19.4/-30.8
 /MUSICIANS/P/Psych858o/Down_the_Town=-17.9/-26.6
 /MUSICIANS/P/Psych858o/Dreamland_09=-24.6/-34.1
 /MUSICIANS/P/Psych858o/Driving_Home_for_Xmas_chill=-23.5/-33.7
@@ -43641,6 +44031,7 @@
 /MUSICIANS/P/Psych858o/Funk_Under_the_Trunk=-19.8/-31.3
 /MUSICIANS/P/Psych858o/Funky_Witch=-19.3/-29.7
 /MUSICIANS/P/Psych858o/Funky_as_Fuck=-17.9/-28.1
+/MUSICIANS/P/Psych858o/Game_of_Chance=-17.9/-30.8
 /MUSICIANS/P/Psych858o/Global_Domination=-23.1/-30.5
 /MUSICIANS/P/Psych858o/Go_Easy_On=-19.3/-29.9
 /MUSICIANS/P/Psych858o/Goatic=-20.6/-33.7
@@ -43648,6 +44039,7 @@
 /MUSICIANS/P/Psych858o/Grass_Between_Toes=-18.8/-29.9
 /MUSICIANS/P/Psych858o/Gubbson=-19.3/-30.9
 /MUSICIANS/P/Psych858o/Half_a_Year_Later=-19.8/-31.6
+/MUSICIANS/P/Psych858o/Hallow_Jingle=-21.1/-31.4
 /MUSICIANS/P/Psych858o/Hang_Drum=-25.0/-37.3
 /MUSICIANS/P/Psych858o/Hardcore=-17.1/-34.0
 /MUSICIANS/P/Psych858o/Harmony_Pillars=-17.6/-27.9
@@ -43712,6 +44104,7 @@
 /MUSICIANS/P/Psych858o/Out_There_Again=-20.2/-30.2
 /MUSICIANS/P/Psych858o/Paint_Me_Blue=-22.7/-33.9
 /MUSICIANS/P/Psych858o/Pappa_Lucido=-18.4/-26.7
+/MUSICIANS/P/Psych858o/Parasites=-19.2/-32.5
 /MUSICIANS/P/Psych858o/Particles=-19.8/-30.3
 /MUSICIANS/P/Psych858o/Party_Maker=-20.1/-30.3
 /MUSICIANS/P/Psych858o/Pierce_the_Gravity=-19.6/-32.5
@@ -43743,6 +44136,7 @@
 /MUSICIANS/P/Psych858o/Rust_intro=-28.5/-44.3
 /MUSICIANS/P/Psych858o/Rust_outro=-24.0/-34.9
 /MUSICIANS/P/Psych858o/SID8580=-24.2/-35.0
+/MUSICIANS/P/Psych858o/Sabre_Wulf_Remastered=-19.3/-32.1 -18.6/-31.2 -19.0/-30.5 -29.4/-45.5
 /MUSICIANS/P/Psych858o/Sabre_Wulf_Remastered_Preview=-19.3/-32.1 -18.9/-32.1
 /MUSICIANS/P/Psych858o/Saturday=-18.9/-29.3
 /MUSICIANS/P/Psych858o/Schizeralize_version_1=-18.0/-27.2
@@ -43944,6 +44338,7 @@
 /MUSICIANS/Q/Qdor/O-Tech_People_III_intro=-17.3/-30.1
 /MUSICIANS/Q/Qdor/Obey_the_Dragon=-15.9/-27.0
 /MUSICIANS/Q/Qdor/Oceans_of_Time=-15.9/-28.0
+/MUSICIANS/Q/Qdor/On_a_Boat=-16.0/-26.1
 /MUSICIANS/Q/Qdor/Retro=-15.9/-27.6
 /MUSICIANS/Q/Qdor/SIDharta_Goes_Trauma=-16.8/-27.3
 /MUSICIANS/Q/Qdor/Sockerbeat=-14.3/-26.6
@@ -44084,6 +44479,7 @@
 /MUSICIANS/R/Radiantx/All_Our_Friends=-17.9/-26.5
 /MUSICIANS/R/Radiantx/All_for_Naught=-22.6/-36.5
 /MUSICIANS/R/Radiantx/Allegoria=-17.1/-27.3
+/MUSICIANS/R/Radiantx/Anafylaktisk_Sjakk=-19.9/-30.1
 /MUSICIANS/R/Radiantx/Ascetic=-19.6/-29.4
 /MUSICIANS/R/Radiantx/Auto-Injector=-16.5/-24.4
 /MUSICIANS/R/Radiantx/Barcode=-15.0/-26.5
@@ -44143,6 +44539,7 @@
 /MUSICIANS/R/Radiantx/Metrograd_Station_part_2=-15.5/-29.2
 /MUSICIANS/R/Radiantx/Minedroid=-19.8/-30.1
 /MUSICIANS/R/Radiantx/Moving_Cars_plus_Cityscape=-24.8/-35.1
+/MUSICIANS/R/Radiantx/My_Streaming_Service_Nebula=-19.0/-30.0
 /MUSICIANS/R/Radiantx/Natural_Constructor=-14.4/-27.4
 /MUSICIANS/R/Radiantx/Neon_Chrome_Interstate=-16.6/-27.2
 /MUSICIANS/R/Radiantx/One_Last_Chance=-20.8/-28.7
@@ -44713,17 +45110,18 @@
 /MUSICIANS/R/Ray_Manta/LVLLVLtro_tune_3=-21.7/-33.6
 /MUSICIANS/R/Ray_Manta/LVLLVLtro_tune_9=-28.5/-40.7
 /MUSICIANS/R/Ray_Manta/Mechanique=-29.1/-38.0
+/MUSICIANS/R/Ray_Manta/PETSCII_TV_3SID=-18.6/-27.5
 /MUSICIANS/R/Ray_Manta/Random_Stockphoto_Officeworker_Zoomer=-26.8/-36.7
 /MUSICIANS/R/Ray_Manta/Robovalken=-25.7/-34.7
 /MUSICIANS/R/Rayden/1970s_style_Hammond_Organ=-15.5/-21.4
 /MUSICIANS/R/Rayden/4_Ever_Young_2SID=-18.6/-27.2 -25.1/-33.8 -19.8/-28.4
 /MUSICIANS/R/Rayden/A-D_Hammer_4SID=-18.8/-26.7
-/MUSICIANS/R/Rayden/A-D_Mon_4SID=-19.2/-28.1
+/MUSICIANS/R/Rayden/A-D_Mon_4SID=-19.2/-28.2
 /MUSICIANS/R/Rayden/A-D_Twice_4SID=-18.8/-27.7
 /MUSICIANS/R/Rayden/Aha_Wellknown=-17.7/-25.2
 /MUSICIANS/R/Rayden/Alchemist=-21.9/-31.9
 /MUSICIANS/R/Rayden/Bamse_Bert_2SID=-20.4/-28.3 -23.4/-31.7 -23.4/-31.0
-/MUSICIANS/R/Rayden/Blue_Max_2SID=-17.4/-26.8 -19.7/-29.1 -20.8/-30.9
+/MUSICIANS/R/Rayden/Blue_Max_2SID=-17.3/-26.8 -19.7/-29.1 -20.8/-30.9
 /MUSICIANS/R/Rayden/Boot_Zak_v2=-18.0/-26.7
 /MUSICIANS/R/Rayden/Brews_Maxi_version=-16.9/-25.7
 /MUSICIANS/R/Rayden/Calimero=-17.6/-25.5
@@ -45848,6 +46246,7 @@
 /MUSICIANS/R/Rock/Ice-cold_part_2=-22.0/-29.7 -18.9/-27.5
 /MUSICIANS/R/Rock/Ice-cold_part_3=-19.5/-27.9 -16.4/-23.1
 /MUSICIANS/R/Rock/Intermezzo_No_1=-19.0/-27.4
+/MUSICIANS/R/Rock/Into_Oblivion=-15.6/-24.7
 /MUSICIANS/R/Rock/Into_the_Groove=-17.4/-27.6
 /MUSICIANS/R/Rock/Ive_Got_Hangover=-14.7/-23.8
 /MUSICIANS/R/Rock/Jaeaekaerihumppa=-15.0/-25.8
@@ -45924,6 +46323,7 @@
 /MUSICIANS/R/Rock/SOS=-18.4/-27.0
 /MUSICIANS/R/Rock/Samstagtanzen=-16.1/-27.0
 /MUSICIANS/R/Rock/Sleepwalk=-17.9/-27.9
+/MUSICIANS/R/Rock/Slipstream=-18.6/-30.3
 /MUSICIANS/R/Rock/Snakepit_end=-21.0/-36.2
 /MUSICIANS/R/Rock/Snikkare=-23.7/-37.7
 /MUSICIANS/R/Rock/Sober_Days=-16.5/-26.1
@@ -46207,11 +46607,13 @@
 /MUSICIANS/R/Roly/Electronic_Downscale=-20.7/-30.8
 /MUSICIANS/R/Roly/Freeway_703=-23.1/-33.7
 /MUSICIANS/R/Roly/Greaties_tune_3=-20.0/-30.8
+/MUSICIANS/R/Roly/Hit_the_Ground=-21.6/-32.7
 /MUSICIANS/R/Roly/Hoofraver=-19.1/-28.8
 /MUSICIANS/R/Roly/Hudba_Lupinky=-21.4/-31.9
 /MUSICIANS/R/Roly/Hudba_Lupinky_LP_Version=-21.5/-32.5
 /MUSICIANS/R/Roly/Intersid=-21.3/-30.5
 /MUSICIANS/R/Roly/Invader26=-20.6/-30.4
+/MUSICIANS/R/Roly/Kalter_Broiler_Auffe_Heimfahrt=-20.1/-30.4
 /MUSICIANS/R/Roly/Loop_54=-22.8/-32.3
 /MUSICIANS/R/Roly/Melby=-18.9/-29.3
 /MUSICIANS/R/Roly/Metaphor=-23.4/-34.6
@@ -46221,6 +46623,7 @@
 /MUSICIANS/R/Roly/Partly_Pieces_XT=-22.9/-32.4
 /MUSICIANS/R/Roly/Pernilles_Blomster=-25.8/-36.0
 /MUSICIANS/R/Roly/Prochaine_Station_Village_de_Untz=-24.4/-33.1
+/MUSICIANS/R/Roly/Red_Zora_meets_da_Jones=-18.3/-31.1
 /MUSICIANS/R/Roly/Respect_the_Dreck=-24.5/-31.7
 /MUSICIANS/R/Roly/Signality=-22.7/-33.1
 /MUSICIANS/R/Roly/Six_Trees_on_the_Run=-19.1/-29.8
@@ -46294,6 +46697,7 @@
 /MUSICIANS/R/Rorschach/Walking_By=-24.8/-34.1
 /MUSICIANS/R/Rorschach/Weekend_World_note=-20.9/-29.7
 /MUSICIANS/R/Rorschach/Y2K-Ending=-27.0/-36.4
+/MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Beat_SID=-23.9/-33.4
 /MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Bullet_in_the_Head=-30.3/-40.7
 /MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Computer_System=-29.1/-43.3
 /MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Flat_Beat_25_Years_Flat_Eric=-30.9/-44.2
@@ -46385,6 +46789,7 @@
 /MUSICIANS/R/Rosenstiel_Joerg/Ire_Straits=-14.9/-26.1
 /MUSICIANS/R/Rosenstiel_Joerg/Ironman=-17.0/-26.1
 /MUSICIANS/R/Rosenstiel_Joerg/Its_a_Sin=-16.2/-27.6
+/MUSICIANS/R/Rosenstiel_Joerg/Its_a_Sin_digi=-17.9/-28.2
 /MUSICIANS/R/Rosenstiel_Joerg/Its_a_Sin_remix=-17.4/-27.9
 /MUSICIANS/R/Rosenstiel_Joerg/Its_a_Sin_remix_2=-15.8/-27.0
 /MUSICIANS/R/Rosenstiel_Joerg/Leavin_the_Highway=-16.7/-27.6
@@ -46851,6 +47256,11 @@
 /MUSICIANS/S/SFR/Worktunes/105=-21.7/-30.7
 /MUSICIANS/S/SFR/Worktunes/106=-22.7/-30.2
 /MUSICIANS/S/SFR/Worktunes/107=-21.9/-30.8
+/MUSICIANS/S/SIDrock/Beyond_Time_and_Space=-20.2/-35.4
+/MUSICIANS/S/SIDrock/Moon_Landing_72=-23.7/-36.2
+/MUSICIANS/S/SIDrock/Pentagorat_II=-23.5/-35.3 -26.1/-39.7 -23.7/-36.0 -23.7/-35.3 -29.1/-42.8 -23.1/-41.1
+/MUSICIANS/S/SIDrock/Spray_Paint=-20.5/-33.1
+/MUSICIANS/S/SIDrock/Twenty_Years=-19.0/-32.7
 /MUSICIANS/S/SIDwave/12th_Dimension=-18.5/-26.5
 /MUSICIANS/S/SIDwave/1st_Sphere=-20.5/-30.3
 /MUSICIANS/S/SIDwave/25_Years_into_the_SIDwave=-14.5/-22.9
@@ -46859,9 +47269,11 @@
 /MUSICIANS/S/SIDwave/Airwolf_Extended_Version=-16.7/-25.3
 /MUSICIANS/S/SIDwave/Algoritme=-19.6/-28.2
 /MUSICIANS/S/SIDwave/Alice_in_Wonderland=-15.8/-24.8
+/MUSICIANS/S/SIDwave/Alien_Fury=-18.2/-27.5 -24.3/-35.3
 /MUSICIANS/S/SIDwave/All_the_Souls_of_C64=-14.4/-22.9
 /MUSICIANS/S/SIDwave/Alterations_2SID=-17.6/-27.3
 /MUSICIANS/S/SIDwave/Amazon_Warrior=-18.7/-28.1
+/MUSICIANS/S/SIDwave/Amazon_Womanizer=-18.4/-27.0
 /MUSICIANS/S/SIDwave/Amiga_Noid=-16.7/-24.6
 /MUSICIANS/S/SIDwave/Amiga_Noid_Intro=-17.3/-28.1
 /MUSICIANS/S/SIDwave/Angels_Never_Lie=-16.6/-29.7
@@ -46883,6 +47295,7 @@
 /MUSICIANS/S/SIDwave/Billie_Jean_8bit_Style=-19.1/-27.7
 /MUSICIANS/S/SIDwave/Black_Drone_Chaos=-20.6/-31.8
 /MUSICIANS/S/SIDwave/Blades_of_Destiny=-19.6/-28.8
+/MUSICIANS/S/SIDwave/Bleeding_Heart=-19.1/-28.9
 /MUSICIANS/S/SIDwave/Blue_Monday=-19.7/-30.1
 /MUSICIANS/S/SIDwave/Blues_Brother_Jam=-20.4/-28.7
 /MUSICIANS/S/SIDwave/Bonus_Level=-15.6/-25.4
@@ -46895,6 +47308,7 @@
 /MUSICIANS/S/SIDwave/Broken_Mind=-16.1/-26.0
 /MUSICIANS/S/SIDwave/Bunnytro=-17.5/-26.7
 /MUSICIANS/S/SIDwave/Caffeine_Control=-23.7/-33.6
+/MUSICIANS/S/SIDwave/Call_to_War=-16.7/-29.3
 /MUSICIANS/S/SIDwave/Camp=-19.8/-27.7 -16.4/-23.5 -25.8/-34.4 -20.3/-27.7 -22.0/-30.6 -22.4/-30.5 -22.4/-40.9 -22.0/-28.8 -27.8/-40.6 -17.9/-27.8 -23.0/-35.3 -26.6/-34.8 -19.3/-31.1 -19.9/-30.4 -28.5/-36.3
 /MUSICIANS/S/SIDwave/Can_Can_Dance=-18.0/-27.2
 /MUSICIANS/S/SIDwave/Chakra_Force=-18.7/-28.1
@@ -46912,9 +47326,12 @@
 /MUSICIANS/S/SIDwave/Crying_Out=-13.5/-24.5
 /MUSICIANS/S/SIDwave/Curse_of_the_Pharao=-18.0/-27.2 -17.5/-26.9 -17.5/-25.8 -22.2/-30.7 -17.9/-25.5 -17.2/-27.3
 /MUSICIANS/S/SIDwave/Cyber_Rock=-16.7/-25.6
+/MUSICIANS/S/SIDwave/Cybergirl_Soundtrack=-17.4/-27.4
+/MUSICIANS/S/SIDwave/Danas_Garden_2SID=-20.7/-29.5
 /MUSICIANS/S/SIDwave/Dark_Front=-17.2/-29.2
 /MUSICIANS/S/SIDwave/Dark_Rainstorms_in_My_Heart=-18.5/-27.8
 /MUSICIANS/S/SIDwave/Darkness=-20.0/-29.7
+/MUSICIANS/S/SIDwave/Dead_Heroes=-16.2/-25.6
 /MUSICIANS/S/SIDwave/Deathpulse=-20.3/-30.4
 /MUSICIANS/S/SIDwave/Deep_Space_Exploration=-15.0/-24.3
 /MUSICIANS/S/SIDwave/Depression=-18.0/-26.4
@@ -46923,6 +47340,7 @@
 /MUSICIANS/S/SIDwave/Do_the_Mip=-18.0/-26.8
 /MUSICIANS/S/SIDwave/Dont_Be_Late=-18.1/-25.8
 /MUSICIANS/S/SIDwave/Dreamland=-17.2/-24.8
+/MUSICIANS/S/SIDwave/Dreamloop=-22.7/-31.3
 /MUSICIANS/S/SIDwave/Dreamscapes=-17.6/-24.9
 /MUSICIANS/S/SIDwave/Druid_2_Counterpoint_Remix=-17.0/-26.3
 /MUSICIANS/S/SIDwave/Drums_at_Night=-19.1/-27.4
@@ -46930,6 +47348,7 @@
 /MUSICIANS/S/SIDwave/Duke_Doom=-20.3/-30.4
 /MUSICIANS/S/SIDwave/Dungeons_and_Dragons=-18.0/-26.2
 /MUSICIANS/S/SIDwave/Dunker=-21.3/-31.4
+/MUSICIANS/S/SIDwave/Eighties_Quest=-21.1/-29.7
 /MUSICIANS/S/SIDwave/Electric_Dancer_2SID=-19.5/-29.8
 /MUSICIANS/S/SIDwave/Electro_Lolita=-19.9/-28.7
 /MUSICIANS/S/SIDwave/Electro_Mechanica=-17.9/-25.7
@@ -46989,6 +47408,7 @@
 /MUSICIANS/S/SIDwave/Hollywood_Drive=-17.3/-25.9
 /MUSICIANS/S/SIDwave/Horus_Eye_in_the_Sky=-16.3/-24.1
 /MUSICIANS/S/SIDwave/Hot_Wheels=-17.9/-26.4
+/MUSICIANS/S/SIDwave/Hubbard_Soundtest=-16.9/-24.7
 /MUSICIANS/S/SIDwave/Hyper_Reality=-15.1/-25.1
 /MUSICIANS/S/SIDwave/Hypnotize_ZZAP69=-18.1/-29.9
 /MUSICIANS/S/SIDwave/IRQ=-24.5/-34.9
@@ -46997,6 +47417,8 @@
 /MUSICIANS/S/SIDwave/I_Am_Spacewave=-18.8/-27.9
 /MUSICIANS/S/SIDwave/I_Like_Choroid=-17.6/-26.2
 /MUSICIANS/S/SIDwave/I_Was_Born_in_1969=-16.0/-24.8
+/MUSICIANS/S/SIDwave/Imploader=-19.4/-27.8
+/MUSICIANS/S/SIDwave/In_Memory_of_TSN=-17.5/-26.3
 /MUSICIANS/S/SIDwave/Inception=-18.9/-28.8
 /MUSICIANS/S/SIDwave/Indian_Walk=-14.9/-24.1
 /MUSICIANS/S/SIDwave/Inner_Space=-16.0/-24.1 -15.1/-24.6
@@ -47005,14 +47427,17 @@
 /MUSICIANS/S/SIDwave/Interleave_2=-18.5/-27.9
 /MUSICIANS/S/SIDwave/Interstellar_Space=-14.1/-24.0
 /MUSICIANS/S/SIDwave/Into_Cosmos=-16.9/-25.8
+/MUSICIANS/S/SIDwave/Into_Future=-16.0/-25.3
 /MUSICIANS/S/SIDwave/Introspanker=-17.5/-25.7
 /MUSICIANS/S/SIDwave/Intrusic=-17.0/-26.2
 /MUSICIANS/S/SIDwave/Invasion=-21.3/-30.4
 /MUSICIANS/S/SIDwave/Irish_Flower=-16.8/-27.0
+/MUSICIANS/S/SIDwave/JT_Soundtest=-16.2/-27.3
 /MUSICIANS/S/SIDwave/Jacked_up_2SID=-20.6/-31.3
 /MUSICIANS/S/SIDwave/Jackson_One=-21.4/-31.5
 /MUSICIANS/S/SIDwave/Jamtime=-22.4/-32.2
 /MUSICIANS/S/SIDwave/Jans_Ballad=-20.3/-29.0
+/MUSICIANS/S/SIDwave/Jans_Ballad_2_2SID=-19.9/-29.3
 /MUSICIANS/S/SIDwave/Jarre_Dreams=-18.2/-28.2
 /MUSICIANS/S/SIDwave/Jeet_Kune_Do=-19.8/-28.8
 /MUSICIANS/S/SIDwave/Jungle_Hunt=-19.8/-30.0
@@ -47026,6 +47451,7 @@
 /MUSICIANS/S/SIDwave/Legend_of_Follin=-18.1/-26.9
 /MUSICIANS/S/SIDwave/Legend_of_Galway=-16.4/-27.2
 /MUSICIANS/S/SIDwave/Legend_of_Rambo_Lee=-17.5/-26.6
+/MUSICIANS/S/SIDwave/Legendary=-18.2/-27.2
 /MUSICIANS/S/SIDwave/Legends_of_Time=-15.5/-23.1
 /MUSICIANS/S/SIDwave/Life_Goes_On=-20.0/-29.2
 /MUSICIANS/S/SIDwave/Life_Is_a_Dream=-17.0/-25.8
@@ -47051,6 +47477,8 @@
 /MUSICIANS/S/SIDwave/Metropolis=-15.8/-26.8
 /MUSICIANS/S/SIDwave/Mind_Over_Matter=-14.3/-22.0
 /MUSICIANS/S/SIDwave/Mixed_Emotions=-17.2/-25.7
+/MUSICIANS/S/SIDwave/Monocrome_Tales=-15.5/-25.7
+/MUSICIANS/S/SIDwave/Moody_Road=-16.2/-26.1
 /MUSICIANS/S/SIDwave/Movements=-15.8/-24.7
 /MUSICIANS/S/SIDwave/Multiple_Dreams=-14.4/-24.6
 /MUSICIANS/S/SIDwave/Music_Theory=-16.3/-25.3
@@ -47071,11 +47499,18 @@
 /MUSICIANS/S/SIDwave/Ode_to_Laxity=-20.9/-29.4 -22.7/-30.8
 /MUSICIANS/S/SIDwave/Offbeat_Loop=-20.6/-29.4
 /MUSICIANS/S/SIDwave/Old_Habits_Never_Die=-16.7/-25.3
+/MUSICIANS/S/SIDwave/Olympic_Loader=-16.1/-24.8
+/MUSICIANS/S/SIDwave/Once_a_Breakdancer=-16.4/-24.4
+/MUSICIANS/S/SIDwave/Once_a_Breakdancer_filterfixed=-16.2/-24.1
 /MUSICIANS/S/SIDwave/Only_My_Heart=-19.2/-27.8
 /MUSICIANS/S/SIDwave/Open_the_Box_2SID=-17.4/-27.4
 /MUSICIANS/S/SIDwave/Organism_X=-17.0/-25.1
 /MUSICIANS/S/SIDwave/Parsons_Escape=-22.1/-32.5
 /MUSICIANS/S/SIDwave/Passion_of_Time=-16.6/-26.0
+/MUSICIANS/S/SIDwave/Path_of_Amenti=-18.2/-27.6 -19.3/-28.4 -20.6/-35.2 -23.3/-35.0 -16.5/-26.2 -17.3/-25.9
+/MUSICIANS/S/SIDwave/Path_of_Amenti_Loader=-19.3/-27.7
+/MUSICIANS/S/SIDwave/Pentagenic=-14.0/-27.7
+/MUSICIANS/S/SIDwave/Perfect_Ending_2SID=-22.1/-32.3
 /MUSICIANS/S/SIDwave/Performance_in_the_Storm=-14.9/-26.7
 /MUSICIANS/S/SIDwave/Phantom=-16.8/-25.5
 /MUSICIANS/S/SIDwave/Phoenix_Overdrive=-16.0/-23.9
@@ -47097,6 +47532,7 @@
 /MUSICIANS/S/SIDwave/Reflections=-19.2/-29.9
 /MUSICIANS/S/SIDwave/Relativity=-23.8/-33.0
 /MUSICIANS/S/SIDwave/Resolute=-17.9/-26.4 -18.3/-27.5
+/MUSICIANS/S/SIDwave/Retro_Intro=-18.4/-27.3
 /MUSICIANS/S/SIDwave/Return_to_the_Source=-15.6/-24.3
 /MUSICIANS/S/SIDwave/Riff_Raff=-16.7/-24.1
 /MUSICIANS/S/SIDwave/Robolift=-20.0/-33.2
@@ -47127,6 +47563,7 @@
 /MUSICIANS/S/SIDwave/Soul_Wanderer=-18.1/-26.1
 /MUSICIANS/S/SIDwave/Sound_Shocker=-22.0/-32.3
 /MUSICIANS/S/SIDwave/Space_Alien=-15.0/-24.2
+/MUSICIANS/S/SIDwave/Space_Punk=-19.8/-28.9
 /MUSICIANS/S/SIDwave/Spaceships=-20.1/-29.9
 /MUSICIANS/S/SIDwave/Spacewave=-17.7/-27.1
 /MUSICIANS/S/SIDwave/Spammer_Construct=-18.0/-30.2
@@ -47144,23 +47581,32 @@
 /MUSICIANS/S/SIDwave/Stairways=-23.1/-32.3
 /MUSICIANS/S/SIDwave/Stargate_Overture=-18.2/-26.0
 /MUSICIANS/S/SIDwave/Still_Rolling_2=-19.9/-29.9
+/MUSICIANS/S/SIDwave/Street_Dance=-19.6/-27.1
 /MUSICIANS/S/SIDwave/Structural_Damage=-16.5/-25.5
 /MUSICIANS/S/SIDwave/Subway_Jam=-17.2/-28.8
 /MUSICIANS/S/SIDwave/Sunny_Morning_Blues=-22.4/-32.3
 /MUSICIANS/S/SIDwave/Sunset_Road=-21.9/-30.7
 /MUSICIANS/S/SIDwave/Sunshine=-17.6/-26.7
+/MUSICIANS/S/SIDwave/Super_Trooper_2SID=-20.4/-29.4
 /MUSICIANS/S/SIDwave/Supercrazy=-16.4/-27.1
 /MUSICIANS/S/SIDwave/Suzuki_Method=-15.9/-23.9 -16.2/-25.2
 /MUSICIANS/S/SIDwave/Swampy_Beat=-21.9/-30.9
 /MUSICIANS/S/SIDwave/Synthgirl_64_teaser=-14.3/-20.3
 /MUSICIANS/S/SIDwave/System_Failure=-18.2/-26.2
+/MUSICIANS/S/SIDwave/THX_Intro=-13.8/-24.2
+/MUSICIANS/S/SIDwave/TSN_Intro=-18.4/-28.0
+/MUSICIANS/S/SIDwave/TSNs_Gateway_in_Heaven=-14.1/-22.9
 /MUSICIANS/S/SIDwave/T_H_S_X=-14.1/-25.9
 /MUSICIANS/S/SIDwave/Taipan_sfx=-24.4/-36.3 -29.0/-41.3 -16.8/-21.0 -25.4/-37.8 -23.9/-32.7
 /MUSICIANS/S/SIDwave/Taurus=-17.2/-24.8
 /MUSICIANS/S/SIDwave/Technopirat=-18.0/-27.8
+/MUSICIANS/S/SIDwave/Teknologic=-19.6/-29.8
 /MUSICIANS/S/SIDwave/Terminator_Blues=-17.5/-27.4
+/MUSICIANS/S/SIDwave/Tetris=-20.5/-29.9
+/MUSICIANS/S/SIDwave/They_Say_His_Name_2SID=-20.3/-29.6
 /MUSICIANS/S/SIDwave/Time_Capsule=-15.0/-24.1
 /MUSICIANS/S/SIDwave/Time_Strings=-18.6/-28.5
+/MUSICIANS/S/SIDwave/Timescape=-17.8/-25.0
 /MUSICIANS/S/SIDwave/To_A_Friend=-15.9/-25.5
 /MUSICIANS/S/SIDwave/To_My_Friend_Wallie=-17.1/-27.1
 /MUSICIANS/S/SIDwave/Total_Autism=-13.8/-25.0
@@ -47190,6 +47636,7 @@
 /MUSICIANS/S/SIDwave/Who_Said_War=-16.1/-25.8
 /MUSICIANS/S/SIDwave/Wild_West_Rider=-14.4/-23.3
 /MUSICIANS/S/SIDwave/Words_Cannot_Describe_It=-15.3/-23.4
+/MUSICIANS/S/SIDwave/World_of_Ozak=-17.5/-25.1
 /MUSICIANS/S/SIDwave/X-Iterations=-18.1/-27.6
 /MUSICIANS/S/SIDwave/X-Theme_1=-20.8/-30.2
 /MUSICIANS/S/SIDwave/X-Theme_2=-16.9/-25.0
@@ -47316,6 +47763,7 @@
 /MUSICIANS/S/SMC/Shit_Addybook_12=-21.1/-32.4
 /MUSICIANS/S/SMC/Shorty=-22.0/-30.8
 /MUSICIANS/S/SMC/Sidmas_Chill=-23.2/-32.2
+/MUSICIANS/S/SMC/Skulls=-20.0/-34.5
 /MUSICIANS/S/SMC/Soede_2=-15.1/-23.9
 /MUSICIANS/S/SMC/Soede_3=-17.2/-25.7
 /MUSICIANS/S/SMC/Soede_4=-15.1/-23.4
@@ -47629,6 +48077,7 @@
 /MUSICIANS/S/Saimo/MAH=-23.3/-36.5 -19.0/-28.2 -17.5/-25.6 -17.0/-28.7 -18.4/-30.2 -18.1/-29.3 -17.9/-29.1 -22.6/-29.2 -16.1/-24.0 -18.2/-32.5 -16.4/-26.4 -16.5/-26.2 -18.1/-27.4 -16.4/-25.3 -17.4/-25.3 -16.9/-25.3 -16.9/-26.7 -19.1/-28.2
 /MUSICIANS/S/Saimo/MAH-FTWN=-21.0/-30.1
 /MUSICIANS/S/Saimo/QUOD_INIT_EXIT_IIm=-22.1/-28.0 -23.2/-32.4 -22.4/-33.4 -21.2/-30.8
+/MUSICIANS/S/Saimo/QUOD_INIT_EXIT_IIo=-24.4/-36.7 -23.8/-38.4 -25.2/-34.0 -24.5/-35.1 -22.8/-32.8 -23.7/-36.2 -23.9/-36.8 -23.2/-38.8 -22.6/-37.1 -23.5/-37.9 -24.4/-35.2 -24.0/-37.7 -24.3/-36.5 -23.6/-29.5 -25.1/-34.8 -24.1/-35.1 -22.8/-32.3 -18.3/-26.6 -17.2/-24.4 -17.3/-27.7 -18.7/-27.7 -16.8/-24.6 -17.9/-26.2 -17.9/-26.9 -17.9/-25.5
 /MUSICIANS/S/Saimo/QUOD_INIT_EXIT_IIo_preview=-23.4/-33.0 -21.9/-27.8 -22.3/-33.4 -21.1/-30.6
 /MUSICIANS/S/Salomonsson_Tobias/Jamaica_2=-16.8/-24.4
 /MUSICIANS/S/Salomonsson_Tobias/Jamaica_3=-17.0/-25.2
@@ -47697,8 +48146,10 @@
 /MUSICIANS/S/Samplr/After_All=-20.8/-30.2
 /MUSICIANS/S/Samplr/Atomic=-22.1/-31.5
 /MUSICIANS/S/Samplr/Back_in_1986=-19.6/-26.8
+/MUSICIANS/S/Samplr/Bubsy=-20.2/-28.7
 /MUSICIANS/S/Samplr/Critical_Wound=-21.5/-29.5
 /MUSICIANS/S/Samplr/Cruisin=-20.9/-29.4
+/MUSICIANS/S/Samplr/Divided=-19.5/-28.3
 /MUSICIANS/S/Samplr/Dream_Plug=-23.4/-33.1
 /MUSICIANS/S/Samplr/Friendly=-19.7/-28.0
 /MUSICIANS/S/Samplr/Jogeir-Nearly_There=-16.3/-25.2
@@ -47715,6 +48166,7 @@
 /MUSICIANS/S/Samplr/Tao-Breath=-19.1/-26.8
 /MUSICIANS/S/Samplr/Tiny_One=-20.6/-30.9
 /MUSICIANS/S/Samplr/Trainer4=-21.0/-28.4
+/MUSICIANS/S/Samplr/Wild_West_World_Jazz_Remake=-23.0/-31.1 -23.0/-31.2
 /MUSICIANS/S/Sampox/2nd_Ikari_Partydemo_tune_1=-12.7/-20.9
 /MUSICIANS/S/Sampox/Anal_Terror_tune_1=-16.0/-24.4
 /MUSICIANS/S/Sampox/Anal_Terror_tune_2=-16.8/-25.6
@@ -48420,7 +48872,7 @@
 /MUSICIANS/S/Selles_Ward/Contact_Demo=-15.3/-24.0
 /MUSICIANS/S/Selles_Ward/Crocketts_Theme=-18.5/-28.1
 /MUSICIANS/S/Selles_Ward/Dignified_tune_2=-13.9/-23.2
-/MUSICIANS/S/Selles_Ward/Dignified_tune_4=-20.0/-29.4
+/MUSICIANS/S/Selles_Ward/Dignified_tune_4=-20.1/-29.5
 /MUSICIANS/S/Selles_Ward/Dignified_tune_5=-16.5/-27.2
 /MUSICIANS/S/Selles_Ward/Eligible-tune=-14.2/-22.4
 /MUSICIANS/S/Selles_Ward/Eyecatcher=-16.7/-24.7
@@ -48573,6 +49025,9 @@
 /MUSICIANS/S/Sgw32/This_Is_a_Truth=-26.1/-35.4
 /MUSICIANS/S/Sgw32/Time_Goes_Forward=-18.8/-28.6
 /MUSICIANS/S/Sgw32/Waiting_for_Problems=-19.7/-28.9
+/MUSICIANS/S/Shad0wfax/Crocketts_Theme_8SID=-21.3/-34.6
+/MUSICIANS/S/Shad0wfax/Mega_Chase=-18.6/-28.2 -20.1/-33.0 -20.2/-27.6 -20.9/-26.9 -27.9/-33.3 -26.4/-36.7 -33.5/-39.5 -19.1/-28.8
+/MUSICIANS/S/Shad0wfax/Mega_Chase_Theme_4SID=-15.9/-27.6
 /MUSICIANS/S/Shade/Apricot=-15.3/-24.6
 /MUSICIANS/S/Shade/Audiobeat=-17.4/-26.6
 /MUSICIANS/S/Shade/Babygang_End=-17.2/-25.5
@@ -48867,6 +49322,7 @@
 /MUSICIANS/S/Shock/Defense_Yourself=-15.8/-22.7
 /MUSICIANS/S/Shock/Dont_Cry=-14.9/-24.1
 /MUSICIANS/S/Shock/Drum_my_Life=-20.7/-29.0
+/MUSICIANS/S/Shock/Extent_Intro=-19.8/-28.1
 /MUSICIANS/S/Shock/Forest=-16.5/-25.3
 /MUSICIANS/S/Shock/Friday=-17.6/-27.3
 /MUSICIANS/S/Shock/Funny_Zak=-16.5/-24.9
@@ -48929,6 +49385,7 @@
 /MUSICIANS/S/Shogoon/Beat_Cut=-18.0/-28.3
 /MUSICIANS/S/Shogoon/Bilinski=-17.9/-26.2
 /MUSICIANS/S/Shogoon/Bossa_in_Do_2SID=-18.7/-27.4
+/MUSICIANS/S/Shogoon/Can_You_Dig_It=-18.0/-26.5
 /MUSICIANS/S/Shogoon/Chaos_Note=-14.4/-23.8
 /MUSICIANS/S/Shogoon/Cheezzy_Top_3SID=-18.5/-27.2
 /MUSICIANS/S/Shogoon/Cheezzy_Top_Fixed_3SID=-18.4/-27.0
@@ -48953,6 +49410,7 @@
 /MUSICIANS/S/Shogoon/Eine_Kleine_11_Musik=-25.8/-36.1
 /MUSICIANS/S/Shogoon/Eternal=-18.2/-26.0 -18.0/-27.3 -19.1/-27.3 -16.5/-30.8 -19.3/-28.2
 /MUSICIANS/S/Shogoon/First_Chords_2SID=-22.5/-30.9
+/MUSICIANS/S/Shogoon/Fish=-21.4/-27.6
 /MUSICIANS/S/Shogoon/For_Astoria_6=-19.9/-28.3
 /MUSICIANS/S/Shogoon/For_ESM_and_Antia_Party=-19.3/-28.5
 /MUSICIANS/S/Shogoon/Fruitmania=-18.1/-25.1 -20.2/-28.4 -20.3/-28.5 -20.7/-32.0 -19.3/-30.2 -17.8/-28.6 -17.3/-25.7 -23.2/-31.8 -21.2/-29.8 -22.4/-29.4 -22.4/-31.4
@@ -48961,6 +49419,7 @@
 /MUSICIANS/S/Shogoon/Goorale_part_2=-21.7/-31.4
 /MUSICIANS/S/Shogoon/Goorale_part_3=-18.6/-28.2
 /MUSICIANS/S/Shogoon/Griffin_Score=-18.2/-25.5 -21.0/-30.5 -20.3/-31.8 -18.7/-29.8
+/MUSICIANS/S/Shogoon/Hand=-19.2/-26.2
 /MUSICIANS/S/Shogoon/Headline_News=-19.5/-25.0 -23.4/-33.5
 /MUSICIANS/S/Shogoon/Heavyweight=-12.5/-20.9
 /MUSICIANS/S/Shogoon/Hedgehog_the_Hero=-15.3/-24.4 -16.0/-24.5 -22.6/-30.7
@@ -49027,6 +49486,7 @@
 /MUSICIANS/S/Shogoon/Shogoon-Rave=-19.7/-29.9
 /MUSICIANS/S/Shogoon/Silent_Night=-18.4/-24.3
 /MUSICIANS/S/Shogoon/Sky_Surfer=-20.7/-28.9
+/MUSICIANS/S/Shogoon/Slime=-21.1/-39.9
 /MUSICIANS/S/Shogoon/Sling=-21.6/-29.6
 /MUSICIANS/S/Shogoon/Soldiers-Passacaglia=-22.2/-30.5
 /MUSICIANS/S/Shogoon/Something_to_Eat=-21.8/-29.6
@@ -50099,10 +50559,17 @@
 /MUSICIANS/S/Slash/Tensta=-18.4/-30.2
 /MUSICIANS/S/Slash/Triace40=-17.7/-27.7
 /MUSICIANS/S/Slaxx/Aliens_Calling=-20.7/-29.6
+/MUSICIANS/S/Slaxx/Asphalt_Outlaw=-20.0/-30.2 -19.6/-29.8 -17.1/-25.8 -18.4/-27.3
 /MUSICIANS/S/Slaxx/Azzurro=-18.8/-26.5
 /MUSICIANS/S/Slaxx/Bad_Apple=-18.3/-27.4
 /MUSICIANS/S/Slaxx/Bassloop=-17.2/-29.0
 /MUSICIANS/S/Slaxx/Budbrain_Megademo_Loader_Tribute=-22.9/-35.0
+/MUSICIANS/S/Slaxx/Dark_Shooter=-19.0/-28.3 -17.6/-28.7 -17.5/-26.3
+/MUSICIANS/S/Slaxx/Dark_Shooter-Title=-17.9/-27.8
+/MUSICIANS/S/Slaxx/Dark_Shooter_II-Iron_Rain=-19.9/-28.8 -17.8/-29.1 -17.6/-26.7
+/MUSICIANS/S/Slaxx/Dark_Shooter_III-Abyss=-20.0/-28.7 -17.6/-28.1 -18.0/-26.2
+/MUSICIANS/S/Slaxx/Digi_Funk_Machine=-20.2/-29.6
+/MUSICIANS/S/Slaxx/Digi_House_Nation=-22.6/-31.2
 /MUSICIANS/S/Slaxx/Doomy=-19.4/-30.9
 /MUSICIANS/S/Slaxx/Im_Alive=-17.1/-28.7
 /MUSICIANS/S/Slaxx/IntroFronty=-20.0/-31.7
@@ -50115,6 +50582,7 @@
 /MUSICIANS/S/Slaxx/Lotus_Esprit_Turbo_Challenge=-19.8/-29.0 -20.6/-30.0 -20.3/-29.8 -20.2/-30.2 -19.3/-27.4
 /MUSICIANS/S/Slaxx/Lullaby=-20.6/-30.6
 /MUSICIANS/S/Slaxx/Mad_Max_Tribute=-17.0/-26.0
+/MUSICIANS/S/Slaxx/Monster_Awakens=-19.6/-27.0
 /MUSICIANS/S/Slaxx/Mr_Roboto=-17.9/-28.2
 /MUSICIANS/S/Slaxx/Nordisch_by_Nature=-22.3/-31.9
 /MUSICIANS/S/Slaxx/Nordlicht_2018=-20.9/-32.0
@@ -50124,6 +50592,8 @@
 /MUSICIANS/S/Slaxx/Pinky_and_the_Brain_Theme=-19.9/-29.1
 /MUSICIANS/S/Slaxx/Popcorn=-18.0/-24.8
 /MUSICIANS/S/Slaxx/Short_1=-18.9/-29.4
+/MUSICIANS/S/Slaxx/Solar_Voyage_2SID=-20.4/-28.2
+/MUSICIANS/S/Slaxx/Together_We_Hunt=-20.4/-29.2
 /MUSICIANS/S/Slaxx/Tripods_TV_Theme=-16.2/-25.4
 /MUSICIANS/S/Slayer/Anti_War_Song=-16.2/-25.8
 /MUSICIANS/S/Slayer/Born_in_Love=-18.4/-26.5
@@ -50289,6 +50759,7 @@
 /MUSICIANS/S/Slimex/Foncused_2_0=-17.5/-24.8
 /MUSICIANS/S/Slimex/Frogsystem=-21.4/-29.7 -21.4/-29.5
 /MUSICIANS/S/Slimex/Funky_as_Frank=-21.5/-30.5
+/MUSICIANS/S/Slimex/Going_Loco=-17.4/-26.6
 /MUSICIANS/S/Slimex/Hec-tic=-17.4/-26.6
 /MUSICIANS/S/Slimex/Hokutopus_Force=-18.7/-27.5
 /MUSICIANS/S/Slimex/Hot_Teachers_from_Outer_Space=-17.9/-26.3
@@ -50334,6 +50805,7 @@
 /MUSICIANS/S/Slyspy/Dark_Side=-19.4/-33.2
 /MUSICIANS/S/Slyspy/Dreams_Remain=-22.6/-34.5
 /MUSICIANS/S/Slyspy/Fuenfzig=-19.8/-29.4
+/MUSICIANS/S/Slyspy/Grass_50=-18.8/-27.9
 /MUSICIANS/S/Slyspy/Keresztmetszet=-28.7/-39.0
 /MUSICIANS/S/Slyspy/Robotpop=-19.7/-29.1
 /MUSICIANS/S/Slyspy/Starfleet_Academy_End_Theme=-18.4/-25.9
@@ -50479,7 +50951,7 @@
 /MUSICIANS/S/SoedeSoft/Soede_Michiel/War_Music=-16.5/-26.0
 /MUSICIANS/S/SoedeSoft/Soede_Michiel/Yahtzee=-21.6/-30.3
 /MUSICIANS/S/SoedeSoft/TrailMix=-15.4/-24.4
-/MUSICIANS/S/Soft_Ice/Bloody_5_Game=-19.3/-28.6 -19.3/-27.7 -23.0/-34.0
+/MUSICIANS/S/Soft_Ice/Bloody_5_Game=-19.3/-28.6 -19.1/-27.5 -23.0/-34.0
 /MUSICIANS/S/Soft_Ice/Game_Tunez=-15.9/-24.0 -16.2/-25.6 -16.3/-26.2
 /MUSICIANS/S/Soft_Ice/Gameboy_Tetris=-21.1/-28.8 -19.9/-30.0 -24.6/-31.3
 /MUSICIANS/S/Soft_Ice/Made_in_Nijezijl=-18.5/-28.1
@@ -50556,7 +51028,7 @@
 /MUSICIANS/S/Sonic/Jinsei=-18.8/-27.6
 /MUSICIANS/S/Sonic/Journey_to_Eternity=-18.8/-28.1
 /MUSICIANS/S/Sonic/Jumpin_Snake=-16.7/-24.8
-/MUSICIANS/S/Sonic/Jupiter_Fracture_2SID=-18.8/-31.8 -18.7/-25.2 -20.3/-27.3 -20.8/-31.7 -19.8/-27.5 -16.8/-31.2 -23.6/-34.8 -18.3/-29.0 -20.2/-35.3 -21.6/-38.4 -23.1/-32.5 -19.5/-30.3 -23.1/-37.1 -18.6/-29.0 -16.7/-31.4 -14.6/-32.2 -17.6/-34.6 -18.7/-28.3
+/MUSICIANS/S/Sonic/Jupiter_Fracture_2SID=-18.8/-31.8 -18.7/-25.2 -20.3/-27.3 -20.8/-31.7 -19.8/-27.5 -16.8/-29.6 -23.6/-34.8 -18.3/-29.0 -20.2/-35.3 -21.6/-38.4 -23.1/-32.5 -19.5/-30.3 -23.1/-37.1 -18.6/-29.0 -16.7/-31.4 -14.6/-32.2 -17.6/-34.6 -18.7/-28.3
 /MUSICIANS/S/Sonic/Katakis_3D=-21.1/-31.5 -18.4/-28.1 -19.7/-30.9 -19.4/-30.8 -18.2/-29.3 -19.1/-30.0 -18.2/-29.5 -18.4/-29.5 -18.2/-29.6 -19.3/-30.1 -17.6/-28.2 -18.8/-30.1 -18.5/-29.7 -18.9/-29.4 -19.1/-29.5 -18.9/-30.4 -19.1/-28.6
 /MUSICIANS/S/Sonic/Kings_Return=-16.9/-25.7
 /MUSICIANS/S/Sonic/Leicht_Einen_Sitzen=-19.8/-29.4
@@ -50590,6 +51062,7 @@
 /MUSICIANS/S/Sonic/Riff_Raff=-18.9/-29.5
 /MUSICIANS/S/Sonic/Scribble_Waves=-20.1/-29.1
 /MUSICIANS/S/Sonic/Scrolly=-21.4/-32.2
+/MUSICIANS/S/Sonic/Seytan_Groove=-21.5/-34.3
 /MUSICIANS/S/Sonic/Shorty_short_cut=-18.7/-27.8
 /MUSICIANS/S/Sonic/Side-Kick_salamander_mix=-18.6/-29.7
 /MUSICIANS/S/Sonic/Situations=-21.0/-30.0
@@ -51321,6 +51794,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Action_Biker_Tune_2_Study=-16.4/-24.7
 /MUSICIANS/S/Spider_Jerusalem/Action_Level=-23.9/-33.1
 /MUSICIANS/S/Spider_Jerusalem/AfD_Kaputt_Schlagen-TOT=-18.1/-26.9
+/MUSICIANS/S/Spider_Jerusalem/Alter_Shice=-17.6/-27.1
 /MUSICIANS/S/Spider_Jerusalem/Am_I_Melodic_2SID=-18.9/-29.4
 /MUSICIANS/S/Spider_Jerusalem/Ami_47_tune_2=-19.9/-29.3
 /MUSICIANS/S/Spider_Jerusalem/And_Now_for_Something_Different=-17.5/-26.9
@@ -51331,6 +51805,8 @@
 /MUSICIANS/S/Spider_Jerusalem/Be_Careful_What_You_Wish_for_Toggle=-16.3/-25.2
 /MUSICIANS/S/Spider_Jerusalem/Beat_Broken_Quit=-20.1/-30.9
 /MUSICIANS/S/Spider_Jerusalem/Bella_Ciao_Extended=-17.3/-30.0
+/MUSICIANS/S/Spider_Jerusalem/Bells_Hells=-17.6/-28.1
+/MUSICIANS/S/Spider_Jerusalem/BlingBlingBaxter=-17.4/-27.9
 /MUSICIANS/S/Spider_Jerusalem/Blues_Again=-17.8/-27.9
 /MUSICIANS/S/Spider_Jerusalem/Breastfeeding_in_a_Vegan_Bar=-16.5/-26.2
 /MUSICIANS/S/Spider_Jerusalem/Broken_Beauty=-17.1/-26.4
@@ -51346,6 +51822,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Cat_Fell_on_Keyboard=-16.4/-24.8
 /MUSICIANS/S/Spider_Jerusalem/Cat_on_the_Keys_Again=-15.9/-27.3
 /MUSICIANS/S/Spider_Jerusalem/Cheesetro_Tune=-18.1/-27.3
+/MUSICIANS/S/Spider_Jerusalem/Choppa=-21.5/-30.6
 /MUSICIANS/S/Spider_Jerusalem/Connect_Me=-19.4/-29.7
 /MUSICIANS/S/Spider_Jerusalem/Crack_Outro_Tune=-18.2/-27.9
 /MUSICIANS/S/Spider_Jerusalem/Cracks_in_the_Ceiling=-19.1/-29.3 -19.1/-29.3
@@ -51377,6 +51854,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Fallen_Heroes=-18.2/-29.2
 /MUSICIANS/S/Spider_Jerusalem/Fallen_Stars=-18.4/-31.0
 /MUSICIANS/S/Spider_Jerusalem/Fallen_Stars_note=-18.4/-31.6
+/MUSICIANS/S/Spider_Jerusalem/Family_Safe_Entertainment=-23.8/-33.0
 /MUSICIANS/S/Spider_Jerusalem/Final_Boss_Defeated=-16.4/-26.4
 /MUSICIANS/S/Spider_Jerusalem/First_SW18_Song=-19.0/-28.6 -19.0/-28.6 -19.0/-28.6
 /MUSICIANS/S/Spider_Jerusalem/Flott-O-Mat=-17.0/-25.7
@@ -51405,6 +51883,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Happy_New_Year_1989=-19.6/-29.4
 /MUSICIANS/S/Spider_Jerusalem/Heroic_Final=-16.3/-25.0
 /MUSICIANS/S/Spider_Jerusalem/Homage_to_Taky=-19.8/-28.5
+/MUSICIANS/S/Spider_Jerusalem/Honky=-20.1/-28.5
 /MUSICIANS/S/Spider_Jerusalem/Horror_Level=-25.6/-37.7
 /MUSICIANS/S/Spider_Jerusalem/Hugs_from_Above=-18.2/-28.2
 /MUSICIANS/S/Spider_Jerusalem/ICD-10-F31=-18.9/-27.5
@@ -51419,6 +51898,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Island_Quereleien=-20.1/-28.5
 /MUSICIANS/S/Spider_Jerusalem/Its_Oh_So_Sad=-20.8/-30.1
 /MUSICIANS/S/Spider_Jerusalem/JansVielGedudel=-15.8/-24.5
+/MUSICIANS/S/Spider_Jerusalem/Ka-Ling=-16.1/-27.7
 /MUSICIANS/S/Spider_Jerusalem/Kack_n_Geh_n=-19.2/-25.7
 /MUSICIANS/S/Spider_Jerusalem/KaeseKacker=-18.2/-26.6
 /MUSICIANS/S/Spider_Jerusalem/Kaputtzenpulli=-25.9/-42.6
@@ -51505,6 +51985,7 @@
 /MUSICIANS/S/Spider_Jerusalem/Tutti_Frutti_64=-21.0/-29.2 -18.3/-30.6 -20.5/-29.5 -14.3/-27.9 -17.0/-30.1 -18.0/-29.5
 /MUSICIANS/S/Spider_Jerusalem/Tutti_Frutti_64_Intro=-17.0/-24.5
 /MUSICIANS/S/Spider_Jerusalem/Two_Reds_for_One_Blues=-15.4/-25.2
+/MUSICIANS/S/Spider_Jerusalem/Ultomato=-17.6/-27.1
 /MUSICIANS/S/Spider_Jerusalem/Undecided=-20.4/-29.0
 /MUSICIANS/S/Spider_Jerusalem/Vergiftetes_Ohrenbonbon=-17.9/-28.7
 /MUSICIANS/S/Spider_Jerusalem/Vermaledeit4K=-22.2/-32.5
@@ -51523,9 +52004,11 @@
 /MUSICIANS/S/Spider_Jerusalem/Zombies_SB_2022=-18.0/-26.7
 /MUSICIANS/S/Spider_Jerusalem/Zu_Spaet=-17.4/-27.6
 /MUSICIANS/S/Spiikki/Alku=-18.9/-26.6
+/MUSICIANS/S/Spiikki/Bistro_Tuhero=-27.9/-42.8
 /MUSICIANS/S/Spiikki/Dancer=-20.1/-33.7
 /MUSICIANS/S/Spiikki/Mahti_Siibs=-17.3/-26.6
 /MUSICIANS/S/Spiikki/MarskiRoeck_2016=-19.7/-29.5
+/MUSICIANS/S/Spiikki/Syssymyssy=-23.5/-33.2
 /MUSICIANS/S/Spiikki/Third_Ninja=-20.5/-29.8
 /MUSICIANS/S/Spiikki/Tosi_Koz_Mos=-18.9/-27.9
 /MUSICIANS/S/Spiikki/Zookeeper=-25.4/-36.7
@@ -51900,6 +52383,7 @@
 /MUSICIANS/S/Stainless_Steel/Hawkeyed=-19.4/-28.1
 /MUSICIANS/S/Stainless_Steel/Hold_the_Line=-18.2/-27.0
 /MUSICIANS/S/Stainless_Steel/Hunters_Mix=-21.1/-31.1
+/MUSICIANS/S/Stainless_Steel/Hypnotic_Hippos=-20.0/-38.9
 /MUSICIANS/S/Stainless_Steel/In_the_Air_2_Night_remix=-21.8/-31.4
 /MUSICIANS/S/Stainless_Steel/Intoxication=-19.4/-29.7
 /MUSICIANS/S/Stainless_Steel/Island_Capers_Remix=-18.3/-26.1
@@ -52071,6 +52555,7 @@
 /MUSICIANS/S/Steel/Party_Pirates_Part_One=-18.3/-28.0
 /MUSICIANS/S/Steel/Party_Pirates_Part_Two=-18.2/-27.6
 /MUSICIANS/S/Steel/Press_Space_Immediately_Mofo=-21.7/-33.0 -26.0/-37.7
+/MUSICIANS/S/Steel/Pumpkin_Interlude=-20.1/-26.7
 /MUSICIANS/S/Steel/R-Type=-16.0/-24.6
 /MUSICIANS/S/Steel/Razorsharp=-18.4/-28.7
 /MUSICIANS/S/Steel/ResurreXXXion=-20.4/-30.1
@@ -52078,14 +52563,17 @@
 /MUSICIANS/S/Steel/Santa_Dean=-20.4/-31.5
 /MUSICIANS/S/Steel/Santa_Martin=-18.2/-28.6
 /MUSICIANS/S/Steel/Shadows_of_Life=-18.0/-28.7
+/MUSICIANS/S/Steel/Shining_Demo_Version=-20.1/-29.5
 /MUSICIANS/S/Steel/Shithead=-16.6/-26.0
 /MUSICIANS/S/Steel/Simple_as_That-Loop_Version=-18.9/-29.9
 /MUSICIANS/S/Steel/Slow=-17.0/-26.3
 /MUSICIANS/S/Steel/So_What=-18.1/-25.8
+/MUSICIANS/S/Steel/Spider_Interlude=-21.1/-27.6
 /MUSICIANS/S/Steel/Spindle_Splash=-16.8/-26.4
 /MUSICIANS/S/Steel/Starburst=-22.8/-32.3 -18.5/-30.3 -19.8/-29.1 -19.4/-30.6 -25.9/-35.1 -22.9/-34.4 -26.9/-36.9 -26.3/-38.2 -27.3/-36.3 -28.1/-37.4 -27.2/-36.4 -24.7/-37.9 -26.4/-37.3 -25.2/-35.6 -26.1/-34.3 -25.5/-37.3 -28.9/-35.8 -28.8/-35.8 -27.4/-39.2 -24.4/-32.9 -32.0/-42.5 -31.5/-42.8 -31.8/-38.0 -28.0/-39.5 -24.8/-33.5 -25.2/-33.6 -14.0/-38.4 -20.2/-29.0
 /MUSICIANS/S/Steel/Starter=-16.4/-24.3
 /MUSICIANS/S/Steel/Teardrop=-17.0/-25.0
+/MUSICIANS/S/Steel/Torch_Interlude=-16.6/-24.0
 /MUSICIANS/S/Steel/Tudors_Theme_Cover=-18.2/-29.7
 /MUSICIANS/S/Steel/U_Got_Me_Laxin=-19.7/-29.6
 /MUSICIANS/S/Steel/Visitors=-18.0/-27.1
@@ -52377,24 +52865,32 @@
 /MUSICIANS/S/Stoff/Werktag_Day_in_the_Factory=-20.7/-33.1
 /MUSICIANS/S/Stoff/intro_freeze=-20.0/-30.0
 /MUSICIANS/S/Stone_James/A_Final_Hyperbase_2SID=-21.2/-30.6
+/MUSICIANS/S/Stone_James/Abstract_Lines=-17.6/-27.1
 /MUSICIANS/S/Stone_James/Azimuth=-16.4/-25.5
 /MUSICIANS/S/Stone_James/Back_to_the_80s=-15.4/-28.1
 /MUSICIANS/S/Stone_James/Blazon_Intro=-15.8/-26.2
 /MUSICIANS/S/Stone_James/Blazon_Jack=-17.3/-27.5
 /MUSICIANS/S/Stone_James/Blazon_Outro=-15.8/-26.0
+/MUSICIANS/S/Stone_James/Bluespoon=-19.4/-31.2
 /MUSICIANS/S/Stone_James/Born_to_Be_Wild=-15.3/-26.1
 /MUSICIANS/S/Stone_James/Bubbles=-26.2/-38.1
+/MUSICIANS/S/Stone_James/Chronologie_4_2SID=-21.4/-29.5
 /MUSICIANS/S/Stone_James/Dawn_of_the_Oval_Hordes=-17.8/-27.6
 /MUSICIANS/S/Stone_James/Dawn_of_the_Oval_Hordes_2SID=-21.6/-32.1
 /MUSICIANS/S/Stone_James/Death_in_Rome=-21.2/-30.6 -26.4/-39.0 -25.6/-43.3 -25.7/-41.2 -24.0/-31.1
+/MUSICIANS/S/Stone_James/Distance=-15.7/-25.6
 /MUSICIANS/S/Stone_James/Driving_Hard=-19.7/-28.5
 /MUSICIANS/S/Stone_James/Freeez=-16.9/-26.6
 /MUSICIANS/S/Stone_James/Frog_at_Trench=-21.7/-30.8
+/MUSICIANS/S/Stone_James/Hans_and_Greta_tune_1=-18.7/-27.5
+/MUSICIANS/S/Stone_James/Hans_and_Greta_tune_5=-20.1/-32.1
 /MUSICIANS/S/Stone_James/Hideout=-19.7/-28.7
 /MUSICIANS/S/Stone_James/Jack_Your_Body=-14.8/-25.5
 /MUSICIANS/S/Stone_James/Jax_Music_Demo=-19.5/-28.9 -17.3/-27.1 -17.6/-26.4 -19.2/-28.4 -20.6/-29.7
+/MUSICIANS/S/Stone_James/Kickback=-22.4/-36.6
 /MUSICIANS/S/Stone_James/Panik64=-15.4/-26.3
 /MUSICIANS/S/Stone_James/Rudeldiere=-19.0/-28.0
+/MUSICIANS/S/Stone_James/Shelter=-20.5/-28.4
 /MUSICIANS/S/Stone_James/Spaceflight=-17.8/-28.7
 /MUSICIANS/S/Stone_James/Still_Standing_note=-17.0/-28.6
 /MUSICIANS/S/Stone_James/Still_Standing_tune_10=-17.2/-25.9
@@ -52900,7 +53396,7 @@
 /MUSICIANS/S/Svensson_Roger/Astrobot=-21.8/-29.9
 /MUSICIANS/S/Svensson_Roger/Astrobot_II=-21.0/-29.2 -18.9/-25.8 -18.6/-27.1 -19.4/-31.9 -19.6/-29.6 -18.9/-26.1
 /MUSICIANS/S/Svensson_Roger/Jump=-18.2/-29.8
-/MUSICIANS/S/Svensson_Roger/Walliball=-21.3/-30.7 -23.2/-33.8 -16.6/-26.3 -21.7/-31.1 -23.3/-32.2 -21.0/-29.4
+/MUSICIANS/S/Svensson_Roger/Walliball=-21.3/-30.7 -23.2/-33.7 -16.5/-26.2 -21.7/-31.2 -23.3/-32.2 -21.0/-29.4
 /MUSICIANS/S/Svetlana_Tovarisch/A_Fox_in_My_Box=-18.4/-28.1
 /MUSICIANS/S/Svetlana_Tovarisch/Amazing_Horse=-20.2/-28.4
 /MUSICIANS/S/Svetlana_Tovarisch/Gesticulating_Squidette=-19.6/-30.2
@@ -53317,6 +53813,7 @@
 /MUSICIANS/T/TLF/Nothing=-18.1/-26.4
 /MUSICIANS/T/TLF/Oh_Fucking_Hell=-15.4/-23.5
 /MUSICIANS/T/TLF/Oh_Fucking_Hell_v2=-17.0/-24.7
+/MUSICIANS/T/TLF/Oooh_Dano=-18.2/-27.6 -26.3/-40.5 -19.2/-39.5
 /MUSICIANS/T/TLF/Out_of_Key=-17.5/-25.6
 /MUSICIANS/T/TLF/Parrashit=-15.2/-24.1
 /MUSICIANS/T/TLF/Peddlar=-18.0/-27.2
@@ -53361,6 +53858,7 @@
 /MUSICIANS/T/TLF/Strawberry_Split=-19.3/-29.5
 /MUSICIANS/T/TLF/Superleague_Final_ET=-19.0/-29.2
 /MUSICIANS/T/TLF/Superleague_for_TMR=-18.9/-29.4
+/MUSICIANS/T/TLF/T64_Invite_2026=-17.5/-27.2
 /MUSICIANS/T/TLF/T64_Toggle_Lofi=-16.0/-30.2 -20.5/-28.6
 /MUSICIANS/T/TLF/Take_Crap=-20.2/-28.3
 /MUSICIANS/T/TLF/Tav=-16.0/-24.6
@@ -53428,6 +53926,7 @@
 /MUSICIANS/T/TSM/QGame=-16.1/-24.9
 /MUSICIANS/T/TSM/Space_Crap_3=-15.4/-24.8
 /MUSICIANS/T/TSM/Speedy_Gonzales_2SID=-20.7/-28.2
+/MUSICIANS/T/TSM/Tyrian-The_Level_2SID=-24.5/-33.1
 /MUSICIANS/T/TSM/Vieni_avanti_cretino=-13.5/-26.3
 /MUSICIANS/T/TSM/Willow=-27.3/-35.4
 /MUSICIANS/T/Tadpole/Groovy=-25.6/-35.9
@@ -53589,6 +54088,7 @@
 /MUSICIANS/T/Tankard_Paul/Suburban_Commando=-14.9/-22.7 -18.3/-27.8 -18.6/-25.4 -14.4/-22.8 -14.8/-23.1 -13.7/-22.2
 /MUSICIANS/T/Tape/Imperial_March=-19.4/-29.4
 /MUSICIANS/T/Tape/Lootuskukka=-24.5/-32.7
+/MUSICIANS/T/Tape/Slits_note=-18.3/-29.5
 /MUSICIANS/T/Tape/Sokeriluumu_BASIC=-19.2/-27.0
 /MUSICIANS/T/Target/Infinity=-15.5/-23.8
 /MUSICIANS/T/Target/Mendrakes_Ranks=-18.0/-27.8
@@ -54030,12 +54530,13 @@
 /MUSICIANS/T/TheK/Aces_High-ish=-20.1/-30.6
 /MUSICIANS/T/TheK/Awakening_2021=-25.9/-34.9
 /MUSICIANS/T/TheK/Bamse=-22.4/-31.3
-/MUSICIANS/T/TheK/Boesendorfer_P_S_S_2SID=-22.0/-30.7
-/MUSICIANS/T/TheK/Bright_Eyes_2SID=-24.1/-31.0
+/MUSICIANS/T/TheK/Boesendorfer_P_S_S_2SID=-22.0/-30.6
+/MUSICIANS/T/TheK/Bright_Eyes_2SID=-24.1/-30.7
 /MUSICIANS/T/TheK/Debbie_does_Atlantis=-24.2/-34.9
 /MUSICIANS/T/TheK/End=-22.2/-30.2
 /MUSICIANS/T/TheK/Fuldans=-25.7/-35.0
 /MUSICIANS/T/TheK/Guitar_by_the_Fire=-21.4/-29.6
+/MUSICIANS/T/TheK/Hackers_Delight=-20.9/-30.1
 /MUSICIANS/T/TheK/Happy_Birthday=-23.0/-32.5
 /MUSICIANS/T/TheK/Jump_2SID=-20.6/-30.5
 /MUSICIANS/T/TheK/JustDaft=-19.9/-31.1
@@ -54043,7 +54544,7 @@
 /MUSICIANS/T/TheK/Lejmings=-20.8/-35.1
 /MUSICIANS/T/TheK/Lincolns_Demise=-24.6/-35.7
 /MUSICIANS/T/TheK/Never_Gonna_Give_You_Up_chorus=-22.8/-34.7
-/MUSICIANS/T/TheK/Next_Awakening_2SID=-19.5/-29.8
+/MUSICIANS/T/TheK/Next_Awakening_2SID=-19.5/-29.6
 /MUSICIANS/T/TheK/OctoFight=-20.6/-30.0 -26.6/-32.5
 /MUSICIANS/T/TheK/Oops_I_Did_Tennis_Again=-19.9/-31.4 -20.8/-32.0
 /MUSICIANS/T/TheK/Philosophers_Song=-22.8/-29.4
@@ -54056,6 +54557,7 @@
 /MUSICIANS/T/TheK/Rubber_Leaf=-19.6/-29.6
 /MUSICIANS/T/TheK/Sticky_Sock=-20.7/-31.5
 /MUSICIANS/T/TheK/Thir_s_ty=-20.1/-28.7
+/MUSICIANS/T/TheK/Transportal=-22.9/-37.1
 /MUSICIANS/T/TheK/Use_your_Imagination_2SID=-22.3/-30.8
 /MUSICIANS/T/TheK/Wabbit_Wampage=-21.1/-29.9
 /MUSICIANS/T/TheK/Whos_the_Boss_a_Now_a=-24.5/-36.9
@@ -54180,6 +54682,7 @@
 /MUSICIANS/T/The_Dungeon_Master/A-minor_Quintett=-19.8/-27.8
 /MUSICIANS/T/The_Dungeon_Master/A_Snowflake_Fell=-23.3/-32.7
 /MUSICIANS/T/The_Dungeon_Master/Adnan_the_Nose_Specialist=-23.0/-31.6
+/MUSICIANS/T/The_Dungeon_Master/Adrian_and_a_Friend_in_Need=-19.9/-31.1 -25.6/-33.6 -18.4/-29.0 -23.2/-33.1 -19.9/-32.1 -23.0/-32.8 -34.7/-39.5 -38.7/-47.2 -39.6/-47.7 -38.8/-47.3 -35.2/-55.7
 /MUSICIANS/T/The_Dungeon_Master/Akhnaten=-21.1/-31.4
 /MUSICIANS/T/The_Dungeon_Master/Anna=-24.9/-36.1
 /MUSICIANS/T/The_Dungeon_Master/Any_Way_the_Wind_Blows=-20.8/-31.9
@@ -54247,6 +54750,7 @@
 /MUSICIANS/T/The_Dungeon_Master/I_Am_the_Walrus=-18.4/-26.3
 /MUSICIANS/T/The_Dungeon_Master/I_Want_to_Love_You_Tender=-16.6/-26.0
 /MUSICIANS/T/The_Dungeon_Master/Inbread=-21.1/-29.1 -21.8/-29.6 -23.9/-36.4 -26.0/-33.4
+/MUSICIANS/T/The_Dungeon_Master/Jungle_Snake_Janet=-19.7/-31.0 -19.9/-31.0 -18.1/-30.3
 /MUSICIANS/T/The_Dungeon_Master/Karelinen=-18.8/-28.3
 /MUSICIANS/T/The_Dungeon_Master/Knight_n_Grail=-17.4/-28.4 -19.0/-35.9 -19.6/-30.2 -21.0/-31.0 -18.4/-28.6 -20.3/-30.5 -19.2/-28.7 -19.4/-30.6 -16.6/-27.0
 /MUSICIANS/T/The_Dungeon_Master/Knight_n_Grail_2_preview=-20.0/-28.6
@@ -54468,6 +54972,14 @@
 /MUSICIANS/T/The_Last_Dragon/Its_Me_Again_intro=-21.4/-31.0
 /MUSICIANS/T/The_Last_Dragon/Snorunner=-20.1/-28.8
 /MUSICIANS/T/The_Last_Dragon/Swing_It=-19.3/-28.0
+/MUSICIANS/T/The_Last_Hero/Axel_F=-17.9/-27.5
+/MUSICIANS/T/The_Last_Hero/Blue_Monday_1988=-18.8/-29.0
+/MUSICIANS/T/The_Last_Hero/Dragonworld_88=-21.7/-30.3
+/MUSICIANS/T/The_Last_Hero/Hymn=-16.4/-27.3
+/MUSICIANS/T/The_Last_Hero/Its_a_Sin=-18.3/-26.9
+/MUSICIANS/T/The_Last_Hero/Mule_Pairing_Megamix=-17.7/-27.2
+/MUSICIANS/T/The_Last_Hero/Oriental_Force=-17.6/-25.3
+/MUSICIANS/T/The_Last_Hero/Untitled=-19.7/-30.8
 /MUSICIANS/T/The_Mad_Axeman/Death_Trap=-18.2/-27.8
 /MUSICIANS/T/The_Mad_Axeman/London_Kid=-17.1/-26.0
 /MUSICIANS/T/The_Mad_Axeman/No_Way_Out=-16.3/-24.7
@@ -54697,6 +55209,7 @@
 /MUSICIANS/T/The_Syndrom/Forever_21=-23.7/-32.3
 /MUSICIANS/T/The_Syndrom/Franks_Birthday=-15.7/-26.0
 /MUSICIANS/T/The_Syndrom/Free_Flight=-17.0/-26.0
+/MUSICIANS/T/The_Syndrom/Freiheit_fuer_die_Fuesse=-17.3/-27.3
 /MUSICIANS/T/The_Syndrom/Frozen_Energy=-22.1/-33.8
 /MUSICIANS/T/The_Syndrom/Funeral_54=-19.2/-29.2
 /MUSICIANS/T/The_Syndrom/Funk_Junk=-19.1/-30.0
@@ -54717,6 +55230,7 @@
 /MUSICIANS/T/The_Syndrom/Headache=-20.2/-28.3
 /MUSICIANS/T/The_Syndrom/Hearts=-17.8/-33.1
 /MUSICIANS/T/The_Syndrom/Heat_of_the_Day=-22.1/-32.7
+/MUSICIANS/T/The_Syndrom/Hidden_Part=-17.7/-26.6
 /MUSICIANS/T/The_Syndrom/Hitmen_Intro=-18.8/-28.3
 /MUSICIANS/T/The_Syndrom/Home_of_Lazyness=-19.3/-29.5
 /MUSICIANS/T/The_Syndrom/Hoppsasa=-18.9/-28.2
@@ -54725,6 +55239,7 @@
 /MUSICIANS/T/The_Syndrom/I_Hate_Techkkno=-19.7/-28.3
 /MUSICIANS/T/The_Syndrom/Iketa=-22.1/-35.0 -22.7/-34.1 -27.4/-38.9 -19.0/-33.9 -21.8/-28.7
 /MUSICIANS/T/The_Syndrom/Ikkiuchi=-21.6/-30.9 -21.6/-31.4
+/MUSICIANS/T/The_Syndrom/Immor_t_al_Bond=-15.8/-25.8
 /MUSICIANS/T/The_Syndrom/In_the_Line=-19.4/-30.8
 /MUSICIANS/T/The_Syndrom/In_the_Morning=-21.1/-32.3
 /MUSICIANS/T/The_Syndrom/In_the_Night=-20.1/-30.6
@@ -54815,6 +55330,7 @@
 /MUSICIANS/T/The_Syndrom/Sound_Effects=-39.8/-45.5
 /MUSICIANS/T/The_Syndrom/Space_Bubbles_2=-20.4/-29.8
 /MUSICIANS/T/The_Syndrom/Spaghetti-Song=-17.5/-27.5
+/MUSICIANS/T/The_Syndrom/Sparks=-18.7/-30.6
 /MUSICIANS/T/The_Syndrom/Speech=-19.7/-28.3
 /MUSICIANS/T/The_Syndrom/Split_Intro=-26.6/-38.0
 /MUSICIANS/T/The_Syndrom/Starburst=-24.0/-33.6 -23.5/-34.9 -20.1/-32.1 -21.4/-30.4
@@ -55277,7 +55793,7 @@
 /MUSICIANS/T/Tjelta_Geir/Digi_Music=-21.7/-30.8
 /MUSICIANS/T/Tjelta_Geir/Disco=-21.6/-30.0
 /MUSICIANS/T/Tjelta_Geir/Echoes=-21.4/-29.8
-/MUSICIANS/T/Tjelta_Geir/Echofied_6581=-18.9/-27.5 -18.6/-27.5 -22.5/-31.5 -20.0/-28.9 -21.1/-29.1 -17.9/-26.7 -16.0/-24.6
+/MUSICIANS/T/Tjelta_Geir/Echofied_6581=-18.9/-27.5 -18.6/-27.5 -22.3/-31.3 -19.8/-28.6 -21.1/-29.1 -17.9/-26.7 -16.0/-24.6
 /MUSICIANS/T/Tjelta_Geir/Effect_Writer=-21.4/-32.6
 /MUSICIANS/T/Tjelta_Geir/Famestyle=-15.3/-23.9
 /MUSICIANS/T/Tjelta_Geir/Fasade=-21.9/-31.7
@@ -55417,6 +55933,7 @@
 /MUSICIANS/T/Toggle/Cheers_and_Tributes=-17.8/-27.0
 /MUSICIANS/T/Toggle/Cryosleepers_Lullaby=-23.9/-34.5
 /MUSICIANS/T/Toggle/Cute_Bundle_of_Fluff=-17.5/-29.0
+/MUSICIANS/T/Toggle/Dano_En_La_Pintura=-16.9/-29.0
 /MUSICIANS/T/Toggle/Defier_of_Deadlines=-16.4/-27.3
 /MUSICIANS/T/Toggle/Dont_Hassel_De_Hoof=-16.0/-27.6
 /MUSICIANS/T/Toggle/Euphoria=-14.8/-23.9
@@ -55424,6 +55941,7 @@
 /MUSICIANS/T/Toggle/Fireflies=-19.6/-28.7
 /MUSICIANS/T/Toggle/Flowing_Slowly=-15.5/-24.3
 /MUSICIANS/T/Toggle/Flowing_Slowly_extended=-17.1/-25.8
+/MUSICIANS/T/Toggle/Frankys_Midnight_Magic=-16.9/-28.9
 /MUSICIANS/T/Toggle/Glacial_Blues=-18.4/-28.3
 /MUSICIANS/T/Toggle/Gray_Matter=-15.7/-24.1
 /MUSICIANS/T/Toggle/Homecoming=-15.4/-23.8
@@ -55526,15 +56044,22 @@
 /MUSICIANS/T/Tomcat/Gfx_Plus_Zak=-18.0/-28.2
 /MUSICIANS/T/Tomcat/Now_Im_Mad_tune_1=-19.3/-29.3
 /MUSICIANS/T/Tomcat/Now_Im_Mad_tune_2=-17.0/-27.0
+/MUSICIANS/T/Tommy/40_Year_Old_Loony_Bin=-19.5/-28.2
 /MUSICIANS/T/Tommy/Aleppologies_for_the_Brief_Coup=-22.6/-29.9
 /MUSICIANS/T/Tommy/Cancer_Culture=-18.5/-29.2
 /MUSICIANS/T/Tommy/Decent_Descent=-17.2/-24.4
 /MUSICIANS/T/Tommy/Get_Two_for_the_Price_of_Three=-24.3/-32.1
 /MUSICIANS/T/Tommy/Hapsicordial_Salutations_2SID=-21.0/-28.5
 /MUSICIANS/T/Tommy/I_Can_Jam_a_Jamaican=-18.2/-30.5
+/MUSICIANS/T/Tommy/Julimust=-20.1/-28.4
+/MUSICIANS/T/Tommy/Kebabdrulle=-18.1/-27.9
 /MUSICIANS/T/Tommy/Ol_Fools_Oldschool_Drool=-17.6/-27.5
+/MUSICIANS/T/Tommy/Pipes_n_Lines_Part_1-3=-19.2/-29.8
+/MUSICIANS/T/Tommy/Pipes_n_Lines_Part_4=-19.7/-29.9
+/MUSICIANS/T/Tommy/Pipes_n_Lines_Teaser=-16.5/-27.7
 /MUSICIANS/T/Tommy/Pulse_Width_Modulated_Heatwaves=-20.1/-29.6
 /MUSICIANS/T/Tommy/Squeak_up=-19.2/-28.8
+/MUSICIANS/T/Tommy/Thrill_of_Your_First_Trill=-18.4/-29.0
 /MUSICIANS/T/Tonal_Kaos/Cavemania=-21.1/-28.3 -21.0/-28.1 -20.4/-29.0 -20.0/-28.5 -20.5/-27.9
 /MUSICIANS/T/Tonal_Kaos/Moontorc=-14.1/-21.7 -14.1/-21.7
 /MUSICIANS/T/Tonal_Kaos/Skatin_USA=-17.2/-23.1 -17.5/-23.5 -16.8/-23.3 -17.9/-24.1 -18.0/-24.1
@@ -55650,6 +56175,7 @@
 /MUSICIANS/T/Tork_and_Torky/Circus_Games=-18.6/-25.4 -16.3/-23.1 -19.1/-27.8 -24.8/-40.3 -19.4/-27.9 -20.2/-29.1 -20.3/-27.2
 /MUSICIANS/T/Tork_and_Torky/Crimbop=-21.7/-30.5
 /MUSICIANS/T/Tork_and_Torky/PuPuPuPulsar=-21.9/-30.1
+/MUSICIANS/T/Tork_and_Torky/Pulsar=-22.0/-30.1 -23.2/-34.4 -23.1/-31.7
 /MUSICIANS/T/Tork_and_Torky/Pulsar_Intro=-22.2/-31.6
 /MUSICIANS/T/Tork_and_Torky/Thalamusik_Remix=-17.6/-24.4
 /MUSICIANS/T/Torvi/5_Sec_Techno=-16.4/-28.4
@@ -55679,6 +56205,12 @@
 /MUSICIANS/T/Tout_Frank/Sammy_the_Slug_BASIC=-19.5/-27.3
 /MUSICIANS/T/Tout_Frank/Scramble_BASIC=-19.3/-29.8
 /MUSICIANS/T/Tout_Frank/Zenith=-16.0/-25.0
+/MUSICIANS/T/Toxic_Avenger/Bubblepop_the_Sea=-17.9/-29.1 -19.6/-31.5 -18.3/-28.9 -18.8/-29.8 -18.4/-29.3 -18.9/-29.6 -19.3/-30.3
+/MUSICIANS/T/Toxic_Avenger/Fartknockers_Lament=-14.3/-22.7
+/MUSICIANS/T/Toxic_Avenger/Halloween_2026_tune_1=-20.7/-29.3
+/MUSICIANS/T/Toxic_Avenger/Halloween_2026_tune_2=-23.3/-32.5
+/MUSICIANS/T/Toxic_Avenger/Halloween_2026_tune_3=-22.7/-31.2
+/MUSICIANS/T/Toxic_Avenger/Halloween_2026_tune_4=-22.3/-31.5
 /MUSICIANS/T/Toy/BrumBrum=-27.3/-37.8 -26.8/-36.4 -31.6/-50.9
 /MUSICIANS/T/Toy/Frozen_Bytes_part_3=-21.9/-31.1
 /MUSICIANS/T/Toy/Hektic_II=-21.6/-29.5 -26.7/-37.3 -22.3/-35.0
@@ -55781,6 +56313,7 @@
 /MUSICIANS/T/Triace/Happy_Yummy_Bear=-19.8/-27.6
 /MUSICIANS/T/Triace/How_up_Do_High_Knee=-21.2/-29.7
 /MUSICIANS/T/Triace/Hurry_Up=-18.9/-28.3
+/MUSICIANS/T/Trident/A_Basic_Flow_for_the_Everyday_Man_25=-23.2/-33.0
 /MUSICIANS/T/Trident/A_Mix=-16.1/-24.2
 /MUSICIANS/T/Trident/A_Short_One=-18.9/-27.2
 /MUSICIANS/T/Trident/Acrise=-18.1/-26.6
@@ -55817,6 +56350,7 @@
 /MUSICIANS/T/Trident/Domination=-21.1/-30.1
 /MUSICIANS/T/Trident/Double_Breakout=-17.8/-27.3
 /MUSICIANS/T/Trident/Dreamland=-19.7/-29.8
+/MUSICIANS/T/Trident/Edges=-18.2/-33.6
 /MUSICIANS/T/Trident/Edvin=-20.0/-28.2
 /MUSICIANS/T/Trident/Elysoun=-18.2/-29.2
 /MUSICIANS/T/Trident/Erastide=-17.7/-27.1
@@ -56142,6 +56676,7 @@
 /MUSICIANS/U/Uctumi/4Kindness=-16.3/-26.4
 /MUSICIANS/U/Uctumi/A_Dog_in_My_Doorstep_short_version=-19.8/-28.3
 /MUSICIANS/U/Uctumi/A_Felicidade=-17.0/-29.3
+/MUSICIANS/U/Uctumi/A_Miameee_nera=-15.2/-26.3
 /MUSICIANS/U/Uctumi/A_Simple_Day=-18.3/-28.0
 /MUSICIANS/U/Uctumi/Amigo=-17.6/-29.7
 /MUSICIANS/U/Uctumi/Amor_clasificado=-16.4/-26.7
@@ -56271,6 +56806,7 @@
 /MUSICIANS/U/Uneksija/Ambient_Core=-18.5/-29.9
 /MUSICIANS/U/Uneksija/Bring_Back_Beltram=-21.0/-32.8
 /MUSICIANS/U/Uneksija/Ducks_from_Mars=-16.6/-25.1
+/MUSICIANS/U/Uneksija/First_Ninja=-18.6/-29.2
 /MUSICIANS/U/Uneksija/Heavy_Metal_Rain=-12.8/-21.6
 /MUSICIANS/U/Uneksija/I_Died_Defending_the_Mothership=-16.6/-26.8
 /MUSICIANS/U/Uneksija/Johnny_Rocket=-16.9/-26.4
@@ -56589,9 +57125,13 @@
 /MUSICIANS/V/Van_Styer/Super_Sonic_Dance_Attack=-36.8/-44.9
 /MUSICIANS/V/Van_Styer/World_Goes=-21.3/-31.6
 /MUSICIANS/V/Van_Styer/Yeaah=-39.1/-46.5
+/MUSICIANS/V/Vandahlia/6581_Ways_to_Rave=-15.9/-26.0
 /MUSICIANS/V/Vandahlia/8-Bit_Invasion=-19.5/-29.1
+/MUSICIANS/V/Vandahlia/Abomination=-18.7/-30.3
+/MUSICIANS/V/Vandahlia/Abstract=-23.3/-34.3
 /MUSICIANS/V/Vandahlia/Abstract_Loader_2=-22.8/-33.3
 /MUSICIANS/V/Vandahlia/Abstract_Loader_4=-18.7/-31.4
+/MUSICIANS/V/Vandahlia/Ancient_Scrolls=-18.7/-28.1
 /MUSICIANS/V/Vandahlia/Ashes_2SID=-21.8/-32.9
 /MUSICIANS/V/Vandahlia/Battle_Stations=-19.1/-29.0
 /MUSICIANS/V/Vandahlia/Breadbin_Bop=-18.3/-28.5
@@ -56603,25 +57143,43 @@
 /MUSICIANS/V/Vandahlia/Cowabunga=-16.9/-26.3
 /MUSICIANS/V/Vandahlia/Dingbats=-20.7/-31.0
 /MUSICIANS/V/Vandahlia/Dust_to_Dust=-17.6/-28.9
+/MUSICIANS/V/Vandahlia/End_of_Summer=-17.5/-26.7
 /MUSICIANS/V/Vandahlia/Flashy_Party=-19.0/-29.3
 /MUSICIANS/V/Vandahlia/Flechette=-21.4/-31.2
+/MUSICIANS/V/Vandahlia/Forza=-17.7/-27.0
+/MUSICIANS/V/Vandahlia/Golden_Remix=-16.8/-25.8
+/MUSICIANS/V/Vandahlia/Green_Bananas=-18.9/-29.0
 /MUSICIANS/V/Vandahlia/Greets=-17.5/-26.9
 /MUSICIANS/V/Vandahlia/Halo_Remix=-17.2/-26.5
+/MUSICIANS/V/Vandahlia/Hans_and_Greta_tune_2=-20.0/-30.9
+/MUSICIANS/V/Vandahlia/Hans_and_Greta_tune_3=-15.7/-25.5
 /MUSICIANS/V/Vandahlia/High_Five=-19.3/-29.8
+/MUSICIANS/V/Vandahlia/I_Feel_Love_Rhythm_Only=-18.8/-31.2
 /MUSICIANS/V/Vandahlia/Iced_Tea=-18.4/-27.7
 /MUSICIANS/V/Vandahlia/Jabberwocky=-22.0/-33.0
 /MUSICIANS/V/Vandahlia/Kool_Beatz=-20.7/-30.2
 /MUSICIANS/V/Vandahlia/Laser_Light=-17.5/-27.8
+/MUSICIANS/V/Vandahlia/Lazy_Days_2SID=-20.5/-29.9
 /MUSICIANS/V/Vandahlia/Leather_Jacket=-17.4/-28.1
+/MUSICIANS/V/Vandahlia/Lounge=-17.7/-29.2
+/MUSICIANS/V/Vandahlia/Mechanism=-19.5/-30.4
 /MUSICIANS/V/Vandahlia/Milk_and_Cookies=-18.3/-27.8
+/MUSICIANS/V/Vandahlia/Molybdenum=-21.6/-33.1
 /MUSICIANS/V/Vandahlia/Moo_Goo_Gai_Pan=-22.5/-30.0
+/MUSICIANS/V/Vandahlia/Moxie=-15.3/-24.9
+/MUSICIANS/V/Vandahlia/Nibbit=-22.5/-32.7 -21.7/-32.0 -20.9/-30.6 -23.8/-33.3 -24.9/-32.3 -19.3/-30.4 -22.1/-31.5 -20.4/-29.6 -28.6/-47.6 -20.3/-28.6
+/MUSICIANS/V/Vandahlia/Nybbles=-16.4/-26.5
+/MUSICIANS/V/Vandahlia/Party_Time=-16.5/-25.9
 /MUSICIANS/V/Vandahlia/Paws=-20.9/-31.2
 /MUSICIANS/V/Vandahlia/Peppermint_2SID=-22.5/-32.5
 /MUSICIANS/V/Vandahlia/Pogo_Stick_Rave=-20.0/-29.8
+/MUSICIANS/V/Vandahlia/Power_Disco=-17.0/-27.2
 /MUSICIANS/V/Vandahlia/Quests_and_Adventures=-18.2/-27.6
 /MUSICIANS/V/Vandahlia/Quince=-20.8/-30.6
 /MUSICIANS/V/Vandahlia/Rave_Alert=-16.3/-26.2
 /MUSICIANS/V/Vandahlia/Raveodore_64=-18.1/-26.9
+/MUSICIANS/V/Vandahlia/Scary_Bits=-19.5/-29.4
+/MUSICIANS/V/Vandahlia/Shinobi_no_Mono=-19.6/-28.3
 /MUSICIANS/V/Vandahlia/Smash=-17.4/-26.5
 /MUSICIANS/V/Vandahlia/Speedboat=-18.1/-27.9
 /MUSICIANS/V/Vandahlia/Speedboat_II=-16.5/-25.7
@@ -56629,6 +57187,8 @@
 /MUSICIANS/V/Vandahlia/Tek=-21.8/-30.0
 /MUSICIANS/V/Vandahlia/Twizzle=-18.0/-28.2
 /MUSICIANS/V/Vandahlia/Viciously_SID=-16.5/-26.6
+/MUSICIANS/V/Vandahlia/Vortex=-19.0/-30.0
+/MUSICIANS/V/Vandahlia/X-Men_Animated_Theme_remix=-15.6/-26.3
 /MUSICIANS/V/Vanderaart_John/Anonimus=-28.2/-36.9
 /MUSICIANS/V/Vanderaart_John/Co_and_Co=-16.5/-30.2
 /MUSICIANS/V/Vanderaart_John/Dr_J=-16.8/-26.3 -17.9/-27.5
@@ -56798,7 +57358,9 @@
 /MUSICIANS/V/Vincenzo/A_Boot_and_a_Leg=-22.5/-35.4
 /MUSICIANS/V/Vincenzo/A_Boot_and_a_Leg_short=-22.7/-36.4
 /MUSICIANS/V/Vincenzo/AddyBook_30_Intro=-18.0/-30.0
+/MUSICIANS/V/Vincenzo/Adventus=-23.5/-36.0
 /MUSICIANS/V/Vincenzo/Amundsen18_Partytrack=-25.8/-36.2
+/MUSICIANS/V/Vincenzo/Angry_Dental_Drill=-19.3/-30.8
 /MUSICIANS/V/Vincenzo/Arok_2025_Invit=-24.5/-34.5
 /MUSICIANS/V/Vincenzo/Arok_Party_7=-18.3/-29.5
 /MUSICIANS/V/Vincenzo/Arpeggio_Is_Underrated=-17.0/-25.6
@@ -56813,6 +57375,7 @@
 /MUSICIANS/V/Vincenzo/Boboland=-17.6/-27.1
 /MUSICIANS/V/Vincenzo/Bogyo_Dance=-18.6/-28.5
 /MUSICIANS/V/Vincenzo/Broken_Tractorbeam=-20.0/-31.8
+/MUSICIANS/V/Vincenzo/Budapest_Micro_Vol4_Invitation=-20.4/-30.3
 /MUSICIANS/V/Vincenzo/Bug_Invasion_V1_5_plus=-18.3/-28.7
 /MUSICIANS/V/Vincenzo/Bump_It_Up=-17.1/-30.8
 /MUSICIANS/V/Vincenzo/Bumpy_Road_Ahead=-20.8/-31.0
@@ -56850,6 +57413,7 @@
 /MUSICIANS/V/Vincenzo/Fragmented_Inverse_Mirror=-20.2/-31.3
 /MUSICIANS/V/Vincenzo/FreeFall=-20.2/-28.7
 /MUSICIANS/V/Vincenzo/Fun_Factory=-18.3/-29.1
+/MUSICIANS/V/Vincenzo/Funk-O-Ween=-21.5/-33.5
 /MUSICIANS/V/Vincenzo/Funked_Up_Slightly=-18.7/-30.0
 /MUSICIANS/V/Vincenzo/Funtastic=-18.0/-27.6
 /MUSICIANS/V/Vincenzo/Gamers_Suxx=-20.7/-30.3
@@ -56876,6 +57440,7 @@
 /MUSICIANS/V/Vincenzo/Kindergarten_Boogie_C64=-20.0/-29.1
 /MUSICIANS/V/Vincenzo/Kisfroeccs=-21.7/-31.0
 /MUSICIANS/V/Vincenzo/Lazy_Ass_Jam=-23.4/-33.9
+/MUSICIANS/V/Vincenzo/Lethtris=-15.3/-31.3
 /MUSICIANS/V/Vincenzo/Lets_Be_Creative=-21.5/-31.0 -25.0/-32.7 -24.9/-38.1 -24.5/-37.1 -23.6/-35.3 -19.4/-30.5 -19.3/-30.8 -19.7/-29.7
 /MUSICIANS/V/Vincenzo/Lichtwerbung=-19.4/-31.2
 /MUSICIANS/V/Vincenzo/Lichtwerbung_Visage_50_ver=-19.4/-31.2
@@ -56890,6 +57455,7 @@
 /MUSICIANS/V/Vincenzo/Maximum_Overdoze=-16.4/-26.0
 /MUSICIANS/V/Vincenzo/Median=-21.4/-31.5
 /MUSICIANS/V/Vincenzo/Men_Against_Firewalls=-18.1/-30.0
+/MUSICIANS/V/Vincenzo/Micro_Beat=-20.4/-30.3
 /MUSICIANS/V/Vincenzo/Mirrored_Inverse_Fragments=-21.7/-32.2
 /MUSICIANS/V/Vincenzo/Modern_Remedy=-20.7/-31.7
 /MUSICIANS/V/Vincenzo/Mononucleoidismus=-20.6/-35.0
@@ -56908,6 +57474,7 @@
 /MUSICIANS/V/Vincenzo/One_More_Night=-17.5/-27.6
 /MUSICIANS/V/Vincenzo/Out_Oof_Time=-20.8/-30.2
 /MUSICIANS/V/Vincenzo/Overcooked_Chrome=-19.3/-29.3
+/MUSICIANS/V/Vincenzo/PETSCII_Dungeons_and_Droids=-22.5/-37.0 -27.3/-39.3 -28.6/-39.4 -26.3/-36.4 -26.7/-38.7 -23.1/-38.5 -25.1/-38.6 -25.5/-41.2 -14.0/-95.0 -14.0/-35.1 -14.0/-41.3 -32.3/-44.4 -30.1/-45.2 -29.2/-45.3 -28.5/-44.4 -31.8/-41.8
 /MUSICIANS/V/Vincenzo/Partymade_Song=-19.7/-28.9
 /MUSICIANS/V/Vincenzo/Pimasz=-17.4/-26.8
 /MUSICIANS/V/Vincenzo/Pink_Shuriken_Part_1=-18.7/-29.2
@@ -57504,6 +58071,10 @@
 /MUSICIANS/W/Walbeehm_Benjamin/Fanfare=-22.4/-31.4
 /MUSICIANS/W/Walbeehm_Benjamin/Goddesses=-18.7/-25.7
 /MUSICIANS/W/Walbeehm_Benjamin/Middleages=-21.2/-29.1
+/MUSICIANS/W/Walker_Evans/Estimated_Lunch_Time=-18.7/-29.1
+/MUSICIANS/W/Walker_Evans/Lrrrr-Rlr_of_You_Know_What=-22.2/-32.4
+/MUSICIANS/W/Walker_Evans/Sufficient_Mental_Terror=-22.1/-32.3
+/MUSICIANS/W/Walker_Evans/Tree_Times_3=-23.9/-35.4
 /MUSICIANS/W/Walker_Martin/Aggressor_Theme=-16.4/-23.5
 /MUSICIANS/W/Walker_Martin/Altered_Beast=-16.9/-27.2 -13.6/-21.9 -16.2/-25.4 -15.4/-24.0 -14.2/-25.5 -17.1/-27.7
 /MUSICIANS/W/Walker_Martin/Armalyte=-17.2/-23.8 -17.1/-23.9 -16.4/-23.1 -17.6/-29.5
@@ -57746,6 +58317,7 @@
 /MUSICIANS/W/Warlord/Backdrift=-19.2/-28.9
 /MUSICIANS/W/Warlord/Battle_Against_Fatigue=-16.6/-27.6
 /MUSICIANS/W/Warlord/Battle_Scars=-18.9/-28.7
+/MUSICIANS/W/Warlord/Beerrican=-16.3/-30.7
 /MUSICIANS/W/Warlord/Cold_Coffee=-22.2/-31.6
 /MUSICIANS/W/Warlord/Congabonga=-12.7/-25.2
 /MUSICIANS/W/Warlord/Cosmic_Interstate=-19.0/-28.8
@@ -57849,14 +58421,18 @@
 /MUSICIANS/W/Warnock/Were_Board_Intro=-25.8/-35.2
 /MUSICIANS/W/Warp_8/Airfield=-14.8/-22.6
 /MUSICIANS/W/Warp_8/Alphadrop=-15.8/-24.5
+/MUSICIANS/W/Warp_8/Alzenaux=-14.5/-23.2
 /MUSICIANS/W/Warp_8/Ampfire=-18.5/-28.0
 /MUSICIANS/W/Warp_8/Androgit=-16.3/-24.1
+/MUSICIANS/W/Warp_8/Baba_Yaga_2SID=-23.5/-31.2
 /MUSICIANS/W/Warp_8/Baremetal_Jacket=-22.2/-31.2
 /MUSICIANS/W/Warp_8/Bass_Inference=-14.5/-22.4
 /MUSICIANS/W/Warp_8/Bassminer=-19.1/-28.0
 /MUSICIANS/W/Warp_8/Beamforming_2SID=-13.6/-22.1
 /MUSICIANS/W/Warp_8/Bob_Johnson=-19.0/-29.7
 /MUSICIANS/W/Warp_8/Boilerplate=-14.6/-23.1
+/MUSICIANS/W/Warp_8/Bydlo_2SID=-25.1/-34.0
+/MUSICIANS/W/Warp_8/Catacombae_2SID=-23.3/-31.6
 /MUSICIANS/W/Warp_8/Child_in_Time_Dub_Purple_Remix=-14.2/-22.3
 /MUSICIANS/W/Warp_8/Cold_Colors=-17.5/-32.9
 /MUSICIANS/W/Warp_8/Commodore_Midlife_Crisis=-13.8/-22.0
@@ -57874,25 +58450,37 @@
 /MUSICIANS/W/Warp_8/Floorgrinder=-20.6/-29.8
 /MUSICIANS/W/Warp_8/Get_Up_Now=-13.7/-22.5
 /MUSICIANS/W/Warp_8/Ghost_in_the_Noise=-19.5/-25.6
+/MUSICIANS/W/Warp_8/Gnomus_2SID=-19.8/-28.2
+/MUSICIANS/W/Warp_8/Great_Gate_II_2SID=-18.9/-26.4
+/MUSICIANS/W/Warp_8/Great_Gate_I_2SID=-19.9/-27.9
 /MUSICIANS/W/Warp_8/Hotel_Breakfast=-17.2/-26.4
 /MUSICIANS/W/Warp_8/Iillinois3=-19.2/-24.5
 /MUSICIANS/W/Warp_8/Industray=-14.0/-20.8
 /MUSICIANS/W/Warp_8/Industrial_Underwear_2SID=-16.0/-25.7
 /MUSICIANS/W/Warp_8/Init_4_the_Breaks=-16.7/-25.5
+/MUSICIANS/W/Warp_8/Ithaka_2SID=-19.2/-29.2
 /MUSICIANS/W/Warp_8/Jack_Voicebreaker=-19.1/-28.7
 /MUSICIANS/W/Warp_8/Jam_n_Flute=-19.8/-29.0
+/MUSICIANS/W/Warp_8/Limoges_2SID=-20.4/-29.0
 /MUSICIANS/W/Warp_8/Loris_Riff=-13.0/-20.4
 /MUSICIANS/W/Warp_8/M0n0melvin=-20.3/-29.9
 /MUSICIANS/W/Warp_8/Minimalprinzip=-18.7/-26.8
 /MUSICIANS/W/Warp_8/Money_for_Nothing_595_dollars_Remix=-13.5/-20.2
 /MUSICIANS/W/Warp_8/Nachdruck=-17.0/-26.5
+/MUSICIANS/W/Warp_8/Old_Castle_2SID=-22.7/-30.5
 /MUSICIANS/W/Warp_8/Onomatopoeia=-12.9/-21.7
 /MUSICIANS/W/Warp_8/Pickup=-15.5/-23.2
+/MUSICIANS/W/Warp_8/Promenade_III_2SID=-19.9/-27.0
+/MUSICIANS/W/Warp_8/Promenade_II_2SID=-19.6/-28.3
+/MUSICIANS/W/Warp_8/Promenade_IV_2SID=-21.4/-30.1
+/MUSICIANS/W/Warp_8/Promenade_I_2SID=-19.7/-27.9
+/MUSICIANS/W/Warp_8/Promenade_V_2SID=-18.2/-26.4
 /MUSICIANS/W/Warp_8/Promofiepen=-20.7/-28.3
 /MUSICIANS/W/Warp_8/Radiation_Control=-19.0/-30.1
 /MUSICIANS/W/Warp_8/Raggarage_2SID=-17.1/-24.2
 /MUSICIANS/W/Warp_8/Random_Access_Memory=-14.9/-23.8
 /MUSICIANS/W/Warp_8/Redundance=-15.5/-23.3
+/MUSICIANS/W/Warp_8/Samuel_Goldenberg_2SID=-22.6/-29.5
 /MUSICIANS/W/Warp_8/Secam=-17.4/-26.7
 /MUSICIANS/W/Warp_8/Seroto9=-18.4/-25.8
 /MUSICIANS/W/Warp_8/Sh4ke=-18.6/-29.2
@@ -57903,7 +58491,9 @@
 /MUSICIANS/W/Warp_8/Sunriser=-14.7/-24.0
 /MUSICIANS/W/Warp_8/T3llme=-12.2/-19.6
 /MUSICIANS/W/Warp_8/Triphace=-14.8/-23.1
+/MUSICIANS/W/Warp_8/Tuileries_2SID=-21.0/-28.3
 /MUSICIANS/W/Warp_8/Ueberschall=-16.2/-25.3
+/MUSICIANS/W/Warp_8/Unhatched_Chicks_2SID=-23.4/-30.0
 /MUSICIANS/W/Warp_8/Weirdosc=-20.1/-27.1
 /MUSICIANS/W/Warp_8/Wicked_Game_Lo-Fi_Love_Remix=-14.1/-22.1
 /MUSICIANS/W/Warp_8/Wonkaphunk_2SID=-16.0/-23.4
@@ -58012,6 +58602,7 @@
 /MUSICIANS/W/Waz/Insectophobia=-17.3/-26.7
 /MUSICIANS/W/Waz/Its_Dark_in_Here=-17.6/-25.3
 /MUSICIANS/W/Waz/Its_Dark_in_Here_7_mix=-16.8/-24.9
+/MUSICIANS/W/Waz/Its_My_80s_Party=-19.4/-28.4
 /MUSICIANS/W/Waz/Its_Pingu=-24.5/-35.4
 /MUSICIANS/W/Waz/Jon_Dunn_Megamix=-20.0/-30.0
 /MUSICIANS/W/Waz/Key=-26.1/-40.1
@@ -58110,6 +58701,7 @@
 /MUSICIANS/W/Waz/Worktunes/Kino_96=-18.2/-29.0
 /MUSICIANS/W/Waz/Worktunes/Mega_Aspecalypse_preview=-20.0/-29.1
 /MUSICIANS/W/Waz/Worktunes/Nebulus=-18.7/-27.8
+/MUSICIANS/W/Waz/Worktunes/Not_a_Tune=-16.9/-25.4
 /MUSICIANS/W/Waz/Worktunes/Purple_Haze=-20.2/-29.3
 /MUSICIANS/W/Waz/Worktunes/Quadraped_Tearaways_beta=-18.3/-29.6 -17.6/-28.6 -17.3/-29.0 -19.3/-29.4 -18.9/-28.3 -18.2/-30.6
 /MUSICIANS/W/Waz/Worktunes/State_of_the_Nation=-18.5/-27.9
@@ -58347,6 +58939,8 @@
 /MUSICIANS/W/Wells_Jon/X_Files_Menu=-20.6/-26.7
 /MUSICIANS/W/Wemyss_Chris/1stattempt=-17.1/-25.5
 /MUSICIANS/W/Wemyss_Chris/Beyond_Voyage=-16.2/-26.6
+/MUSICIANS/W/Wemyss_Chris/Bomberman-Forest=-17.4/-26.2
+/MUSICIANS/W/Wemyss_Chris/Crystal-TDK=-18.5/-27.3
 /MUSICIANS/W/Wemyss_Chris/Darkchip=-17.6/-27.0
 /MUSICIANS/W/Wemyss_Chris/EclipseDemo=-19.1/-28.7
 /MUSICIANS/W/Wemyss_Chris/Emmerdale=-17.6/-26.6
@@ -58632,6 +59226,7 @@
 /MUSICIANS/W/Wijnhoven_Joachim/Glassworks_Opening_Closing=-18.5/-27.4
 /MUSICIANS/W/Wijnhoven_Joachim/Goofy_Doofy=-16.8/-24.6
 /MUSICIANS/W/Wijnhoven_Joachim/Gray_Runner=-15.5/-24.2
+/MUSICIANS/W/Wijnhoven_Joachim/Gryzor_Title_Deluxe_2SID=-16.4/-26.8
 /MUSICIANS/W/Wijnhoven_Joachim/Gryzor_Title_Revisited=-15.7/-23.5
 /MUSICIANS/W/Wijnhoven_Joachim/Honey_Bee=-19.7/-27.1 -19.3/-26.6 -17.9/-24.3 -19.0/-26.6 -18.9/-25.3 -18.3/-26.4
 /MUSICIANS/W/Wijnhoven_Joachim/Infinity=-18.0/-26.2
@@ -59438,9 +60033,14 @@
 /MUSICIANS/W/Wolk/Rong=-16.8/-27.3 -17.8/-28.5 -18.8/-28.4 -16.8/-27.5 -19.6/-28.5
 /MUSICIANS/W/Wolk/Rong_Preview_1=-19.3/-29.2 -21.2/-30.6
 /MUSICIANS/W/Wolk/Rooftop_Scruggs_Remix=-17.4/-26.6
+/MUSICIANS/W/Wolk/SOS_40_Years_of_Brainrot_tune_1=-18.9/-30.4
+/MUSICIANS/W/Wolk/SOS_40_Years_of_Brainrot_tune_2=-16.3/-25.8
+/MUSICIANS/W/Wolk/SOS_40_Years_of_Brainrot_tune_3=-14.8/-24.1
+/MUSICIANS/W/Wolk/SOS_40_Years_of_Brainrot_tune_4=-19.6/-30.9
 /MUSICIANS/W/Wolk/SOS_Intro=-18.2/-27.9
 /MUSICIANS/W/Wolk/SOS_Intro_2=-19.9/-29.5
 /MUSICIANS/W/Wolk/Smelly_Cat=-18.2/-27.6
+/MUSICIANS/W/Wolk/Spectre_in_the_Smurf_Cat_Meme=-16.7/-25.6
 /MUSICIANS/W/Wolk/Star_Trek_tune_1=-18.5/-29.2
 /MUSICIANS/W/Wolk/Star_Trek_tune_2=-18.8/-28.3
 /MUSICIANS/W/Wolk/Star_Trek_tune_3=-24.2/-38.1
@@ -59762,6 +60362,7 @@
 /MUSICIANS/X/XPO/Tune_End=-20.6/-28.1
 /MUSICIANS/X/XPO/World_of_Fresh=-19.4/-28.0
 /MUSICIANS/X/XPO/Xpose=-18.5/-30.1
+/MUSICIANS/X/Xai/Babysteps=-21.8/-30.2
 /MUSICIANS/X/Xai/Minimal=-20.1/-32.2
 /MUSICIANS/X/Xai/Rough=-42.5/-50.6
 /MUSICIANS/X/Xai/Two_Things=-26.3/-37.4
@@ -59790,7 +60391,9 @@
 /MUSICIANS/X/Xiny6581/Ballistic=-21.1/-29.9
 /MUSICIANS/X/Xiny6581/Beyond_Tellerrand_2018_plus_1=-20.6/-31.6
 /MUSICIANS/X/Xiny6581/Biometahydrol=-22.0/-34.8
+/MUSICIANS/X/Xiny6581/Blood_Red_Playboy=-16.5/-25.8
 /MUSICIANS/X/Xiny6581/Bombo=-17.7/-26.4
+/MUSICIANS/X/Xiny6581/Bothy_Door=-19.0/-30.0
 /MUSICIANS/X/Xiny6581/Brain_Splicer=-18.2/-28.7
 /MUSICIANS/X/Xiny6581/Breadizer_Bullets_over_Vegas_edition=-21.3/-32.0
 /MUSICIANS/X/Xiny6581/Breaking_Loose=-24.7/-33.7
@@ -59799,6 +60402,7 @@
 /MUSICIANS/X/Xiny6581/Carbondioxide=-20.0/-31.9
 /MUSICIANS/X/Xiny6581/Carbondioxide_II=-17.0/-27.7
 /MUSICIANS/X/Xiny6581/Carbondioxide_III=-16.3/-25.9
+/MUSICIANS/X/Xiny6581/Chainsaw=-22.7/-37.2
 /MUSICIANS/X/Xiny6581/Coin_n_Up=-16.9/-27.6
 /MUSICIANS/X/Xiny6581/Consumation_Floating_Remix=-16.7/-32.3
 /MUSICIANS/X/Xiny6581/Cortex=-23.8/-33.1
@@ -59842,6 +60446,7 @@
 /MUSICIANS/X/Xiny6581/Grilled_Until_Dead=-18.5/-30.6
 /MUSICIANS/X/Xiny6581/Happy_Scrollidays=-19.0/-96.0
 /MUSICIANS/X/Xiny6581/Hard_Crack_Intro_Tune=-18.6/-27.3
+/MUSICIANS/X/Xiny6581/Hellow_Bells=-16.0/-26.8
 /MUSICIANS/X/Xiny6581/Hexaflower=-17.9/-27.7
 /MUSICIANS/X/Xiny6581/High-Score_2020=-18.0/-27.9
 /MUSICIANS/X/Xiny6581/Honcho_d=-18.5/-29.0
@@ -59875,6 +60480,7 @@
 /MUSICIANS/X/Xiny6581/Monster_Boy=-28.7/-38.0
 /MUSICIANS/X/Xiny6581/My_Girlfriends_Girlfriend=-18.8/-28.7
 /MUSICIANS/X/Xiny6581/Never_Said_Granny_Was_a_Cringe=-19.3/-27.2
+/MUSICIANS/X/Xiny6581/Night_of_the_Chords=-16.3/-26.5
 /MUSICIANS/X/Xiny6581/Nightingale=-16.6/-27.9
 /MUSICIANS/X/Xiny6581/Notes_Sometimes_Do_Bend=-14.7/-24.4
 /MUSICIANS/X/Xiny6581/Nouveau_Beauty=-26.0/-35.1
@@ -59882,8 +60488,10 @@
 /MUSICIANS/X/Xiny6581/Perishable_Vega_Bloom=-17.5/-28.1
 /MUSICIANS/X/Xiny6581/Pirates_Blade=-18.9/-30.5
 /MUSICIANS/X/Xiny6581/Pirates_Blade_II=-15.1/-24.5
+/MUSICIANS/X/Xiny6581/Planetarium_Drift=-15.6/-26.9
 /MUSICIANS/X/Xiny6581/Pro_Patria_tune_2=-16.3/-27.7
 /MUSICIANS/X/Xiny6581/Pump_and_Pumpkins=-19.8/-31.1
+/MUSICIANS/X/Xiny6581/Pumpkids=-18.0/-29.7 -18.9/-33.9
 /MUSICIANS/X/Xiny6581/Purple_Pusher_2=-21.7/-33.1
 /MUSICIANS/X/Xiny6581/Rally_Racer=-28.7/-37.4
 /MUSICIANS/X/Xiny6581/Renaissance_Intermezzo_Fugaliuz=-15.7/-26.2
@@ -60231,6 +60839,7 @@
 /MUSICIANS/Y/Yuro/Satel=-18.2/-26.1
 /MUSICIANS/Y/Yzi/Abrels_Napen=-25.2/-33.9
 /MUSICIANS/Y/Yzi/Beisikki_Demo_BASIC=-29.1/-38.6
+/MUSICIANS/Y/Yzi/Echoes_II=-26.1/-35.0
 /MUSICIANS/Y/Yzi/Filtterikokeilu=-29.6/-40.7
 /MUSICIANS/Y/Yzi/Kaiho=-24.3/-32.4
 /MUSICIANS/Y/Yzi/Korjaamo=-22.0/-30.8
@@ -60293,6 +60902,7 @@
 /MUSICIANS/Z/Zagor/Visitors=-13.3/-22.5
 /MUSICIANS/Z/Zagor/Zagor_04=-16.4/-24.9
 /MUSICIANS/Z/Zandelin_Ola/Egg_Feud=-25.0/-33.9 -27.3/-38.3 -28.2/-39.0 -24.1/-32.6 -25.4/-35.2 -26.0/-34.1 -29.3/-38.7 -24.3/-35.4 -14.0/-37.7 -32.7/-38.8 -28.9/-34.6 -29.4/-37.8 -34.7/-42.0 -38.0/-49.7 -39.9/-54.9 -35.3/-43.8 -34.5/-42.7 -31.1/-39.0 -30.3/-41.3 -22.2/-35.3 -14.0/-44.8 -34.3/-38.6
+/MUSICIANS/Z/Zandelin_Ola/Joan_of_Arc=-26.8/-38.3 -24.4/-37.1 -28.9/-37.6 -35.4/-50.7 -30.9/-42.4 -29.4/-42.4 -30.3/-39.0 -30.2/-46.2 -27.9/-41.5 -24.4/-36.3
 /MUSICIANS/Z/Zandelin_Ola/Musketeer=-22.9/-32.2 -22.0/-30.8 -23.3/-39.2 -23.3/-35.6 -26.9/-38.3 -23.4/-39.0 -28.1/-39.4 -26.2/-37.6 -23.0/-30.5 -24.5/-38.2 -20.9/-29.0
 /MUSICIANS/Z/Zandelin_Ola/Sherwood=-26.5/-41.2 -25.9/-41.5 -26.2/-36.5 -28.5/-37.6 -25.9/-35.9 -27.3/-37.6 -28.8/-40.0 -28.0/-40.9 -33.1/-45.0 -14.0/-95.0 -14.0/-95.0 -14.0/-53.9 -14.0/-36.5 -27.7/-34.1 -34.6/-42.1 -32.5/-37.1 -32.6/-42.4 -14.0/-44.4 -30.3/-42.1 -29.7/-40.8 -14.0/-42.7 -14.0/-39.2 -14.0/-41.3 -14.0/-39.4 -28.7/-39.9 -14.0/-42.9 -28.8/-36.2 -30.2/-37.3 -34.7/-41.8 -30.9/-36.9 -33.2/-39.1 -26.2/-32.3 -26.4/-34.5 -33.2/-37.9 -32.8/-40.9 -31.5/-39.1 -34.8/-40.6 -35.6/-42.4 -30.4/-41.2 -29.3/-36.9
 /MUSICIANS/Z/Zandelin_Ola/Space_Towers=-18.6/-28.1
@@ -60371,6 +60981,7 @@
 /MUSICIANS/Z/Zardax/In_Style_of_20CC=-18.1/-28.8
 /MUSICIANS/Z/Zardax/Insomnia=-20.4/-29.5
 /MUSICIANS/Z/Zardax/Intro_Tune=-18.6/-25.9
+/MUSICIANS/Z/Zardax/Intro_of_the_Year=-18.1/-27.8
 /MUSICIANS/Z/Zardax/Jingle=-16.5/-24.1
 /MUSICIANS/Z/Zardax/Jotting=-17.4/-24.8
 /MUSICIANS/Z/Zardax/Just_Cry_Hard=-22.4/-32.4
@@ -60385,6 +60996,7 @@
 /MUSICIANS/Z/Zardax/Martinism=-19.0/-28.4
 /MUSICIANS/Z/Zardax/Megademo_tune_3=-16.9/-25.6
 /MUSICIANS/Z/Zardax/Missed_Call_final=-15.6/-27.6
+/MUSICIANS/Z/Zardax/Mode_Coder=-16.4/-27.8
 /MUSICIANS/Z/Zardax/Monarchy=-20.6/-30.4
 /MUSICIANS/Z/Zardax/Monastery=-23.1/-31.7
 /MUSICIANS/Z/Zardax/Montantenna=-23.0/-32.7
@@ -60498,6 +61110,7 @@
 /MUSICIANS/Z/ZeHa/2_Cool_4_Nu_Skool=-22.7/-31.4
 /MUSICIANS/Z/ZeHa/Brain_Bricks=-30.1/-39.1
 /MUSICIANS/Z/ZeHa/Breakdance=-27.4/-36.8 -26.8/-35.2
+/MUSICIANS/Z/ZeHa/Heart_2_Heart=-20.6/-30.6
 /MUSICIANS/Z/ZeHa/Journey_into_Space=-22.9/-32.5
 /MUSICIANS/Z/ZeHa/Lost_Vikings_Mockup=-22.1/-31.0
 /MUSICIANS/Z/ZeHa/Magic_Math=-24.4/-33.1 -25.1/-33.6
@@ -60737,8 +61350,10 @@
 /MUSICIANS/Z/Zlew/Jam_Fam_Zone_16s=-17.3/-26.7
 /MUSICIANS/Z/Zlew/Stop_the_Sock_Tyranny=-19.2/-29.2
 /MUSICIANS/Z/Zlew/Why_Not_3_Channels=-17.9/-26.9
+/MUSICIANS/Z/Zmolk/Blz-mixtape1_intro=-15.8/-29.9
 /MUSICIANS/Z/Zmolk/Cubetro=-21.5/-32.5
 /MUSICIANS/Z/Zmolk/Droid_Sprites_Cracktro=-18.5/-32.0
+/MUSICIANS/Z/Zmolk/Hans_and_Greta_tune_4=-17.6/-25.9
 /MUSICIANS/Z/Zmolk/Moonrise_Intro=-17.7/-26.8
 /MUSICIANS/Z/Zmolk/More_Than_Sweet=-20.6/-30.4
 /MUSICIANS/Z/Zmolk/Still_Standing_tune_6=-18.0/-30.0
@@ -61263,6 +61878,7 @@
 /MUSICIANS/Z/Zyron/Zombie_Attack=-16.2/-26.3
 /MUSICIANS/Z/Zyron/Zyrons_Jam=-18.2/-27.2
 /MUSICIANS/Z/Zzap69/3th_Dimention=-24.0/-33.2
+/MUSICIANS/Z/Zzap69/Adipositivity=-21.7/-35.5
 /MUSICIANS/Z/Zzap69/Akiim_Is_on_Eeee=-20.2/-28.5
 /MUSICIANS/Z/Zzap69/Alive_25=-25.9/-37.7
 /MUSICIANS/Z/Zzap69/Amreps_And=-22.3/-34.4

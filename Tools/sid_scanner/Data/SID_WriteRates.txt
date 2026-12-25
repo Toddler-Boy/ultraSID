@@ -41,6 +41,7 @@
 /DEMOS/A-F/Big_Bang_tune_11=18:136/2988
 /DEMOS/A-F/Black_Box_V8_Demo_BASIC=18:178/2758
 /DEMOS/A-F/Blue_Matter=18:106/2862
+/DEMOS/A-F/Bob_Zedong=-
 /DEMOS/A-F/Brain_Wash=18:194/1685
 /DEMOS/A-F/Brandenburg_BASIC=-
 /DEMOS/A-F/Brilliant=18:226/4322
@@ -66,6 +67,7 @@
 /DEMOS/A-F/Cruft_Music_V4=18:42/711
 /DEMOS/A-F/Damn_Fine_Digi=18:219/1560
 /DEMOS/A-F/Dance_Mix=18:151/2357
+/DEMOS/A-F/Dance_of_the_Sugar_Plum_Fairy_10SID=-
 /DEMOS/A-F/Demi-Demo_4=18:126/3431
 /DEMOS/A-F/Demotune_II=18:196/1542
 /DEMOS/A-F/Deutschland_Nationalhymne_BASIC=-
@@ -91,6 +93,7 @@
 /DEMOS/A-F/Eight_lo=18:133/5454
 /DEMOS/A-F/El-Shaddai_BASIC=-
 /DEMOS/A-F/English_Tune_BASIC=-
+/DEMOS/A-F/Everybody_in_the_Place_BASIC=-
 /DEMOS/A-F/Excellent_tune_2=18:179/2315
 /DEMOS/A-F/Fanfare_BASIC=-
 /DEMOS/A-F/Fangoria_part_2=18:171/5427
@@ -516,6 +519,7 @@
 /GAMES/A-F/Alien_Attack_64_BASIC=-
 /GAMES/A-F/All_New_Family_Feud_BASIC=-
 /GAMES/A-F/Angry_Ninja_BASIC=- -
+/GAMES/A-F/Ant_Attack=- - -
 /GAMES/A-F/Apartment_of_Mystery_BASIC=-
 /GAMES/A-F/Asteroid_Run=-
 /GAMES/A-F/Auf_Wiedersehen_Pet_BASIC=- - - - - - -
@@ -742,6 +746,7 @@
 /MUSICIANS/0-9/20CC/Greystorm=18:135/3771 - - - - - - - - - -
 /MUSICIANS/0-9/20CC/van_Santen_Edwin/So-Phisticated_III_loader=18:115/2267
 /MUSICIANS/0-9/2NY/Heavy-Beat=18:134/4542
+/MUSICIANS/0-9/4-Mat/7_Voice_Demo=18:100/2732
 /MUSICIANS/0-9/4-Mat/Final_Boss=-
 /MUSICIANS/0-9/4-Mat/Final_Boss_final_version=-
 /MUSICIANS/0-9/4-Mat/Glitchshifter=18:439/2679
@@ -1306,6 +1311,7 @@
 /MUSICIANS/D/DJ_Team/Ti_Sento_remix=18:164/2461
 /MUSICIANS/D/DOS/Delame_93_tune_3=18:215/6182
 /MUSICIANS/D/DOS/Mistery_Arts_Intro=18:143/4472
+/MUSICIANS/D/DOS/Mystery_Arts_Intro=18:143/4472
 /MUSICIANS/D/DRAX/Sub_Hunter_Highscore_echoed=18:82/1161
 /MUSICIANS/D/D_V/Next_Time_Youll_Get_It=-
 /MUSICIANS/D/D_V/Tomato_Freakshow=-
@@ -1394,6 +1400,7 @@
 /MUSICIANS/D/Deenen_Charles/Eye_to_Eye_intro=18:134/2277
 /MUSICIANS/D/Deenen_Charles/F1_Simulator=18:176/15046 -
 /MUSICIANS/D/Deenen_Charles/Worktunes/Just_Made_It=18:257/536
+/MUSICIANS/D/Deetsay/Gravity_Battery=0F:99/1185,12:245/1336
 /MUSICIANS/D/Deetsay/Great_Hirmu_Sisters=18:167/372
 /MUSICIANS/D/Del_Duca_Ivan/Worldcup_90_Arcade_Soccer=18:142/1023 - -
 /MUSICIANS/D/Demux/Resolution_512_bytes=-
@@ -1593,6 +1600,7 @@
 /MUSICIANS/F/Foreman_Gary/Invention_8=-
 /MUSICIANS/F/Francois_Marc/Citizen_of_Chernobyl=18:182/3653
 /MUSICIANS/F/Frantic/Birdburner=-
+/MUSICIANS/F/Freaky_DNA/128_Byte_Blues_BASIC=-
 /MUSICIANS/F/Fun_Fun/Byte_Bite=18:249/3385
 /MUSICIANS/F/Funky_Koval/Desteros_Revenge=18:123/4545
 /MUSICIANS/F/Funky_Koval/Dr_Mabuse_Is_Back_Again=18:112/3913
@@ -2112,7 +2120,7 @@
 /MUSICIANS/L/Lead/Paradise=18:111/1891
 /MUSICIANS/L/Lead/Poing=18:112/2508
 /MUSICIANS/L/Lee_Steve/Beirut_84=-
-/MUSICIANS/L/Leitch_Barry/Back_to_the_Future_III=- - - - - - - - - - - - - 18:53/5808
+/MUSICIANS/L/Leitch_Barry/Back_to_the_Future_III=- - - - - - - - - - - - - 18:53/5767
 /MUSICIANS/L/Leitch_Barry/Back_to_the_Future_III_sfx=18:76/17 18:82/70 18:70/35 18:84/40 18:80/41 18:109/62 18:85/59 18:94/41 - 18:63/65 18:60/47 18:63/82 18:64/85 18:62/34 18:63/32
 /MUSICIANS/L/Leitch_Barry/Ferrari_Formula_One=18:401/2078
 /MUSICIANS/L/Leitch_Barry/Xenophobe=18:222/2679 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
@@ -2200,6 +2208,14 @@
 /MUSICIANS/M/Mafia_Joe/Boys_Demo_tune_1=18:274/762
 /MUSICIANS/M/Mafia_Joe/Come_Back=18:213/644
 /MUSICIANS/M/Magic_Man/Mamba_Tune_plus_Digi=18:133/3100
+/MUSICIANS/M/Magic_The_Efficient/Christmas_Song=18:99/1754
+/MUSICIANS/M/Magic_The_Efficient/Dreamwaves=18:164/5828
+/MUSICIANS/M/Magic_The_Efficient/Enlightenment=18:162/4763
+/MUSICIANS/M/Magic_The_Efficient/Fear_Remix=18:160/6175
+/MUSICIANS/M/Magic_The_Efficient/Invade_Jupiter=18:162/5637
+/MUSICIANS/M/Magic_The_Efficient/Lovelorn=18:146/2352
+/MUSICIANS/M/Magic_The_Efficient/Ravenflight=18:160/3527
+/MUSICIANS/M/Magic_The_Efficient/Remarks=18:162/862
 /MUSICIANS/M/Magnar/Seal_of_Focalor_Intro=18:71/294
 /MUSICIANS/M/Mahoney/Belong=18:234/419
 /MUSICIANS/M/Mahoney/CP-Demo_V=18:95/3485
@@ -2283,6 +2299,7 @@
 /MUSICIANS/M/Mibri/Donks_Going_On=18:174/16169
 /MUSICIANS/M/Mibri/Last_Night_Dream_Pop_Redux=18:73/3247
 /MUSICIANS/M/Mibri/Lighthouse_in_a_Storm=18:62/24498
+/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM=-
 /MUSICIANS/M/Mibri/Toprock_Time=18:177/8506
 /MUSICIANS/M/Mike/Beverly_Hills_Cop_II_Demo=18:230/1796
 /MUSICIANS/M/Mike/Digitronix=18:173/9037
@@ -2341,6 +2358,7 @@
 /MUSICIANS/M/Morton_Adam/Testicle9=18:105/4406
 /MUSICIANS/M/Morton_Adam/Trace_Loop=18:171/1472
 /MUSICIANS/M/Morton_Adam/USG_Digiplayer-Test_1=18:142/925
+/MUSICIANS/M/Morton_Adam/What=18:182/3233
 /MUSICIANS/M/Morton_Adam/Yeah_Ok=18:184/1027
 /MUSICIANS/M/Morton_Adam/You_Cant_Turn_Me_Away=18:124/6353
 /MUSICIANS/M/Morton_Adam/Zelda_Digi_Mix=18:192/138
@@ -2365,7 +2383,9 @@
 /MUSICIANS/M/Mr_Lonely/White_Wedding=18:130/650
 /MUSICIANS/M/Mr_Lonely/Woke_Up_with_Wood=18:166/7243
 /MUSICIANS/M/Mr_Mouse/Digihack_1_Graphixmania=18:155/18834
+/MUSICIANS/M/Mr_Mouse/Greatness_is_a_Vision_FM=-
 /MUSICIANS/M/Mr_Mouse/Somebody_Check_my_Pulse=-
+/MUSICIANS/M/Mr_Mouse/What_Lovely_Feathers_You_Got_FM=-
 /MUSICIANS/M/Mr_SID/Phasor_Soundtrack_HiFi=18:98/6167
 /MUSICIANS/M/Mr_Warp/Bladerunner_Theme=18:138/7712
 /MUSICIANS/M/Mr_Warp/Enter_Sandman=18:135/5510
@@ -2420,6 +2440,7 @@
 /MUSICIANS/N/Noah/Subway_Art_tune_3=18:158/3768
 /MUSICIANS/N/Noah/Subway_Art_tune_4=18:202/1351
 /MUSICIANS/N/Noah/Subway_Art_tune_5=18:205/3782
+/MUSICIANS/N/Nordischsound/Lemmings_Reloaded=- - - -
 /MUSICIANS/N/Norman_Paul/Bowling_BASIC=- - - -
 /MUSICIANS/N/Nula/Forever_and_Ever=18:163/6591
 /MUSICIANS/N/Nygaard_Richard/Kick_Ass_part_1=18:160/1259
@@ -2542,6 +2563,7 @@
 /MUSICIANS/P/Pick_Simon/Slimeys_Mine=18:93/29 18:90/35 - 18:97/20 18:92/20 18:90/20 18:95/25 18:96/20 18:97/37 18:97/38 18:92/23 18:92/23 18:100/20 18:98/45 18:97/60
 /MUSICIANS/P/Pilot/Heavy_Beatz=18:230/9026
 /MUSICIANS/P/Pinocchio/Crab_Grab=- - - - - - -
+/MUSICIANS/P/Polynomy/Empty_Promises=0F:131/1948,12:245/2054
 /MUSICIANS/P/Praiser/Octopus_Life=18:107/2721
 /MUSICIANS/P/Praiser/Takizak=18:100/7528
 /MUSICIANS/P/Pro_Pen/Abnormal=18:228/1357
@@ -2592,9 +2614,6 @@
 /MUSICIANS/R/Ray/Rambo_II=18:115/1094
 /MUSICIANS/R/Rayden/1970s_style_Hammond_Organ=18:175/10908
 /MUSICIANS/R/Rayden/4_Ever_Young_2SID=18:224/4529 18:224/4847 -
-/MUSICIANS/R/Rayden/A-D_Hammer_4SID=-
-/MUSICIANS/R/Rayden/A-D_Mon_4SID=-
-/MUSICIANS/R/Rayden/A-D_Twice_4SID=-
 /MUSICIANS/R/Rayden/Boot_Zak_v2=18:149/4666
 /MUSICIANS/R/Rayden/Cyclones_Birthday=18:109/9855
 /MUSICIANS/R/Rayden/Embarassed_Emotions=18:200/12783
@@ -2668,6 +2687,7 @@
 /MUSICIANS/R/Ronny_ROM/Youre_the_Voice=18:172/4279
 /MUSICIANS/R/Rosenstiel_Joerg/Flash_Hammer=18:192/4690
 /MUSICIANS/R/Rosenstiel_Joerg/Flyaway=18:191/4385
+/MUSICIANS/R/Rosenstiel_Joerg/Its_a_Sin_digi=18:196/3078
 /MUSICIANS/R/Rosenstiel_Joerg/Miami_Vice_II-Crocketts_Theme=18:148/1342
 /MUSICIANS/R/Rosenstiel_Joerg/New_York_Dream=18:237/8106
 /MUSICIANS/R/Rosenstiel_Joerg/Nutteln_Demo=18:184/2744
@@ -2696,6 +2716,7 @@
 /MUSICIANS/S/SMC/Lame-Muzax_3=18:181/6883
 /MUSICIANS/S/SMC/Outer_Space=18:230/6895
 /MUSICIANS/S/SMC/Quel_Homme=18:226/2830
+/MUSICIANS/S/Saimo/QUOD_INIT_EXIT_IIo=- - - - - - - - - - - - - - - - - - - - - - - - -
 /MUSICIANS/S/Salthe_Morten/Funny_and_Co=18:196/1219
 /MUSICIANS/S/Saltkjelvik_Thomas/Loaded_end=18:124/5677
 /MUSICIANS/S/Saltkjelvik_Thomas/Loaded_part_2=18:119/1950
@@ -2773,6 +2794,8 @@
 /MUSICIANS/S/Sir/Airdance_II-Super_Ferro=18:108/8372
 /MUSICIANS/S/Sir/Airdance_IV-Chicken_MC=18:130/4028
 /MUSICIANS/S/Sir/Megablast_part_3=18:127/5725
+/MUSICIANS/S/Slaxx/Digi_Funk_Machine=18:127/2612
+/MUSICIANS/S/Slaxx/Digi_House_Nation=18:128/3496
 /MUSICIANS/S/Smith_Michael/Boxer=- - 18:94/22
 /MUSICIANS/S/Smith_Michael/Boxing_Manager=18:117/29 - - - - -
 /MUSICIANS/S/Smith_Michael/British_Super_League=18:63/93 - - - - -
@@ -2790,7 +2813,7 @@
 /MUSICIANS/S/SoedeSoft/Soede_Michiel/Magic_Drums=18:116/6594
 /MUSICIANS/S/SoedeSoft/Soede_Michiel/Magnetic_Fields_Part_2=18:488/6186
 /MUSICIANS/S/SoedeSoft/Soede_Michiel/Yahtzee=-
-/MUSICIANS/S/Soft_Ice/Bloody_5_Game=18:105/6493 18:105/3339 -
+/MUSICIANS/S/Soft_Ice/Bloody_5_Game=18:105/6493 18:105/3123 -
 /MUSICIANS/S/Soft_Ice/Game_Tunez=18:197/6545 18:196/2583 18:220/211
 /MUSICIANS/S/Soft_Ice/Made_in_Nijezijl=18:184/3301
 /MUSICIANS/S/Soft_Ice/Vader_Jacob_12_inch_van_de_remix=18:230/3115
@@ -3193,6 +3216,14 @@
 /MUSICIANS/T/The_Future_Cracker/Univers_Fighter=18:299/1851
 /MUSICIANS/T/The_Future_Cracker/Wonderful_Women=18:331/1419
 /MUSICIANS/T/The_Insomniac/Rockmonitor_6=18:157/1572
+/MUSICIANS/T/The_Last_Hero/Axel_F=18:164/3288
+/MUSICIANS/T/The_Last_Hero/Blue_Monday_1988=18:163/10744
+/MUSICIANS/T/The_Last_Hero/Dragonworld_88=18:99/1237
+/MUSICIANS/T/The_Last_Hero/Hymn=18:157/1893
+/MUSICIANS/T/The_Last_Hero/Its_a_Sin=18:164/6609
+/MUSICIANS/T/The_Last_Hero/Mule_Pairing_Megamix=18:244/2156
+/MUSICIANS/T/The_Last_Hero/Oriental_Force=18:164/4568
+/MUSICIANS/T/The_Last_Hero/Untitled=18:157/1903
 /MUSICIANS/T/The_Magic_Man/Alf=18:224/3676
 /MUSICIANS/T/The_Magic_Man/New_One_part_1=18:102/4240
 /MUSICIANS/T/The_Magic_Man/New_One_part_2=18:107/3184
@@ -3268,6 +3299,7 @@
 /MUSICIANS/T/Tonid/Perfect_Beat_Mix_II=18:127/10311
 /MUSICIANS/T/Top_Secret/Ecstasy=18:121/8816
 /MUSICIANS/T/Tork_and_Torky/PuPuPuPulsar=18:101/1780
+/MUSICIANS/T/Tork_and_Torky/Pulsar=18:103/1777 - 18:103/266
 /MUSICIANS/T/Tout_Frank/Dog_Fight_BASIC=-
 /MUSICIANS/T/Tout_Frank/Sammy_the_Slug_BASIC=-
 /MUSICIANS/T/Tout_Frank/Scramble_BASIC=-
@@ -3543,6 +3575,7 @@
 /MUSICIANS/W/Warp_8/Industray=-
 /MUSICIANS/W/Warp_8/Industrial_Underwear_2SID=-
 /MUSICIANS/W/Warp_8/Init_4_the_Breaks=-
+/MUSICIANS/W/Warp_8/Ithaka_2SID=-
 /MUSICIANS/W/Warp_8/Jack_Voicebreaker=-
 /MUSICIANS/W/Warp_8/Jam_n_Flute=-
 /MUSICIANS/W/Warp_8/Loris_Riff=-

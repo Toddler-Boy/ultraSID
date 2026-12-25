@@ -67,6 +67,8 @@ c9a05fa43d0b3a5c9a60666c9ed7b56f=0:02.600
 6486c22ae63aaf23a86339e8e29b5600=0:03.733
 ; /DEMOS/A-F/Deutschlandlied_2_BASIC.sid
 c1fbb8c87d47a92c0196cd5775e212ec=0:05.250
+; /DEMOS/A-F/Dixie.sid
+7e8ce8e511fb09dd1434a15392552a96=0:00.900
 ; /DEMOS/A-F/Dixie_on_My_Mind.sid
 00e0c5fdca4ee4a70bb661451a181802=0:01.466
 ; /DEMOS/A-F/Drink_Twice.sid
@@ -83,6 +85,8 @@ dfdd176114f3bc74603c281ef25c1b27=0:01.716
 b5acea9d62944aa15d3d88ba4bbf8014=0:02.033
 ; /DEMOS/A-F/English_Tune_BASIC.sid
 66955d45d8a42b324023ed0d3ab969bf=0:18.333
+; /DEMOS/A-F/Everybody_in_the_Place_BASIC.sid
+3d6099270dd81dd77fdeb8a09d147e08=0:05.966
 ; /DEMOS/A-F/Fidl_Music_2.sid
 d3fd0e1ab9e0d2995cf21ccaf41f3420=0:05.666
 ; /DEMOS/A-F/Final_Demo_II.sid
@@ -166,7 +170,7 @@ f9891d97033a33fff5c9ed1c43a28209=0:01.016
 ; /DEMOS/M-R/Party_Songs.sid
 28d84c56e2f0a052b7ac587946b6f8c0=0:00 0:01.166 0:00.966 0:00.950 0:00.916 0:00 0:00 0:01.050 0:00.950 0:00.916 0:01.050 0:00.916 0:00.966 0:00.916 0:01.050 0:01.033 0:01.033 0:00 0:00.900 0:01.016
 ; /DEMOS/M-R/Phosphor_Advance.sid
-5ce59a39bf98e090db94ee0408c504fa=0:01.283
+=0:01.283
 ; /DEMOS/M-R/Piano_BASIC.sid
 fd022ff732c58c24f7b2c58acd47c9ab=0:02.200 0:00 0:01.683 0:03.350
 ; /DEMOS/M-R/Polimus_BASIC.sid
@@ -464,7 +468,7 @@ cd3509429dc26259040131d6beaf2f48=0:05.783
 ; /GAMES/A-F/All_New_Family_Feud_BASIC.sid
 8e091d698c8ceaf030594bf771741907=0:01.183
 ; /GAMES/A-F/Arithmetician.sid
-1c003ea3f2709a5a6448bdb192c8cbe9=0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:01.233 0:00
+40e8a8e892d0e7d2e5d7103db767f673=0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:01.233 0:00 0:00 0:00 0:00
 ; /GAMES/A-F/Auf_Wiedersehen_Pet_BASIC.sid
 3a9a313c17010f9f95292122f817eed8=0:01.216 0:01.016 0:01.500 0:00 0:00 0:00 0:00
 ; /GAMES/A-F/Baji_BASIC.sid
@@ -598,7 +602,7 @@ f490ae6335d4c8a4dc680853fd6d150a=0:01.850
 ; /GAMES/M-R/Peace_Women.sid
 d2cc91ed766e6a2fde34e4faf8c7b574=0:00.900 0:00 0:00 0:00 0:00
 ; /GAMES/M-R/Pentagorat_II.sid
-2f89cc40df9092c8b5d9d855c8c334e5=0:00 0:00 0:00.916 0:00 0:00 0:00
+=0:00 0:00 0:00.916 0:00 0:00 0:00
 ; /GAMES/M-R/Petch.sid
 370015e3f73f8c53ab63c5cad4350007=0:04.450 0:00 0:00 0:00 0:00 0:00
 ; /GAMES/M-R/Peter.sid
@@ -615,6 +619,8 @@ a2ecf4d0cd76a5523468a9ed3705a03f=0:07.900 0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:0
 d7d266fa41dc0d5a4d6ccb9021df837b=0:00.966
 ; /GAMES/S-Z/Skinautic_BASIC.sid
 463162d9427b83b05b4181fa1cda662e=0:01.800
+; /GAMES/S-Z/Slop_Beetle.sid
+3215cc2a8981cd5eafff2accd7c7176a=0:06.483
 ; /GAMES/S-Z/Solitaire_BASIC.sid
 c24bf733364e15069e468a266e1fd38a=0:02.633
 ; /GAMES/S-Z/Squiz_BASIC.sid
@@ -754,9 +760,9 @@ ff84ce6936d3442df2c14c36a06fd40b=0:01.533
 ; /MUSICIANS/A/Amadeus_Attic/Time_to_Move.sid
 263539db9e295b4e8ad9f0be684e3b78=0:01.800
 ; /MUSICIANS/A/Ames_John/Teen_Spirit_2_2nd_guitar.sid
-bf3627275d92bbc9ccfbe2072bfdfd7f=0:07.033
+=0:07.033
 ; /MUSICIANS/A/Ames_John/Teen_Spirit_3_bass_and_drums.sid
-030c796b464b24d6e181a5adb004fdbd=0:05.650
+=0:05.650
 ; /MUSICIANS/A/Anakonda/Wild_Style.sid
 2ab457a0f2435909100cfc33813b1b21=0:00.900
 ; /MUSICIANS/A/Andre/Abhor.sid
@@ -1571,6 +1577,8 @@ a00366483a772f00cf4c44cc993ebf6d=0:02.700
 22ea15594e1c34e3928ad8d0e1eb57f4=0:03.166
 ; /MUSICIANS/J/Juzdie/Bahamamas_on_My_Mind.sid
 4a00cd62e5f172b0b825454cf2371cfb=0:00.900
+; /MUSICIANS/J/Juzdie/Sunglasses.sid
+df89871439c30a88db1a64344bc08d69=0:00.950
 ; /MUSICIANS/K/KC-Lion/Forest_Nova.sid
 0b6daffd8e755dca0f0564dac02c4ac1=0:01.283
 ; /MUSICIANS/K/Karl_XII/In_Common.sid
@@ -1646,41 +1654,41 @@ a5a28cfa2a8235b1fa748a4324c5c827=0:01.850
 ; /MUSICIANS/L/LDX40/Gold_Is_the_Metal_with_the_Broadest_Shoulders.sid
 bb3dffc7181695d69a0f78d0fe2c14a9=0:00.900
 ; /MUSICIANS/L/LMan/11_Heaven.sid
-0b2b28c232dc48ccce61c275ba5d1a78=0:01.266
+65250cd2495d12a5217371aa9d0ca48c=0:01.266
 ; /MUSICIANS/L/LMan/11_Heaven_6581_Version.sid
-eae5df7531b413028238c402f8dd16a5=0:01.266
+f8ad2bcea98c243359f454f2d66161ef=0:01.266
 ; /MUSICIANS/L/LMan/Boombox_Alley.sid
-7442176ba82913de9adcbdb4850689af=0:01.400
+d2686bb4936493ac66fe4b58e4df29dd=0:01.400
 ; /MUSICIANS/L/LMan/Clubster.sid
-605d1c253b3aac29cfefbff0a8835c50=0:01.433
+74314216b49d89be8dcc4400c8e03145=0:01.433
 ; /MUSICIANS/L/LMan/Concert_Thrust_Prelude.sid
-01c1c928e9c2146618029c02c116d4c2=0:01.116
+3929be920f5077739080e95be2950aa4=0:01.116
 ; /MUSICIANS/L/LMan/Cream_of_the_Earth.sid
-64bcb52a537def2dcd385ccfefc1c289=0:01.316
+253d27b3bb53b394f984769e9cb057e4=0:01.316
 ; /MUSICIANS/L/LMan/Devoid_of.sid
-a8b412a1d0a84d7fbee5e228747f7572=0:01.350
+010b98f8454bac42d152baa374c62a84=0:01.350
 ; /MUSICIANS/L/LMan/Fantasmolytic_tune_4.sid
-10ce9db8f19be23f4652fb9188437147=0:01.533
+f88d868986868bf5873f5766e0d9e0b5=0:01.533
 ; /MUSICIANS/L/LMan/Hell_Yeah.sid
-18b92eba45ce4202b88b74fed9122cbb=0:00.950
+c1bd90583f92d46dea4e6c7596f4e702=0:00.950
 ; /MUSICIANS/L/LMan/Hello_Weenies.sid
-985d1a936e26da552cf8e053ff2d3530=0:01.133
+3bf79d7c8e27ad054089c72d53101d48=0:01.133
 ; /MUSICIANS/L/LMan/Hi_Fi_Sky.sid
-cde3f6f8d938279eb6eeac26217d4343=0:00.916
+461ab8b1e9834585eb6cc92e99928475=0:00.916
 ; /MUSICIANS/L/LMan/Phoneophobia.sid
-9c33d79a64798eabc0dcf67c266d771c=0:01.866
+9bd0ac5fda8c29cea6c7d933305de8a1=0:01.866
 ; /MUSICIANS/L/LMan/Robot_Sensuality.sid
-ac4abb4ea64d5cefe80e1f5f957df37d=0:01.550
+fa338d4354fb4a1f2b47b68c95317e1a=0:01.550
 ; /MUSICIANS/L/LMan/Tuneful_Eight_tune_2_2SID.sid
-5a99a546e64bbf57baaecbd4a9796695=0:03.566
+=0:03.566
 ; /MUSICIANS/L/LMan/Tuneful_Eight_tune_3_2SID.sid
-91fead5b78680522915955223371e432=0:06.433
+=0:06.433
 ; /MUSICIANS/L/LMan/Tuneful_Eight_tune_4_2SID.sid
-86ab7d5c65c7b26a895cb02227ffb51a=0:09.316
+=0:09.316
 ; /MUSICIANS/L/LMan/Venus_Falling.sid
-280c7e8af60d4436659164cb5b085a96=0:01.333
+8782851896ff519b6b932a0683e22538=0:01.333
 ; /MUSICIANS/L/LMan/Vortex.sid
-4279bcfcefdb3b8c6ab5fec0a197f882=0:01.433
+22a936bbf3dd0f57853dc4fc53f03e1c=0:01.433
 ; /MUSICIANS/L/Latimer_Joey/12_Days_of_Christmas_BASIC.sid
 46d997f88efdd8cfa7bdec550da9fd33=1:05.850
 ; /MUSICIANS/L/Latimer_Joey/A_Christmas_Medley_BASIC.sid
@@ -1742,17 +1750,17 @@ e14cfc0dca13faae6e0cde8e33986c2f=0:00.983
 ; /MUSICIANS/L/Lft/Air_on_a_Rasterline.sid
 dcc9d4ca2677b339ebb0b3adccbbb2cc=0:02.133
 ; /MUSICIANS/L/Lft/Foerklaedd_Gud_beta.sid
-af2ff625a882edae8ae9b66d05742cc3=0:48.483
+=0:48.483
 ; /MUSICIANS/L/Lft/Foerklaedd_Gud_delta.sid
-28092ec52e00d674bbf291bf1d9dbde9=1:17.333
+=1:17.333
 ; /MUSICIANS/L/Lft/Foerklaedd_Gud_epsilon.sid
-3bbcfb807b9d5a9eae63a5adca584815=0:14.216
+=0:14.216
 ; /MUSICIANS/L/Lft/Foerklaedd_Gud_eta.sid
-837bc1ff6115d8a70d12ed344f06aced=1:28.950
+=1:28.950
 ; /MUSICIANS/L/Lft/Foerklaedd_Gud_gamma.sid
-362d7df5b752246cc85736c68e3e77a0=0:48.483
+=0:48.483
 ; /MUSICIANS/L/Lft/Foerklaedd_Gud_zeta.sid
-f7689351943dccba3791ba1af2195771=1:28.266
+=1:28.266
 ; /MUSICIANS/L/Lft/Into_the_Unknown.sid
 dc114089fdfc5432800bd21efdad2e66=0:01.100
 ; /MUSICIANS/L/Lft/Machine_Yearning_2SID.sid
@@ -2093,6 +2101,8 @@ c7c9eed5ce5dae8be58651e0220acf9a=0:01.816
 b57878f2165a3090721d122bbf709a0c=0:01.066
 ; /MUSICIANS/M/Musikdusche/Five_Islands_Void_Earth.sid
 6803e27ab73ab5a85cb8946109a09fb6=0:00.900
+; /MUSICIANS/M/Mutetus/8580_tegno_frosbytoelle.sid
+fa5ad6506edbf8d961be859c3fd00855=0:01.250
 ; /MUSICIANS/M/Mutetus/Balance_Keeper.sid
 49ff09dfeab5c3911c74572c2983e7ea=0:00.966
 ; /MUSICIANS/M/Mutetus/Banaanin_Alle.sid
@@ -2183,6 +2193,8 @@ e4db40f282f16952294ef48d384a964d=0:01.350
 e810272a9d87f90532515446f5255ccc=0:01.366
 ; /MUSICIANS/N/Nula/Forever_and_Ever.sid
 e07c0e652370d434631a06ad800e93d3=0:04.166
+; /MUSICIANS/O/Obliterator918/Phosphor_Advance.sid
+5ce59a39bf98e090db94ee0408c504fa=0:01.283
 ; /MUSICIANS/O/Odysseus/Long_Way_tune_7.sid
 1277bb3b4bda93bb911192616fce7c49=0:01.833
 ; /MUSICIANS/O/Omoroca/11_Spacelab_Meets_Cybernoid.sid
@@ -2233,6 +2245,8 @@ e13bd0db86a5d8f9543cba691ebb3f07=0:03.750
 83bf5fc5a27b3cf5a5daf9d53f3ff96e=0:05.516
 ; /MUSICIANS/P/Page_Jason/London_Kid.sid
 e7de4d1aee4113bd1ae9a620b893ea19=0:03.133
+; /MUSICIANS/P/Patemathic/Sim_Lohja_1989_tune_1.sid
+8fe60d1820ec6b2509303537e4b35540=0:01.200
 ; /MUSICIANS/P/Patfield_Kent/Bad_Guy-Billie_Eilish.sid
 0605be92740d343de7fed910d5c1c49c=0:01.650
 ; /MUSICIANS/P/Patfield_Kent/Electric_Dreams.sid
@@ -2385,10 +2399,16 @@ a60efc51240dc8742bfad37211273e9e=0:01.333
 01b7270fb1958f925d48984f56b9b687=0:01.250
 ; /MUSICIANS/R/Rytone/Isometria.sid
 2e4fa1d5badda3ee22e29738fce79dc9=0:02.266
+; /MUSICIANS/S/SIDrock/Pentagorat_II.sid
+2f89cc40df9092c8b5d9d855c8c334e5=0:00 0:00 0:00.916 0:00 0:00 0:00
 ; /MUSICIANS/S/SIDwave/Camp.sid
 e582d2e4101f4bd01862f5f3e1bae55d=0:00 0:00 0:00.900 0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:00
+; /MUSICIANS/S/SIDwave/Danas_Garden_2SID.sid
+fcf57c569dc2666e5b81078ccfe8ecf3=0:01.866
 ; /MUSICIANS/S/SIDwave/Forever_a_64_Child.sid
 82a447ba17f2da0e8fcfe2650ca867b5=0:01.916
+; /MUSICIANS/S/SIDwave/Super_Trooper_2SID.sid
+a0fe9ee78e54819d9e3b5d7a55f6e3f2=0:01.966
 ; /MUSICIANS/S/SMC/HartClubbin.sid
 4db4703123f434766fb8487152baf602=0:01.116
 ; /MUSICIANS/S/Sage/RR-Checkpoint-A1.sid
@@ -2469,6 +2489,8 @@ a76e41d68808f033f456be81f70301eb=0:02.350
 c641ee9b7074b8269e9af0dae40c777e=0:02.166
 ; /MUSICIANS/S/Skysurfer/Zak_3.sid
 704994deb8b9dcb93b3e8cbe4c91d4d8=0:07.583
+; /MUSICIANS/S/Slaxx/Digi_Funk_Machine.sid
+c0b02a706ff33ecc03316255a2a7e196=0:01.033
 ; /MUSICIANS/S/Slaxx/Looper_01_Maxi.sid
 6911fdf3dee39af00b2de89a34efa86c=0:01.050
 ; /MUSICIANS/S/Slaxx/Looper_01_Single.sid
@@ -2523,6 +2545,8 @@ d8781dac4b5b4d849afa9456bc36559f=0:01.383
 3892a21bf67e833c4efebab6b2e5c2be=0:01.233
 ; /MUSICIANS/S/Stoeten_Johann/Funny_Saturday.sid
 92f7f813ba0be7bd13e93e350eed38cc=0:01.916
+; /MUSICIANS/S/Stone_James/Shelter.sid
+519344d751d6ffa23085b8f9c9b19842=0:03.250
 ; /MUSICIANS/S/Stone_Phil/Always_on_My_Mind.sid
 7bdd763bc133d22437f731a192cabee6=0:01.733
 ; /MUSICIANS/S/Stone_Phil/Hey_Jude.sid
@@ -2547,6 +2571,8 @@ e84ec1fccd487c2c7ea086c06d3765b3=0:04.183
 4c438e161bff23c9904814f12aa21b11=0:00 0:01.966
 ; /MUSICIANS/T/Tamanegi-itame/Pulifia_Flowers.sid
 f62c48fe06b05a8a8d362e57fd431ae5=0:01.466
+; /MUSICIANS/T/Tape/Slits_note.sid
+da02ec82a8795ef2eb0d6533cf5e0588=0:01.016
 ; /MUSICIANS/T/Taxim/A_Little_Tune.sid
 5bd1dd3506be66862f10072f07b881b2=0:01.633
 ; /MUSICIANS/T/Taxim/Act_of_Aggression.sid
@@ -2691,6 +2717,8 @@ ebfc651cf5f6285401aa3f24d0d313ca=0:01.266
 c9df21564aabbc9c2b7de1ad3554d5ea=0:01.850
 ; /MUSICIANS/T/Touldie/North_Party_3_Compotune.sid
 58357956e6d88621c8e7ae0d981ba15b=0:01.583
+; /MUSICIANS/T/Toxic_Avenger/Halloween_2026_tune_3.sid
+72168a178570068fa707b01d4ddd7442=0:03.333
 ; /MUSICIANS/T/Trap/Borenesse_3_mix.sid
 430c8912bcfcb51a895322358e299ccb=0:01.866
 ; /MUSICIANS/T/Trurl/Hunger_part_one.sid
@@ -2733,12 +2761,14 @@ b9322b06bcf29a7f28aba012045128a7=0:04.116
 11a66f642f3fb9740f8a2412dc0fd6c5=0:02.600
 ; /MUSICIANS/V/Vaisey_Andy/Learning_to_Fly_V2.sid
 68f05a283a196ca45f9a85a55cf75917=0:01.166
+; /MUSICIANS/V/Vandahlia/Lazy_Days_2SID.sid
+df33f3aebf8e421a9fb1d138bffbda61=0:01.016
 ; /MUSICIANS/V/Vincenzo/A_Boot_and_a_Leg_short.sid
 1a7ba1eabec4efdb7dd1895026caa059=0:05.100
 ; /MUSICIANS/V/Vincenzo/Quad_Core_tune_1.sid
-fe99e677a2b46ec935471db2827ef3da=0:03.166
+=0:03.166
 ; /MUSICIANS/V/Vincenzo/Quad_Core_tune_3.sid
-ceeb21b8b3c97d754be805b42f1e1365=0:22.516
+=0:22.516
 ; /MUSICIANS/V/Viznut/Progress_without_Progress.sid
 a43f29d33d58295428061a77e9c74e4e=0:00.950
 ; /MUSICIANS/V/Vizz/Demo_Preview_part_3.sid
@@ -2779,8 +2809,14 @@ b9d9c0427d645232b55d643bd3eb50f4=0:03.700
 7e4564b690211b0f2c36d47202423de7=0:02.150
 ; /MUSICIANS/W/Warlord/Pollycracker.sid
 8a5a51b5e9148832f82fee0b537a5c08=0:04.183
+; /MUSICIANS/W/Warp_8/Bydlo_2SID.sid
+66573ad548af7e17db4ca69e0da15ab1=0:07.800
+; /MUSICIANS/W/Warp_8/Promenade_IV_2SID.sid
+d95492da37a7664f7b6b27e650791766=0:01.183
 ; /MUSICIANS/W/Warp_8/Random_Access_Memory.sid
 1dfb7c88b7bf23d9a2776acb58a6b929=0:02.416
+; /MUSICIANS/W/Warp_8/Samuel_Goldenberg_2SID.sid
+3067855c272e875001bdeb3a072234c3=0:01.333
 ; /MUSICIANS/W/Waz/AMS_Composer.sid
 451971a2d97ecfd4ea4b95ec80b1cc00=0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:00 0:01.033 0:01.033 0:00 0:01.033 0:00 0:01.033
 ; /MUSICIANS/W/Waz/Worktunes/Jeep_Flash.sid
