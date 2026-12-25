@@ -20,7 +20,8 @@ public:
 	void setChipsUsed ( int count );
 	[[ nodiscard ]] GUI_ChipState& getChipState ( unsigned int chipNo ) { return chipAt ( chipNo ).getChipState (); }
 	void setModel ( unsigned int chipNo, const std::string& model );
-	void setDigiVisible ( const bool shouldBeVisible );
+	// chip counts from 1, 0 = all of them
+	void setDigiVisible ( const bool shouldBeVisible, const int chip );
 	void setDigiData ( unsigned int chipNo, int8_t* data, const int lookback ) { chipAt ( chipNo ).setDigiData ( data, lookback ); }
 	void setProfile ( unsigned int chipNo, const std::string& chipProfile, const std::string& chipProfileBitmap, const bool goldenBorder );
 

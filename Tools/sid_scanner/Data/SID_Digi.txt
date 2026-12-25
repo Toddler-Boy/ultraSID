@@ -32936,7 +32936,7 @@
 /MUSICIANS/L/Link/unreleased/Victory=0
 /MUSICIANS/L/Link/unreleased/West=0
 /MUSICIANS/L/Linus/2008-A_DTV_Odyssey_loader=0
-/MUSICIANS/L/Linus/64_Forever=0
+/MUSICIANS/L/Linus/64_Forever=1
 /MUSICIANS/L/Linus/80s_Gritty_Urban_Tales=0
 /MUSICIANS/L/Linus/8580_Doped_Pigs=0
 /MUSICIANS/L/Linus/8580_Luftballons=0
@@ -58280,7 +58280,7 @@
 /MUSICIANS/W/Warp_8/Industray=0
 /MUSICIANS/W/Warp_8/Industrial_Underwear_2SID=0
 /MUSICIANS/W/Warp_8/Init_4_the_Breaks=0
-/MUSICIANS/W/Warp_8/Ithaka_2SID=0
+/MUSICIANS/W/Warp_8/Ithaka_2SID=1
 /MUSICIANS/W/Warp_8/Jack_Voicebreaker=0
 /MUSICIANS/W/Warp_8/Jam_n_Flute=0
 /MUSICIANS/W/Warp_8/Limoges_2SID=0

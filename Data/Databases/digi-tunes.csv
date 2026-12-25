@@ -1,4 +1,4 @@
-tune,mode,comment
+tune,mode,comment,chip
 /DEMOS/A-F/Catalysis.sid,none,
 /DEMOS/A-F/Dragons_Lair_Demo.sid,none,
 /DEMOS/A-F/Fugue_2026.sid,none,
@@ -29,6 +29,7 @@ tune,mode,comment
 /MUSICIANS/J/Jammer/El_Loco_Challenge_intro.sid,freq3,
 /MUSICIANS/K/Khugiani_Naveed/Journey_into_Space.sid,mahoney,Mahoney school despite the unused Frodigi code
 /MUSICIANS/L/Lft/Platform_Hopping.sid,freq3,
+/MUSICIANS/L/Linus/64_Forever.sid,speech3,"says ""sixty four"""
 /MUSICIANS/L/Linus/Night_Finds_You.sid,freq3,
 /MUSICIANS/L/Linus/SYS64738_Days_Vinyl_Tribute.sid,freq3,
 /MUSICIANS/L/Linus/SYS64738_Days.sid,freq3,
@@ -69,6 +70,7 @@ tune,mode,comment
 /MUSICIANS/W/Warp_8/Child_in_Time_Dub_Purple_Remix.sid,none,Warp 8 players modulate at 8x speed by design
 /MUSICIANS/W/Warp_8/Deaf_Apollo.sid,none,Warp 8 players modulate at 8x speed by design
 /MUSICIANS/W/Warp_8/Escalating_Madness.sid,none,Warp 8 players modulate at 8x speed by design
+/MUSICIANS/W/Warp_8/Ithaka_2SID.sid,speech2,speech synthesis,2
 /MUSICIANS/W/Warp_8/Minimalprinzip.sid,none,Warp 8 players modulate at 8x speed by design
 /MUSICIANS/W/Warp_8/Money_for_Nothing_595_dollars_Remix.sid,none,Warp 8 players modulate at 8x speed by design
 /MUSICIANS/W/Warp_8/Pickup.sid,none,Warp 8 players modulate at 8x speed by design

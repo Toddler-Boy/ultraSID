@@ -110,7 +110,7 @@ void GUI_SidebarRight::showTune ( const SidTuneInfoEZ& info, const int numChips,
 	}
 
 	setChipsUsed ( numChips );
-	chips.setDigiVisible ( digiUsed );
+	chips.setDigiVisible ( digiUsed, info.digiChip );
 
 	fftLeft.reset ();
 	fftRight.reset ();

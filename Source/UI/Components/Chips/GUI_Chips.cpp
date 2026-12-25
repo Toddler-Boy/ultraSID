@@ -90,10 +90,14 @@ void GUI_Chips::setModel ( unsigned int chipNo, const std::string& model )
 }
 //-----------------------------------------------------------------------------
 
-void GUI_Chips::setDigiVisible ( const bool shouldBeVisible )
+void GUI_Chips::setDigiVisible ( const bool shouldBeVisible, const int chip )
 {
-	for ( auto& c : chips )
-		c->setDigiVisible ( shouldBeVisible );
+	for ( auto index = 1; auto& c : chips )
+	{
+		c->setDigiVisible ( shouldBeVisible && ( chip == 0 || chip == index ) );
+
+		++index;
+	}
 }
 //-----------------------------------------------------------------------------
 
