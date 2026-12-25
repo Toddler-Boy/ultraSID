@@ -1450,48 +1450,6 @@
 (#6)
    NAME: Game Over
 
-# Broken tunes fixed via our patch System
-
-/MUSICIANS/H/Huelsbeck_Chris/Madness.sid
-(#2)
-COMMENT: In the original rip voice 2 is nearly inaudible from 2:00 to 2:33,
-         the filter cutoff of three instruments is set too high. The game's
-         main menu lets the player shift the cutoff of all instruments, the
-         rip has the shipped default. Chris confirmed this was never intended,
-         the fixed version lowers the cutoff of those three instruments and
-         changes nothing else.
-
-/DEMOS/UNKNOWN/Misc_Tune_05.sid
-(#1)
-COMMENT: In the original rip voice 3 played two wildly high notes at 0:46 and
-         then ran ahead of the other voices for the rest of the tune, three
-         bytes of one pattern were damaged. The fixed version restores them
-         from the intact second half of the same pattern.
-
-/DEMOS/UNKNOWN/Wham.sid
-COMMENT: In the original rip the bass goes haywire at 2:12 and 2:20, the fill
-         pattern used in those two bars is garbage in every known version. The
-         fixed version plays the regular bass pattern there instead, the
-         original fill is lost.
-
-/MUSICIANS/A/Astovel/Tengu_Warez_1_menu.sid
-COMMENT: In the original rip the drums ran 10 frames longer per loop than the
-         other two voices, so the tune drifted out of sync with every repeat,
-         one drum pattern had two stray rows at the very end of the file. The
-         fixed version ends it after 16 rows like all the others.
-
-/MUSICIANS/S/Svensson_Roger/Walliball.sid
-(#5)
-COMMENT: In the original rip voice 1 lagged two frames behind the other voices
-         on every loop, an empty pattern was left in its sequence. The fixed
-         version drops that entry and the loop is seamless.
-
-/MUSICIANS/W/Wizard_Oxygen/Night.sid
-COMMENT: In the original rip voice 2 plays sharp from 1:14 to the end, a stray
-         byte in its pattern left a slide unfinished and every later note
-         inherited the offset. The fixed version replaces that byte with the
-         note the pattern's first half uses at the same spot.
-
 # Rips added by ultraSID
 
 /GAMES/G-L/H_E_R_O.sid
