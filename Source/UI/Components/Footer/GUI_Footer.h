@@ -100,6 +100,8 @@ public:
 private:
 	gin::LayoutSupport	layout { *this };
 
+	melatonin::DropShadow	thumbnailShadow { juce::Colours::black.withAlpha ( 0.75f ), 10, { 0, 2 }, 1 };
+
 	GUI_Info		info;
 	GUI_Transport	transport;
 	GUI_Volume		volume;

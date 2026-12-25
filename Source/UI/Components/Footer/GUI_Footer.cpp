@@ -44,6 +44,13 @@ void GUI_Footer::resized ()
 void GUI_Footer::paint ( juce::Graphics& g )
 {
 	g.fillAll ( UI::getShade ( 0.1f ) );
+
+	// Drawn here because the info area would clip its left side
+	const auto	b = getLocalArea ( &info.thumbnail, info.thumbnail.getLocalBounds () ).toFloat ();
+
+	juce::Path	p;
+	p.addRoundedRectangle ( b, UI::corner ( UI::corners::footer_thumbnail, b ) );
+	thumbnailShadow.render ( g, p );
 }
 //-----------------------------------------------------------------------------
 
