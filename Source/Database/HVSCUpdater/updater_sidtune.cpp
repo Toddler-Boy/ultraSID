@@ -332,7 +332,10 @@ static const char _sidtune_truncated[] = "ERROR: File is most likely truncated";
 static const char _sidtune_invalid[] = "ERROR: File contains invalid data";
 static const char _sidtune_reloc[] = "ERROR: File contains bad reloc data";
 
-constexpr auto	_sidtune_psid_maxStrLen = 32;
+constexpr auto	_sidtune_psid_maxStrLen = libsidplayfp::psidinfo::fieldSize;
+
+// Everything a version 5 flags word holds beyond version 2: panning, song lengths, FM
+constexpr auto	flagsV5Mask = 0xFFC0;
 
 //-----------------------------------------------------------------------------
 
@@ -388,7 +391,7 @@ bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 
 	if ( readBEdword ( (const uint8_t*)pHeader->id ) == PSID_ID )
 	{
-		if ( readBEword ( pHeader->version ) > 4 )
+		if ( readBEword ( pHeader->version ) > 5 )
 		{
 			info.formatString = _sidtune_unknown_psid;
 			return false;
@@ -397,7 +400,7 @@ bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 	}
 	else if ( readBEdword ( (const uint8_t*)pHeader->id ) == RSID_ID )
 	{
-		if ( ( readBEword ( pHeader->version ) < 2 ) || ( readBEword ( pHeader->version ) > 4 ) )
+		if ( ( readBEword ( pHeader->version ) < 2 ) || ( readBEword ( pHeader->version ) > 5 ) )
 		{
 			info.formatString = _sidtune_unknown_rsid;
 			return false;
@@ -444,6 +447,7 @@ bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 
 	info.musPlayer = false;
 	info.sidModel = PSID_SIDMODEL_UNKNOWN;
+	info.flagsV5 = 0;
 	info.relocPages = 0;
 	info.relocStartPage = 0;
 	if ( readBEword ( pHeader->version ) >= 2 )
@@ -477,7 +481,7 @@ bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 
 		info.sidModel = flags & PSID_SIDMODEL;
 		// added for v3
-		if ( info.version >= 3 )
+		if ( info.version == 3 || info.version == 4 )
 		{
 			info.sidModel |= flags & PSID_SIDMODEL2;
 			info.reserved = readBEword ( pHeader->reserved );
@@ -486,6 +490,12 @@ bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 		if ( info.version == 4 )
 		{
 			info.sidModel |= flags & PSID_SIDMODEL3;
+			info.reserved = readBEword ( pHeader->reserved );
+		}
+
+		if ( info.version == 5 )
+		{
+			info.flagsV5 = flags & flagsV5Mask;
 			info.reserved = readBEword ( pHeader->reserved );
 		}
 
@@ -539,17 +549,15 @@ bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 	// Copy info strings, so they will not get lost
 	info.numberOfInfoStrings = 3;
 
-	// Name
-	std::strncpy ( &infoString[ 0 ][ 0 ], pHeader->name, _sidtune_psid_maxStrLen );
-	info.infoString[ 0 ] = &infoString[ 0 ][ 0 ];
+	std::copy_n ( reinterpret_cast<const uint8_t*> ( pHeader->name ), infoArea.size (), infoArea.begin () );
 
-	// Author
-	std::strncpy ( &infoString[ 1 ][ 0 ], pHeader->author, _sidtune_psid_maxStrLen );
-	info.infoString[ 1 ] = &infoString[ 1 ][ 0 ];
+	const auto	strings = psidinfo::read ( info.version, infoArea );
 
-	// Copyright
-	std::strncpy ( &infoString[ 2 ][ 0 ], pHeader->copyright, _sidtune_psid_maxStrLen );
-	info.infoString[ 2 ] = &infoString[ 2 ][ 0 ];
+	for ( auto i = size_t ( 0 ); i < strings.size (); ++i )
+	{
+		std::strcpy ( infoString[ i ], strings[ i ].c_str () );
+		info.infoString[ i ] = infoString[ i ];
+	}
 
 	return true;
 }
@@ -584,6 +592,7 @@ bool updater_sidTune::PSID_fileSupportSave ( juce::OutputStream& fMyOut, const u
 
 	tmpFlags |= info.clockSpeed;
 	tmpFlags |= info.sidModel;
+	tmpFlags |= info.flagsV5;
 
 	writeBEword ( myHeader.flags, tmpFlags );
 
@@ -592,9 +601,21 @@ bool updater_sidTune::PSID_fileSupportSave ( juce::OutputStream& fMyOut, const u
 
 	writeBEword ( myHeader.reserved, 0 );
 
-	std::strncpy ( myHeader.name, info.infoString[ 0 ], _sidtune_psid_maxStrLen );
-	std::strncpy ( myHeader.author, info.infoString[ 1 ], _sidtune_psid_maxStrLen );
-	std::strncpy ( myHeader.copyright, info.infoString[ 2 ], _sidtune_psid_maxStrLen );
+	if ( info.version == 5 )
+	{
+		const auto	strings = psidinfo::strings_t { info.infoString[ 0 ], info.infoString[ 1 ], info.infoString[ 2 ] };
+		const auto	area = strings == psidinfo::read ( info.version, infoArea ) ? infoArea : psidinfo::writeV5 ( strings );
+		if ( ! area )
+			return false;
+
+		std::copy ( area->begin (), area->end (), myHeader.name );
+	}
+	else
+	{
+		std::strncpy ( myHeader.name, info.infoString[ 0 ], _sidtune_psid_maxStrLen );
+		std::strncpy ( myHeader.author, info.infoString[ 1 ], _sidtune_psid_maxStrLen );
+		std::strncpy ( myHeader.copyright, info.infoString[ 2 ], _sidtune_psid_maxStrLen );
+	}
 
 	switch ( info.compatibility )
 	{
@@ -648,6 +669,12 @@ bool updater_sidTune::writeToSidTune ( char newInfoString[][ maxSidInfoLen + 1 ]
 	auto	infoStringIndex = 0; // Used for FLAGS case.
 
 	const auto	modeInt = int ( mode );
+
+	if ( mode <= RELEASED || mode == CREDITS )
+		if ( info.version < 5 )
+			for ( auto i = 0; i < 3; ++i )
+				if ( std::strlen ( newInfoString[ i ] ) > _sidtune_psid_maxStrLen )
+					return false;
 
 	switch ( mode )
 	{
@@ -704,7 +731,12 @@ bool updater_sidTune::writeToSidTune ( char newInfoString[][ maxSidInfoLen + 1 ]
 
 		case SONGS:
 		{
+			const auto	oldSongs = info.songs;
 			if ( std::sscanf ( newInfoString[ 0 ], "%hu,%hu", &info.songs, &info.startSong ) != 2 )
+				return false;
+
+			// The song lengths at the end of the file have one entry per song
+			if ( ( info.flagsV5 & PSID_SONGLENGTHS ) && info.songs != oldSongs )
 				return false;
 
 			break;

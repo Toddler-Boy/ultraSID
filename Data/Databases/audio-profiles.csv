@@ -39,10 +39,6 @@ tune,width,bass
 /MUSICIANS/K/Kordiaukis/Kordiaukis_01_2SID.sid,80,
 /MUSICIANS/K/Kozaki_Soft/KnotCrafter_2SID.sid,60,
 /MUSICIANS/L/LMan/Blade_Runner_Main_Titles_2SID.sid,60,
-/MUSICIANS/L/LMan/Tuneful_Eight_tune_1_2SID.sid,100,-4.0
-/MUSICIANS/L/LMan/Tuneful_Eight_tune_2_2SID.sid,100,-4.0
-/MUSICIANS/L/LMan/Tuneful_Eight_tune_3_2SID.sid,100,-4.0
-/MUSICIANS/L/LMan/Tuneful_Eight_tune_4_2SID.sid,100,-4.0
 /MUSICIANS/M/M_O_T/Take_em_Out_stereo_2SID.sid,40,
 /MUSICIANS/M/Mahoney/Stereophonik_6581_2SID.sid,100,
 /MUSICIANS/M/Mahoney/Stereophonik_8580_2SID.sid,100,
@@ -115,10 +111,10 @@ tune,width,bass
 /MUSICIANS/S/Shogoon/Cheezzy_Top_Fixed_3SID.sid,20,-3.0
 /MUSICIANS/S/Shogoon/Do_Nothing_for_3_Minutes_3SID.sid,100,+6.0
 ,,
-/DEMOS/M-R/Nutcracker_10SID.sid,20,
-/GAMES/M-R/Mega_Chase_Theme_4SID.sid,0,
+/DEMOS/A-F/Dance_of_the_Sugar_Plum_Fairy_10SID.sid,20,
+/MUSICIANS/S/Shad0wfax/Mega_Chase_Theme_4SID.sid,0,
 /MUSICIANS/A/Ames_John/Teen_Spirit_4SID.sid,0,
-/MUSICIANS/H/Hermit/Example_Tune_4SID.sid,20,
+/MUSICIANS/H/Hermit/4SID_Example-Tune_4SID.sid,20,
 /MUSICIANS/N/Narciso/Siggraph_Invitro_4SID.sid,0,+3.0
 /MUSICIANS/R/Rayden/A-D_Hammer_4SID.sid,0,
 /MUSICIANS/R/Rayden/A-D_Mon_4SID.sid,0,

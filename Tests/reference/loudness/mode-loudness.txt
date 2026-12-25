@@ -1,30 +1,37 @@
 tune (integrated LUFS)                 input    REAL    PURE   MAGIC    EPIC  MYTHIC
-50_Shades_of_Gradius                   -16.1   -20.2   -21.1   -20.0   -18.4   -18.1
-Arcade_Classics                        -19.0   -23.3   -24.0   -22.9   -21.3   -20.9
-Artillery                              -20.1   -24.0   -25.1   -24.4   -22.8   -22.4
-Bowling_BASIC                          -25.9   -29.7   -30.9   -30.2   -28.6   -29.3
-Cheezzy_Top_Fixed_3SID                 -22.0   -26.6   -27.0   -26.5   -25.8   -25.8
-Commando                               -17.0   -20.9   -22.0   -21.3   -19.7   -19.3
-Cybernoid                              -18.1   -22.4   -23.1   -22.1   -20.5   -20.2
-Cybernoid_II                           -21.0   -26.2   -26.0   -24.2   -22.7   -22.3
-Desole                                 -19.4   -24.7   -24.4   -23.1   -21.5   -21.1
-Echofied_6581                          -18.4   -24.0   -23.4   -22.0   -20.4   -20.0
-Forbidden_Forest                       -23.0   -26.9   -28.0   -27.0   -25.4   -25.0
-Hysteria                               -16.9   -22.6   -21.9   -20.0   -18.5   -18.1
-Kapla_Caves                            -20.1   -23.7   -25.1   -23.5   -22.0   -21.7
-Kicks_Like_a_M_U_L_E                   -15.9   -23.7   -20.9   -18.5   -17.0   -16.6
-Machine_Yearning_2SID                  -25.8   -31.0   -30.8   -29.4   -28.4   -28.2
-Nutcracker_10SID                       -20.3   -24.6   -25.3   -25.1   -24.6   -24.8
-Pandora                                -19.2   -23.4   -24.2   -23.0   -21.5   -21.1
-Peek_and_Poke                          -20.4   -26.8   -25.4   -23.3   -21.8   -21.3
-Stereophonik_6581_2SID                 -21.3   -27.7   -26.3   -24.3   -23.1   -22.9
-The_Tuneful_Eight_8SID                 -19.0   -23.3   -24.0   -23.2   -22.5   -22.5
+50_Shades_of_Gradius                   -16.1   -20.2   -21.1   -19.9   -18.5   -18.2
+64_Forever                             -14.8   -21.1   -19.8   -17.9   -16.5   -16.1
+Arcade_Classics                        -19.1   -23.5   -24.1   -22.8   -21.5   -21.1
+Artillery                              -20.1   -24.1   -25.1   -24.1   -22.8   -22.4
+Bowling_BASIC                          -25.8   -29.6   -30.8   -29.8   -28.5   -29.2
+Cheezzy_Top_Fixed_3SID                 -22.1   -26.6   -27.1   -26.6   -25.9   -25.9
+Commando                               -16.9   -20.9   -21.9   -20.9   -19.6   -19.3
+Cybernoid                              -18.2   -22.7   -23.2   -22.0   -20.6   -20.2
+Cybernoid_II                           -20.9   -26.2   -25.9   -24.0   -22.6   -22.2
+Dance_of_the_Sugar_Plum_Fairy_10SID    -26.2   -30.0   -31.2   -31.2   -30.8   -31.0
+Desole                                 -19.4   -24.7   -24.4   -23.0   -21.6   -21.2
+Drum_Fool                              -15.1   -24.9   -20.1   -17.1   -15.6   -15.1
+Echofied_6581                          -18.3   -23.9   -23.3   -21.7   -20.3   -19.9
+Forbidden_Forest                       -22.7   -26.7   -27.7   -26.6   -25.2   -24.8
+House_Designs                          -20.1   -25.2   -25.1   -23.4   -22.0   -21.7
+Hysteria                               -16.2   -22.0   -21.2   -19.3   -17.9   -17.5
+Kapla_Caves                            -18.7   -22.6   -23.7   -22.1   -20.7   -20.3
+Kawasaki_Synthesizer_Demo              -18.8   -22.5   -23.8   -22.7   -21.3   -21.0
+Kicks_Like_a_M_U_L_E                   -16.0   -23.7   -21.0   -18.6   -17.2   -16.7
+Machine_Yearning_2SID                  -25.9   -31.0   -30.9   -29.5   -28.5   -28.3
+No_Women_Allowed                       -22.8   -28.0   -27.8   -25.7   -24.3   -23.9
+Pandora                                -19.2   -23.2   -24.2   -22.8   -21.4   -21.1
+Paradise                               -17.7   -24.5   -22.7   -20.2   -18.8   -18.4
+Peek_and_Poke                          -20.5   -26.8   -25.5   -23.3   -21.9   -21.5
+Poing                                  -19.3   -26.9   -24.3   -21.6   -20.1   -19.7
+Stereophonik_6581_2SID                 -20.0   -26.5   -25.0   -22.9   -21.8   -21.5
+Tuneful_Eight_8SID                     -18.9   -23.2   -23.9   -23.2   -22.4   -22.4
 
-average delta vs MAGIC (positive = measures louder), 20 tunes:
-  REAL   -1.1 dB  (worst tune +5.2 dB)
-  PURE   -1.2 dB  (worst tune +2.4 dB)
-  EPIC   +1.4 dB  (worst tune +1.6 dB)
-  MYTHIC  +1.6 dB  (worst tune +2.0 dB)
+average delta vs MAGIC (positive = measures louder), 27 tunes:
+  REAL   -1.8 dB  (worst tune +7.8 dB)
+  PURE   -1.6 dB  (worst tune +3.1 dB)
+  EPIC   +1.3 dB  (worst tune +1.5 dB)
+  MYTHIC  +1.6 dB  (worst tune +1.9 dB)
 
 note: fxGains is tuned for equal FEEL; use these numbers to spot drift
 after FX/EQ changes, not as a target to equalize against

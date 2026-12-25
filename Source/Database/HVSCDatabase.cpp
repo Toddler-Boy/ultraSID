@@ -155,7 +155,7 @@ void HVSC_database::loadLengths ()
 
 	parseSonglengthsText ( hvscsource::loadText ( "DOCUMENTS/Songlengths.md5" ), perEntry );
 
-	// Lengths for the tunes the HVSC doesn't include yet (the Exotic-tunes mirror)
+	// Lengths for the tunes the HVSC doesn't include yet (the Extra-tunes mirror)
 	parseSonglengthsText ( datasource::loadText ( "Databases/Songlengths-addendum.md5" ), perEntry );
 
 	// Lengths corrected along with a rip's bytes replace the HVSC's entry

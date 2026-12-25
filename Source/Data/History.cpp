@@ -37,18 +37,28 @@ void History::load ()
 	libsidplayEZ::TinyCSV	csv;
 	const auto	numRows = csv.parseCSV ( file.loadFileAsString ().toStdString () );
 
-	if ( const auto& err = csv.getError (); ! err.empty () )
-		Z_ERR ( "History: " << err );
+	const auto	isDamaged = ! csv.getError ().empty ();
+	if ( isDamaged )
+		Z_ERR ( "History: " << csv.getError () );
+
+	auto	hasMovedTunes = false;
 
 	// The file is newest-first, and each insert goes to the front
 	for ( auto i = numRows - 1; i >= 0; --i )
 	{
-		const auto	tune = csv.get ( i, "tuneKey", "" );
-		if ( tune.empty () )
+		const auto	savedKey = csv.get ( i, "tuneKey", "" );
+		if ( savedKey.empty () )
 			continue;
+
+		const auto	tune = db::currentTuneKey ( savedKey );
+		hasMovedTunes |= tune != savedKey;
 
 		insert ( tune, csv.get<int> ( i, "subtune" ), juce::Time::fromISO8601 ( juce::String ( csv.get ( i, "date", "" ) ) ) );
 	}
+
+	// A damaged file keeps the rows that could not be read
+	if ( hasMovedTunes && ! isDamaged )
+		save ();
 }
 //-----------------------------------------------------------------------------
 

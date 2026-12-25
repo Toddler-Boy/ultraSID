@@ -12,6 +12,7 @@
 #include "Database/SonglengthsParser.h"
 #include "Database/TuneNames.h"
 #include "Database/uSIDFormat.h"
+#include "libSidplayEZ/src/sidtune/PSID.h"
 #include "sid_scanner.h"
 
 //-----------------------------------------------------------------------------
@@ -101,7 +102,7 @@ static std::unordered_map<juce::String, SidEntry> loadSonglengths ()
 
 	loadEntries ( hvscsource::loadText ( "DOCUMENTS/Songlengths.md5" ), false );
 
-	// Tunes the HVSC doesn't include yet (the Exotic-tunes mirror)
+	// Tunes the HVSC doesn't include yet (the Extra-tunes mirror)
 	loadEntries ( dataRoot ().getChildFile ( "Databases/Songlengths-addendum.md5" ).loadFileAsString (), true );
 
 	// Lengths corrected along with a rip's bytes replace the HVSC's entry
@@ -215,7 +216,7 @@ int buildDatabase ( std::atomic<float>* progress )
 	}
 	tunepatches::load ( dataRoot ().getChildFile ( "Databases/tune-patches.txt" ).loadFileAsString () );
 
-	// The Exotic-tunes addendum is part of the corpus, a db built without it
+	// The Extra-tunes addendum is part of the corpus, a db built without it
 	// would silently lose those tunes
 	if ( ! dataRoot ().getChildFile ( "Databases/Songlengths-addendum.md5" ).existsAsFile () )
 	{
@@ -268,20 +269,17 @@ int buildDatabase ( std::atomic<float>* progress )
 		value.songs = ( bytes[ 0x0E ] << 8 ) | bytes[ 0x0F ];
 		value.start = ( bytes[ 0x10 ] << 8 ) | bytes[ 0x11 ];
 
-		// Unpack Name (32 Bytes, strip padding/spaces)
-		value.name = std::string ( reinterpret_cast<const char*>( &bytes[ 0x16 ] ), 32 );
-		value.author = std::string ( reinterpret_cast<const char*>( &bytes[ 0x36 ] ), 32 );
-		value.release = std::string ( reinterpret_cast<const char*>( &bytes[ 0x56 ] ), 32 );
+		const auto	strings = libsidplayfp::PSID::readInfoStrings ( value.version, sidData );
 
-		value.name = trimStdString ( value.name );
-		value.author = trimStdString ( value.author );
-		value.release = trimStdString ( value.release );
+		value.name = trimStdString ( strings[ 0 ] );
+		value.author = trimStdString ( strings[ 1 ] );
+		value.release = trimStdString ( strings[ 2 ] );
 
 		// Moves "The " (4 characters) to the end: "Neverending Story, The"
 		if ( startsWithIgnoreCase ( value.name, "The " ) )
 			value.name = value.name.substr ( 4 ) + ", " + value.name.substr ( 0, 3 );
 
-		value.flags = ( value.version >= 2 ) ? ( ( bytes[ 0x76 ] << 8 ) | bytes[ 0x77 ] ) : 0;
+		value.flags = ( value.version >= 2 ) ? libsidplayfp::PSID::modelFlags ( value.version, uint16_t ( ( bytes[ 0x76 ] << 8 ) | bytes[ 0x77 ] ) ) : 0;
 
 		processedEntries.push_back ( value );
 

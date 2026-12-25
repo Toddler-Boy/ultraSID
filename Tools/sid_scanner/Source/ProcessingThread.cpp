@@ -293,7 +293,7 @@ void ProcessingThread::run ()
 		return;
 	}
 
-	// The Exotic-tunes addendum is part of the corpus, a copy without it would
+	// The Extra-tunes addendum is part of the corpus, a copy without it would
 	// silently scan less
 	if ( ! dataRoot ().getChildFile ( "Databases/Songlengths-addendum.md5" ).existsAsFile () )
 	{

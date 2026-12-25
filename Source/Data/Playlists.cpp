@@ -65,6 +65,7 @@ static juce::String bumpTrailingNumber ( juce::String name )
 struct M3U
 {
 	bool				valid = false;
+	bool				hasMovedTunes = false;	// the entries differ from the text
 	juce::String		name;
 	juce::StringArray	entries;
 };
@@ -89,7 +90,12 @@ static M3U parseM3U ( const juce::String& text )
 				m3u.name = line.fromFirstOccurrenceOf ( ":", false, false );
 		}
 		else
-			m3u.entries.add ( line );
+		{
+			const auto	entry = juce::String ( db::currentTuneKey ( line.toStdString () ) );
+
+			m3u.hasMovedTunes |= entry != line;
+			m3u.entries.add ( entry );
+		}
 	}
 
 	return m3u;
@@ -337,6 +343,9 @@ void playlist::load ()
 	// (rename () saves the loaded entries under the new name)
 	if ( m3u.name.isNotEmpty () && m3u.name != getName () )
 		rename ( m3u.name );
+
+	if ( m3u.hasMovedTunes )
+		save ();
 }
 //-----------------------------------------------------------------------------
 

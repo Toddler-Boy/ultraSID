@@ -20,7 +20,7 @@ namespace filepaths
 
 	// Where a tune key's bytes live: a real file (loose HVSC collection, user
 	// tunes), a collection-relative path inside the HVSC zip, or a factory-data
-	// path read through datasource (the Exotic-tunes mirror)
+	// path read through datasource (the Extra-tunes mirror)
 	struct TuneSource
 	{
 		juce::File		file;

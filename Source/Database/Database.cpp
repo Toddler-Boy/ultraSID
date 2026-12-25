@@ -5,7 +5,9 @@
 #include "std_lime/lime_string_utils.h"
 
 #include "Config/FilePaths.h"
+#include "Config/HVSCSource.h"
 #include "Database/TuneInfo.h"
+#include "Database/TuneMoves.h"
 #include "Database/TuneNames.h"
 
 //-----------------------------------------------------------------------------
@@ -470,6 +472,14 @@ const Database::entry* Database::findEntry ( const std::string& hvscPath ) const
 }
 //-----------------------------------------------------------------------------
 
+const Database::entry* Database::findEntryIgnoringCase ( const std::string_view lowerKey ) const
+{
+	const auto	it = std::ranges::find_if ( db, [ lowerKey ] ( const auto& ent ) { return ent.second.lowerFile == lowerKey; } );
+
+	return it != db.end () ? &it->second : nullptr;
+}
+//-----------------------------------------------------------------------------
+
 void UserDatabase::scanUserTunes ()
 {
 	db.clear ();
@@ -527,20 +537,15 @@ void UserDatabase::addUserTune ( const juce::File& file )
 	auto	numTunes = getWORD ( 0x0E );
 	auto	start = getWORD ( 0x10 );
 //	auto	speed = getLONGWORD ( 0x12 );
-	auto	flags = ( version >= 2 ) ? getWORD ( psid_headerSize ) : uint16_t ( 0 );
+	auto	flags = ( version >= 2 ) ? PSID::modelFlags ( version, getWORD ( psid_headerSize ) ) : uint16_t ( 0 );
 
-	auto getHeaderStr = [ &destBlock ] ( int offset )
-	{
-		char	buf[ 33 ] = {};
-		destBlock.copyTo ( buf, offset, 32 );
-		return std::string ( buf );
-	};
+	const auto	strings = PSID::readInfoStrings ( version, { static_cast<const uint8_t*> ( destBlock.getData () ), destBlock.getSize () } );
 
 	// Re-adding a known tune: the old entry aliases the backing, drop it first
 	db.erase ( key );
 
 	auto&	[ storedKey, bck ] = *backing.try_emplace ( key ).first;
-	bck = { getHeaderStr ( 0x16 ), getHeaderStr ( 0x36 ), getHeaderStr ( 0x56 ), {} };
+	bck = { strings[ 0 ], strings[ 1 ], strings[ 2 ], {} };
 
 	auto&	ent = db[ std::string_view ( storedKey ) ];
 
@@ -753,6 +758,75 @@ const Database::entry* db::findDatabaseEntry ( const std::string& filename )
 	return userDatabase->findEntry ( filename );
 }
 //-----------------------------------------------------------------------------
+
+static std::unique_ptr<TuneMoves>	tuneMoves;
+
+void db::resetTuneMoves ()
+{
+	tuneMoves.reset ();
+}
+//-----------------------------------------------------------------------------
+
+static const TuneMoves& loadTuneMoves ()
+{
+	if ( tuneMoves )
+		return *tuneMoves;
+
+	tuneMoves = std::make_unique<TuneMoves> ();
+
+	// No playlist is older than that
+	constexpr auto	firstScript = 68;
+	constexpr auto	v5Script = 86;
+
+	for ( auto release = firstScript; ; ++release )
+	{
+		const auto	script = "DOCUMENTS/Update" + juce::String ( release ) + ".hvs";
+		if ( ! hvscsource::exists ( script ) )
+			break;
+
+		tuneMoves->addScript ( hvscsource::loadText ( script ).toStdString () );
+
+		// Tunes ultraSID shipped until the HVSC took them over under another path
+		if ( release == v5Script )
+		{
+			tuneMoves->add ( "/DEMOS/M-R/Nutcracker_10SID.sid", "/DEMOS/A-F/Dance_of_the_Sugar_Plum_Fairy_10SID.sid" );
+			tuneMoves->add ( "/GAMES/M-R/Mega_Chase_Theme_4SID.sid", "/MUSICIANS/S/Shad0wfax/Mega_Chase_Theme_4SID.sid" );
+			tuneMoves->add ( "/MUSICIANS/H/Hermit/Example_Tune_4SID.sid", "/MUSICIANS/H/Hermit/4SID_Example-Tune_4SID.sid" );
+			tuneMoves->add ( "/MUSICIANS/L/LMan/The_Tuneful_Eight_8SID.sid", "/MUSICIANS/L/LMan/Tuneful_Eight_8SID.sid" );
+		}
+	}
+
+	return *tuneMoves;
+}
+//-----------------------------------------------------------------------------
+
+std::string db::currentTuneKey ( const std::string& savedKey )
+{
+	constexpr auto	extension = std::string_view ( ".sid" );
+
+	const auto	extensionPos = savedKey.rfind ( extension );
+	if ( ! savedKey.starts_with ( filepaths::hvscMarker ) || extensionPos == std::string::npos )
+		return savedKey;
+
+	const auto	key = savedKey.substr ( 0, extensionPos + extension.size () );
+	if ( findDatabaseEntry ( key ) )
+		return savedKey;
+
+	const juce::SharedResourcePointer<Database>	database;
+
+	const auto	newKey = loadTuneMoves ().find ( filepaths::stripLocationMarker ( std::string_view ( key ) ), [ &database ] ( const std::string& path ) -> std::string
+	{
+		const auto	candidate = std::string ( filepaths::hvscMarker ) + path;
+
+		if ( const auto ent = database->findEntry ( candidate ) )
+			return std::string ( ent->file );
+
+		const auto	ent = database->findEntryIgnoringCase ( lime::str::toLower ( candidate ) );
+		return ent ? std::string ( ent->file ) : std::string ();
+	} );
+
+	return newKey.empty () ? savedKey : newKey + savedKey.substr ( key.size () );
+}
 //-----------------------------------------------------------------------------
 
 db::SortItem db::sortItem ( const SortKey key, const Database::entry* entry, const int subtune )

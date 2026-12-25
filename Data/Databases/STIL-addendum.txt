@@ -1708,7 +1708,7 @@ COMMENT: In the original rip voice 2 plays sharp from 1:14 to the end, a stray
 # Overlong STIL comments re-flowed into paragraphs; the text is identical,
 # only the whitespace differs. These replace the original comments.
 
-/DEMOS/0-9/128_Byte_Blues_BASIC.sid
+/MUSICIANS/F/Freaky_DNA/128_Byte_Blues_BASIC.sid
 COMMENT: "When I first had a look at the 512b/1k Tiny SID compo, I thought
          it'd be a great way to get back into doing some assembly language on
          the C=64 (which I haven't done for a long time). I spent a fair

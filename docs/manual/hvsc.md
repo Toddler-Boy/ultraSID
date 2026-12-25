@@ -20,11 +20,13 @@ The update is staged first and swapped in only when it has completed. If anythin
 
 Each ultraSID release is built for one HVSC release, because the tune database that ships inside the app, the loudness measurements, the one-shot flags, the silent intros, is generated from that exact collection. So a new HVSC release arrives as a new ultraSID release, the same day or the day after, and the "HVSC is outdated" screen appears once, offering to update.
 
-## The exotic ten
+## The extra tunes
 
-Ten tunes in ultraSID are not in the HVSC. They use four, eight or ten SID chips, in a variant of the PSID format that the HVSC has decided not to recognise, and so they have no home there. ultraSID ships them inside the app, in the folder where they would sit in the collection, with lengths, and the search finds them like any other tune. They include the ten-chip Nutcracker, The Tuneful Eight and the 4SID work by Rayden and Vincenzo.
+ultraSID ships a few tunes the HVSC doesn't have: music and sound effects from Beyond Dark Castle, B.C.'s Quest for Tires, H.E.R.O., River Raid, Star Wars: The Arcade Game, Blue Angels and Crossbow. They sit in the folder where they would be in the collection, with lengths, and the search finds them like any other tune. Once the HVSC has a tune at the same place, its version is the one that plays.
 
-The format allows any number of chips and ultraSID has no limit either. The practical ceiling is how many chips a single C64 can feed within one frame, and ten is probably it.
+## More than three chips
+
+The HVSC has tunes for four, seven, eight and even ten SID chips, such as Dance of the Sugar Plum Fairy with ten and The Tuneful Eight with eight. ultraSID has no limit of its own and plays them all as written.
 
 ## Your own tunes
 

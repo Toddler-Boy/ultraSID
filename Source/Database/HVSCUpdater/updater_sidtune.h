@@ -2,10 +2,12 @@
 
 #include <JuceHeader.h>
 
+#include <array>
 #include <string>
 #include <vector>
 
 #include "libSidplayEZ/src/sidtune/PSID.h"
+#include "libSidplayEZ/src/sidtune/PSIDInfo.h"
 
 // Leave TITLE, AUTHOR, RELEASED in exact order as enumerated below.
 const static std::vector<std::string>	keywords =
@@ -27,11 +29,11 @@ enum mode_type
 };
 //-----------------------------------------------------------------------------
 
-constexpr auto	maxSidInfoLen = 32;  // not including terminator
+constexpr auto	maxSidInfoLen = libsidplayfp::psidinfo::maxTotalLength;  // not including terminator, before version 5 it is 32
 
 constexpr auto	classMaxSongs = 256u;		// also file format limit
 constexpr auto	infoStringNum = 5u;			// maximum
-constexpr auto	infoStringLen = 80u + 1u;	// 80 characters plus terminating zero
+constexpr auto	infoStringLen = maxSidInfoLen + 1u;
 
 constexpr auto	maxSidtuneFileLen = 65536u + 2u + 0x7Cu;	// C64KB + LOAD + PSID
 
@@ -73,6 +75,7 @@ struct updater_sidTuneInfo
 	bool musPlayer;				// whether Sidplayer routine has been installed
 	int	 compatibility;			// compatibility requirements
 	uint16_t sidModel;				// PSID_SIDMODEL* bits for all three chips, in their header positions
+	uint16_t flagsV5;				// version 5 header flags past the chip model, kept as they are
 	uint16_t reserved;				// SID address of 2nd sid; added for v3
 	bool fixLoad;				// whether load address might be duplicate
 	uint16_t lengthInSeconds;		// --- not yet supported ---
@@ -134,6 +137,9 @@ protected:
 
 	// holds text info from the format headers etc.
 	char infoString[ infoStringNum ][ infoStringLen ] = {};
+
+	// The strings as they came, version 5 allows more than one layout
+	std::array<uint8_t, libsidplayfp::psidinfo::areaSize>	infoArea = {};
 
 	std::vector<uint8_t>	cachedData;
 

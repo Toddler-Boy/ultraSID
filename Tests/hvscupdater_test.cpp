@@ -68,6 +68,36 @@ static juce::MemoryBlock makePSID ( const juce::String& title, const juce::Strin
 }
 //-----------------------------------------------------------------------------
 
+// Version 5 with an FM chip, two SIDs, a long title and a song length behind the data
+static juce::MemoryBlock makePSIDv5 ( const juce::String& title, const bool isNTSC = false, const bool isPacked = false )
+{
+	const auto	v2 = makePSID ( {}, {}, {} );
+
+	uint8_t	h[ 0x7C + 6 + 4 ] = {};
+	std::memcpy ( h, v2.getData (), v2.getSize () );
+
+	h[ 0x05 ] = 5;
+	h[ 0x76 ] = 0x0D;	// FM, song lengths, panning mode 1
+	h[ 0x77 ] = isNTSC ? 0x58 : 0x54;	// panning layout 1, 6581, video standard
+	h[ 0x7A ] = 0x32;	// two chips, configuration 3
+	h[ 0x7B ] = 0x50;	// from $D500
+	h[ 0x83 ] = 0x90;	// 1:30
+
+	const auto	area = libsidplayfp::psidinfo::writeV5 ( { title.toStdString (), "V. Author", "2026 V" } );
+	std::memcpy ( h + 0x16, area->data (), area->size () );
+
+	// Valid too, but not the recommended layout
+	if ( isPacked )
+	{
+		const auto	packed = title.toStdString () + '\0' + "V. Author" + '\0' + "2026 V";
+		std::memset ( h + 0x16, 0, area->size () );
+		std::memcpy ( h + 0x16, packed.data (), packed.size () );
+	}
+
+	return { h, sizeof ( h ) };
+}
+//-----------------------------------------------------------------------------
+
 using Content = std::map<std::string, std::pair<juce::String, juce::MemoryBlock>>;
 
 static void add ( Content& c, const juce::String& path, juce::MemoryBlock data )
@@ -84,6 +114,8 @@ static Content baseContent ( const bool withUpdate )
 	add ( c, "DOCUMENTS/placeholder.txt", juce::MemoryBlock ( "docs", 4 ) );
 	add ( c, "MUSICIANS/A/First.sid", makePSID ( "Old First", "A. Author", "1987 A" ) );
 	add ( c, "MUSICIANS/B/Second.sid", makePSID ( "Second", "B. Author", "1988 B" ) );
+	add ( c, "MUSICIANS/V/Five_FM_2SID.sid", makePSIDv5 ( "Five" ) );
+	add ( c, "MUSICIANS/V/Packed_FM_2SID.sid", makePSIDv5 ( "Packed", false, true ) );
 	add ( c, "GAMES/Old.sid", makePSID ( "Old Game", "G. Author", "1985 G" ) );
 	add ( c, "DEMOS/Nest/DirA/x.sid", makePSID ( "X", "XA", "1990" ) );
 	add ( c, "DEMOS/Nest/DirA/y.sid", makePSID ( "Y", "YA", "1991" ) );
@@ -101,6 +133,12 @@ static Content baseContent ( const bool withUpdate )
 		"AUTHOR\n"
 		"/MUSICIANS/B/second.sid\n"
 		"New Author\n"
+		"TITLE\n"
+		"/MUSICIANS/V/Five_FM_2SID.sid\n"
+		"A Title of Version Five, Longer Than 32 Characters\n"
+		"CLOCK\n"
+		"/MUSICIANS/V/Packed_FM_2SID.sid\n"
+		"NTSC\n"
 		"DELETE\n"
 		"/GAMES/Old.sid\n"
 		"MOVE\n"
@@ -392,6 +430,12 @@ int main ( int argc, char* argv[] )
 		check ( it != folderResult.end ()
 				&& juce::String ( juce::CharPointer_UTF8 ( static_cast<const char*> ( it->second.second.getData () ) + 0x16 ) ) == "New First Title",
 				"title rewritten" );
+
+		const auto	v5 = folderResult.find ( lower ( "MUSICIANS/V/Five_FM_2SID.sid" ) );
+		check ( v5 != folderResult.end () && v5->second.second == makePSIDv5 ( "A Title of Version Five, Longer Than 32 Characters" ), "version 5 title rewritten, the rest kept" );
+
+		const auto	packed = folderResult.find ( lower ( "MUSICIANS/V/Packed_FM_2SID.sid" ) );
+		check ( packed != folderResult.end () && packed->second.second == makePSIDv5 ( "Packed", true, true ), "version 5 clock changed, the string layout kept" );
 
 		const auto	z = folderResult.find ( lower ( "DEMOS/DirB/z.sid" ) );
 		check ( z != folderResult.end ()

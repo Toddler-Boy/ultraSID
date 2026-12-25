@@ -13,7 +13,7 @@ Tag column: **X** = concept page (the why), **R** = reference row (one line in a
 | X | Audio quality modes | Real / Pure / Magic / Epic / Mythic, what each adds, transition time, EQ on top, stereo placement for multi-chip tunes | "Add a reverb knob", "make it sound like my 1084" |
 | X | Exports | Same render path; formats; FX tail; name template; quality captured at enqueue | "Export from hardware", "batch export the whole HVSC" |
 | X | Song lengths, fades and repeats | HVSC Songlengths + shipped addendum; unknown length, fade, minimum length, max repeats | "Tune stops too early / loops forever" |
-| X | HVSC and your own tunes | HVSC is required; auto download and update; the ten shipped "exotic" multi-chip tunes the HVSC refuses; dropping .sid moves into Tunes folder; csdb.dk links | "Play from any folder", "open a zip" |
+| X | HVSC and your own tunes | HVSC is required; auto download and update; the shipped extra tunes the HVSC doesn't have; dropping .sid moves into Tunes folder; csdb.dk links | "Play from any folder", "open a zip" |
 | X | STIL and tune info | STIL notes, sub-tune list with stinger/FX/speech icons, memory map, playroutine ID | |
 | X | CRT emulation | What is emulated (PAL/NTSC, luma, masks, bezels, webcam reflections), presets, why the picture is not a plain screenshot | "Just show the image", "add a fullscreen without the frame" |
 | X | Where your data lives | User folder contents, moving it, export/import zip, settings.yml vs preferences.yml, hand-editing | "Sync between machines", "backup" |

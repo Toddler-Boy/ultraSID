@@ -588,6 +588,21 @@ ultra_console_app (sidplay_ab_test Tests DSP PGO Tests/sidplay_ab_test.cpp ${sid
 target_compile_definitions (sidplay_ab_test PRIVATE SIDPLAY_TEST_ROOT="${CMAKE_CURRENT_SOURCE_DIR}")
 set_target_properties (sidplay_ab_test PROPERTIES UNITY_BUILD ON UNITY_BUILD_MODE GROUP)
 
+# Old tune paths through the update scripts of the HVSC
+ultra_console_app (tunemoves_test Tests Tests/tunemoves_test.cpp
+	Source/Database/TuneMoves.cpp
+	Source/ultra-shared/Config/PakFile.cpp
+	Source/ultra-shared/Config/ZipFolder.cpp)
+
+# PSID v5 loader: panning and address rules against the format description in
+# the HVSC, then every v5 tune of the collection through the engine
+ultra_console_app (psidv5_test Tests DSP Tests/psidv5_test.cpp ${sidplayez_test_sources}
+	Source/Config/HVSCSource.cpp
+	Source/ultra-shared/Config/PakFile.cpp
+	Source/ultra-shared/Config/ZipFolder.cpp)
+target_compile_definitions (psidv5_test PRIVATE SIDPLAY_TEST_ROOT="${CMAKE_CURRENT_SOURCE_DIR}")
+set_target_properties (psidv5_test PROPERTIES UNITY_BUILD ON UNITY_BUILD_MODE GROUP)
+
 # FX / EQ golden-output regression + performance test. The effects are
 # header-only and self-contained, so no library sources are needed.
 ultra_test (fx_ab_test DSP Tests/fx_ab_test.cpp)
@@ -633,6 +648,7 @@ ultra_console_app (hvscupdater_test Tests Tests/hvscupdater_test.cpp
 	Source/Database/HVSCUpdater/HVSCTree.cpp
 	Source/Database/HVSCUpdater/HVSCUpdater.cpp
 	Source/Database/HVSCUpdater/updater_sidtune.cpp
+	Source/libSidplayEZ/src/sidtune/PSIDInfo.cpp
 	Source/ultra-shared/Config/PakFile.cpp
 	Source/ultra-shared/Config/ZipFolder.cpp)
 
@@ -717,6 +733,7 @@ ultra_console_app (hvsc_update Tools Tools/hvsc_update/hvsc_update.cpp
 	Source/Database/HVSCUpdater/HVSCUpdater.cpp
 	Source/Database/HVSCUpdater/updater_sidtune.cpp
 	Source/Helpers/Unarchiver.cpp
+	Source/libSidplayEZ/src/sidtune/PSIDInfo.cpp
 	Source/ultra-shared/Config/PakFile.cpp
 	Source/ultra-shared/Config/ZipFolder.cpp)
 target_include_directories (hvsc_update PRIVATE ${libarchive_SOURCE_DIR}/libarchive)

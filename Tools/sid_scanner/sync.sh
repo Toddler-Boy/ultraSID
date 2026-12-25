@@ -73,7 +73,7 @@ PAIRS=(
     "sync|$ROOT/Tools/sid_scanner/Data/bugs.txt|$SHARE/Data/bugs.txt"
 )
 
-DEPLOY_DIRS=( "Data/Roms" "Data/Exotic tunes" )
+DEPLOY_DIRS=( "Data/Roms" "Data/Extra tunes" )
 for dir in "${DEPLOY_DIRS[@]}"; do
     while IFS= read -r -d '' f; do
         rel="${f#"$ROOT/$dir/"}"

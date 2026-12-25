@@ -29,8 +29,10 @@ juce::File ultraSIDHVSCPath ()
 
 void scannerLoadBytes ( const char* fileName, std::vector<uint8_t>& bufferRef )
 {
-	// Absolute = the Exotic-tunes mirror, anything else is collection-relative
-	if ( ! juce::File::isAbsolutePath ( fileName ) )
+	// Collection paths start with a slash, which can look absolute too
+	static const auto	dataPath = dataRoot ().getFullPathName ();
+
+	if ( ! juce::String ( fileName ).startsWith ( dataPath ) )
 	{
 		hvscsource::loadBytes ( fileName, bufferRef );
 		tunepatches::apply ( fileName, bufferRef );
@@ -251,7 +253,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 	const auto	scanMode = info.digiCovered ? info.digiMode : reSIDfp::DigiMode::unknown;
 	engine.setDigiScan ( scanMode );
 
-	// One digi buffer per chip, a fixed [ 3 ] would overflow on 4E tunes
+	// One digi buffer per chip, a fixed [ 3 ] would overflow on PSID v5 tunes
 	const auto	chipCount = size_t ( numChips );
 
 	std::vector<std::vector<int8_t>>	digiBuffers ( chipCount, std::vector<int8_t> ( sixtyHzLength ) );

@@ -1,7 +1,7 @@
 // Golden-output regression + performance test for libSidplayEZ.
 //
 // Tunes are listed in Tests/tunes/tunes.txt, each prefixed with the root it
-// lives under ("$HVSC$/MUSICIANS/..." , "$EXOT$/..."), and played from where
+// lives under ("$HVSC$/MUSICIANS/..." , "$XTRA$/..."), and played from where
 // they really live, so the engine's path-matched chip/audio profiles and tune
 // overrides apply exactly as in the app (default subtune, 30 s @ 44.1 kHz,
 // full app config: sidid, chip/audio profiles, tune overrides, ROMs).
@@ -9,7 +9,7 @@
 // marker points, as "$HVSC$ = E:/documents/HVSC.zip" (the zip or a loose
 // C64Music folder, read through hvscsource like the app), the same markers
 // ultraSID uses in its stored keys. A relative root resolves against the repo,
-// so "$EXOT$ = Data/Exotic tunes" works on any checkout. The first
+// so "$XTRA$ = Data/Extra tunes" works on any checkout. The first
 // command-line argument, when given, overrides $HVSC$.
 // No copies of any .sid live under Tests/.
 // Tunes listed in Tests/tunes/not-filtered.txt (one name per line, '#' for
@@ -144,7 +144,7 @@ int main ( int argc, char** argv )
 
 	const auto	kernal = slurpBytes ( root / "Data" / "Roms" / "kernal.bin" );
 	const auto	basic = slurpBytes ( root / "Data" / "Roms" / "basic.bin" );
-	const auto	character = slurpBytes ( root / "Data" / "Roms" / "character.bin" );
+	const auto	character = slurpBytes ( root / "Data" / "Roms" / "chargen.bin" );
 
 	// Collection tunes reach the engine as "/MUSICIANS/..." through
 	// hvscsource, the rest as files on disk

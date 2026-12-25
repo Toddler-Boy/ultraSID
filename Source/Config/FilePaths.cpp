@@ -162,7 +162,7 @@ filepaths::TuneSource filepaths::resolveTune ( const juce::String& markedPath )
 			// Tunes the HVSC doesn't include yet ship with ultraSID in a folder
 			// mirroring the HVSC layout; a file in the real collection always
 			// shadows the mirror
-			if ( const auto mirrored = "Exotic tunes/" + child; datasource::exists ( mirrored ) )
+			if ( const auto mirrored = "Extra tunes/" + child; datasource::exists ( mirrored ) )
 				return { {}, mirrored };
 
 			return {};

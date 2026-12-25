@@ -28,7 +28,7 @@ void GUI_ultraSID::updateTransportButtons ()
 //-----------------------------------------------------------------------------
 
 // A real file's absolute path, a "$HVSC$/..." key for zip-backed collection
-// tunes, a data-relative path for pak-backed tunes (the Exotic mirror), or
+// tunes, a data-relative path for pak-backed tunes (the Extra-tunes mirror), or
 // "" when the tune is nowhere to be found
 std::string GUI_ultraSID::getFullFilename ( const juce::String& filename )
 {

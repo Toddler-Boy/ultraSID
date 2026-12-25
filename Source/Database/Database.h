@@ -153,6 +153,7 @@ public:
 
 	[[ nodiscard ]] std::vector<const Database::entry*> getAllEntries ();
 	[[ nodiscard ]] const Database::entry* findEntry ( const std::string& hvscPath ) const;
+	[[ nodiscard ]] const Database::entry* findEntryIgnoringCase ( std::string_view lowerKey ) const;
 
 	// The entry to read song properties from; null when the song number is 0
 	// (unknown) or the tune is in neither database
@@ -215,6 +216,13 @@ namespace db
 
 	// Looks up filename in the HVSC database first, then the user database
 	[[ nodiscard ]] const Database::entry* findDatabaseEntry ( const std::string& filename );
+
+	// Saved keys outlive the paths in the collection: finds a tune the HVSC has moved since,
+	// through the update scripts in its DOCUMENTS. A subtune after the key is kept
+	[[ nodiscard ]] std::string currentTuneKey ( const std::string& savedKey );
+
+	// The next lookup reads the scripts of the collection that's attached then
+	void resetTuneMoves ();
 
 	// Subtune 0 is the start tune
 	[[ nodiscard ]] inline int realSubtune ( const Database::entry* entry, const int subtune )

@@ -60,13 +60,13 @@ inline juce::File songdelaysFile ()
 
 // Resolves a tune key ("/MUSICIANS/...") against the attached hvscsource: the
 // collection-relative path (leading slash kept, what the profile selectors
-// match on), the Exotic-tunes mirror's absolute path, or "" when nowhere
+// match on), the Extra-tunes mirror's absolute path, or "" when nowhere
 [[ nodiscard ]] inline juce::String resolveTuneSpec ( const juce::String& name )
 {
 	if ( hvscsource::exists ( name + ".sid" ) )
 		return name + ".sid";
 
-	if ( auto mirrored = dataRoot ().getChildFile ( "Exotic tunes" + name + ".sid" ); mirrored.existsAsFile () )
+	if ( auto mirrored = dataRoot ().getChildFile ( "Extra tunes" + name + ".sid" ); mirrored.existsAsFile () )
 		return mirrored.getFullPathName ();
 
 	return {};

@@ -1,7 +1,5 @@
-$HVSC$/DEMOS/0-9/35_Years.sid
 $HVSC$/DEMOS/0-9/1982_Xyce.sid
 $HVSC$/DEMOS/A-F/Desole.sid
-$HVSC$/DEMOS/M-R/Memories_and_Remedies.sid
 $HVSC$/MUSICIANS/B/Bjerregaard_Johannes/Eagles.sid
 $HVSC$/MUSICIANS/C/C0zmo/50_Shades_of_Gradius.sid
 $HVSC$/MUSICIANS/C/Clarke_Peter/Ocean_Loader_3.sid
@@ -78,6 +76,9 @@ $HVSC$/MUSICIANS/O/Ouwehand_Reyn/Flimbos_Quest_intro.sid
 $HVSC$/MUSICIANS/O/Ouwehand_Reyn/Last_Ninja_3.sid
 $HVSC$/MUSICIANS/P/PCH/Hard_Re_Start_2SID.sid
 $HVSC$/MUSICIANS/P/PCH/Just_One_Life_2SID.sid
+$HVSC$/MUSICIANS/P/Polynomy/35_Years.sid
+$HVSC$/MUSICIANS/P/Polynomy/Empty_Promises.sid
+$HVSC$/MUSICIANS/P/Polynomy/Memories_and_Remedies.sid
 $HVSC$/MUSICIANS/P/Psych858o/No_Bounds.sid
 $HVSC$/MUSICIANS/S/Stinsen/Blindsided.sid
 $HVSC$/MUSICIANS/T/Tel_Jeroen/Alloyrun.sid

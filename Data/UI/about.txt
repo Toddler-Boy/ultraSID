@@ -34,7 +34,8 @@ Third-Party Libraries & Open Source Notices:
    https://github.com/Toddler-Boy/libSidplayEZ
    Based on libsidplayfp,
    Copyright © Simon White, Antti Lankila, Leandro Nini and contributors
-   Includes reSIDfp, based on reSID by Dag Lem.
+   Includes reSIDfp, based on reSID by Dag Lem, and an FM chip based on
+   Nuked OPL2 Lite by Nuke.YKT (GNU Lesser General Public License v2.1 or later).
    GNU General Public License v2.0 or later
 
 

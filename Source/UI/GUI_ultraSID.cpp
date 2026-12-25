@@ -51,7 +51,12 @@ GUI_ultraSID::GUI_ultraSID ()
 			resetInstallScreens ();
 	};
 
-	hvscInstaller.onInstallFinished = [ this ]	{	setHVSCRoot ();	};
+	// The user's lists follow the tunes the new release moved
+	hvscInstaller.onInstallFinished = [ this ]
+	{
+		setHVSCRoot ();
+		setUserRoot ();
+	};
 
 	hvscInstaller.onCanceling = [ this ] ( const bool full )
 	{
@@ -660,6 +665,7 @@ void GUI_ultraSID::setHVSCRoot ()
 
 	// All HVSC reads go through the facade, folder or zip mode off this root
 	hvscsource::setRoot ( roots.hvsc );
+	db::resetTuneMoves ();
 	tunepatches::load ( datasource::loadText ( "Databases/tune-patches.txt" ) );
 
 	hvscInstaller.setRoot ( roots.hvsc );

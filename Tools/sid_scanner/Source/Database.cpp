@@ -81,7 +81,7 @@ bool Database::loadLengths ()
 
 	loadEntries ( hvscsource::loadText ( "DOCUMENTS/Songlengths.md5" ), false );
 
-	// Tunes the HVSC doesn't include yet (the Exotic-tunes mirror)
+	// Tunes the HVSC doesn't include yet (the Extra-tunes mirror)
 	loadEntries ( dataRoot ().getChildFile ( "Databases/Songlengths-addendum.md5" ).loadFileAsString (), true );
 
 	// Lengths corrected along with a rip's bytes replace the HVSC's entry

@@ -203,6 +203,7 @@ $HVSC$/MUSICIANS/K/Klax/4th_Level_of_Evil.sid
 $HVSC$/MUSICIANS/K/Kulor/Electric_Starbounce.sid
 $HVSC$/MUSICIANS/K/Kulor/StillPlayingMario_nsf.sid
 $HVSC$/MUSICIANS/L/Laurikka/Neupolar.sid
+$HVSC$/MUSICIANS/L/Leaf/Push_Through.sid
 $HVSC$/MUSICIANS/L/Leaf/Unbeleafable.sid
 $HVSC$/MUSICIANS/L/Leitch_Barry/Mindsmear.sid
 $HVSC$/MUSICIANS/L/Lft/A_Chipful_of_Love_for_You.sid
@@ -356,7 +357,6 @@ $HVSC$/MUSICIANS/S/Stinsen/Hexputs.sid
 $HVSC$/MUSICIANS/S/Stinsen/Jazz_i_Jacuzzin.sid
 $HVSC$/MUSICIANS/S/Stinsen/Lethargic.sid
 $HVSC$/MUSICIANS/S/Stinsen/Premonition.sid
-$HVSC$/MUSICIANS/S/Stinsen/Push_Through.sid
 $HVSC$/MUSICIANS/S/Stinsen/Scarabaeus.sid
 $HVSC$/MUSICIANS/S/Stinsen/Second_Moon_Danger_Zone.sid
 $HVSC$/MUSICIANS/S/Stinsen/Semestertechno.sid

@@ -6,6 +6,8 @@
 
 #include "ultra-shared/Helpers/FileUtils.h"
 
+#include "Database/Database.h"
+
 //-----------------------------------------------------------------------------
 
 class Likes final
@@ -88,6 +90,8 @@ private:
 		auto	lines = juce::StringArray ();
 		likeFile.readLines ( lines );
 
+		auto	hasMovedTunes = false;
+
 		for ( const auto& line : lines )
 		{
 			// Tune names may contain commas, so the subtune follows the last one
@@ -95,8 +99,19 @@ private:
 			if ( comma < 0 )
 				continue;
 
-			likes[ line.substring ( 0, comma ).toStdString () ].emplace_back ( line.substring ( comma + 1 ).getIntValue () );
+			const auto	savedKey = line.substring ( 0, comma ).toStdString ();
+			const auto	key = db::currentTuneKey ( savedKey );
+			hasMovedTunes |= key != savedKey;
+
+			auto&		subTunes = likes[ key ];
+			const auto	subTune = line.substring ( comma + 1 ).getIntValue ();
+
+			if ( ! std::ranges::contains ( subTunes, subTune ) )
+				subTunes.emplace_back ( subTune );
 		}
+
+		if ( hasMovedTunes )
+			save ();
 	}
 
 	void save ()
