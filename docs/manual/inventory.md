@@ -130,6 +130,7 @@ Tag column: **X** = concept page (the why), **R** = reference row (one line in a
 
 | Tag | Item |
 |---|---|
+| R | Heart behind the title: like or unlike the playing subtune |
 | R | Shuffle only enabled when playing from a playlist |
 | R | Repeat: off, all, one; a single tune counts as a playlist of one |
 | R | Seek bar clamped to rendered-ahead position |

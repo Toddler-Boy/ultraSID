@@ -211,6 +211,7 @@ void GUI_ultraSID::registerSettingsActions ()
 	router.on<msg::LikeChanged> ( [ this ]
 	{
 		mainScreen.sidebarRight.likeChanged ();
+		updateFooterLike ();
 
 		// The hearts in every visible list
 		mainScreen.pages.repaint ();

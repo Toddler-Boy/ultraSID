@@ -53,6 +53,8 @@ footer:
   quality_tip:  Audio quality settings
   eq_tip:       Equalizer
   thumbnail_tip: Show the CRT screen
+  like_tip:     Like
+  unlike_tip:   Unlike
 
   play_tip:               Play
   pause_tip:              Pause

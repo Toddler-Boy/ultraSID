@@ -186,6 +186,7 @@ private:
 	void showPlaylist ( const std::string& name );
 	void jumpToPlayingTune ();
 	void toggleLikePlaying ();
+	void updateFooterLike ();
 	void updateTransportButtons ();
 	[[ nodiscard ]] bool isOnboardingOrUpdating () const { return onboardingScreen.isVisible () || updateHVSCScreen.isVisible (); }
 	void loadTheme ();

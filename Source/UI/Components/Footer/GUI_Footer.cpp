@@ -36,6 +36,8 @@ void GUI_Footer::resized ()
 	UI::setLayout ( layout, {	"UI/layouts/constants.json",
 								"UI/layouts/footer.json",
 							} );
+
+	info.placeLike ();
 }
 //-----------------------------------------------------------------------------
 

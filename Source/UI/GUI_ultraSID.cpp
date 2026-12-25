@@ -771,6 +771,7 @@ void GUI_ultraSID::setUserRoot ()
 	applyPreferences ();
 
 	likes->setRoot ( roots.user );
+	updateFooterLike ();
 
 	userDatabase->scanUserTunes ();
 

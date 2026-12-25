@@ -94,6 +94,7 @@ public:
 	// Tune info
 	//
 	void showTuneInfo ( const SidTuneInfoEZ& tuneInfo )	{	info.setStrings ( tuneInfo );	}
+	void setLiked ( const bool liked )					{	info.setLiked ( liked );	}
 	void setThumbnail ( gin::MipMap& mipmap )			{	info.thumbnail.setMipMap ( mipmap );	}
 
 private:

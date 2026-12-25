@@ -64,6 +64,7 @@ bool GUI_ultraSID::initSong ( unsigned int songNum, const bool subTuneOnly )
 	const auto	ready = player.init ( songNum, database->getSongFilterUsed ( lastFilename, songNum ) );
 
 	lastSong = player.getCurrentSong ();
+	updateFooterLike ();
 
 	//
 	// Get basic information about tune
@@ -347,6 +348,12 @@ void GUI_ultraSID::toggleLikePlaying ()
 	likes->toggle ( lastFilename, int ( lastSong ) );
 
 	msg::LikeChanged { juce::String ( lastFilename ), int ( lastSong ) }.send ();
+}
+//-----------------------------------------------------------------------------
+
+void GUI_ultraSID::updateFooterLike ()
+{
+	mainScreen.footer.setLiked ( ! lastFilename.empty () && likes->isLiked ( lastFilename, int ( lastSong ) ) );
 }
 //-----------------------------------------------------------------------------
 

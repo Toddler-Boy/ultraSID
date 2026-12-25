@@ -44,7 +44,7 @@ On macOS, Cmd stands in for Ctrl and Option for Alt.
 |---|---|
 | Double-click a row | Play it |
 | Click a column header | Sort; a third click restores the original order |
-| Click the heart | Like or unlike |
+| Click the heart, in a row or behind the title in the footer | Like or unlike |
 | Right-click a row | Add to playlist, go to folder, export, and more |
 | Drag rows | Onto a playlist, or within one to reorder |
 | Click the playlist title | Rename it |

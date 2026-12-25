@@ -10,7 +10,8 @@
 				{ "id": "thumbnail", "x": 0, "cy": "parH2", "w": "(thumbSize * 15) / 10", "h": "thumbSize" },
 				{ "id": "title", "x": "prevR + 16", "y": "prevY + 2", "r": "parR", "h": 19 },
 				{ "id": "author", "yd": 0 },
-				{ "id": "released", "yd": 0 }
+				{ "id": "released", "yd": 0 },
+				{ "id": "like", "x": "getX('title')", "y": "getY('title') - 1", "w": 21, "h": 21, "properties": { "focusRadius": 1000 } }
 			]
 		},
 		{ "id": "transport", "cx": "parW2", "y": 4, "w": "third - 32", "b": "parH - 4",

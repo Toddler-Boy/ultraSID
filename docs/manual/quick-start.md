@@ -30,7 +30,7 @@ The right sidebar shows the STIL notes for the tune, the other subtunes in the f
 
 Click the + next to "My Playlists" in the sidebar, or press Ctrl+N. Drag tunes from the search results onto it, or right-click any tune and choose "Add to playlist". Drag rows to reorder, click the title to rename, and drop an image on the page for a cover.
 
-Click the heart on any row to like it. Alt+Shift+S shows everything you have liked.
+Click the heart on any row to like it, or the one behind the title in the footer for the playing tune. Alt+Shift+S shows everything you have liked.
 
 ## 6. Keys
 
