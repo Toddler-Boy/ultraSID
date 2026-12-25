@@ -42,6 +42,7 @@ tune,mode,comment,chip
 /MUSICIANS/M/Matt/Ghostbusters.sid,none,"Master Composer, Lope pulse sweep on all voices"
 /MUSICIANS/M/Matt/Marche_Militaire.sid,none,"Master Composer, Lope pulse sweep on all voices"
 /MUSICIANS/M/Matt/Tenko.sid,none,"Master Composer, Lope pulse sweep on all voices"
+/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM.sid,sync3,"sings ""huhh"""
 /MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM.sid,fm,plays samples through the FM chip
 /MUSICIANS/M/Mixer/Jungle.sid,output2x,
 /MUSICIANS/M/Mixer/Soundcheck.sid,freq3,

@@ -1163,7 +1163,7 @@
 /DEMOS/M-R/Parallaxative=-26.0/-35.1
 /DEMOS/M-R/Paranoja_part_2=-19.2/-31.4
 /DEMOS/M-R/Pari_e_Dispari=-15.6/-25.8
-/DEMOS/M-R/Parodius_NES_FM_2SID=-19.7/-29.0 -19.2/-25.6 -18.9/-28.1 -19.1/-27.8 -19.1/-27.9 -18.8/-27.6 -19.2/-27.7 -19.0/-26.9 -19.4/-27.5 -19.4/-28.3 -19.5/-28.9 -19.1/-28.0 -19.2/-28.0 -19.0/-28.3 -19.4/-28.8 -19.2/-28.5 -18.7/-29.6 -19.3/-28.0 -19.1/-27.6 -21.5/-29.2 -20.3/-26.4 -18.3/-26.7
+/DEMOS/M-R/Parodius_NES_FM_2SID=-19.2/-27.9 -18.9/-25.2 -18.4/-27.0 -18.5/-26.7 -18.5/-26.7 -18.2/-26.6 -18.6/-26.8 -18.4/-26.1 -18.8/-26.7 -18.8/-27.2 -19.0/-28.2 -18.5/-26.9 -18.6/-26.9 -18.3/-27.0 -18.8/-27.6 -18.5/-27.4 -18.2/-28.5 -18.8/-26.9 -18.7/-26.7 -20.8/-28.1 -19.5/-25.5 -17.9/-26.1
 /DEMOS/M-R/Parsecs_Away_from_Home_2SID=-35.3/-43.1
 /DEMOS/M-R/Party_Songs=-13.3/-23.6 -22.8/-33.2 -17.3/-26.1 -24.7/-33.4 -16.3/-25.5 -15.7/-26.1 -20.7/-30.7 -16.9/-27.4 -19.2/-34.9 -14.1/-23.1 -16.8/-27.1 -24.2/-39.0 -17.8/-26.7 -25.3/-34.7 -21.1/-30.0 -19.5/-34.4 -16.5/-27.5 -23.3/-37.9 -22.0/-36.3 -16.5/-26.9
 /DEMOS/M-R/Patman-Isqatsi=-20.0/-29.2
@@ -4855,13 +4855,13 @@
 /MUSICIANS/0-9/4-Mat/Complete=-18.3/-25.9
 /MUSICIANS/0-9/4-Mat/Cosine_Theme=-16.4/-24.8
 /MUSICIANS/0-9/4-Mat/Cyberwing-Loader=-17.8/-26.1
-/MUSICIANS/0-9/4-Mat/Decline_FM=-18.2/-27.3
+/MUSICIANS/0-9/4-Mat/Decline_FM=-19.1/-28.5
 /MUSICIANS/0-9/4-Mat/Elf_Caper=-18.9/-27.9 -18.9/-28.1
 /MUSICIANS/0-9/4-Mat/Empty_512_bytes=-20.2/-28.7
-/MUSICIANS/0-9/4-Mat/Endless_FM=-20.5/-28.0
-/MUSICIANS/0-9/4-Mat/FMSid_1_3_FM=-12.6/-20.2
-/MUSICIANS/0-9/4-Mat/FMSid_FM=-13.8/-21.7
-/MUSICIANS/0-9/4-Mat/FMX_Demo_FM=-16.0/-25.5
+/MUSICIANS/0-9/4-Mat/Endless_FM=-21.5/-29.3
+/MUSICIANS/0-9/4-Mat/FMSid_1_3_FM=-13.7/-21.3
+/MUSICIANS/0-9/4-Mat/FMSid_FM=-15.2/-23.2
+/MUSICIANS/0-9/4-Mat/FMX_Demo_FM=-16.6/-26.1
 /MUSICIANS/0-9/4-Mat/Femtotro_2=-20.5/-30.8
 /MUSICIANS/0-9/4-Mat/Filter=-17.0/-24.9
 /MUSICIANS/0-9/4-Mat/Final_Boss=-21.4/-30.0
@@ -26660,7 +26660,7 @@
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_1_3SID=-17.3/-28.5
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_2=-19.9/-30.6
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_3=-19.5/-31.0
-/MUSICIANS/H/Hermit/4SID_Example-Tune_4SID=-16.9/-29.8
+/MUSICIANS/H/Hermit/4SID_Example-Tune_4SID=-18.6/-31.1
 /MUSICIANS/H/Hermit/4_Emelet=-20.4/-34.3
 /MUSICIANS/H/Hermit/A_Nevem_Villany_Leo=-17.7/-25.6
 /MUSICIANS/H/Hermit/Acting_Up=-19.2/-26.9
@@ -37073,7 +37073,7 @@
 /MUSICIANS/M/Mibri/Brandy_and_Coke=-19.8/-29.0
 /MUSICIANS/M/Mibri/Brigade_Akin_Eco=-18.5/-28.2
 /MUSICIANS/M/Mibri/Brothers_in_Oscillators=-15.2/-24.2
-/MUSICIANS/M/Mibri/Burn_Now_Like_the_Sun_FM=-17.8/-27.7
+/MUSICIANS/M/Mibri/Burn_Now_Like_the_Sun_FM=-18.7/-28.5
 /MUSICIANS/M/Mibri/Burning=-14.8/-24.0
 /MUSICIANS/M/Mibri/Capitulation=-15.8/-25.9
 /MUSICIANS/M/Mibri/Catastrophe=-16.0/-22.1
@@ -37097,7 +37097,7 @@
 /MUSICIANS/M/Mibri/Ebisu=-18.4/-28.3
 /MUSICIANS/M/Mibri/Elegy=-17.8/-29.1
 /MUSICIANS/M/Mibri/Eleventh_Heaven=-22.4/-31.3
-/MUSICIANS/M/Mibri/Embukyaku_FM=-14.7/-26.2
+/MUSICIANS/M/Mibri/Embukyaku_FM=-15.8/-27.4
 /MUSICIANS/M/Mibri/En_Otra_Vida=-19.6/-29.1
 /MUSICIANS/M/Mibri/Eroismo=-19.4/-29.6
 /MUSICIANS/M/Mibri/Failures_of_Infinity=-19.5/-27.1
@@ -37133,7 +37133,7 @@
 /MUSICIANS/M/Mibri/MOSH_Technology=-17.0/-26.6
 /MUSICIANS/M/Mibri/Melting_Bridges=-18.8/-29.4
 /MUSICIANS/M/Mibri/Merry_Xlantis=-22.0/-35.7
-/MUSICIANS/M/Mibri/Midnight_Kisses_FM=-16.9/-26.8
+/MUSICIANS/M/Mibri/Midnight_Kisses_FM=-17.9/-27.4
 /MUSICIANS/M/Mibri/Mintaka=-21.4/-30.2
 /MUSICIANS/M/Mibri/Morning_Fog_Lifting=-13.9/-24.6
 /MUSICIANS/M/Mibri/Moving_On=-17.9/-25.0
@@ -37145,7 +37145,7 @@
 /MUSICIANS/M/Mibri/Onef1ler=-19.4/-28.2
 /MUSICIANS/M/Mibri/Out_for_Blood=-19.6/-29.6
 /MUSICIANS/M/Mibri/Pachinko_Wizard=-16.1/-26.1
-/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM=-15.5/-26.2
+/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM=-16.1/-27.4
 /MUSICIANS/M/Mibri/Playa_de_los_Gatos=-23.6/-32.1
 /MUSICIANS/M/Mibri/Positron_Cannon=-18.4/-28.1
 /MUSICIANS/M/Mibri/Psychic_Carpet_Bombing=-15.0/-26.5
@@ -37156,7 +37156,7 @@
 /MUSICIANS/M/Mibri/Ramiel=-19.2/-28.2
 /MUSICIANS/M/Mibri/Riding_It_Out=-16.3/-24.2
 /MUSICIANS/M/Mibri/Riot_House=-16.7/-27.6
-/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM=-23.6/-34.2
+/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM=-24.7/-34.9
 /MUSICIANS/M/Mibri/Saint_Goose=-18.3/-24.3
 /MUSICIANS/M/Mibri/Saiph=-19.0/-28.5
 /MUSICIANS/M/Mibri/Salvaged_Intro=-16.2/-22.6

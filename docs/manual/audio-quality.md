@@ -26,7 +26,7 @@ The EQ button next to it opens a three-band equalizer: low shelf at 200 Hz, a mi
 
 A SID chip is mono. Multi-chip tunes can be spread across the stereo field, but not all of them should be: some were written with the chips as one instrument, and pulling them apart wrecks the mix.
 
-ultraSID ships a curated list of multi-chip tunes with a stereo width that suits each one. Tunes on the list get their width. Multi-chip tunes not on the list stay mono, unless the tune itself declares where its chips sit. The "Stereo placement" setting under Audio Enhancements turns the curated widths off, which folds everything to mono.
+ultraSID ships a curated list of multi-chip tunes with a stereo width that suits each one. Tunes on the list get their width. Multi-chip tunes not on the list stay mono. The "Stereo placement" setting under Audio Enhancements turns the curated widths off, which folds everything to mono.
 
 ## What ultraSID deliberately does not do
 

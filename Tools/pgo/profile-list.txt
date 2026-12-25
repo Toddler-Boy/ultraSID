@@ -5,6 +5,7 @@
 default:skip
 source:*libSidplayEZ*src*c64*
 source:*libSidplayEZ*src*residfp*
+source:*libSidplayEZ*src*fm*
 source:*libSidplayEZ*src*mixer.*
 source:*libSidplayEZ*src*Event*
 source:*libSidplayEZ*src*sidemu.h

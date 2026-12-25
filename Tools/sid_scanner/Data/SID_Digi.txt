@@ -37001,7 +37001,7 @@
 /MUSICIANS/M/Mibri/Onef1ler=0
 /MUSICIANS/M/Mibri/Out_for_Blood=0
 /MUSICIANS/M/Mibri/Pachinko_Wizard=0
-/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM=0
+/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM=1
 /MUSICIANS/M/Mibri/Playa_de_los_Gatos=1
 /MUSICIANS/M/Mibri/Positron_Cannon=0
 /MUSICIANS/M/Mibri/Psychic_Carpet_Bombing=0

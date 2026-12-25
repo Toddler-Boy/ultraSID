@@ -218,6 +218,9 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 			text += model + ",";
 		text += "|" + info.clock + "|" + std::to_string ( info.stereoWidth ) + "|" + info.md5 + "|" + std::to_string ( renderLengthMs );
 
+		if ( info.fmAdjust != 0.0f )
+			text += "|fm " + std::to_string ( info.fmAdjust );
+
 		fingerprint = settingsHash16 ( text );
 	}
 

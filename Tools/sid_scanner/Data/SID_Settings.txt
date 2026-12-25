@@ -1158,7 +1158,7 @@
 /DEMOS/M-R/Parallaxative=ec42fc327fdb2e30
 /DEMOS/M-R/Paranoja_part_2=5d548b42c02328c8
 /DEMOS/M-R/Pari_e_Dispari=7e1b087dfdd445f0
-/DEMOS/M-R/Parodius_NES_FM_2SID=3710f63c4cc77310 2e15ce3c4799f746 3338dbdad57ed3b4 caaf4803c55c1ce9 caaf4803c55c1ce9 3338dbdad57ed3b4 ecbb7fd250906e99 fc31d7fbf68f0093 93c47e0123a00aa7 12d94cefc1477dd3 caaf4803c55c1ce9 49c85bc967ecba79 8d2fac365cc1da74 b2e5640d47bd7151 ab6d70ea1e7f7392 6f13fbe383fbced0 550c551b758cc7cd 2348342476b2e552 ab451cf1e0e55ff8 d3d3f41b94da0d78 b45b37f1e6298d63 4a5b9c1312411568
+/DEMOS/M-R/Parodius_NES_FM_2SID=78fa2efd1f35afa3 81bedafd2434c949 681383e93ac1c12d 78d03c50aae8f2fc 78d03c50aae8f2fc 681383e93ac1c12d 8268f39f4ab5b1b0 d92723dac3282af2 302575ac9072138a 463a469d36dca092 78d03c50aae8f2fc e0984fa80c8d2540 3561483f6ba1ca35 93443c1c0da98c74 68bfdac969efe76f e7aafbe065a6b811 99b5cf3686b928f8 2037502ff9922a93 266f377f886ab4ab 132760dbd52e411b 1f0bfc7f8497e560 82b57bcb6a859961
 /DEMOS/M-R/Parsecs_Away_from_Home_2SID=8400781f762e3c72
 /DEMOS/M-R/Party_Songs=e8862eaa22b033af 16dc9f83c47ba964 b374408631c36a9c e129fdaa1ee39410 bf8c01d90022e623 461d9f8f1178892b b374408631c36a9c 3c0e8d925f55f316 cfe00922e5a8ca33 515191aa5e4922a0 03d476fd9bbd7966 39211a80b354bb1c fdd24b89bc7608fd da9890d90fc2484e 74c093af38e7b76f 73b0ddd19c7594e3 64bc1961dd2f1220 01b2099d4d8630fa 0ebdd10a85bfba86 b12dfcbe302719b8
 /DEMOS/M-R/Patman-Isqatsi=455f1f28a2e757bb
@@ -4831,13 +4831,13 @@
 /MUSICIANS/0-9/4-Mat/Complete=5e24264f22f3c117
 /MUSICIANS/0-9/4-Mat/Cosine_Theme=4b3e0015f0008517
 /MUSICIANS/0-9/4-Mat/Cyberwing-Loader=6b3662c8153b0619
-/MUSICIANS/0-9/4-Mat/Decline_FM=e54e49279730c709
+/MUSICIANS/0-9/4-Mat/Decline_FM=91d9fe6dab66a3fd
 /MUSICIANS/0-9/4-Mat/Elf_Caper=793ee5109f54e3c8 6a879092eebc5e64
 /MUSICIANS/0-9/4-Mat/Empty_512_bytes=c4c470aee8231724
-/MUSICIANS/0-9/4-Mat/Endless_FM=dd05a3cdd5d44b70
-/MUSICIANS/0-9/4-Mat/FMSid_1_3_FM=3c80a84bd5ee5c4c
-/MUSICIANS/0-9/4-Mat/FMSid_FM=701a31d25cc11a18
-/MUSICIANS/0-9/4-Mat/FMX_Demo_FM=32c2f0c52a65f9af
+/MUSICIANS/0-9/4-Mat/Endless_FM=659d62ad967f9982
+/MUSICIANS/0-9/4-Mat/FMSid_1_3_FM=29cb7c72605f572e
+/MUSICIANS/0-9/4-Mat/FMSid_FM=96b2c09eb963815a
+/MUSICIANS/0-9/4-Mat/FMX_Demo_FM=bbed175d5bd8df5b
 /MUSICIANS/0-9/4-Mat/Femtotro_2=9f976dc75ff4ad23
 /MUSICIANS/0-9/4-Mat/Filter=50d96a6b94379ff1
 /MUSICIANS/0-9/4-Mat/Final_Boss=db0febd6ceb820ea
@@ -26577,7 +26577,7 @@
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_1_3SID=ce854e7e34761333
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_2=94593a82256bdb3a
 /MUSICIANS/H/Hermit/3SID_Tracker_Demo_3=321e21a14e02fac2
-/MUSICIANS/H/Hermit/4SID_Example-Tune_4SID=ca4609850e9a145c
+/MUSICIANS/H/Hermit/4SID_Example-Tune_4SID=645027330626ac4a
 /MUSICIANS/H/Hermit/4_Emelet=06d2a7100e4079ed
 /MUSICIANS/H/Hermit/A_Nevem_Villany_Leo=15f160f8021df6e9
 /MUSICIANS/H/Hermit/Acting_Up=ef3ad4357beda169
@@ -32600,7 +32600,7 @@
 /MUSICIANS/L/Lft/Euclid_Was_Here=493715aa6f91663c
 /MUSICIANS/L/Lft/Fargo=d1e072d980cff566
 /MUSICIANS/L/Lft/Fjaellevator_Music=ed2e81593c6e44a9
-/MUSICIANS/L/Lft/Foerklaedd_Gud_7SID=093509c2e64129a6
+/MUSICIANS/L/Lft/Foerklaedd_Gud_7SID=339c16a2dac60dcd
 /MUSICIANS/L/Lft/Foerklaedd_Gud_alpha=3e3bdc69a4570183
 /MUSICIANS/L/Lft/Foerklaedd_Gud_beta=a9b2deef0b4e2fbd
 /MUSICIANS/L/Lft/Foerklaedd_Gud_delta=7553b40474b653af
@@ -36929,7 +36929,7 @@
 /MUSICIANS/M/Mibri/Brandy_and_Coke=16aa722f5b01be1e
 /MUSICIANS/M/Mibri/Brigade_Akin_Eco=83a2230ea8d33f04
 /MUSICIANS/M/Mibri/Brothers_in_Oscillators=1d2a2016e9f01309
-/MUSICIANS/M/Mibri/Burn_Now_Like_the_Sun_FM=382236d82eb08826
+/MUSICIANS/M/Mibri/Burn_Now_Like_the_Sun_FM=2e79dca3f8a61e78
 /MUSICIANS/M/Mibri/Burning=2ccab85ccca2305b
 /MUSICIANS/M/Mibri/Capitulation=7a02717c50b58939
 /MUSICIANS/M/Mibri/Catastrophe=a650539870fb0569
@@ -36953,7 +36953,7 @@
 /MUSICIANS/M/Mibri/Ebisu=729bbef75927077c
 /MUSICIANS/M/Mibri/Elegy=b38d68cf5081b792
 /MUSICIANS/M/Mibri/Eleventh_Heaven=9826411d25bd57f3
-/MUSICIANS/M/Mibri/Embukyaku_FM=b143e18b1b80db72
+/MUSICIANS/M/Mibri/Embukyaku_FM=932574272c7e13f4
 /MUSICIANS/M/Mibri/En_Otra_Vida=a32cba5a865cc5cd
 /MUSICIANS/M/Mibri/Eroismo=d03f30f0491318dc
 /MUSICIANS/M/Mibri/Failures_of_Infinity=a4c838d77f850cdc
@@ -36989,7 +36989,7 @@
 /MUSICIANS/M/Mibri/MOSH_Technology=902bb139c3d86c60
 /MUSICIANS/M/Mibri/Melting_Bridges=ee96028f69bbb00a
 /MUSICIANS/M/Mibri/Merry_Xlantis=b51621c10fc99675
-/MUSICIANS/M/Mibri/Midnight_Kisses_FM=d111e8132df8977b
+/MUSICIANS/M/Mibri/Midnight_Kisses_FM=4ceea6bd5fa7d787
 /MUSICIANS/M/Mibri/Mintaka=3f2c8f65a4cb7546
 /MUSICIANS/M/Mibri/Morning_Fog_Lifting=54016bc116be2c62
 /MUSICIANS/M/Mibri/Moving_On=0dd2735424a128ad
@@ -37001,7 +37001,7 @@
 /MUSICIANS/M/Mibri/Onef1ler=6a636fded0eb732a
 /MUSICIANS/M/Mibri/Out_for_Blood=c7866c56665365fb
 /MUSICIANS/M/Mibri/Pachinko_Wizard=a989e6a403156701
-/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM=20d1c8fd0929dcc6
+/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM=cc4678bec3cc5c18
 /MUSICIANS/M/Mibri/Playa_de_los_Gatos=67857de2c92ce30a
 /MUSICIANS/M/Mibri/Positron_Cannon=79bd58ef115f069d
 /MUSICIANS/M/Mibri/Psychic_Carpet_Bombing=5dae75be0888a131
@@ -37012,7 +37012,7 @@
 /MUSICIANS/M/Mibri/Ramiel=34333a3bb7c6cf6d
 /MUSICIANS/M/Mibri/Riding_It_Out=f9bdd051d2e901ee
 /MUSICIANS/M/Mibri/Riot_House=866b71049a74c419
-/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM=5baab68604589b84
+/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM=f1cbc9d87f891d56
 /MUSICIANS/M/Mibri/Saint_Goose=ef6f03f11ae046b4
 /MUSICIANS/M/Mibri/Saiph=751513a9802f48cb
 /MUSICIANS/M/Mibri/Salvaged_Intro=cec283764b4d96fc

@@ -1,5 +1,6 @@
-tune,width,bass
+tune,width,bass,fm
 /DEMOS/M-R/Outerversal_2SID.sid,40,
+/DEMOS/M-R/Parodius_NES_FM_2SID.sid,0,,
 /MUSICIANS/A/A-Man/Phat_Frog_2SID.sid,80,
 /MUSICIANS/B/Booker/Icu_2SID.sid,,-6.0
 /MUSICIANS/B/Booker/Stereo_Pendejo_2SID.sid,40,
@@ -121,6 +122,10 @@ tune,width,bass
 /MUSICIANS/R/Rayden/A-D_Twice_4SID.sid,0,
 /MUSICIANS/V/Vincenzo/Quad_Core_4SID.sid,0,
 /MUSICIANS/L/Lft/Foerklaedd_Gud_7SID.sid,20,
+/MUSICIANS/L/LMan/Tuneful_Eight_8SID.sid,100,
 ,,
 /MUSICIANS/T/Toggle/Anticipation.sid,,+6.0
 /MUSICIANS/T/Toggle/Kicks_Like_a_M_U_L_E.sid,,-5.0
+,,
+/MUSICIANS/0-9/4-Mat/*_FM.sid,,,-2.0
+/MUSICIANS/M/Mibri/*_FM.sid,,,-2.0
