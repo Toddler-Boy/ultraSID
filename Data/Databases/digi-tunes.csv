@@ -42,6 +42,7 @@ tune,mode,comment,chip
 /MUSICIANS/M/Matt/Ghostbusters.sid,none,"Master Composer, Lope pulse sweep on all voices"
 /MUSICIANS/M/Matt/Marche_Militaire.sid,none,"Master Composer, Lope pulse sweep on all voices"
 /MUSICIANS/M/Matt/Tenko.sid,none,"Master Composer, Lope pulse sweep on all voices"
+/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM.sid,fm,plays samples through the FM chip
 /MUSICIANS/M/Mixer/Jungle.sid,output2x,
 /MUSICIANS/M/Mixer/Soundcheck.sid,freq3,
 /MUSICIANS/M/Mixer/Synthesis.sid,freq3,
@@ -49,6 +50,8 @@ tune,mode,comment,chip
 /MUSICIANS/M/Mixer/Vicious_SID_2-15638Hz.sid,freq1,
 /MUSICIANS/M/Mixer/Vicious_SID_2-Carmina_Burana.sid,carmina,
 /MUSICIANS/M/Morton_Adam/Synthmeld.sid,freq1,
+/MUSICIANS/M/Mr_Mouse/Greatness_is_a_Vision_FM.sid,fm,plays samples through the FM chip
+/MUSICIANS/M/Mr_Mouse/What_Lovely_Feathers_You_Got_FM.sid,fm,plays samples through the FM chip
 /MUSICIANS/N/Norman_Paul/Trivia_Monster.sid,none,"fast modulation, 1984"
 /MUSICIANS/P/Polynomy/Empty_Promises.sid,freq3,
 /MUSICIANS/R/Red_Kimmel_Jeroen/All_Risks.sid,covox,speech in subtune 4

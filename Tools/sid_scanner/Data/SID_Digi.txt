@@ -37012,7 +37012,7 @@
 /MUSICIANS/M/Mibri/Ramiel=0
 /MUSICIANS/M/Mibri/Riding_It_Out=0
 /MUSICIANS/M/Mibri/Riot_House=0
-/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM=0
+/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM=1
 /MUSICIANS/M/Mibri/Saint_Goose=0
 /MUSICIANS/M/Mibri/Saiph=0
 /MUSICIANS/M/Mibri/Salvaged_Intro=0
@@ -38418,7 +38418,7 @@
 /MUSICIANS/M/Mr_Mouse/Ferdie_C=0
 /MUSICIANS/M/Mr_Mouse/Freakey=0
 /MUSICIANS/M/Mr_Mouse/Go_Go_Go=0
-/MUSICIANS/M/Mr_Mouse/Greatness_is_a_Vision_FM=0
+/MUSICIANS/M/Mr_Mouse/Greatness_is_a_Vision_FM=1
 /MUSICIANS/M/Mr_Mouse/Hatched=0
 /MUSICIANS/M/Mr_Mouse/Illusie=0
 /MUSICIANS/M/Mr_Mouse/Implode=0
@@ -38481,7 +38481,7 @@
 /MUSICIANS/M/Mr_Mouse/Vampire_Killer_OST_Intro=0
 /MUSICIANS/M/Mr_Mouse/Wait_for_It=0
 /MUSICIANS/M/Mr_Mouse/We_Raw_Music=0
-/MUSICIANS/M/Mr_Mouse/What_Lovely_Feathers_You_Got_FM=0
+/MUSICIANS/M/Mr_Mouse/What_Lovely_Feathers_You_Got_FM=1
 /MUSICIANS/M/Mr_Mouse/Wind_of_Change=0
 /MUSICIANS/M/Mr_Mouse/Yuntarc=0
 /MUSICIANS/M/Mr_Mouse/Zak_A=0
