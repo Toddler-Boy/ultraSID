@@ -31,7 +31,7 @@ public:
 	int search ( const juce::String& str );
 	int updateSearch ();
 
-	// Untoggle the tag and like filter buttons
+	// Untoggle the tag, like and local filter buttons
 	void clearFilters ();
 
 	// Empty search with only the like filter on: the liked tunes
@@ -46,6 +46,7 @@ private:
 	std::vector<GUI_TagButton*>	tagComps;
 
 	GUI_TagButton	liked { "search/tag/liked", UI::colors::tagLiked };
+	GUI_TagButton	local { "search/tag/local", UI::colors::tagLocal };
 	GUI_Label		info { "", UI::fonts::search_info };
 
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_Search )

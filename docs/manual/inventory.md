@@ -88,7 +88,7 @@ Tag column: **X** = concept page (the why), **R** = reference row (one line in a
 | R | Words are ANDed; "quoted phrase" |
 | R | Prefixes name: author: path: publisher: year: |
 | R | Years: 1987, 198?, 1985-1989, -1990, 1990- |
-| R | Filter results: Pioneers, Winners, Gems, Liked (and what each means) |
+| R | Filter results: Pioneers, Winners, Gems, Liked, Local (and what each means) |
 | R | Column sort, third click clears |
 | R | Go to folder from right-click |
 

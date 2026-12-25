@@ -176,6 +176,9 @@ search:
     liked:      Liked
     liked_tip:  Tunes you've liked.
 
+    local:      Local
+    local_tip:  Your own tunes, from the Tunes folder.
+
   no_exact_like_tip: |
     You liked a different tune in this file, not the one that plays by default.
     Click to like the default tune too.

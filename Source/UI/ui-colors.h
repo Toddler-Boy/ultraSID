@@ -14,6 +14,7 @@
 	X(tagPioneers,			"tags/pioneers",			juce::Colour ( 0xff'a97dff )) \
 	X(tagGems,				"tags/gems",				juce::Colour ( 0xff'77b9e8 )) \
 	X(tagWinners,			"tags/winners",				juce::Colour ( 0xff'ffd432 )) \
+	X(tagLocal,				"tags/local",				juce::Colour ( 0xff'7bd389 )) \
 	X(stilToggleTunesOnly,	"stil/toggle-tunes-only",	juce::Colour ( 0xff'00b3ff )) \
 	X(stilToggleSTIL,		"stil/toggle-stil",			juce::Colour ( 0xff'00ff95 )) \
 	X(stilToggleViz,		"stil/toggle-viz",			juce::Colour ( 0xff'b388ff )) \

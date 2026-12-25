@@ -25,6 +25,7 @@ public:
 		bool	mustBePioneer;
 		bool	mustBeWinner;
 		bool	mustBeGem;
+		bool	mustBeLocal;
 	};
 
 	int search ( const juce::String& str, const searchOptions options );
@@ -40,6 +41,7 @@ public:
 		bool	pioneer;
 		bool	winner;
 		bool	gem;
+		bool	local;
 	};
 
 	[[ nodiscard ]] filterAvailability getFilterAvailability () const;

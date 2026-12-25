@@ -30,6 +30,7 @@ GUI_Search::GUI_Search ( GUI_Pages& pages )
 	info.setName ( "info" );
 
 	addAndMakeVisible ( liked );
+	addAndMakeVisible ( local );
 
 	for ( const auto& tag : tags->getTagEntries () )
 	{
@@ -47,6 +48,11 @@ GUI_Search::GUI_Search ( GUI_Pages& pages )
 	liked.stateIcons = { "not-liked", "liked" };
 
 	liked.onClick = [ this ]
+	{
+		updateSearch ();
+	};
+
+	local.onClick = [ this ]
 	{
 		updateSearch ();
 	};
@@ -102,6 +108,7 @@ int GUI_Search::search ( const juce::String& str )
 void GUI_Search::clearFilters ()
 {
 	liked.setToggleState ( false, juce::dontSendNotification );
+	local.setToggleState ( false, juce::dontSendNotification );
 
 	for ( auto comp : tagComps )
 		comp->setToggleState ( false, juce::dontSendNotification );
@@ -127,7 +134,7 @@ int GUI_Search::updateSearch ()
 		return index < tagComps.size () && tagComps[ index ]->getToggleState ();
 	};
 
-	const auto	numResults = results.search ( searchText, { liked.getToggleState (), tagState ( 0 ), tagState ( 1 ), tagState ( 2 ) } );
+	const auto	numResults = results.search ( searchText, { liked.getToggleState (), tagState ( 0 ), tagState ( 1 ), tagState ( 2 ), local.getToggleState () } );
 
 	// A filter that's off and matches nothing would only lead to an empty
 	// list, so it disables; an active filter always stays usable
@@ -141,6 +148,7 @@ int GUI_Search::updateSearch ()
 		};
 
 		liked.setEnabled ( liked.getToggleState () || avail.liked );
+		local.setEnabled ( local.getToggleState () || avail.local );
 		enableTag ( 0, avail.pioneer );
 		enableTag ( 1, avail.winner );
 		enableTag ( 2, avail.gem );

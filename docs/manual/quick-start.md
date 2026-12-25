@@ -18,7 +18,7 @@ The first screen asks for the High Voltage SID Collection. If you have one, poin
 
 Start typing. The search box is where the cursor lands, and the collection narrows down with every letter: title, author, game, year. Double-click a result to play it, or press Enter.
 
-The four buttons above the results filter what you see: Pioneers, Winners, Gems and Liked. Hover them for what they mean.
+The five buttons above the results filter what you see: Pioneers, Winners, Gems, Liked and Local. Hover them for what they mean.
 
 ## 4. Listen
 

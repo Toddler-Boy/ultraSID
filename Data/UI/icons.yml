@@ -32,6 +32,7 @@ search:
     gems:     tabler/diamond
     winners:  tabler/award
     liked:    font-awesome/heart-solid-full
+    local:    font-awesome/folder-open-solid-full
 
 search_bar:
   search: font-awesome/magnifying-glass-solid-full

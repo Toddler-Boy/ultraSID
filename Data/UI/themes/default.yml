@@ -85,6 +85,7 @@ tags:
   pioneers: "#a97dff"
   gems: "#6bd2ff"
   winners: "#ffed00"
+  local: "#5fe07c"
 
 tag-button:
   font: 10 600

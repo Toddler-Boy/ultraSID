@@ -459,7 +459,7 @@ int GUI_Results::search ( const juce::String& str, const searchOptions options )
 	// Check if all options are false
 	auto isAnyFilterUsed = [] ( const searchOptions& opts ) -> bool
 	{
-		return opts.mustBeLiked || opts.mustBePioneer || opts.mustBeWinner || opts.mustBeGem;
+		return opts.mustBeLiked || opts.mustBePioneer || opts.mustBeWinner || opts.mustBeGem || opts.mustBeLocal;
 	};
 
 	// Empty search
@@ -508,6 +508,9 @@ int GUI_Results::search ( const juce::String& str, const searchOptions options )
 			return false;
 
 		if ( ! std::ranges::all_of ( tests, [ entry ] ( const auto test ) { return test ( *entry ); } ) )
+			return false;
+
+		if ( options.mustBeLocal && ! entry->userTune )
 			return false;
 
 		if ( options.mustBeLiked && ! likes->isLiked ( entry->file ) )
@@ -796,8 +799,9 @@ GUI_Results::filterAvailability GUI_Results::getFilterAvailability () const
 		avail.pioneer = avail.pioneer || tags->isTagged ( "search/tag/pioneers", entry->file );
 		avail.winner = avail.winner || tags->isTagged ( "search/tag/winners", entry->file );
 		avail.gem = avail.gem || tags->isTagged ( "search/tag/gems", entry->file );
+		avail.local = avail.local || entry->userTune;
 
-		if ( avail.liked && avail.pioneer && avail.winner && avail.gem )
+		if ( avail.liked && avail.pioneer && avail.winner && avail.gem && avail.local )
 			break;
 	}
 
