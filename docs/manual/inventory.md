@@ -172,7 +172,7 @@ Tag column: **X** = concept page (the why), **R** = reference row (one line in a
 | R | Stereo placement | On |
 | R | Quality transition time | 0–10 s, 0.3 |
 | R | Exported tunes location | Documents/ultraSID exports |
-| R | File format | WAV / FLAC / OGG, WAV |
+| R | File format | WAV / FLAC / OGG / MP3, WAV |
 | R | Normalize volume (export) | Off |
 | R | File names | {A} - {T} {N} |
 | R | Theme | default + user themes |

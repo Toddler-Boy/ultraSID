@@ -19,12 +19,13 @@ An export is the same render you hear during playback, written out instead of pl
 - **WAV**: uncompressed.
 - **FLAC**: lossless, about half the size.
 - **OGG**: Vorbis, small, at a quality setting that measures transparent on SID material.
+- **MP3**: the best variable bitrate setting (V0), about 10 to 15% larger than OGG at the same quality. For players and devices that don't know OGG.
 
 The format is set once under Settings, Export. Each queued tune uses the format that was set when it was queued.
 
 ## Normalize volume
 
-The "Normalize volume" toggle under Export peak-normalizes each finished file, so its loudest sample sits just below full scale. That is a different thing from the playback loudness setting; see [Loudness](loudness.md). OGG files always get this ceiling because the encoder needs it.
+The "Normalize volume" toggle under Export peak-normalizes each finished file, so its loudest sample sits just below full scale. That is a different thing from the playback loudness setting; see [Loudness](loudness.md). OGG and MP3 files always get this ceiling because the encoders need it.
 
 ## File names
 
@@ -37,5 +38,4 @@ The Export page lists everything you queued, newest first, with a status and a p
 ## What ultraSID deliberately does not do
 
 - **No sample-rate or bit-depth options.** The emulation renders at 44.1 kHz. Upsampling adds nothing.
-- **No MP3.** The patents are dead but the codec is worse than Vorbis at every size, and every player reads OGG.
 - **No "export the whole HVSC".** It is 60 000 tunes. Export the playlists you actually listen to.

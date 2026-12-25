@@ -156,6 +156,35 @@ FetchContent_Declare (boost_regex
 					SOURCE_SUBDIR nonexistent)
 FetchContent_MakeAvailable (boost_regex)
 
+# LAME, the encoder library only: it ships no CMake of its own
+FetchContent_Declare (lame
+					URL https://downloads.sourceforge.net/project/lame/lame/4.1/lame-4.1.tar.gz
+					URL_HASH SHA256=9e429838b6f7d222c1c8b13aba22adf51a3dbb5e85ef835a1a9dc3d17967bb11
+					SOURCE_DIR ${CMAKE_CURRENT_BINARY_DIR}/lame
+					SOURCE_SUBDIR nonexistent)
+FetchContent_MakeAvailable (lame)
+file (GLOB lame_sources ${lame_SOURCE_DIR}/libmp3lame/*.c)
+list (FILTER lame_sources EXCLUDE REGEX "/mpglib_interface\\.c$")	# the decoder
+add_library (mp3lame STATIC EXCLUDE_FROM_ALL ${lame_sources})
+target_include_directories (mp3lame PUBLIC ${lame_SOURCE_DIR}/include PRIVATE ${lame_SOURCE_DIR}/libmp3lame)
+target_compile_definitions (mp3lame PRIVATE
+	LAME_LIBRARY_BUILD STDC_HEADERS PROTOTYPES=1 USE_FAST_LOG=1
+	HAVE_ERRNO_H HAVE_FCNTL_H HAVE_LIMITS_H HAVE_STDINT_H=1 HAVE_STRCHR HAVE_MEMCPY
+	ieee754_float32_t=float ieee754_float64_t=double
+	_CRT_SECURE_NO_WARNINGS _CRT_NONSTDC_NO_WARNINGS)
+if (NOT WIN32)
+	target_compile_options (mp3lame PRIVATE -ffast-math)
+endif ()
+
+# Fixed at the app's own SSE4.2 level: LAME's SSE2 routines are always on, and
+# the AVX2 define only answers its CPU query, no AVX2 code is built
+if (CMAKE_SYSTEM_PROCESSOR MATCHES "AMD64|x86_64")
+	file (GLOB lame_simd_sources ${lame_SOURCE_DIR}/libmp3lame/vector/xmm_*.c)
+	target_sources (mp3lame PRIVATE ${lame_simd_sources})
+	target_compile_definitions (mp3lame PRIVATE HAVE_SSE2_INTRINSICS LAME_BASELINE_AVX2=1)
+	target_compile_options (mp3lame PRIVATE $<IF:$<BOOL:${WIN32}>,/clang:-msse4.2,-msse4.2>)
+endif ()
+
 # --- xz (liblzma) options ---
 # xz >= 5.6 prefixes all its CMake options with XZ_; unprefixed names are ignored.
 # Decompression only: no encoders. Decoders lzma1+lzma2 for 7z, plus delta+x86:
@@ -266,7 +295,7 @@ foreach(_d ${xz_SOURCE_DIR} ${libarchive_SOURCE_DIR})
     set_property(DIRECTORY ${_d} PROPERTY COMPILE_OPTIONS ${_dep_opts})
   endif()
 endforeach()
-foreach(_t liblzma libgnu archive_static fmt melatonin_inspector melatonin_blur)
+foreach(_t liblzma libgnu archive_static mp3lame fmt melatonin_inspector melatonin_blur)
   if(TARGET ${_t})
     get_target_property(_type ${_t} TYPE)
     if(NOT _type STREQUAL "INTERFACE_LIBRARY")
@@ -466,6 +495,8 @@ target_link_libraries (ultraSID PRIVATE
 
 						archive_static
 						liblzma
+
+						mp3lame
 
 						fmt::fmt
 					)
@@ -759,7 +790,7 @@ set_target_properties (sid_scanner psiddrv PROPERTIES FOLDER Tools)
 if (WIN32)
 	set_target_properties (ultraSID_rc_lib sid_scanner_rc_lib PROPERTIES FOLDER utility)
 endif()
-foreach(_t archive_static fmt fmt-c libgnu liblzma melatonin_inspector melatonin_blur)
+foreach(_t archive_static fmt fmt-c libgnu liblzma mp3lame melatonin_inspector melatonin_blur)
 	if (TARGET ${_t})
 		set_target_properties (${_t} PROPERTIES FOLDER Dependencies)
 	endif()

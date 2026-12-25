@@ -95,7 +95,13 @@ Third-Party Libraries & Open Source Notices:
     zlib-style license
 
 
-13. Fonts
+13. LAME
+    https://lame.sourceforge.io
+    Copyright © The LAME Project and contributors
+    GNU Library General Public License v2 or later
+
+
+14. Fonts
     Figtree, Copyright © 2022 The Figtree Project Authors
     https://github.com/erikdkennedy/figtree
     Noto Sans Mono, Copyright © 2022 The Noto Project Authors
@@ -103,7 +109,7 @@ Third-Party Libraries & Open Source Notices:
     Both under the SIL Open Font License, Version 1.1
 
 
-14. SIDId player signatures
+15. SIDId player signatures
     https://github.com/cadaver/sidid
     Written by Lasse Öörni (Cadaver), signatures by Ian Coog, Ice00,
     Ninja, Yodelking, Wilfred/HVSC, Prof. Chaos and contributors.

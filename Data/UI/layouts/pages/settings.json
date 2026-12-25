@@ -81,7 +81,7 @@
 							"components": [
 								{ "id": "location", "factory": "set-location(export)", "x": 20, "y": 20, "r": "parW - 20", "pH": "maxY" },
 								{ "id": "line1", "factory": "line", "yd": 20, "h": 1 },
-								{ "id": "format", "factory": "set-choice(export, format, WAV, FLAC, OGG)", "x": 20, "y": "prevB + 20", "r": "parW - 20", "h": 42 },
+								{ "id": "format", "factory": "set-choice(export, format, WAV, FLAC, OGG, MP3)", "x": 20, "y": "prevB + 20", "r": "parW - 20", "h": 42 },
 								{ "id": "line2", "factory": "line", "yd": 16, "h": 1 },
 								{ "id": "normalize", "factory": "set-toggle(export, normalize)", "x": 20, "y": "prevB + 20", "r": "parW - 20", "h": 42 },
 								{ "id": "line3", "factory": "line", "yd": 16, "h": 1 },

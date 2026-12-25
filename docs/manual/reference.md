@@ -100,7 +100,7 @@ On macOS, Cmd stands in for Ctrl and Option for Alt.
 | Stereo placement | On | Curated stereo width for multi-chip tunes |
 | Quality transition time | 0.3 s | Per step when changing audio quality; 0 is instant |
 | Exported tunes location | Documents/ultraSID exports | |
-| File format | WAV | WAV, FLAC or OGG |
+| File format | WAV | WAV, FLAC, OGG or MP3 |
 | Normalize volume (export) | Off | Peak-normalize each file |
 | File names | {A} - {T} {N} | Author, title, subtune; also {R} release, {Y} year, {Q} quality, {NN} {NNN} padded; / makes folders |
 | Theme | default | Your own go in the Themes folder |

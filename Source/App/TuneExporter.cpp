@@ -7,6 +7,7 @@
 #include "ultra-shared/Helpers/PlatformHelper.h"
 #include "ultra-shared/Resources/Strings.h"
 
+#include "App/Mp3Writer.h"
 #include "App/SharedProfiles.h"
 #include "Audio/SIDEffects.h"
 #include "Audio/SIDPlayer.h"
@@ -162,13 +163,12 @@ static bool applyExportFX ( juce::AudioBuffer<float>& src, const int fxMode, con
 }
 //-----------------------------------------------------------------------------
 
-// Runs on the writer thread only, never in parallel; the entry's extension
-// picks the codec (derived from the format preference at enqueue).
-// Fed in one-second slices, so progress and abort stay responsive
-static bool writeAudioFile ( const std::string& filename, const juce::AudioBuffer<float>& audio, std::atomic<uint32_t>& savingPercent, const std::function<bool ()>& abort )
+// The extension picks the codec; nullptr when there is none for it or it
+// refuses the settings
+static std::unique_ptr<juce::AudioFormatWriter> createWriter ( const juce::File& f, std::unique_ptr<juce::OutputStream>& stream, const int numChannels )
 {
-	const auto	f = juce::File ( filename );
-	f.deleteFile ();
+	if ( f.hasFileExtension ( "mp3" ) )
+		return mp3writer::create ( stream, numChannels );
 
 	std::unique_ptr<juce::AudioFormat>	format;
 	auto	quality = 0;
@@ -189,21 +189,32 @@ static bool writeAudioFile ( const std::string& filename, const juce::AudioBuffe
 	}
 	else
 	{
-		Z_ERR ( "No writer for " << filename );
-		return false;
+		Z_ERR ( "No writer for " << f.getFullPathName () );
+		return nullptr;
 	}
+
+	return format->createWriterFor ( stream,
+		juce::AudioFormatWriterOptions {}
+			.withSampleRate ( 44100.0 )
+			.withNumChannels ( numChannels )
+			.withBitsPerSample ( 16 )
+			.withQualityOptionIndex ( quality ) );
+}
+//-----------------------------------------------------------------------------
+
+// Runs on the writer thread only, never in parallel; the entry's extension
+// picks the codec (derived from the format preference at enqueue).
+// Fed in one-second slices, so progress and abort stay responsive
+static bool writeAudioFile ( const std::string& filename, const juce::AudioBuffer<float>& audio, std::atomic<uint32_t>& savingPercent, const std::function<bool ()>& abort )
+{
+	const auto	f = juce::File ( filename );
+	f.deleteFile ();
 
 	auto	stream = std::unique_ptr<juce::OutputStream> ( f.createOutputStream () );
 	if ( stream == nullptr )
 		return false;
 
-	const auto	writer = format->createWriterFor ( stream,
-		juce::AudioFormatWriterOptions {}
-			.withSampleRate ( 44100.0 )
-			.withNumChannels ( audio.getNumChannels () )
-			.withBitsPerSample ( 16 )
-			.withQualityOptionIndex ( quality ) );
-
+	const auto	writer = createWriter ( f, stream, audio.getNumChannels () );
 	if ( writer == nullptr )
 		return false;
 
@@ -828,13 +839,13 @@ void TuneExporter::process ( entry& ent, Worker& worker )
 	}
 
 	// One peak pass serves both jobs: the normalize preference lifts the file
-	// to -0.3 dB, otherwise the file is only ever attenuated. OGG gets the
-	// same -0.3 dB ceiling either way (its decode overshoots encoded peaks),
-	// lossless formats scale down on actual clipping only. Near-silent
+	// to -0.3 dB, otherwise the file is only ever attenuated. OGG and MP3 get
+	// the same -0.3 dB ceiling either way (their decode overshoots encoded
+	// peaks), lossless formats scale down on actual clipping only. Near-silent
 	// renders stay put
 	constexpr auto	normalizeTarget = 0.96605f;	// -0.3 dBFS
 
-	const auto	ceiling = juce::File ( ent.exportFilename ).hasFileExtension ( "ogg" ) ? normalizeTarget : 1.0f;
+	const auto	ceiling = juce::File ( ent.exportFilename ).hasFileExtension ( "ogg;mp3" ) ? normalizeTarget : 1.0f;
 
 	if ( const auto maxSmp = buffer.getMagnitude ( 0, buffer.getNumSamples () ); ent.normalize && maxSmp >= silenceThreshold )
 		buffer.applyGain ( normalizeTarget / maxSmp );

@@ -29,7 +29,7 @@ Everything ultraSID does beyond playing a tune depends on having the audio as da
 - **Chip profiles.** Hardware plays on whatever chip is in the socket.
 - **Consistent loudness.** The level of every tune is measured before playback. See [Loudness](loudness.md).
 - **Scrubbing.** Tunes are rendered ahead of the playhead, which is why you can jump anywhere instantly. Hardware can only fast-forward by playing faster. See [Pre-rendering](pre-rendering.md).
-- **Exports.** WAV, FLAC and OGG come from the same render. See [Exports](exports.md).
+- **Exports.** WAV, FLAC, OGG and MP3 come from the same render. See [Exports](exports.md).
 - **Audio enhancements.** The stereo placement, the equalizer and the Magic, Epic and Mythic modes all act on the rendered audio. See [Audio quality](audio-quality.md).
 - **Any number of chips.** Ten-SID tunes play as written. Hardware has one chip, or two with luck.
 

@@ -328,7 +328,7 @@ settings:
 
   export:
     format:      File format
-    format-help: WAV and FLAC are lossless, OGG is small with excellent quality.
+    format-help: WAV and FLAC are lossless, OGG and MP3 are small with excellent quality.
 
     normalize:      Normalize volume
     normalize-help: Boost each file to full volume before saving.
