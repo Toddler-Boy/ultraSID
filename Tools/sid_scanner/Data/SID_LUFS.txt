@@ -4855,13 +4855,13 @@
 /MUSICIANS/0-9/4-Mat/Complete=-18.3/-25.9
 /MUSICIANS/0-9/4-Mat/Cosine_Theme=-16.4/-24.8
 /MUSICIANS/0-9/4-Mat/Cyberwing-Loader=-17.8/-26.1
-/MUSICIANS/0-9/4-Mat/Decline_FM=-19.1/-28.5
+/MUSICIANS/0-9/4-Mat/Decline_FM=-17.6/-26.6
 /MUSICIANS/0-9/4-Mat/Elf_Caper=-18.9/-27.9 -18.9/-28.1
 /MUSICIANS/0-9/4-Mat/Empty_512_bytes=-20.2/-28.7
-/MUSICIANS/0-9/4-Mat/Endless_FM=-21.5/-29.3
+/MUSICIANS/0-9/4-Mat/Endless_FM=-19.3/-26.5
 /MUSICIANS/0-9/4-Mat/FMSid_1_3_FM=-13.7/-21.3
 /MUSICIANS/0-9/4-Mat/FMSid_FM=-15.2/-23.2
-/MUSICIANS/0-9/4-Mat/FMX_Demo_FM=-16.6/-26.1
+/MUSICIANS/0-9/4-Mat/FMX_Demo_FM=-15.2/-24.6
 /MUSICIANS/0-9/4-Mat/Femtotro_2=-20.5/-30.8
 /MUSICIANS/0-9/4-Mat/Filter=-17.0/-24.9
 /MUSICIANS/0-9/4-Mat/Final_Boss=-21.4/-30.0
@@ -29344,7 +29344,7 @@
 /MUSICIANS/J/Jammer/E2IRA=-18.3/-26.4
 /MUSICIANS/J/Jammer/Eager_to_Play=-15.5/-23.6
 /MUSICIANS/J/Jammer/Easy_Going=-17.9/-26.6
-/MUSICIANS/J/Jammer/Ed_in_His_Lib_FM=-13.0/-23.4
+/MUSICIANS/J/Jammer/Ed_in_His_Lib_FM=-12.5/-23.0
 /MUSICIANS/J/Jammer/El_Loco_Challenge=-15.9/-26.9 -16.4/-28.4 -15.8/-30.0 -16.2/-29.6 -14.9/-30.3 -16.5/-32.9 -19.7/-32.9 -18.4/-29.5 -22.4/-34.1 -20.7/-31.9 -27.0/-32.7 -39.2/-55.4 -27.6/-38.1 -28.1/-38.7 -30.4/-50.1
 /MUSICIANS/J/Jammer/El_Loco_Challenge_intro=-18.7/-29.7
 /MUSICIANS/J/Jammer/Elektro_Klacz=-17.5/-27.4
@@ -37073,7 +37073,7 @@
 /MUSICIANS/M/Mibri/Brandy_and_Coke=-19.8/-29.0
 /MUSICIANS/M/Mibri/Brigade_Akin_Eco=-18.5/-28.2
 /MUSICIANS/M/Mibri/Brothers_in_Oscillators=-15.2/-24.2
-/MUSICIANS/M/Mibri/Burn_Now_Like_the_Sun_FM=-18.7/-28.5
+/MUSICIANS/M/Mibri/Burn_Now_Like_the_Sun_FM=-18.3/-28.1
 /MUSICIANS/M/Mibri/Burning=-14.8/-24.0
 /MUSICIANS/M/Mibri/Capitulation=-15.8/-25.9
 /MUSICIANS/M/Mibri/Catastrophe=-16.0/-22.1
@@ -37097,7 +37097,7 @@
 /MUSICIANS/M/Mibri/Ebisu=-18.4/-28.3
 /MUSICIANS/M/Mibri/Elegy=-17.8/-29.1
 /MUSICIANS/M/Mibri/Eleventh_Heaven=-22.4/-31.3
-/MUSICIANS/M/Mibri/Embukyaku_FM=-15.8/-27.4
+/MUSICIANS/M/Mibri/Embukyaku_FM=-17.5/-29.5
 /MUSICIANS/M/Mibri/En_Otra_Vida=-19.6/-29.1
 /MUSICIANS/M/Mibri/Eroismo=-19.4/-29.6
 /MUSICIANS/M/Mibri/Failures_of_Infinity=-19.5/-27.1
@@ -37133,7 +37133,7 @@
 /MUSICIANS/M/Mibri/MOSH_Technology=-17.0/-26.6
 /MUSICIANS/M/Mibri/Melting_Bridges=-18.8/-29.4
 /MUSICIANS/M/Mibri/Merry_Xlantis=-22.0/-35.7
-/MUSICIANS/M/Mibri/Midnight_Kisses_FM=-17.9/-27.4
+/MUSICIANS/M/Mibri/Midnight_Kisses_FM=-18.4/-27.6
 /MUSICIANS/M/Mibri/Mintaka=-21.4/-30.2
 /MUSICIANS/M/Mibri/Morning_Fog_Lifting=-13.9/-24.6
 /MUSICIANS/M/Mibri/Moving_On=-17.9/-25.0
@@ -37145,7 +37145,7 @@
 /MUSICIANS/M/Mibri/Onef1ler=-19.4/-28.2
 /MUSICIANS/M/Mibri/Out_for_Blood=-19.6/-29.6
 /MUSICIANS/M/Mibri/Pachinko_Wizard=-16.1/-26.1
-/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM=-16.1/-27.4
+/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM=-16.2/-27.9
 /MUSICIANS/M/Mibri/Playa_de_los_Gatos=-23.6/-32.1
 /MUSICIANS/M/Mibri/Positron_Cannon=-18.4/-28.1
 /MUSICIANS/M/Mibri/Psychic_Carpet_Bombing=-15.0/-26.5
@@ -37156,7 +37156,7 @@
 /MUSICIANS/M/Mibri/Ramiel=-19.2/-28.2
 /MUSICIANS/M/Mibri/Riding_It_Out=-16.3/-24.2
 /MUSICIANS/M/Mibri/Riot_House=-16.7/-27.6
-/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM=-24.7/-34.9
+/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM=-24.2/-34.6
 /MUSICIANS/M/Mibri/Saint_Goose=-18.3/-24.3
 /MUSICIANS/M/Mibri/Saiph=-19.0/-28.5
 /MUSICIANS/M/Mibri/Salvaged_Intro=-16.2/-22.6

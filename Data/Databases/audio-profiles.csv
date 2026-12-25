@@ -127,5 +127,14 @@ tune,width,bass,fm
 /MUSICIANS/T/Toggle/Anticipation.sid,,+6.0
 /MUSICIANS/T/Toggle/Kicks_Like_a_M_U_L_E.sid,,-5.0
 ,,
-/MUSICIANS/0-9/4-Mat/*_FM.sid,,,-2.0
-/MUSICIANS/M/Mibri/*_FM.sid,,,-2.0
+/MUSICIANS/0-9/4-Mat/Decline_FM.sid,,,+1.0
+/MUSICIANS/0-9/4-Mat/Endless_FM.sid,,,+2.0
+/MUSICIANS/0-9/4-Mat/FMSid_1_3_FM.sid,,,-2.0
+/MUSICIANS/0-9/4-Mat/FMSid_FM.sid,,,-2.0
+/MUSICIANS/0-9/4-Mat/FMX_Demo_FM.sid,,,+2.0
+/MUSICIANS/J/Jammer/Ed_in_His_Lib_FM.sid,,,+1.0
+/MUSICIANS/M/Mibri/Burn_Now_Like_the_Sun_FM.sid,,,-1.0
+/MUSICIANS/M/Mibri/Embukyaku_FM.sid,,,-7.0
+/MUSICIANS/M/Mibri/Midnight_Kisses_FM.sid,,,-3.0
+/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM.sid,,,-3.0
+/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM.sid,,,-1.0
