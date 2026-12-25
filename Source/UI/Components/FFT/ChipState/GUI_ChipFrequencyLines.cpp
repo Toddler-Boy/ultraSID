@@ -9,15 +9,21 @@
 
 //-----------------------------------------------------------------------------
 
-GUI_ChipFrequencyLines::GUI_ChipFrequencyLines ()
+GUI_ChipFrequencyLines::GUI_ChipFrequencyLines ( const int numVoices )
 {
+	for ( auto& l : lines )
+		l.resize ( size_t ( numVoices ) );
+
 	reset ( false );
 }
 //-----------------------------------------------------------------------------
 
 void GUI_ChipFrequencyLines::paint ( juce::Graphics& g )
 {
-	const auto	voiceHeight = ( getHeight () - UI::fft::glow * 2.0f ) / SID::numVoices;
+	// Every marker is as tall as a SID voice, more voices than that overlap
+	const auto	area = getLocalBounds ().toFloat ().reduced ( 0.0f, UI::fft::glow );
+	const auto	voiceHeight = area.getHeight () / SID::numVoices;
+	const auto	voiceStep = ( area.getHeight () - voiceHeight ) / float ( lines[ 0 ].size () - 1 );
 
 	const auto		lineWidth = UI::lineWidth ( UI::lines::chip_voice_frequency );
 	constexpr auto	decay = 1.0f / UI::fft::numHistory;
@@ -74,11 +80,9 @@ void GUI_ChipFrequencyLines::paint ( juce::Graphics& g )
 
 	for ( auto alpha = decay; const auto& voices : lines )
 	{
-		auto	b = getLocalBounds ().toFloat ().reduced ( 0.0f, UI::fft::glow );
-
-		for ( const auto& v : voices )
+		for ( auto voiceNo = 0; const auto& v : voices )
 		{
-			const auto	r = b.removeFromTop ( voiceHeight );
+			const auto	r = area.withY ( area.getY () + voiceStep * float ( voiceNo++ ) ).withHeight ( voiceHeight );
 
 			const auto	freq = v.freq;
 
@@ -112,6 +116,8 @@ void GUI_ChipFrequencyLines::colourChanged ()
 	voiceColorTable[ 1 ] = findColour ( UI::colors::filterOn );			// filtered
 	voiceColorTable[ 2 ] = findColour ( UI::colors::voiceMuted );		// muted
 	voiceColorTable[ 3 ] = findColour ( UI::colors::filterOn );			// muted, but filtered = audible
+	voiceColorTable[ fmColor ] = findColour ( UI::colors::fmVoice );
+	voiceColorTable[ fmDrumColor ] = findColour ( UI::colors::fmDrum );
 
 	// The particle images bake these colors, force a re-render
 	particleWidth = 0;
@@ -138,11 +144,6 @@ void GUI_ChipFrequencyLines::updateState ( uint8_t* regs, const int regIndex )
 	if ( ! count )
 		return;
 
-	auto pow3 = [] ( const float a )
-	{
-		return a * a * a;
-	};
-
 	while ( count-- )
 	{
 		auto	voiceVolOffset = 0x1d;
@@ -157,11 +158,9 @@ void GUI_ChipFrequencyLines::updateState ( uint8_t* regs, const int regIndex )
 			const auto	colIdx = int ( filtered ) + ( muted & 2 );
 
 			const auto	pitch = uint16_t ( ( regs[ registerOffset + 0x01 ] << 8 ) + regs[ registerOffset + 0x00 ] );
-			const auto	freq = pitchRegToFreq ( pitch );
-			const auto	norm = UI::fft::freqToNormalized ( freq );
 
-			v.freq = norm >= 0.0f && norm < 1.0f ? norm : -1.0f;
-			v.volume = 1.0f - pow3 ( 1.0f - regs[ voiceVolOffset ] * ( 1.0f / 255.0f ) );
+			v.freq = displayFreq ( pitchRegToFreq ( pitch ) );
+			v.volume = displayVolume ( regs[ voiceVolOffset ] );
 			v.colIdx = colIdx;
 
 			registerOffset += SID::REGISTER_VOICE_DELTA;
@@ -175,5 +174,44 @@ void GUI_ChipFrequencyLines::updateState ( uint8_t* regs, const int regIndex )
 	}
 
 	repaint ();
+}
+//-----------------------------------------------------------------------------
+
+void GUI_ChipFrequencyLines::updateState ( const libsidplayfp::FmVoices* voices, const int index )
+{
+	auto	count = std::min ( index, UI::fft::numHistory );
+	if ( ! count )
+		return;
+
+	while ( count-- )
+	{
+		for ( auto voiceNo = size_t ( 0 ); auto& v : lines[ size_t ( count ) ] )
+		{
+			const auto&	voice = ( *voices )[ voiceNo++ ];
+
+			// Drums are noise, their pitch can lie below the axis: keep them at its start
+			constexpr auto	lowestDrum = UI::fft::fftFreqStart * 1.1f;
+
+			v.freq = displayFreq ( voice.isDrum ? std::max ( voice.frequency (), lowestDrum ) : voice.frequency () );
+			v.volume = displayVolume ( int ( voice.volume ) );
+			v.colIdx = voice.isDrum ? fmDrumColor : fmColor;
+		}
+
+		--voices;
+	}
+
+	repaint ();
+}
+//-----------------------------------------------------------------------------
+
+// Position on the frequency axis, negative when there is nothing to show
+float GUI_ChipFrequencyLines::displayFreq ( const float freq )
+{
+	if ( freq <= 0.0f )
+		return -1.0f;
+
+	const auto	norm = UI::fft::freqToNormalized ( freq );
+
+	return norm >= 0.0f && norm < 1.0f ? norm : -1.0f;
 }
 //-----------------------------------------------------------------------------

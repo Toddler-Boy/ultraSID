@@ -450,6 +450,10 @@ void GUI_ultraSID::updateVoices ()
 		mainScreen.sidebarRight.updateChip ( chipIndex, regsPtr, regsIndex );
 		const auto	[ digiPtr, digiLookback ] = player.getDigiBuffer ( chipIndex );
 		mainScreen.sidebarRight.setChipDigiData ( chipIndex, digiPtr, digiLookback );
+
+		if ( chipIndex == 0 )
+			if ( const auto [ fmPtr, fmIndex ] = player.getFmStatus (); fmPtr != nullptr )
+				mainScreen.sidebarRight.updateFm ( fmPtr, fmIndex );
 	}
 
 	player.unlockDigiBuffers ();

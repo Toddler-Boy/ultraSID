@@ -123,7 +123,7 @@ void GUI_SidebarRight::showTune ( const SidTuneInfoEZ& info, const int numChips,
 		fftRight.setBrightness ( fftBright );
 	}
 
-	freqLines.setChipsUsed ( numChips );
+	freqLines.setChipsUsed ( numChips, info.usesFm );
 	freqLines.reset ( isNTSC );
 }
 //-----------------------------------------------------------------------------

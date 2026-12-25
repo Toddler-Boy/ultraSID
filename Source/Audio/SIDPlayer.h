@@ -82,6 +82,9 @@ public:
 	void wakeEndWaiter ()	{	++endCount;	endCount.notify_one ();	}
 
 	[[ nodiscard ]] std::pair<uint8_t*, int> getSidStatus ( int sidNum ) const;
+	// The FM voices at the play position and how many frames lie up to there,
+	// nullptr when the tune has no FM chip
+	[[ nodiscard ]] std::pair<const libsidplayfp::FmVoices*, int> getFmStatus () const;
 	[[ nodiscard ]] uint16_t getCPUCycles () const;
 	[[ nodiscard ]] bool lockDigiBuffers ();
 	void unlockDigiBuffers ();
@@ -211,6 +214,9 @@ private:
 
 	using regs = std::vector<std::array<uninitialized<uint8_t>, 32>>;
 	std::vector<regs>	registers;
+
+	// Empty for tunes without an FM chip
+	std::vector<libsidplayfp::FmVoices>	fmVoices;
 
 	std::vector<uninitialized<uint16_t>>	cycles;
 };

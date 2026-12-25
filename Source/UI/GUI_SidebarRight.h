@@ -48,6 +48,8 @@ public:
 		freqLines.updateState ( chipIndex, regs, regIndex );
 	}
 
+	void updateFm ( const libsidplayfp::FmVoices* voices, const int index )	{	freqLines.updateFm ( voices, index );	}
+
 	void setChipDigiData ( const int chipIndex, int8_t* data, const int lookback )	{	chips.setDigiData ( chipIndex, data, lookback );	}
 
 	// STIL view forwards; whatever changes the text height or the tune list

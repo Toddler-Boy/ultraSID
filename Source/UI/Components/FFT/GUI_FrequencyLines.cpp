@@ -9,6 +9,8 @@ GUI_FrequencyLines::GUI_FrequencyLines ()
 {
 	setName ( "frequencyLines" );
 	setInterceptsMouseClicks ( false, false );
+
+	addChildComponent ( fmLines );
 }
 //-----------------------------------------------------------------------------
 
@@ -34,16 +36,20 @@ void GUI_FrequencyLines::resized ()
 
 	auto	b = getLocalBounds ().reduced ( 0, int ( UI::fft::glow ) );
 
-	const auto	ch = b.getHeight () / chipsUsed;
+	const auto	ch = b.getHeight () / ( chipsUsed + int ( fmLines.isVisible () ) );
+
+	if ( fmLines.isVisible () )
+		fmLines.setBounds ( b.removeFromBottom ( ch ).expanded ( 0, int ( UI::fft::glow ) ) );
 
 	for ( auto& c : chips )
 		c->setBounds ( b.removeFromTop ( ch ).expanded ( 0, int ( UI::fft::glow ) ) );
 }
 //-----------------------------------------------------------------------------
 
-void GUI_FrequencyLines::setChipsUsed ( int count )
+void GUI_FrequencyLines::setChipsUsed ( int count, const bool hasFm )
 {
 	chipsUsed = count;
+	fmLines.setVisible ( hasFm );
 
 	if ( count > 0 )
 		ensureChips ( size_t ( count ) );
@@ -59,6 +65,8 @@ void GUI_FrequencyLines::reset ( const bool isNTSC )
 {
 	for ( auto& c : chips )
 		c->reset ( isNTSC );
+
+	fmLines.reset ( isNTSC );
 }
 //-----------------------------------------------------------------------------
 

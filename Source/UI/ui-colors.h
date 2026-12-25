@@ -30,6 +30,8 @@
 	X(voiceOn,				"colors/voice-on",			juce::Colour ( 0xff'66ff99 )) \
 	X(filterOn,				"colors/filter-on",			juce::Colour ( 0xff'66ffff )) \
 	X(voiceMuted,			"colors/voice-muted",		juce::Colour ( 0xff'ff3636 )) \
+	X(fmVoice,				"colors/fm-voice",			juce::Colour ( 0xff'ff72be )) \
+	X(fmDrum,				"colors/fm-drum",			juce::Colour ( 0xff'c77dff )) \
 	X(digi,					"colors/digi",				juce::Colour ( 0xff'00ffc8 )) \
 	X(fxReal,				"colors/fx-real",			juce::Colour ( 0xff'e4e4e7 )) \
 	X(fxPure,				"colors/fx-pure",			juce::Colour ( 0xff'33ffee )) \

@@ -12,6 +12,8 @@ colors:
   voice-muted: "#ff2424"
   filter-on: "#3cffff"
   digi: "#00ffe1"
+  fm-voice: "#ff72be"
+  fm-drum: "#c77dff"
 
   fx-real: "#fefeff"
   fx-pure: "#00ffff"

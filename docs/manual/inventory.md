@@ -124,7 +124,7 @@ Tag column: **X** = concept page (the why), **R** = reference row (one line in a
 | R | Memory map tooltip: load / init / play address, playroutine, speed |
 | R | Chip panels: one per SID, tooltip "Excellent 6581 emulation" or "Approved by" |
 | R | Digi display appears only for digi tunes |
-| R | Stereo spectrum with per-voice pitch markers |
+| R | Stereo spectrum with per-voice pitch markers, the nine FM voices in pink, FM drums in purple |
 
 ### Footer
 

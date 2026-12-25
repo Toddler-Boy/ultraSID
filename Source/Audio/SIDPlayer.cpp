@@ -96,6 +96,7 @@ bool SIDPlayer::init ( const unsigned int songNo, const bool useFilter )
 	// Remove old buffers
 	waveform.setSize ( 0, 0 );
 	registers = {};
+	fmVoices = {};
 
 	rendered = false;
 	renderStarted = false;
@@ -275,6 +276,17 @@ std::pair<uint8_t*, int> SIDPlayer::getSidStatus ( int sidNum ) const
 	const auto	index = getDataIndex ( int ( registers[ sidNum ].size () ) );
 
 	return { (uint8_t*)&registers[ sidNum ][ index ][ 0 ], index + 1 };
+}
+//-----------------------------------------------------------------------------
+
+std::pair<const libsidplayfp::FmVoices*, int> SIDPlayer::getFmStatus () const
+{
+	if ( fmVoices.empty () )
+		return { nullptr, 0 };
+
+	const auto	index = getDataIndex ( int ( fmVoices.size () ) );
+
+	return { &fmVoices[ size_t ( index ) ], index + 1 };
 }
 //-----------------------------------------------------------------------------
 
@@ -478,6 +490,8 @@ bool SIDPlayer::renderCore ( const std::function<bool ()>& shouldAbort )
 		for ( auto& reg : registers )
 			reg = regs ( regLength );
 
+		fmVoices.assign ( engineEZ.getFileInfo ().usesFm ? regLength : 0, {} );
+
 		cycles = std::vector<uninitialized<uint16_t>> ( totalLength / sixtyHzLength + 1 );
 
 		renderStarted = true;
@@ -586,6 +600,9 @@ bool SIDPlayer::renderCore ( const std::function<bool ()>& shouldAbort )
 				// Write digi samples into buffer
 				std::memcpy ( digiWaveforms[ i ].data () + progress, digiPtrs[ i ].data (), wordsWritten );
 			}
+
+			if ( ! fmVoices.empty () )
+				fmVoices[ size_t ( sidRegOffset ) ] = engineEZ.getFmVoices ();
 
 			// Write cycle count into buffer
 			cycles[ sidRegOffset ] = engineEZ.getInterruptCycles ();

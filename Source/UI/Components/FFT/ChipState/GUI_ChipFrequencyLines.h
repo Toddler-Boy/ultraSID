@@ -2,6 +2,8 @@
 
 #include <JuceHeader.h>
 
+#include "libSidplayEZ/src/fm/FmVoice.h"
+
 #include "Audio/sid-constants.h"
 
 #include "../fft-helpers.h"
@@ -11,7 +13,7 @@
 class GUI_ChipFrequencyLines final : public juce::Component
 {
 public:
-	GUI_ChipFrequencyLines ();
+	explicit GUI_ChipFrequencyLines ( const int numVoices = SID::numVoices );
 
 	// juce::Component
 	void paint ( juce::Graphics& g ) override;
@@ -21,6 +23,7 @@ public:
 	// this
 	void reset ( const bool isNTSC );
 	void updateState ( uint8_t* regs, const int regIndex );
+	void updateState ( const libsidplayfp::FmVoices* voices, const int index );
 
 private:
 	[[ nodiscard ]] inline float pitchRegToFreq ( const uint16_t _curPitch ) const
@@ -31,6 +34,9 @@ private:
 		return _curPitch * clockspeed;
 	}
 
+	static constexpr auto	fmColor = 4;
+	static constexpr auto	fmDrumColor = 5;
+
 	float	clockspeed;
 
 	struct freqLine
@@ -40,11 +46,16 @@ private:
 		int		colIdx = 0;
 	};
 
-	std::array<juce::Colour, 4>		voiceColorTable;
+	// The level of a voice on the way to its opacity
+	[[ nodiscard ]] static float displayVolume ( const int level )	{	const auto a = 1.0f - float ( level ) * ( 1.0f / 255.0f ); return 1.0f - a * a * a;	}
 
-	std::array<std::array<freqLine, SID::numVoices>, UI::fft::numHistory>	lines;
+	[[ nodiscard ]] static float displayFreq ( const float freq );
 
-	std::array<juce::Image, 4>		particles;
+	std::array<juce::Colour, 6>		voiceColorTable;
+
+	std::array<std::vector<freqLine>, UI::fft::numHistory>	lines;
+
+	std::array<juce::Image, 6>		particles;
 	int		particleWidth = 0;
 	int		particleHeight = 0;
 
