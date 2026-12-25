@@ -114,12 +114,13 @@ tune,width,bass
 /DEMOS/A-F/Dance_of_the_Sugar_Plum_Fairy_10SID.sid,20,
 /MUSICIANS/S/Shad0wfax/Mega_Chase_Theme_4SID.sid,0,
 /MUSICIANS/A/Ames_John/Teen_Spirit_4SID.sid,0,
-/MUSICIANS/H/Hermit/4SID_Example-Tune_4SID.sid,20,
+/MUSICIANS/H/Hermit/4SID_Example-Tune_4SID.sid,80,
 /MUSICIANS/N/Narciso/Siggraph_Invitro_4SID.sid,0,+3.0
 /MUSICIANS/R/Rayden/A-D_Hammer_4SID.sid,0,
 /MUSICIANS/R/Rayden/A-D_Mon_4SID.sid,0,
 /MUSICIANS/R/Rayden/A-D_Twice_4SID.sid,0,
 /MUSICIANS/V/Vincenzo/Quad_Core_4SID.sid,0,
+/MUSICIANS/L/Lft/Foerklaedd_Gud_7SID.sid,20,
 ,,
 /MUSICIANS/T/Toggle/Anticipation.sid,,+6.0
 /MUSICIANS/T/Toggle/Kicks_Like_a_M_U_L_E.sid,,-5.0
