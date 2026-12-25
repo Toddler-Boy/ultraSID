@@ -228,8 +228,8 @@ void GUI_DigiDisplay::drawWindow ( const int8_t* window )
 
 	path.clear ();
 
-	const auto	h2 = getHeight () * 0.5f - 2.0f;
-	const auto	zero = ( 1.0f / 128.0f ) * h2;
+	const auto	centerY = getHeight () * 0.5f;
+	const auto	scale = ( 1.0f / 128.0f ) * ( centerY - 2.0f );
 	const auto	w = getWidth ();
 
 	// One vertex per pixel column at the column's mean sample: the capture is
@@ -247,7 +247,7 @@ void GUI_DigiDisplay::drawWindow ( const int8_t* window )
 			sum += window[ i ];
 
 		const auto	mean = static_cast<float> ( sum ) / static_cast<float> ( endSample - startSample );
-		const auto	y = h2 - mean * zero;
+		const auto	y = centerY - mean * scale;
 
 		if ( x == 0 )
 			path.startNewSubPath ( static_cast<float> ( x ), y );
