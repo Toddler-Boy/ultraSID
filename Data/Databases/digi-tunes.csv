@@ -20,6 +20,7 @@ tune,mode,comment
 /MUSICIANS/D/Data/Busty_Cactus.sid,output,
 /MUSICIANS/D/Deetsay/1_2_3_C64.sid,freq3,
 /MUSICIANS/D/Deetsay/Asmlook.sid,freq3,
+/MUSICIANS/D/Deetsay/Gravity_Battery.sid,freq3,
 /MUSICIANS/D/Deetsay/Raveloop14_xm.sid,freq1,
 /MUSICIANS/D/Deutsch_Matthias/Ice_Guys.sid,voice3Out,digis in the first two subtunes
 /MUSICIANS/E/Encore/Fishing_Furiously.sid,freq3,
@@ -48,6 +49,7 @@ tune,mode,comment
 /MUSICIANS/M/Mixer/Vicious_SID_2-Carmina_Burana.sid,carmina,
 /MUSICIANS/M/Morton_Adam/Synthmeld.sid,freq1,
 /MUSICIANS/N/Norman_Paul/Trivia_Monster.sid,none,"fast modulation, 1984"
+/MUSICIANS/P/Polynomy/Empty_Promises.sid,freq3,
 /MUSICIANS/R/Red_Kimmel_Jeroen/All_Risks.sid,covox,speech in subtune 4
 /MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Bullet_in_the_Head.sid,output4x,"voice 2 + 3 tricks beyond the freq latch, the mix IS the digi"
 /MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Flat_Beat_25_Years_Flat_Eric.sid,output4x,"voice 2 + 3 tricks beyond the freq latch, the mix IS the digi"
