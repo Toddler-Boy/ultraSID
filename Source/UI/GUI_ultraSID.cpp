@@ -399,7 +399,7 @@ void GUI_ultraSID::update ( double time )
 	{
 		StartupMark { "window is up" };
 		initAudio ();
-		StartupMark { "audio opened" };
+		StartupMark { "audio opens in the background" };
 	}
 
 	badgeOverlay.animate ();

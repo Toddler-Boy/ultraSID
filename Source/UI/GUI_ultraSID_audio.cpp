@@ -7,8 +7,7 @@
 void GUI_ultraSID::initAudio ()
 {
 	// 10ms blocks
-	if ( const auto error = audioOutput.start ( *this, internalSamplerate, internalSamplerate / 100 ); error.isNotEmpty () )
-		Z_WARN ( "Audio device init: " << error );
+	audioOutput.start ( *this, internalSamplerate, internalSamplerate / 100 );
 }
 //-----------------------------------------------------------------------------
 
@@ -44,6 +43,7 @@ void GUI_ultraSID::prepareToPlay ( int samplesPerBlockExpected, double sampleRat
 	// This is used for resampling from the internal samplerate of 44.1kHz to the output samplerate of the audio device.
 	sampleRate = int ( sampleRate_ );
 
+	StartupMark { "audio running" };
 	Z_INFO ( "Audio device running at " << sampleRate << " Hz with " << samplesPerBlockExpected << "-sample blocks" );
 
 	// FIFO buffer (for resampling from internal samplerate to output samplerate)
