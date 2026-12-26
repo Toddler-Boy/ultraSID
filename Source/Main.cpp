@@ -1,5 +1,7 @@
 #include <JuceHeader.h>
 
+#include <thread>
+
 #include "ultra-shared/App/AppUpdater.h"
 #include "ultra-shared/Config/DataSource.h"
 #include "ultra-shared/Helpers/PlatformHelper.h"
@@ -13,6 +15,31 @@
 #include "UI/GUI_ultraSID.h"
 
 //-----------------------------------------------------------------------------
+
+#if JUCE_WINDOWS
+	// JUCE sets up Direct2D for the first image and keeps it while one exists, which
+	// takes a sixth of a second. A dummy image gets that done while the UI is built
+	class Direct2DWarmUp final
+	{
+	public:
+		Direct2DWarmUp ()
+			: thread ( [ this ] { image = juce::Image ( juce::Image::ARGB, 1, 1, false, juce::NativeImageType () ); } )
+		{
+		}
+
+		~Direct2DWarmUp ()
+		{
+			thread.join ();
+		}
+
+	private:
+		juce::Image	image;
+		std::thread	thread;		// Last, it writes the image
+
+		JUCE_DECLARE_NON_COPYABLE ( Direct2DWarmUp )
+	};
+	//-----------------------------------------------------------------------------
+#endif
 
 class ultraSIDApp : public juce::JUCEApplication
 {
@@ -286,6 +313,11 @@ public:
 	};
 
 private:
+	#if JUCE_WINDOWS
+		// First, so it runs while everything else is constructed
+		Direct2DWarmUp	direct2D;
+	#endif
+
 	std::unique_ptr<MainWindow> mainWindow;
 	GUI_AppLookAndFeel			laf;
 
