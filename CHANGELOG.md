@@ -2,6 +2,16 @@
 
 Headline changes only: small fixes and internal work are not listed.
 
+## 86.1.0 (2026-12-25)
+
+- The sound follows your system's output device: connect headphones and the music
+  moves to them, disconnect them and it comes back. With a device picked in the
+  settings, ultraSID returns to it as soon as it's available again.
+- ultraSID starts a lot faster. On some Windows computers, the first start after a
+  reboot took over ten seconds, now the window is there in about half a second.
+- A cover that only plays for a moment no longer names the whole tune: Empty Promises
+  was listed as "One Horse Open Sleigh" because of its five-second intro.
+
 ## 86.0.0 (2026-12-25)
 
 - Built for HVSC 86: 61,722 tunes, your collection updates itself.
