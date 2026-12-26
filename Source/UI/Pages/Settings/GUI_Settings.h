@@ -8,12 +8,14 @@
 #include "UI/ComponentFactory.h"
 #include "UI/Components/GUI_SettingsLocationStatus.h"
 
+class AudioOutput;
+
 //-----------------------------------------------------------------------------
 
 class GUI_Settings final : public juce::Component
 {
 public:
-	GUI_Settings ( juce::AudioDeviceManager& adm );
+	explicit GUI_Settings ( AudioOutput& audioOutput );
 	~GUI_Settings () override;
 
 	// juce::Component
@@ -33,7 +35,7 @@ private:
 
 	gin::LayoutSupport	layout { *this, [] ( const juce::String& typeName ) { return componentFactory ( typeName ); } };
 
-	juce::AudioDeviceManager&	adm;
+	AudioOutput&	audioOutput;
 
 	juce::Viewport	settingsVP { "viewport" };
 	juce::Component	settingsWrapper { "wrapper" };

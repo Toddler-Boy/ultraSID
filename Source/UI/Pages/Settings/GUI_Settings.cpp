@@ -10,6 +10,7 @@
 #include "ultra-shared/Config/DataSource.h"
 #include "ultra-shared/Helpers/ComponentUtils.h"
 #include "ultra-shared/Resources/Strings.h"
+#include "ultra-shared/Helpers/AudioOutput.h"
 #include "ultra-shared/UI/Components/GUI_AudioDeviceSelector.h"
 #include "ultra-shared/UI/Components/GUI_ComboBox.h"
 #include "ultra-shared/UI/Components/GUI_CRTSliderLabel.h"
@@ -103,8 +104,8 @@ static void appendMarkedSegments ( std::vector<GUI_ColorText::Segment>& segments
 }
 //-----------------------------------------------------------------------------
 
-GUI_Settings::GUI_Settings ( juce::AudioDeviceManager& _adm )
-	: adm ( _adm )
+GUI_Settings::GUI_Settings ( AudioOutput& _audioOutput )
+	: audioOutput ( _audioOutput )
 {
 	setName ( "settings" );
 
@@ -116,9 +117,7 @@ GUI_Settings::GUI_Settings ( juce::AudioDeviceManager& _adm )
 
 GUI_Settings::~GUI_Settings ()
 {
-	// resized () may never have run, so the map can be empty
-	if ( const auto ads = componentutils::findComponent<GUI_AudioDeviceSelector> ( "audio-device/output", componentMap ) )
-		settings->set ( "output/device", ads->getCurrentOutputDevice () );
+	settings->set ( "output/device", audioOutput.getChosenDevice () );
 }
 //-----------------------------------------------------------------------------
 
@@ -138,14 +137,14 @@ void GUI_Settings::resized ()
 	{
 		componentutils::buildComponentMap ( componentMap, &settingsWrapper );
 
-		// Set the audio device manager for the audio device selector component
+		// Connect the audio device selector component to the audio output
 		{
 			auto	ads = componentutils::findComponent<GUI_AudioDeviceSelector> ( "audio-device/output", componentMap );
 
 			// You need to create an GUI_AudioDeviceSelector
 			jassert ( ads );
 			if ( ads )
-				ads->setAudioDeviceManager ( adm );
+				ads->setAudioOutput ( audioOutput );
 		}
 
 		// Set the HVSC status for the HVSC location component

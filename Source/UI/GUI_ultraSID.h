@@ -4,6 +4,7 @@
 #include <thread>
 
 #include "ultra-shared/App/AppUpdater.h"
+#include "ultra-shared/Helpers/AudioOutput.h"
 #include "ultra-shared/Helpers/MessageRouter.h"
 #include "ultra-shared/Resources/Icons.h"
 #include "ultra-shared/Resources/Shortcuts.h"
@@ -55,7 +56,8 @@ class SharedProfiles;
 //-----------------------------------------------------------------------------
 
 class GUI_ultraSID final
-	: public juce::AudioAppComponent
+	: public juce::Component
+	, private juce::AudioSource
 	, public juce::DragAndDropContainer
 	, public juce::FileDragAndDropTarget
 	, public juce::TextDragAndDropTarget
@@ -67,11 +69,6 @@ class GUI_ultraSID final
 public:
 	GUI_ultraSID ();
 	~GUI_ultraSID () override;
-
-	// juce::AudioAppComponent
-	void prepareToPlay ( int samplesPerBlockExpected, double sampleRate ) override;
-	void getNextAudioBlock ( const juce::AudioSourceChannelInfo& bufferToFill ) override;
-	void releaseResources () override;
 
 	// juce::Component
 	void resized () override;
@@ -135,9 +132,13 @@ public:
 	void textDropped ( const juce::String& text, int x, int y ) override;
 
 private:
-	// The app's own device manager, so initAudio () can set rate and block size.
 	// Stays first, it has to outlive the device selector
-	juce::AudioDeviceManager	ownedDeviceManager;
+	AudioOutput	audioOutput;
+
+	// juce::AudioSource
+	void prepareToPlay ( int samplesPerBlockExpected, double sampleRate ) override;
+	void getNextAudioBlock ( const juce::AudioSourceChannelInfo& bufferToFill ) override;
+	void releaseResources () override;
 
 	gin::LayoutSupport	layout { *this };
 	std::once_flag		firstStart;

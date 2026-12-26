@@ -6,24 +6,9 @@
 
 void GUI_ultraSID::initAudio ()
 {
-	// The app opens the device itself, so sample rate and block size are respected
-	{
-		juce::AudioDeviceManager::AudioDeviceSetup	preferred;
-		preferred.sampleRate = internalSamplerate;
-		preferred.bufferSize = internalSamplerate / 100;	// 10ms
-
-		// The saved device opens directly ("System default" = JUCE's pick): a
-		// switch right after opening the default fails on Linux, the sound
-		// server still holds the card
-		const auto	saved = settings->get<juce::String> ( "output/device" );
-		const auto	preferredName = saved == "System default" ? juce::String () : saved;
-
-		if ( const auto error = deviceManager.initialise ( 0, 2, nullptr, true, preferredName, &preferred ); error.isNotEmpty () )
-			Z_WARN ( "Audio device init: " << error );
-	}
-
-	// Attach audio callback
-	setAudioChannels ( 0, 2 );
+	// 10ms blocks
+	if ( const auto error = audioOutput.start ( *this, settings->get<juce::String> ( "output/device" ), internalSamplerate, internalSamplerate / 100 ); error.isNotEmpty () )
+		Z_WARN ( "Audio device init: " << error );
 }
 //-----------------------------------------------------------------------------
 
@@ -70,8 +55,7 @@ void GUI_ultraSID::prepareToPlay ( int samplesPerBlockExpected, double sampleRat
 	resamplingFifo.setResamplingRatio ( internalSamplerate, double ( sampleRate ) );
 
 	// Get output latency from audio device and set it to player for accurate display timing
-	auto	audioDevice = deviceManager.getCurrentAudioDevice ();
-	const auto	latency = audioDevice ? audioDevice->getOutputLatencyInSamples () : 0;
+	const auto	latency = audioOutput.getLatencyInSamples ();
 	player.setOutputLatency ( latency );
 
 	// The resampling FIFO holds up to one block of 44.1 kHz audio, the device its latency

@@ -22,10 +22,8 @@
 
 //-----------------------------------------------------------------------------
 
-// AudioAppComponent only stores the reference here
 GUI_ultraSID::GUI_ultraSID ()
-	: juce::AudioAppComponent ( ownedDeviceManager )
-	, mainScreen ( deviceManager )
+	: mainScreen ( audioOutput )
 {
 	Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " GUI_ultraSID members constructed" );
 
@@ -226,9 +224,7 @@ GUI_ultraSID::~GUI_ultraSID ()
 	// This component is the message-bus broadcaster, late sends must be dropped
 	UI::setActionBroadCaster ( nullptr );
 
-	// shutdownAudio () only detaches the callback from the app's own manager
-	shutdownAudio ();
-	deviceManager.closeAudioDevice ();
+	audioOutput.stop ();
 }
 //-----------------------------------------------------------------------------
 

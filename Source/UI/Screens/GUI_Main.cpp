@@ -2,9 +2,9 @@
 
 #include "ultra-shared/UI/UI_Helpers.h"
 
-GUI_Main::GUI_Main ( juce::AudioDeviceManager& deviceManager )
+GUI_Main::GUI_Main ( AudioOutput& audioOutput )
 	: juce::Component ( "main" )
-	, pages ( deviceManager )
+	, pages ( audioOutput )
 	, sidebarLeft ( pages )
 {
 	// Sidebar left (main menu and mini-playlists)

@@ -47,12 +47,12 @@ namespace
 }
 //-----------------------------------------------------------------------------
 
-GUI_Pages::GUI_Pages ( juce::AudioDeviceManager& adm )
+GUI_Pages::GUI_Pages ( AudioOutput& audioOutput )
 	: search ( *this )
 	, playlistGrid ( *this, false )
 	, playlist ( *this )
 	, history ( *this )
-	, settingsPage ( adm )
+	, settingsPage ( audioOutput )
 {
 	setName ( "pages" );
 

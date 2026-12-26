@@ -15,7 +15,7 @@
 class GUI_Main final : public juce::Component
 {
 public:
-	GUI_Main ( juce::AudioDeviceManager& deviceManager );
+	explicit GUI_Main ( AudioOutput& audioOutput );
 
 	// juce::Component
 	void resized () override;

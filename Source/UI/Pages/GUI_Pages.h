@@ -19,7 +19,7 @@
 class GUI_Pages final : public juce::Component
 {
 public:
-	GUI_Pages ( juce::AudioDeviceManager& adm );
+	explicit GUI_Pages ( AudioOutput& audioOutput );
 
 	// juce::Component
 	void resized () override;
