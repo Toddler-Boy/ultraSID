@@ -5,11 +5,47 @@
 #include <cstring>
 
 #include "Similarity.h"
+
+#include "ultra-shared/Config/DataSource.h"
+
 #include "Config/FilePaths.h"
 
 //-----------------------------------------------------------------------------
 
-int Similarity::load ( const juce::MemoryBlock& mb, const Database& database )
+Similarity::Similarity ()
+	: juce::Thread ( "Similarity" )
+{
+}
+//-----------------------------------------------------------------------------
+
+Similarity::~Similarity ()
+{
+	stopThread ( -1 );
+}
+//-----------------------------------------------------------------------------
+
+void Similarity::load ()
+{
+	waitUntilLoaded ();
+
+	startThread ( juce::Thread::Priority::low );
+}
+//-----------------------------------------------------------------------------
+
+void Similarity::waitUntilLoaded () const
+{
+	waitForThreadToExit ( -1 );
+}
+//-----------------------------------------------------------------------------
+
+void Similarity::run ()
+{
+	if ( parse ( datasource::loadData ( "Databases/similarity.bin" ) ) == 0 )
+		Z_ERR ( "The similarity vectors (similarity.bin) are unreadable, Find similar stays disabled" );
+}
+//-----------------------------------------------------------------------------
+
+int Similarity::parse ( const juce::MemoryBlock& mb )
 {
 	dims = 0;
 	codebook = {};
@@ -74,7 +110,7 @@ int Similarity::load ( const juce::MemoryBlock& mb, const Database& database )
 			return broken ();
 
 		// Tunes the database lacks are skipped, their rows would have no entry to show
-		const auto	entry = database.findEntry ( key );
+		const auto	entry = std::as_const ( *database ).findEntry ( key );
 		const auto	firstRow = uint32_t ( rows.size () );
 
 		for ( auto i = size_t ( 0 ); i < numRows; ++i )
@@ -109,6 +145,8 @@ int Similarity::load ( const juce::MemoryBlock& mb, const Database& database )
 
 bool Similarity::contains ( const Database::entry& entry ) const
 {
+	waitUntilLoaded ();
+
 	return tuneRows.contains ( entry.lowerFile );
 }
 //-----------------------------------------------------------------------------
@@ -126,6 +164,8 @@ void Similarity::decode ( const size_t rowIndex, float* dst ) const
 std::vector<Similarity::match> Similarity::find ( const std::string_view lowerKey, int subtune, const int count,
 												  const std::function<bool ( const match& seed, const match& candidate )>& accept ) const
 {
+	waitUntilLoaded ();
+
 	// Re-rips and previews of one song measured 0.999
 	constexpr auto	nearCopy = 0.98f;
 

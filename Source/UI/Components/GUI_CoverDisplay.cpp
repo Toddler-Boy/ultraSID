@@ -80,10 +80,17 @@ void GUI_CoverDisplay::paintButton ( juce::Graphics& g, bool /*isHover*/, bool /
 						constexpr auto	h = static_cast<int> ( w * VIC2::truePalX );
 
 						constexpr auto	borderPadding = 10;
-						const auto	placeholder = thmb->getDefaultScreen ().getClippedImage ( { VIC2_Render::unscaledBorderSizeX - borderPadding, VIC2_Render::unscaledBorderSizeY - borderPadding, w, h } );
+						if ( const auto& screen = thmb->getDefaultScreen (); screen.isValid () )
+						{
+							const auto	placeholder = screen.getClippedImage ( { VIC2_Render::unscaledBorderSizeX - borderPadding, VIC2_Render::unscaledBorderSizeY - borderPadding, w, h } );
 
-						gi.setImageResamplingQuality ( juce::Graphics::lowResamplingQuality );
-						gi.drawImage ( placeholder, b );
+							gi.setImageResamplingQuality ( juce::Graphics::lowResamplingQuality );
+							gi.drawImage ( placeholder, b );
+						}
+						else
+						{
+							gi.fillAll ( juce::Colours::black );
+						}
 					}
 					else
 					{

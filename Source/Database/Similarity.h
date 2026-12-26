@@ -13,17 +13,22 @@
 
 // "More of the same": the subtunes that sound closest to a given one, from the
 // sidflow-data vectors Tools/update_similarity.py converts (layout described there)
-class Similarity
+class Similarity : private juce::Thread
 {
 public:
+	Similarity ();
+	~Similarity () override;
+
 	struct match
 	{
 		const Database::entry*	entry;
 		int						subtune;
 	};
 
-	// The number of subtunes with a vector, 0 when the file is missing or broken
-	int load ( const juce::MemoryBlock& mb, const Database& database );
+	// Loads in the background; contains () and find () wait for it. The database must not
+	// be reloaded meanwhile, see waitUntilLoaded ()
+	void load ();
+	void waitUntilLoaded () const;
 
 	[[ nodiscard ]] bool contains ( const Database::entry& entry ) const;
 
@@ -42,7 +47,15 @@ private:
 		float					invNorm;
 	};
 
+	// juce::Thread
+	void run () override;
+
+	// The number of subtunes with a vector, 0 when the file is missing or broken
+	int parse ( const juce::MemoryBlock& mb );
+
 	void decode ( size_t rowIndex, float* dst ) const;
+
+	juce::SharedResourcePointer<Database>	database;
 
 	int						dims = 0;
 	std::vector<float>		codebook;	// dims x centroids

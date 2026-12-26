@@ -146,6 +146,9 @@ private:
 	// V-blank stuff
 	juce::VBlankAttachment	vBlankAttachment { this, [ this ] ( double time )	{	update ( time );	} };
 	double	lastTimer = 0.0;
+
+	// The first V-blank paints, the second opens the audio device
+	int		framesBeforeAudio = 2;
 	StartupMark	mark1 { "ultra: base classes, device manager, vblank" };
 
 	// juce::ActionListener

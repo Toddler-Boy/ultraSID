@@ -12,7 +12,7 @@
 //-----------------------------------------------------------------------------
 
 // Renders on its own low-priority thread, never competing with the message thread
-class ThumbnailCache final : private juce::Thread
+class ThumbnailCache final : private juce::Thread, private juce::AsyncUpdater
 {
 public:
 	ThumbnailCache ();
@@ -25,7 +25,10 @@ public:
 	// this
 	void reset ();
 	void setCacheLimit ( const int maxEntries );
+
+	// Renders in the background, onDefaultImageChanged tells when it is there
 	void refreshDefaultImage ();
+	std::function<void ()>	onDefaultImageChanged;
 
 	// Use the returned reference immediately, never store it. It stays valid only while
 	// nothing evicts or reassigns that entry
@@ -46,6 +49,7 @@ public:
 	[[ nodiscard ]] bool isScrolling ( const std::string& key ) const;
 	[[ nodiscard ]] std::optional<uint16_t> getPictureFlags ( const std::string& key ) const;
 
+	// Invalid until the first default image is rendered
 	[[ nodiscard ]] juce::Image& getDefaultScreen () { return defaultScreen; }
 	[[ nodiscard ]] int getCacheSize () const;
 	[[ nodiscard ]] bool isDefaultImage ( const gin::MipMap& img ) const { return std::addressof ( img ) == std::addressof ( defaultImage ); }
@@ -101,11 +105,22 @@ private:
 
 	void run () override;
 
+	void renderDefaultImage ( const juce::String& layoutFile );
+
+	// juce::AsyncUpdater: a new default image is ready
+	void handleAsyncUpdate () override;
+
 	int	cacheMaxEntries = 200;
 
 	gin::MipMap	defaultImage;
 	juce::Image	defaultScreen;
 	int			defaultImageVersion = 0;
+
+	// The layout to render the default image from, and the result on its way to the
+	// message thread. Guarded by cacheCs
+	std::optional<juce::String>	pendingDefault;
+	gin::MipMap					renderedImage;
+	juce::Image					renderedScreen;
 
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( ThumbnailCache )
 };

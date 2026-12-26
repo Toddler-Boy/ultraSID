@@ -7,7 +7,7 @@
 void GUI_ultraSID::initAudio ()
 {
 	// 10ms blocks
-	if ( const auto error = audioOutput.start ( *this, settings->get<juce::String> ( "output/device" ), internalSamplerate, internalSamplerate / 100 ); error.isNotEmpty () )
+	if ( const auto error = audioOutput.start ( *this, internalSamplerate, internalSamplerate / 100 ); error.isNotEmpty () )
 		Z_WARN ( "Audio device init: " << error );
 }
 //-----------------------------------------------------------------------------
@@ -45,9 +45,6 @@ void GUI_ultraSID::prepareToPlay ( int samplesPerBlockExpected, double sampleRat
 	sampleRate = int ( sampleRate_ );
 
 	Z_INFO ( "Audio device running at " << sampleRate << " Hz with " << samplesPerBlockExpected << "-sample blocks" );
-
-	// Tell SID-player to always output at 44.1kHz
-	player.setSamplerate ( internalSamplerate );
 
 	// FIFO buffer (for resampling from internal samplerate to output samplerate)
 	sidBuffer.setSize ( 2, samplesPerBlockExpected );

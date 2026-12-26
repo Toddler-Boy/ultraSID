@@ -101,13 +101,14 @@ void AppRoots::loadROMs ( SIDPlayer& player )
 
 void AppRoots::loadDatabase ( SIDPlayer& player )
 {
+	similarity->waitUntilLoaded ();
+
 	installState->database.versionInstalled = database->load ( datasource::loadData ( "ultraSID.db" ) );
 
 	if ( installState->database.versionInstalled <= 0 )
 		Z_ERR ( "The tune database (ultraSID.db) is unreadable, the browser stays empty" );
 
-	if ( similarity->load ( datasource::loadData ( "Databases/similarity.bin" ), *database ) == 0 )
-		Z_ERR ( "The similarity vectors (similarity.bin) are unreadable, Find similar stays disabled" );
+	similarity->load ();
 
 	database->applyOverrides ( player.getAllTuneOverrides () );
 }

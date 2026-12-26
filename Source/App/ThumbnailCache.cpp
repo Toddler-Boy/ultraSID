@@ -13,8 +13,6 @@
 ThumbnailCache::ThumbnailCache ()
 	: juce::Thread ( "Thumbnails" )
 {
-	refreshDefaultImage ();
-
 	startThread ( juce::Thread::Priority::low );
 }
 //-----------------------------------------------------------------------------
@@ -22,46 +20,83 @@ ThumbnailCache::ThumbnailCache ()
 // The dummy image is a boot-screen layout, so it matches the CRT page
 void ThumbnailCache::refreshDefaultImage ()
 {
-	// Synchronous renders may have left other settings and content behind
-	vic2Thumb.setSettings ( vic2Set );
-	vic2Thumb.invalidate ();
+	{
+		const juce::CriticalSection::ScopedLockType	csLock ( cacheCs );
+
+		pendingDefault = GUI_CRT::pickLayoutFile ( true );
+	}
+
+	notify ();
+}
+//-----------------------------------------------------------------------------
+
+void ThumbnailCache::renderDefaultImage ( const juce::String& layoutFile )
+{
+	// The renders before may have left other settings and content behind
+	vic2Job.setSettings ( vic2Set );
+	vic2Job.invalidate ();
 
 	GUI_CRT::playerLayout	layout;
 
-	if ( const auto name = GUI_CRT::pickLayoutFile ( true ); name.isNotEmpty () && GUI_CRT::loadLayoutFile ( name, layout ) )
+	if ( layoutFile.isNotEmpty () && GUI_CRT::loadLayoutFile ( layoutFile, layout ) )
 	{
-		vic2Thumb.screenCol = layout.screenCol;
-		vic2Thumb.borderCol = layout.borderCol;
-		vic2Thumb.controlByte = layout.controlByte;
-		vic2Thumb.setCustomCharset ( layout.customFont.empty () ? nullptr : layout.customFont.data () );
+		vic2Job.screenCol = layout.screenCol;
+		vic2Job.borderCol = layout.borderCol;
+		vic2Job.controlByte = layout.controlByte;
+		vic2Job.setCustomCharset ( layout.customFont.empty () ? nullptr : layout.customFont.data () );
 
-		std::copy_n ( layout.screen, std::size ( layout.screen ), vic2Thumb.screenBuffer );
-		std::copy_n ( layout.color, std::size ( layout.color ), vic2Thumb.colorBuffer );
+		std::copy_n ( layout.screen, std::size ( layout.screen ), vic2Job.screenBuffer );
+		std::copy_n ( layout.color, std::size ( layout.color ), vic2Job.colorBuffer );
 	}
 	else
 	{
-		vic2Thumb.screenCol = vic2::black;
-		vic2Thumb.borderCol = vic2::black;
+		vic2Job.screenCol = vic2::black;
+		vic2Job.borderCol = vic2::black;
 
-		std::fill_n ( vic2Thumb.screenBuffer, VIC2_Render::textColumns * VIC2_Render::textRows, uint8_t ( 32 ) );
-		std::fill_n ( vic2Thumb.colorBuffer, VIC2_Render::textColumns * VIC2_Render::textRows, uint8_t ( vic2::light_grey ) );
+		std::fill_n ( vic2Job.screenBuffer, VIC2_Render::textColumns * VIC2_Render::textRows, uint8_t ( 32 ) );
+		std::fill_n ( vic2Job.colorBuffer, VIC2_Render::textColumns * VIC2_Render::textRows, uint8_t ( vic2::light_grey ) );
 	}
 
-	vic2Thumb.renderScreen ();
+	vic2Job.renderScreen ();
 
 	// The font bits die with this scope
-	vic2Thumb.setCustomCharset ( nullptr );
+	vic2Job.setCustomCharset ( nullptr );
 
-	defaultScreen = vic2Thumb.getThumbnail ().createCopy ();
-	defaultImage.setImage ( postProcess ( defaultScreen.createCopy (), 0, 8 ), vic2Enhance );
+	auto	screen = vic2Job.getThumbnail ().createCopy ();
+	auto	image = gin::MipMap ( postProcess ( screen.createCopy (), 0, 8 ), vic2Enhance );
+
+	{
+		const juce::CriticalSection::ScopedLockType	csLock ( cacheCs );
+
+		renderedScreen = std::move ( screen );
+		renderedImage = std::move ( image );
+	}
+
+	triggerAsyncUpdate ();
+}
+//-----------------------------------------------------------------------------
+
+// The message thread draws the default image, so it is swapped there
+void ThumbnailCache::handleAsyncUpdate ()
+{
+	{
+		const juce::CriticalSection::ScopedLockType	csLock ( cacheCs );
+
+		defaultScreen = std::move ( renderedScreen );
+		defaultImage = std::move ( renderedImage );
+	}
 
 	++defaultImageVersion;
+
+	if ( onDefaultImageChanged )
+		onDefaultImageChanged ();
 }
 //-----------------------------------------------------------------------------
 
 ThumbnailCache::~ThumbnailCache ()
 {
 	stopThread ( -1 );
+	cancelPendingUpdate ();
 }
 //-----------------------------------------------------------------------------
 
@@ -142,16 +177,25 @@ void ThumbnailCache::run ()
 {
 	while ( ! threadShouldExit () )
 	{
-		Request	request;
+		Request						request;
+		std::optional<juce::String>	defaultLayout;
 
 		{
 			const juce::CriticalSection::ScopedLockType	csLock ( cacheCs );
 
-			if ( ! pending.empty () )
+			if ( pendingDefault )
+				defaultLayout = std::exchange ( pendingDefault, std::nullopt );
+			else if ( ! pending.empty () )
 			{
 				request = std::move ( pending.back () );
 				pending.pop_back ();
 			}
+		}
+
+		if ( defaultLayout )
+		{
+			renderDefaultImage ( *defaultLayout );
+			continue;
 		}
 
 		if ( request.key.empty () )

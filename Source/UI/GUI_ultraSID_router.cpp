@@ -188,12 +188,8 @@ void GUI_ultraSID::registerSettingsActions ()
 		{
 			mainScreen.pages.bootScreenPickChanged ();
 
-			// The fallback thumbnail shows the same screen; the footer holds a
-			// copy, so it gets the current tune's image re-pushed
+			// The fallback thumbnail shows the same screen
 			thumbnailCache->refreshDefaultImage ();
-			updateFooterThumbnail ( lastFilename );
-
-			mainScreen.repaint ();
 		}
 		else if ( e.section == "player" && e.key == "player-screen" )
 			mainScreen.pages.playerScreenPickChanged ();

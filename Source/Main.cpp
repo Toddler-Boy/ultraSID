@@ -8,6 +8,7 @@
 #include "App/TuneExporter.h"
 #include "Config/Settings.h"
 #include "Helpers/Messages.h"
+#include "Helpers/StartupMark.h"
 #include "UI/GUI_AppLookAndFeel.h"
 #include "UI/GUI_ultraSID.h"
 
@@ -139,6 +140,7 @@ public:
 			Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " GUI_ultraSID constructed" );
 
 			setContentOwned ( ultra, false );
+			StartupMark { "content attached" };
 
 			setResizeLimits ( 1'280, 700, 100'000, 100'000 );
 
@@ -175,9 +177,11 @@ public:
 				}
 			}
 
+			StartupMark { "window sized" };
 			msg::RestoreState {}.send ();
 
 			setVisible ( true );
+			StartupMark { "MainWindow visible" };
 			bringWindowToForeground ( getWindowHandle () );
 
 			#if JUCE_LINUX
