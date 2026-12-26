@@ -27,6 +27,8 @@ GUI_ultraSID::GUI_ultraSID ()
 	: juce::AudioAppComponent ( ownedDeviceManager )
 	, mainScreen ( deviceManager )
 {
+	Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " GUI_ultraSID members constructed" );
+
 	UI::setActionBroadCaster ( this );
 
 	setName ( "ultraSID" );
@@ -168,10 +170,14 @@ GUI_ultraSID::GUI_ultraSID ()
 	};
 	mainScreen.badge.version.setState ( appUpdater.state () );
 
+	Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " before deleteStaleCopy" );
 	appinstall::deleteStaleCopy ();
 
+	Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " before setHVSCRoot" );
 	setHVSCRoot ();
+	Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " after setHVSCRoot" );
 	setDataRoot ();
+	Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " after setDataRoot" );
 	setUserRoot ();
 
 	// After setUserRoot (), which loads the update preferences

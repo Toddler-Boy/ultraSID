@@ -25,6 +25,8 @@ public:
 
 		lime::Logger::getInstance ()->setLogFile ( logFile, juce::String ( ProjectInfo::projectName ) + " " + ProjectInfo::versionString
 																	   + ", " + juce::SystemStats::getOperatingSystemName () );
+
+		Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " app constructed" );
 	}
 
 	~ultraSIDApp () override
@@ -121,6 +123,8 @@ public:
 		MainWindow ( juce::String name, juce::LookAndFeel& laf )
 			: juce::DocumentWindow ( name, juce::Colours::black, juce::DocumentWindow::allButtons, false )
 		{
+			Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " MainWindow start" );
+
 			juce::LookAndFeel::setDefaultLookAndFeel ( &laf );
 
 			//layout.setConstant ( "mac", 1 );
@@ -131,6 +135,8 @@ public:
 			setUsingNativeTitleBar ( true );
 
 			auto	ultra = new GUI_ultraSID;
+
+			Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " GUI_ultraSID constructed" );
 
 			setContentOwned ( ultra, false );
 
