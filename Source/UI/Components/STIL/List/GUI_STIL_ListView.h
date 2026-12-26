@@ -85,6 +85,11 @@ private:
 	{
 		int				no;
 		juce::String	tuneName;
+
+		// The longest cover with a time range, names the tune if it fills half of it
+		juce::String	coverName;
+		int				coverMS = 0;
+
 		juce::String	authorName;
 		int				lengthMS = 0;
 		juce::String	timeStr;

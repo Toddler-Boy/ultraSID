@@ -8,6 +8,7 @@
 #include "Data/Likes.h"
 #include "Database/Database.h"
 #include "Database/HVSCDatabase.h"
+#include "Database/SonglengthsParser.h"
 #include "Database/TuneInfo.h"
 #include "Helpers/Messages.h"
 #include "Resources/STIL_Lookup.h"
@@ -463,15 +464,31 @@ void GUI_STIL_ListView::setBlocks ( const GUI_STIL_blocks& blocks )
 		{
 			if ( item->tuneName.isEmpty () )
 			{
-				auto	str = value.toStdString ();
+				const auto	full = value.toStdString ();
 
 				// Remove trailing "(xx:xx-yy:yy)" from the name
-				str = regex::Pattern ( "\\s*\\([0-9\\:\\-\\s]+\\)$" ).replaceAll ( str, "" );
+				auto		str = regex::Pattern ( "\\s*\\([0-9\\:\\-\\s]+\\)$" ).replaceAll ( full, "" );
+				const auto	timed = str != full;
 
 				// Remove trailing "[.+]" from the name
 				str = regex::Pattern ( "\\s*\\[.+\\]$" ).replaceAll ( str, "" );
 
-				item->tuneName = str;
+				if ( name == "NAME" || ! timed )
+				{
+					item->tuneName = str;
+				}
+				else
+				{
+					// A lone start time doesn't say how much the cover fills
+					const auto	range = value.fromLastOccurrenceOf ( "(", false, false ).upToFirstOccurrenceOf ( ")", false, false );
+					const auto	times = parseSonglengthTimes ( range.replaceCharacter ( '-', ' ' ) );
+
+					if ( const auto coverMS = times.size () == 2 ? int ( times[ 1 ] ) - int ( times[ 0 ] ) : 0; coverMS > item->coverMS )
+					{
+						item->coverName = str;
+						item->coverMS = coverMS;
+					}
+				}
 			}
 		}
 		else if ( item && name == "AUTHOR" )
@@ -522,6 +539,9 @@ void GUI_STIL_ListView::setTuneLength ( const int tune, int lengthMs )
 	item.songFlag = SID::isSong ( lengthMs );
 
 	item.timeStr = SID::convertTimeToString ( lengthMs );
+
+	if ( item.tuneName.isEmpty () && item.coverMS > 0 && item.coverMS >= lengthMs / 2 )
+		item.tuneName = item.coverName;
 
 	// Sound FX with names are usually Stingers
 	if ( SID::isFX ( lengthMs ) && item.tuneName.isNotEmpty () )
