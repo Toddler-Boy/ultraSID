@@ -2,7 +2,6 @@
 
 #include <JuceHeader.h>
 
-#include "Helpers/StartupMark.h"
 #include "App/PlayQueue.h"
 #include "App/ThumbnailCache.h"
 #include "UI/Components/PlaylistGrid/GUI_PlaylistGrid.h"
@@ -129,20 +128,13 @@ public:
 	void repaintSearch ()	{	search.repaint ();	}
 
 	GUI_Search			search;
-	StartupMark	mark23 { "pages: search" };
 	juce::Component	playlistGridWrapper { "playlistGridWrapper" };
 		GUI_PlaylistGrid	playlistGrid;
-		StartupMark	mark24 { "pages: playlist grid" };
 	GUI_Playlist		playlist;
-	StartupMark	mark25 { "pages: playlist" };
 	GUI_History			history;
-	StartupMark	mark26 { "pages: history" };
 	GUI_CRT				crtPage;
-	StartupMark	mark27 { "pages: CRT" };
 	GUI_Export			exportPage;
-	StartupMark	mark28 { "pages: export" };
 	GUI_Settings		settingsPage;
-	StartupMark	mark29 { "pages: settings" };
 
 private:
 	gin::LayoutSupport	layout { *this };

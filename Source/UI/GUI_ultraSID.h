@@ -32,7 +32,6 @@
 #include "Data/Tags.h"
 #include "Database/Database.h"
 #include "Database/HVSCDatabase.h"
-#include "Helpers/StartupMark.h"
 #include "Resources/STIL_Lookup.h"
 #include "UI/Components/Badge/GUI_ultraSID_badge.h"
 #include "UI/Components/FFT/FFTMeasurement.h"
@@ -149,7 +148,6 @@ private:
 
 	// The first V-blank paints, the second opens the audio device
 	int		framesBeforeAudio = 2;
-	StartupMark	mark1 { "ultra: base classes, device manager, vblank" };
 
 	// juce::ActionListener
 	void actionListenerCallback ( const juce::String& message ) override;
@@ -280,37 +278,27 @@ private:
 
 	// Global objects
 	juce::SharedResourcePointer<Icons>			icons;
-	StartupMark	mark2 { "ultra: icons" };
 	juce::SharedResourcePointer<InstallState>	installState;
 	juce::SharedResourcePointer<Likes>			likes;
 	juce::SharedResourcePointer<History>		history;
-	StartupMark	mark3 { "ultra: install state, likes, history" };
 	juce::SharedResourcePointer<Playlists>		playlists;
-	StartupMark	mark4 { "ultra: playlists" };
 	juce::SharedResourcePointer<Preferences>	preferences;
 	juce::SharedResourcePointer<Settings>		settings;
 	juce::SharedResourcePointer<Shortcuts>		shortcuts;
 	juce::SharedResourcePointer<Strings>		strings;
 	juce::SharedResourcePointer<Tags>			tags;
-	StartupMark	mark5 { "ultra: preferences, settings, shortcuts, strings, tags" };
 	juce::SharedResourcePointer<Theme>			theme;
-	StartupMark	mark6 { "ultra: theme" };
 
 	AppRoots	roots;
-	StartupMark	mark7 { "ultra: roots" };
 
 	juce::SharedResourcePointer<HVSC_database>		hvscDatabase;
 	juce::SharedResourcePointer<Database>			database;
 	juce::SharedResourcePointer<UserDatabase>		userDatabase;
-	StartupMark	mark8 { "ultra: databases" };
 	juce::SharedResourcePointer<ThumbnailCache>		thumbnailCache;
-	StartupMark	mark9 { "ultra: thumbnail cache" };
 	juce::SharedResourcePointer<ScreenshotLookup>	screenshots;
-	StartupMark	mark10 { "ultra: screenshots" };
 
 	juce::SharedResourcePointer<SharedProfiles>		profiles;
 	juce::SharedResourcePointer<STILLookup>			stilLookup;
-	StartupMark	mark11 { "ultra: profiles, STIL" };
 
 	SIDPlayer		player;
 	SIDEffects		dspEffects;
@@ -318,21 +306,17 @@ private:
 	// One measurement per channel, fed from the audio callback and driving
 	// both the sidebar FFT curves and the footer spectrum
 	FFTMeasurement	fftMeasureLeft, fftMeasureRight;
-	StartupMark	mark12 { "ultra: player, effects, FFT" };
 
 	GUI_Main			mainScreen;
-	StartupMark	mark13 { "ultra: main screen" };
 	GUI_InstallScreen	onboardingScreen { GUI_InstallScreen::Mode::onboarding };
 	GUI_InstallScreen	updateHVSCScreen { GUI_InstallScreen::Mode::update };
 	GUI_About			aboutScreen;
 	GUI_Shortcuts		shortcutsScreen;
-	StartupMark	mark14 { "ultra: install, about, shortcuts screens" };
 
 	GUI_LevelMeter		inputMeter[ 2 ] = { dspEffects.inputLevel[ 0 ], dspEffects.inputLevel[ 1 ] };
 	GUI_LevelMeter		outputMeter[ 2 ] = { dspEffects.outputLevel[ 0 ], dspEffects.outputLevel[ 1 ] };
 
 	gin::FileSystemWatcher	folderWatcher;
-	StartupMark	mark15 { "ultra: meters, folder watcher" };
 
 	// The SID engine's rate
 	static constexpr auto	internalSamplerate = 44100;
@@ -350,7 +334,6 @@ private:
 
 	GUI_BadgeOverlay	badgeOverlay;
 	GUI_FocusRing		focusRing;
-	StartupMark	mark16 { "ultra: fifo, tooltip, toast, overlays" };
 
 	// Work count at the last export-badge update, user deltas badge from it
 	int	lastExportWork = 0;
@@ -382,7 +365,6 @@ private:
 
 	HVSCInstaller	hvscInstaller;
 	AppUpdater		appUpdater { "https://ultrasid.com/api" };
-	StartupMark	mark17 { "ultra: downloader, installer, updater" };
 
 	juce::ScopedMessageBox	replaceBox;
 

@@ -25,8 +25,6 @@
 GUI_ultraSID::GUI_ultraSID ()
 	: mainScreen ( audioOutput )
 {
-	Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " GUI_ultraSID members constructed" );
-
 	UI::setActionBroadCaster ( this );
 
 	setName ( "ultraSID" );
@@ -168,28 +166,21 @@ GUI_ultraSID::GUI_ultraSID ()
 	};
 	mainScreen.badge.version.setState ( appUpdater.state () );
 
-	Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " before deleteStaleCopy" );
 	appinstall::deleteStaleCopy ();
 
-	Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " before setHVSCRoot" );
 	setHVSCRoot ();
-	Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " after setHVSCRoot" );
 	setDataRoot ();
-	Z_INFO ( "TIMING " << juce::Time::getCurrentTime ().toISO8601 ( true ) << " after setDataRoot" );
 	setUserRoot ();
-	StartupMark { "after setUserRoot" };
 
 	// After setUserRoot (), which loads the update preferences
 	appUpdater.check ();
 
 	loadSIDPlayerProfilesAndOverrides ();
-	StartupMark { "chip profiles" };
 
 	// Show BASIC screen
 	if ( areRootsValid () )
 		mainScreen.pages.loadGameArtwork ( "" );
 
-	StartupMark { "BASIC screen" };
 	updateVolume ();
 
 	// Tunes can load before the audio device opens, see update ()
@@ -396,11 +387,7 @@ void GUI_ultraSID::update ( double time )
 
 	// Opening the audio device takes a while, the window shows first
 	if ( framesBeforeAudio > 0 && --framesBeforeAudio == 0 )
-	{
-		StartupMark { "window is up" };
 		initAudio ();
-		StartupMark { "audio opens in the background" };
-	}
 
 	badgeOverlay.animate ();
 
@@ -753,14 +740,10 @@ void GUI_ultraSID::setDataRoot ()
 
 	stilLookup->load ();
 
-	StartupMark { "data: tags, STIL names" };
 	loadROMs ();
-	StartupMark { "data: ROMs" };
 	loadDatabase ();
-	StartupMark { "data: tune database" };
 
 	roots.loadSidIDConfig ( player );
-	StartupMark { "data: SID-ID" };
 
 	// Only development modifies factory data, and only the naked layout has
 	// files to watch; the ultra-shared Data tree is the second factory root
@@ -795,10 +778,8 @@ void GUI_ultraSID::setUserRoot ()
 	mainScreen.pages.restoreSettingsPreferences ();
 	mainScreen.sidebarRight.restorePreferences ();
 
-	StartupMark { "user: preferences" };
 	applyPreferences ();
 	thumbnailCache->refreshDefaultImage ();
-	StartupMark { "user: theme, FX" };
 
 	likes->setRoot ( roots.user );
 	updateFooterLike ();
@@ -806,7 +787,6 @@ void GUI_ultraSID::setUserRoot ()
 	userDatabase->scanUserTunes ();
 
 	mainScreen.pages.setUserDatabase ( userDatabase->getAllEntries () );
-	StartupMark { "user: likes, tunes" };
 
 	playlists->findPlaylists ();
 
@@ -818,20 +798,16 @@ void GUI_ultraSID::setUserRoot ()
 		mainScreen.sidebarLeft.setPlaylists ( playlistNames );
 	}
 
-	StartupMark { "user: playlists" };
 	// The user's screenshots merge over the factory tree
 	screenshots->reload ();
 	thumbnailCache->reset ();
-	StartupMark { "user: screenshots" };
 
 	// After the user tunes are scanned, entries resolve to the database's keys
 	history->setRoot ( roots.user );
 	mainScreen.pages.loadHistory ();
 	mainScreen.pages.loadExports ();
-	StartupMark { "user: history, exports" };
 	mainScreen.pages.updateGrid ();
 	mainScreen.refreshUserTunes ();
-	StartupMark { "user: grid" };
 
 	folderWatcher.addFolder ( roots.user );
 }
@@ -914,7 +890,6 @@ void GUI_ultraSID::saveState ()
 
 void GUI_ultraSID::restoreState ()
 {
-	StartupMark { "restoreState" };
 	//
 	// Restore playlist state
 	//
@@ -974,10 +949,8 @@ void GUI_ultraSID::restoreState ()
 	}
 
 	mainScreen.pages.setCRTPage ( settings->get<int> ( "ui/crt-image" ) );
-	StartupMark { "state restored" };
 
 	applyPreferences ();
-	StartupMark { "preferences applied" };
 }
 //-----------------------------------------------------------------------------
 

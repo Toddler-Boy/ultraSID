@@ -2,7 +2,6 @@
 
 #include <JuceHeader.h>
 
-#include "Helpers/StartupMark.h"
 #include "UI/Components/Badge/GUI_ultraSID_badge.h"
 #include "UI/Components/Footer/GUI_Footer.h"
 #include "UI/Components/GUI_AlertBanner.h"
@@ -36,15 +35,10 @@ public:
 	gin::LayoutSupport	layout { *this };
 
 	GUI_ultraSID_Badge	badge;
-	StartupMark	mark18 { "main: badge" };
 	GUI_Pages			pages;
-	StartupMark	mark19 { "main: pages" };
 	GUI_SidebarLeft		sidebarLeft;
-	StartupMark	mark20 { "main: left sidebar" };
 	GUI_SidebarRight	sidebarRight;
-	StartupMark	mark21 { "main: right sidebar" };
 	GUI_Footer			footer;
-	StartupMark	mark22 { "main: footer" };
 
 private:
 	// Declared and added last so it overlays everything else
