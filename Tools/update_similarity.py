@@ -6,10 +6,10 @@ Data/Databases/similarity.bin, the file ultraSID's "Find similar" reads.
     python Tools/update_similarity.py [release-tag]
 
 Source: https://github.com/chrisgleissner/sidflow-data by Chris Gleissner,
-GPL-3.0. The lite bundle (sidcorr-lite-1) holds a 58-dimension vector per
-subtune: 24 sound, 11 melody and 23 playroutine dimensions. The playroutine
-dimensions are dropped (they match the composer's or editor's driver, not the
-music), the remaining 35 keep the published weights.
+GPL-3.0. The lite bundle (sidcorr-lite-1) holds one vector per subtune, its
+manifest the number of dimensions and their weights. All of them are kept, so
+the release must be 1.2.0 or newer: older ones include playroutine dimensions,
+which match the composer's or editor's driver, not the music.
 
 The release must be built from the same HVSC version as Data/ultraSID.db, and
 only tunes and subtunes present there are written.
@@ -35,8 +35,7 @@ REPO = "chrisgleissner/sidflow-data"
 BUNDLE = "sidcorr-hvsc-full-sidcorr-lite-1.sidcorr"
 MANIFEST = "sidcorr-hvsc-full-sidcorr-lite-1.manifest.json"
 
-SOURCE_DIMENSIONS = 58
-KEPT_DIMENSIONS = 35        # 24 sound + 11 melody, the playroutine follows
+PLAYROUTINE_DIMENSIONS = 58     # the vector size of releases that still include the playroutine
 CENTROIDS = 256
 
 DATA = Path(__file__).resolve().parent.parent / "Data"
@@ -73,7 +72,7 @@ def download_release(tag):
     return release["tag_name"], bundle, json.loads(manifest)
 
 
-def parse_bundle(b):
+def parse_bundle(b, expected_dims):
     """Returns (codebook[dim][centroid], [(sid_path, subtune, codes)])"""
     if b[:8] != b"SIDCORR\0":
         fail("the bundle is not a sidcorr file")
@@ -81,7 +80,7 @@ def parse_bundle(b):
     dims, file_id_width, song_width, pq_subspaces, centroids = struct.unpack_from("<HBBHH", b, 12)
     codebook_offset = struct.unpack_from("<I", b, 24)[0]
 
-    if dims != SOURCE_DIMENSIONS or pq_subspaces != dims or centroids != CENTROIDS:
+    if dims != expected_dims or pq_subspaces != dims or centroids != CENTROIDS:
         fail(f"unexpected bundle shape: {dims} dimensions, {pq_subspaces} subspaces, {centroids} centroids")
 
     floats = struct.unpack_from(f"<{dims * centroids}f", b, codebook_offset + 4)
@@ -146,11 +145,15 @@ def main():
     if manifest.get("schema_version") != "sidcorr-lite-1" or manifest.get("similarity_metric") != "weighted-cosine":
         fail("unexpected manifest: " + str(manifest.get("schema_version")) + ", " + str(manifest.get("similarity_metric")))
 
+    dims = manifest["vector_dimensions"]
     weights = manifest["vector_weights"]
-    if len(weights) != SOURCE_DIMENSIONS:
-        fail(f"the manifest has {len(weights)} weights, expected {SOURCE_DIMENSIONS}")
+    if len(weights) != dims:
+        fail(f"the manifest has {len(weights)} weights for {dims} dimensions")
 
-    codebook, tracks = parse_bundle(bundle)
+    if dims == PLAYROUTINE_DIMENSIONS:
+        fail(f"release {tag} still includes the playroutine dimensions, use 1.2.0 or newer")
+
+    codebook, tracks = parse_bundle(bundle, dims)
     hvsc_version, tunes = read_tune_counts((DATA / "ultraSID.db").read_bytes())
 
     # "HVSC 85 + Update 85"
@@ -173,12 +176,12 @@ def main():
             bad_subtunes += 1
             continue
 
-        by_path.setdefault(path, []).append((subtune, codes[:KEPT_DIMENSIONS]))
+        by_path.setdefault(path, []).append((subtune, codes))
 
     out = bytearray(b"uSIM")
-    out += bytes([KEPT_DIMENSIONS])
+    out += bytes([dims])
 
-    for d in range(KEPT_DIMENSIONS):
+    for d in range(dims):
         scale = math.sqrt(weights[d])
         out += struct.pack(f"<{CENTROIDS}f", *(c * scale for c in codebook[d]))
 

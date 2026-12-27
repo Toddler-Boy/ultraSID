@@ -119,8 +119,7 @@ Third-Party Libraries & Open Source Notices:
     https://github.com/chrisgleissner/sidflow-data
     Copyright © 2026 Chris Gleissner
     GNU General Public License v3.0
-    Modified for ultraSID: converted from the sidcorr-lite-1 bundle,
-    the playroutine dimensions removed.
+    Modified for ultraSID: converted from the sidcorr-lite-1 bundle.
     The conversion script is Tools/update_similarity.py in the ultraSID
     source.
 
