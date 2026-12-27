@@ -11542,6 +11542,7 @@
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Strangle=1
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Suburbia=1
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Sugarhill=1
+/MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Summer_Song=1
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Super_Galaxy_preview=111011000000000000000000000000000000000000000000000000
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Supremacy=0
 /MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Survival=1
