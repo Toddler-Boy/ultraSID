@@ -2,6 +2,13 @@
 
 Headline changes only: small fixes and internal work are not listed.
 
+## 86.1.2 (2026-12-27)
+
+- Find similar tunes now goes by how a tune sounds, with new data for every tune in
+  HVSC 86.
+- Summer Song by Glenn Rune Gallefoss plays now, it was silent before.
+- 25 more tunes carry the Winners tag, nine of them from 2026.
+
 ## 86.1.0 (2026-12-25)
 
 - The sound follows your system's output device: connect headphones and the music
