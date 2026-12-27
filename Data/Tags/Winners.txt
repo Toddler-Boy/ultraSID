@@ -1,6 +1,7 @@
 $HVSC$/DEMOS/A-F/Bass_Themes.sid
 $HVSC$/DEMOS/A-F/Canned_Heat.sid
 $HVSC$/DEMOS/A-F/Catalysis.sid
+$HVSC$/DEMOS/G-L/Hysteria.sid
 $HVSC$/DEMOS/M-R/New_Song.sid
 $HVSC$/DEMOS/S-Z/Yellowed_Memories.sid
 $HVSC$/MUSICIANS/0-9/20CC/van_Santen_Edwin/A_Trip_into_E-V-Space.sid
@@ -16,6 +17,7 @@ $HVSC$/MUSICIANS/A/Agemixer/Nightshift.sid
 $HVSC$/MUSICIANS/A/Ajitek/Spinner_Showdown.sid
 $HVSC$/MUSICIANS/A/Alien_WOW/Space_Debris.sid
 $HVSC$/MUSICIANS/A/Apollyon/Asylum_of_Love.sid
+$HVSC$/MUSICIANS/B/Bakewell_Dwayne/Chaos_2000.sid
 $HVSC$/MUSICIANS/B/Bakewell_Dwayne/House_93.sid
 $HVSC$/MUSICIANS/B/Bart/Metropolis.sid
 $HVSC$/MUSICIANS/B/Batsman/Broder_Louie.sid
@@ -65,7 +67,9 @@ $HVSC$/MUSICIANS/C/Crowley_Owen/Midnight_Cruise_2SID.sid
 $HVSC$/MUSICIANS/C/Crowley_Owen/Razor_Crackzak_100.sid
 $HVSC$/MUSICIANS/C/Crowley_Owen/Short_Poppy_85.sid
 $HVSC$/MUSICIANS/C/Crowley_Owen/Sleepless_Work.sid
+$HVSC$/MUSICIANS/C/Cube/Glide.sid
 $HVSC$/MUSICIANS/C/Cube/Molecules.sid
+$HVSC$/MUSICIANS/C/Cube/Oldskool.sid
 $HVSC$/MUSICIANS/D/Da_Blondie/Forever_Wandering.sid
 $HVSC$/MUSICIANS/D/Da_Blondie/In_the_Pub.sid
 $HVSC$/MUSICIANS/D/Da_Blondie/Kempelen.sid
@@ -79,6 +83,7 @@ $HVSC$/MUSICIANS/D/Dalezy/Az_utolso_busz.sid
 $HVSC$/MUSICIANS/D/Dalezy/Doergodom.sid
 $HVSC$/MUSICIANS/D/Dalezy/Sajnalom_Az_Elefantokat.sid
 $HVSC$/MUSICIANS/D/Dalezy/szalonna_csillag.sid
+$HVSC$/MUSICIANS/D/Dalezy/towerflop.sid
 $HVSC$/MUSICIANS/D/Dalezy/Wunderland.sid
 $HVSC$/MUSICIANS/D/Dalezy/your_intrusion_is_my_illusion.sid
 $HVSC$/MUSICIANS/D/Danko_Tomas/Dankoverse.sid
@@ -87,6 +92,7 @@ $HVSC$/MUSICIANS/D/Danko_Tomas/KindertotenSID.sid
 $HVSC$/MUSICIANS/D/Danko_Tomas/Oldschool_Bassline.sid
 $HVSC$/MUSICIANS/D/Danko_Tomas/Planetary.sid
 $HVSC$/MUSICIANS/D/Dave_Sidnify/Battle_of_the_Village.sid
+$HVSC$/MUSICIANS/D/Dave_Sidnify/When_Grudges_Come_and_Go.sid
 $HVSC$/MUSICIANS/D/Decoy/Muz_4_Domination.sid
 $HVSC$/MUSICIANS/D/Deetsay/Elaein.sid
 $HVSC$/MUSICIANS/D/Devilock/Shapeshifter.sid
@@ -118,12 +124,14 @@ $HVSC$/MUSICIANS/F/Fanta/A_Soapbox_Opera.sid
 $HVSC$/MUSICIANS/F/Fanta/Bombs_Over_Dresden.sid
 $HVSC$/MUSICIANS/F/Fanta/Freshjive.sid
 $HVSC$/MUSICIANS/F/Fanta/I_Love_My_64.sid
+$HVSC$/MUSICIANS/F/Fanta/Madalena.sid
 $HVSC$/MUSICIANS/F/Fanta/Motorway_4.sid
 $HVSC$/MUSICIANS/F/Fanta/Mr_Big_Beat.sid
 $HVSC$/MUSICIANS/F/Fanta/Pop_Inside.sid
 $HVSC$/MUSICIANS/F/Fanta/Resistor.sid
 $HVSC$/MUSICIANS/F/Fanta/Space_Cowboy.sid
 $HVSC$/MUSICIANS/F/Fanta/Speedroad.sid
+$HVSC$/MUSICIANS/F/Fanta/Starlight.sid
 $HVSC$/MUSICIANS/F/Fantastic_Zool/Black_Sun.sid
 $HVSC$/MUSICIANS/F/Fegolhuzz/80s_Ad.sid
 $HVSC$/MUSICIANS/F/Fegolhuzz/Aslaang_paa_Skansen.sid
@@ -132,15 +140,19 @@ $HVSC$/MUSICIANS/F/Fegolhuzz/Bytes-nerdig.sid
 $HVSC$/MUSICIANS/F/Fegolhuzz/Demosceniors.sid
 $HVSC$/MUSICIANS/F/Fegolhuzz/Made_in_Boattracker.sid
 $HVSC$/MUSICIANS/F/Fegolhuzz/Nothing_Compares_2_EU.sid
+$HVSC$/MUSICIANS/F/Fegolhuzz/Pun_Stop.sid
 $HVSC$/MUSICIANS/F/Fegolhuzz/Rom_o_Carola.sid
 $HVSC$/MUSICIANS/F/Fegolhuzz/Solskyddstraktor.sid
 $HVSC$/MUSICIANS/F/Fegolhuzz/Sprite-Fest.sid
 $HVSC$/MUSICIANS/F/Fegolhuzz/Svenska_sidlandslaget.sid
 $HVSC$/MUSICIANS/F/Fegolhuzz/Tvaa_paket_stroesocker.sid
 $HVSC$/MUSICIANS/F/Fegolhuzz/West_SID_Story.sid
+$HVSC$/MUSICIANS/F/Ferrara/Funky_Beard.sid
 $HVSC$/MUSICIANS/F/Finnr/Live_at_Stage_9.sid
+$HVSC$/MUSICIANS/F/Finnr/Pop_3_5_on_5_25.sid
 $HVSC$/MUSICIANS/F/Fire/Once_Upon_a_Time_a_Trackmo.sid
 $HVSC$/MUSICIANS/F/Flash/Haste.sid
+$HVSC$/MUSICIANS/F/Flotsam/First_Connect.sid
 $HVSC$/MUSICIANS/F/Frantic/Block_Acid_Dub_256_bytes.sid
 $HVSC$/MUSICIANS/F/Frantic/New_Kid_on_the_Block.sid
 $HVSC$/MUSICIANS/G/Genius/Illogical.sid
@@ -148,6 +160,7 @@ $HVSC$/MUSICIANS/G/Glafouk/Quicky_Wanky.sid
 $HVSC$/MUSICIANS/G/Goto80/Datahell.sid
 $HVSC$/MUSICIANS/G/Goto80/Gopho.sid
 $HVSC$/MUSICIANS/G/Goto80/Slugg.sid
+$HVSC$/MUSICIANS/G/Gregfeel/Insert_Coin.sid
 $HVSC$/MUSICIANS/H/Hairdog/Sweet_Sibylla.sid
 $HVSC$/MUSICIANS/H/Hannula_Antti/Axiom_of_Choice.sid
 $HVSC$/MUSICIANS/H/Hannula_Antti/Beyond_Grave.sid
@@ -160,6 +173,7 @@ $HVSC$/MUSICIANS/H/Heinmueck/Hisociety.sid
 $HVSC$/MUSICIANS/H/Hoffmann_Michal/Asimetrie.sid
 $HVSC$/MUSICIANS/H/Hoffmann_Michal/Assatas_Song.sid
 $HVSC$/MUSICIANS/H/Hoffmann_Michal/Bored_Teens_Expensive_Shoes.sid
+$HVSC$/MUSICIANS/H/Hoffmann_Michal/Downtown_Connection.sid
 $HVSC$/MUSICIANS/H/Hoffmann_Michal/Dubsteps_Passe_2SID.sid
 $HVSC$/MUSICIANS/H/Hoffmann_Michal/Human_Hunting.sid
 $HVSC$/MUSICIANS/H/Hoffmann_Michal/Ill_Be_a_Pimp_in_Cabrini_Green_when_I_grow_up.sid
@@ -200,6 +214,8 @@ $HVSC$/MUSICIANS/J/Joeli_Jani/Empty.sid
 $HVSC$/MUSICIANS/J/Juzdie/Night_Ride.sid
 $HVSC$/MUSICIANS/K/KB/Schnoempf.sid
 $HVSC$/MUSICIANS/K/Klax/4th_Level_of_Evil.sid
+$HVSC$/MUSICIANS/K/Kordiaukis/Seeknessland.sid
+$HVSC$/MUSICIANS/K/Kordiaukis/Zak_2.sid
 $HVSC$/MUSICIANS/K/Kulor/Electric_Starbounce.sid
 $HVSC$/MUSICIANS/K/Kulor/StillPlayingMario_nsf.sid
 $HVSC$/MUSICIANS/L/Laurikka/Neupolar.sid
@@ -223,6 +239,7 @@ $HVSC$/MUSICIANS/L/LMan/Misjudgement_Day.sid
 $HVSC$/MUSICIANS/L/LMan/Monofail.sid
 $HVSC$/MUSICIANS/L/LMan/Pixelated_Neon_Nights.sid
 $HVSC$/MUSICIANS/L/LMan/Rastaline_Dub.sid
+$HVSC$/MUSICIANS/M/Maak/Feel_That_Pulse.sid
 $HVSC$/MUSICIANS/M/Mahoney/Monophono.sid
 $HVSC$/MUSICIANS/M/Mahoney/Stocketitts_Grand_Piano.sid
 $HVSC$/MUSICIANS/M/Maktone/1992.sid
@@ -263,6 +280,7 @@ $HVSC$/MUSICIANS/M/Mitch_and_Dane/Dane/Valentine.sid
 $HVSC$/MUSICIANS/M/Mitch_and_Dane/Dane/Wasted_All_These_Years.sid
 $HVSC$/MUSICIANS/M/Mitch_and_Dane/Gloria.sid
 $HVSC$/MUSICIANS/M/Mitch_and_Dane/Listen_and_Learn.sid
+$HVSC$/MUSICIANS/M/Moog/Constipation.sid
 $HVSC$/MUSICIANS/M/Moog/Game_Music.sid
 $HVSC$/MUSICIANS/M/Moppe/Heroinrock_Part_1.sid
 $HVSC$/MUSICIANS/M/MotionRide/Party_Crasher.sid
@@ -293,6 +311,7 @@ $HVSC$/MUSICIANS/P/PCH/Hard_Re_Start_2SID.sid
 $HVSC$/MUSICIANS/P/PCH/Just_One_Life_2SID.sid
 $HVSC$/MUSICIANS/P/Peet/Harmony.sid
 $HVSC$/MUSICIANS/P/Perplex/Erdekes.sid
+$HVSC$/MUSICIANS/P/Prosonix/Pedersen_Stein/Supa_Nova_Boss_Theme.sid
 $HVSC$/MUSICIANS/P/Proton/Fixedpoint_Multiplication.sid
 $HVSC$/MUSICIANS/P/Proton/Raindrops.sid
 $HVSC$/MUSICIANS/P/Proton/Unrolled_Long_Division.sid
@@ -338,6 +357,7 @@ $HVSC$/MUSICIANS/S/Shogoon/Something_to_Sing.sid
 $HVSC$/MUSICIANS/S/Shogoon/White_Light_Moon.sid
 $HVSC$/MUSICIANS/S/Sidder/Electric_Cafe.sid
 $HVSC$/MUSICIANS/S/SIDwave/Electro_Lolita.sid
+$HVSC$/MUSICIANS/S/SIDwave/Timescape.sid
 $HVSC$/MUSICIANS/S/Simon_Laszlo/Move_on_Baby.sid
 $HVSC$/MUSICIANS/S/Slayer/Crash.sid
 $HVSC$/MUSICIANS/S/Slimex/Foncused_2_0.sid
@@ -346,6 +366,7 @@ $HVSC$/MUSICIANS/S/Soya/Bandhagen.sid
 $HVSC$/MUSICIANS/S/Spider_Jerusalem/Drunken_Sailor.sid
 $HVSC$/MUSICIANS/S/Spider_Jerusalem/Flott-O-Mat.sid
 $HVSC$/MUSICIANS/S/Spider_Jerusalem/Fuck_it_Ill_Release_it_Anyway.sid
+$HVSC$/MUSICIANS/S/SquareWave/Gotta_Move.sid
 $HVSC$/MUSICIANS/S/Stax/Rhythm_Is_a_Dancer.sid
 $HVSC$/MUSICIANS/S/Steel/C_Is_Mine.sid
 $HVSC$/MUSICIANS/S/Steel/Party91.sid
@@ -381,6 +402,7 @@ $HVSC$/MUSICIANS/T/Tjelta_Geir/Flamboyant.sid
 $HVSC$/MUSICIANS/T/Tjelta_Geir/Luminous.sid
 $HVSC$/MUSICIANS/T/TLF/Frankly_Franky_2SID.sid
 $HVSC$/MUSICIANS/T/Toggle/Anticipation.sid
+$HVSC$/MUSICIANS/T/Toggle/Dano_En_La_Pintura.sid
 $HVSC$/MUSICIANS/T/Toggle/Extra_Life.sid
 $HVSC$/MUSICIANS/T/Toggle/Mayday_in_Monsterland.sid
 $HVSC$/MUSICIANS/T/Toggle/Nappy_Go_Lucky.sid
@@ -410,12 +432,15 @@ $HVSC$/MUSICIANS/V/Vincenzo/Kisfroeccs.sid
 $HVSC$/MUSICIANS/V/Vincenzo/Liquid_Venus.sid
 $HVSC$/MUSICIANS/V/Vincenzo/Mirrored_Inverse_Fragments.sid
 $HVSC$/MUSICIANS/V/Vincenzo/Most_mar_mindegy.sid
+$HVSC$/MUSICIANS/V/Vincenzo/Oldtime.sid
 $HVSC$/MUSICIANS/V/Vincenzo/Out_Oof_Time.sid
 $HVSC$/MUSICIANS/V/Vincenzo/Partymade_Song.sid
 $HVSC$/MUSICIANS/V/Vincenzo/Project_Genesis_Part_4.sid
 $HVSC$/MUSICIANS/V/Vincenzo/Solar_Flare.sid
 $HVSC$/MUSICIANS/V/Vincenzo/Stompbox.sid
+$HVSC$/MUSICIANS/V/Vincenzo/Sunrise.sid
 $HVSC$/MUSICIANS/W/Wacek/Cyanide_compo_edit.sid
+$HVSC$/MUSICIANS/W/Wacek/Drop_it.sid
 $HVSC$/MUSICIANS/W/Wacek/Species.sid
 $HVSC$/MUSICIANS/W/Warlord/Battle_Scars.sid
 $HVSC$/MUSICIANS/W/Warlord/Exhale.sid
