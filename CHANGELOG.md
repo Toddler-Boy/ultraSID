@@ -2,6 +2,15 @@
 
 Headline changes only: small fixes and internal work are not listed.
 
+## 86.2.0 (2026-12-28)
+
+- Native Wayland support on Linux: ultraSID follows the display scale of your desktop,
+  so it's no longer too small at 125% or 150%.
+- On Linux, ultraSID adds itself to the app menu, with its icon.
+- On Linux, tunes you add show up under Local right away, without a restart.
+- Fixed a crash when starting ultraSID while it's already running. Thanks to Daniel
+  Lundell.
+
 ## 86.1.2 (2026-12-27)
 
 - Find similar tunes now goes by how a tune sounds, with new data for every tune in
