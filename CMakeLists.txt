@@ -326,15 +326,17 @@ else ()
 endif ()
 set_property (DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${pgo_list} ${pgo_profile}.commit)
 
-# An engine that moved past the commit the profile was trained on has lost
-# part of it
+# Profiled files that changed since the training have lost part of the profile.
+# Exit code 1 = changed; CI's shallow clones lack the trained commit (128)
 if (EXISTS ${pgo_profile}.commit)
 	file (READ ${pgo_profile}.commit pgo_trained)
 	string (STRIP "${pgo_trained}" pgo_trained)
-	execute_process (COMMAND git -C ${CMAKE_CURRENT_SOURCE_DIR}/Source/libSidplayEZ rev-parse HEAD
-					 OUTPUT_VARIABLE pgo_engine OUTPUT_STRIP_TRAILING_WHITESPACE ERROR_QUIET)
-	if (pgo_engine AND NOT pgo_engine STREQUAL pgo_trained)
-		message (WARNING "PGO profile trained on libSidplayEZ ${pgo_trained}, the engine is at ${pgo_engine}: run Tools/pgo/train.sh")
+	file (STRINGS ${pgo_list} pgo_sources REGEX "^source:")
+	list (TRANSFORM pgo_sources REPLACE "^source:\\*libSidplayEZ\\*" "")
+	execute_process (COMMAND git -C ${CMAKE_CURRENT_SOURCE_DIR}/Source/libSidplayEZ diff --quiet ${pgo_trained} HEAD -- ${pgo_sources}
+					 RESULT_VARIABLE pgo_changed ERROR_QUIET)
+	if (pgo_changed EQUAL 1)
+		message (WARNING "Profiled libSidplayEZ files changed since the PGO training at ${pgo_trained}: run Tools/pgo/train.sh")
 	endif ()
 endif ()
 
