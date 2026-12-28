@@ -41,6 +41,7 @@
 	X(stil_list,		"stil/list-font",			10.8f,	500) \
 	X(stil_mono,		"stil-box/mono-font",		10.7f,	500) \
 	X(stil_author,		"stil-box/author-font",		18.4f,	600) \
+	X(stil_author_subtitle, "stil-box/author-subtitle-font", 12.0f, 500) \
 	X(onboarding_text,	"onboarding/text-font",		13.8f,	500) \
 	X(search_bar,		"search-bar/font",			13.8f,	500) \
 	X(search_info,		"search-info/font",			11.5f,	500) \

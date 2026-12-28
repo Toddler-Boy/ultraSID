@@ -2,9 +2,12 @@
 
 #include <JuceHeader.h>
 
+#include <optional>
+
 #include "UI/ui-corners.h"
 #include "UI/ui-fonts.h"
 #include "UI/ui-lines.h"
+#include "UI/ui-paddings.h"
 
 class Icons;
 class Strings;
@@ -23,6 +26,10 @@ public:
 		UI::corners::Role	corner = UI::corners::tag_button;
 		UI::lines::Role		line = UI::lines::tag_button;
 		UI::lines::Role		lineOn = UI::lines::tag_button_on;
+
+		// Set: switched on is a faint fill of this opacity with colored text
+		// instead of a solid one with black text
+		std::optional<UI::paddings::Role>	fillAlpha = std::nullopt;
 	};
 
 	GUI_TagButton ( const juce::String& name, const int colorId );

@@ -41,6 +41,12 @@ public:
 			setSize ( width, lastBottom );
 	}
 
+	void setSubject ( const juce::String& title ) override
+	{
+		for ( auto item : items )
+			item->setSubject ( title );
+	}
+
 	[[ nodiscard ]] bool isEmpty () const { return items.isEmpty (); }
 	[[ nodiscard ]] GUI_STIL_Item* getLastItem () { return items.getLast (); }
 

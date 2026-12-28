@@ -207,51 +207,52 @@ fft:
   grid-text: "#fcffff66"
 
 stil:
-  toggle-tunes-only: "#ffb90a"
-  toggle-stil: "#04e6d1"
-  toggle-viz: "#d28fff"
+  toggle-tunes-only: "#d5d5e2"
+  toggle-stil: "#d5d5e2"
+  toggle-viz: "#d5d5e2"
+  toggle-alpha: 0.2
   toggle-font: 10 600
   toggle-corner: 8
   toggle-line: 1.5
-  toggle-line-on: 0.5
 
   list-font: 10.8 500
   list-icon-padding: 1 4 1 0
 
 stil-box:
-  item-gap: 3
-  corner: 8
-  alpha: 0.2
+  item-gap: 6
+  corner: 10
+  alpha: 0.178
+  line-spacing: 5.5
 
-  marker-line: 3
-  marker-padding: 6
+  padding: 17 20
 
-  padding: 10 10 10 0
-
-  author-height: 30
-  author-padding: 8 6 4 0
-  author-font: 22 600
+  author-height: 40
+  author-padding: 20 11 14 20
+  author-font: 17.5 620
+  author-subtitle-font: 11.8 600
   portrait-corner: 1000
 
-  comment: "#00f6ff"
-  comment-font: 13.5 550
+  comment: "#d5d5e2"
+  comment-font: 14.5 480
   link: "#fd2"
   link-corner: 4
   link-padding: 2 4
 
-  quote: "#b9bed2"
-  quote-font: 13.5 550
+  quote: "#d5d5e2"
+  quote-font: 14.5 480
 
-  title: "#babaff"
-  title-font: 13.5 550
-  title-icon-gap: 1
-  title-icon-padding: 2
+  title: "#d5d5e2"
+  title-font: 14.5 480
+  title-padding: 15 20
+  title-icon-gap: -3
+  title-icon-padding: 5 10 5 0
 
   mono: "#ff9000"
   mono-font: 10.625 670
 
-  bug: "#ff3636"
-  bug-font: 13.5 550
+  bug: "#ff7070"
+  bug-fill: "#4a0610"
+  bug-font: 14.5 520
 
 playlist:
   info-font: 10 700

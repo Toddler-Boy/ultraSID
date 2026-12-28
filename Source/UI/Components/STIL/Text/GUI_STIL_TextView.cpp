@@ -95,13 +95,16 @@ void GUI_STIL_TextView::setBlocks ( const GUI_STIL_blocks& blocks )
 }
 //-----------------------------------------------------------------------------
 
-void GUI_STIL_TextView::setTunePlaying ( const int tune )
+void GUI_STIL_TextView::setTunePlaying ( const int tune, const juce::String& title )
 {
 	if ( tune < 0 || tune > tuneGroups.size () )
 		return;
 
 	content.removeAllChildren ();
 	content.rootItem = tuneGroups[ tune + 1 ];
+	if ( content.rootItem )
+		content.rootItem->setSubject ( title );
+
 	content.addAndMakeVisible ( content.rootItem );
 
 	contentWidth = 0;

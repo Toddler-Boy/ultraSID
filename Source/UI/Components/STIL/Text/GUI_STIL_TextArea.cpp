@@ -112,15 +112,12 @@ void GUI_STIL_TextArea::mouseDrag ( const juce::MouseEvent& e )
 
 		// Create bitmap
 		const auto	baseFont = linkFont ();
-		auto	hvFont = baseFont.withHeight ( baseFont.getHeight () * 0.7f * 2.0f );
-		auto	imgFont = baseFont.withHeight ( baseFont.getHeight () * 2.0f );
+		const auto	imgFont = baseFont.withHeight ( baseFont.getHeight () * 2.0f );
 
-		const auto	hvStr = juce::String ( u8"⚡" );
-		const auto	hvW = juce::GlyphArrangement::getStringWidth ( hvFont, hvStr );
 		const auto	lnkW = juce::GlyphArrangement::getStringWidth ( imgFont, link->link );
-		const auto	h = std::max ( hvFont.getHeight (), imgFont.getHeight () );
+		const auto	h = imgFont.getHeight ();
 
-		auto	dragImage = juce::Image ( juce::Image::ARGB, int ( hvW + lnkW ) + 21, int ( h ) + 21, true);
+		auto	dragImage = juce::Image ( juce::Image::ARGB, int ( lnkW ) + 21, int ( h ) + 21, true);
 
 		{
 			juce::Graphics g ( dragImage );
@@ -146,9 +143,6 @@ void GUI_STIL_TextArea::mouseDrag ( const juce::MouseEvent& e )
 
 			g.setColour ( bgCol.withMultipliedLightness ( 1.25f ) );
 			b.reduce ( paddingX, 0.0f );
-
-			g.setFont ( hvFont );
-			g.drawText ( hvStr, b.removeFromLeft ( hvW ), juce::Justification::centredLeft, false );
 
 			g.setFont ( imgFont );
 			g.drawText ( link->link, b, juce::Justification::centredLeft, false );
@@ -196,7 +190,6 @@ void GUI_STIL_TextArea::setTextBlock ( const juce::String& rawText, const int wi
 
 	fontRole = fontRole_;
 
-	const auto	def = UI::fontDef ( fontRole );
 	auto	font = UI::font ( fontRole );
 	const auto	roleLinkFont = linkFont ();
 
@@ -204,7 +197,8 @@ void GUI_STIL_TextArea::setTextBlock ( const juce::String& rawText, const int wi
 	link = nullptr;
 
 	juce::AttributedString as;
-	as.setJustification ( juce::Justification::horizontallyJustified );
+	as.setJustification ( juce::Justification::left );
+	as.setLineSpacing ( UI::paddingDef ( UI::paddings::stil_line_spacing ).top );
 
 	// Detect links to other tunes
 	if ( rawText.contains ( "/MUSICIANS/" ) || rawText.contains ( "/GAMES/" ) || rawText.contains ( "/DEMOS/" ) )
@@ -227,11 +221,9 @@ void GUI_STIL_TextArea::setTextBlock ( const juce::String& rawText, const int wi
 			}
 
 			// Link
-			as.append ( u8"⚡", roleLinkFont.withPointHeight ( def.size * 0.7f ), linkCol );
-
 			as.append ( segStr, roleLinkFont, linkCol );
-			links.push_back ( { seg.text, {}, { offset, offset + segStr.length () + 1 } } );
-			offset += segStr.length () + 1;	// the inserted bolt char counts too
+			links.push_back ( { seg.text, {}, { offset, offset + segStr.length () } } );
+			offset += segStr.length ();
 		}
 	}
 	else
@@ -286,7 +278,7 @@ juce::Path GUI_STIL_TextArea::hoverHighlight () const
 	const auto	pad = UI::paddingDef ( UI::paddings::stil_link );
 
 	for ( const auto& r : link->bounds )
-		p.addRectangle ( r.expanded ( pad.left, pad.top ) );
+		p.addRectangle ( r.getX () - pad.left, r.getY () - pad.top, r.getWidth () + pad.left + pad.right, r.getHeight () + pad.top + pad.bottom );
 
 	return p.createPathWithRoundedCorners ( UI::corner ( UI::corners::stil_link ) );
 }

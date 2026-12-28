@@ -1,6 +1,7 @@
 #pragma once
 
 #include "ultra-shared/Config/DataSource.h"
+#include "ultra-shared/Resources/Strings.h"
 
 #include "GUI_STIL_TextBox.h"
 
@@ -30,10 +31,20 @@ public:
 		rawText = arr.joinIntoString ( "\n" ).trimEnd ();
 
 		if ( author.isNotEmpty () )
+		{
+			const juce::SharedResourcePointer<Strings>	strings;
+
 			setAuthor ( author, datasource::loadImage ( "Portraits/Bugs/" + author + ".jpg" ) );
+			setAuthorSubtitle ( strings->get ( "stil/bug_reporter" ) );
+		}
 	}
 
 private:
+	[[ nodiscard ]] juce::Colour fillColor () const override	{	return findColour ( UI::colors::stilBoxBugFill );	}
+
+	// Dimmed on the red fill it would read as a third color
+	[[ nodiscard ]] juce::Colour subtitleColor () const override	{	return textColor ();	}
+
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_STIL_Bug )
 };
 //----------------------------------------------------------------------------------

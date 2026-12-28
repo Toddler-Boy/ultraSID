@@ -79,13 +79,29 @@ void GUI_STILView::setTuneLength ( const int tune, const uint32_t lengthMS )
 void GUI_STILView::setTunePlaying ( const int tune )
 {
 	list.setTunePlaying ( tune );
-	view.setTunePlaying ( tune );
+	view.setTunePlaying ( tune, titleOf ( tune ) );
 }
 //-----------------------------------------------------------------------------
 
 void GUI_STILView::setDefaultTune ( const std::string& title, const int tune )
 {
+	tuneTitle = title;
+	mainTune = tune;
+
 	list.setDefaultTune ( title, tune );
+}
+//-----------------------------------------------------------------------------
+
+juce::String GUI_STILView::titleOf ( const int tune ) const
+{
+	// "<?>" is the HVSC's unknown
+	if ( tuneTitle.isEmpty () || tuneTitle.startsWith ( "<?" ) )
+		return {};
+
+	constexpr auto	article = ", The";
+	const auto	title = tuneTitle.endsWith ( article ) ? "The " + tuneTitle.upToLastOccurrenceOf ( article, false, false ) : tuneTitle;
+
+	return tune == mainTune ? title : title + " #" + juce::String ( tune );
 }
 //-----------------------------------------------------------------------------
 

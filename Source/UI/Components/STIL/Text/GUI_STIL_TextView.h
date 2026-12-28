@@ -25,7 +25,7 @@ public:
 
 	// this
 	void setBlocks ( const GUI_STIL_blocks& blocks );
-	void setTunePlaying ( const int tune );
+	void setTunePlaying ( const int tune, const juce::String& title );
 
 	[[ nodiscard ]] bool hasInformation () const { return hasInfo; }
 

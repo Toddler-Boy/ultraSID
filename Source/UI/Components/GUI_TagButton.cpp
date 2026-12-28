@@ -61,11 +61,17 @@ void GUI_TagButton::paint ( juce::Graphics& g )
 	auto	b = getLocalBounds ().toFloat ();
 	const auto	isOn = getToggleState () && isEnabled ();
 	const auto	color = isEnabled () ? findColour ( colorId ) : UI::getShade ( 0.75f );
-	const auto	textCol = isOn ? UI::getShade ( 0.0f ) : color;
+	const auto	isSolid = isOn && ! roles.fillAlpha;
+	const auto	textCol = isSolid ? UI::getShade ( 0.0f ) : color;
 	const auto	cornerRadius = UI::corner ( roles.corner, b.getHeight () );
 
 	// Background
-	if ( isOn )
+	if ( isOn && roles.fillAlpha )
+	{
+		g.setColour ( color.withMultipliedAlpha ( UI::paddingDef ( *roles.fillAlpha ).top ) );
+		g.fillRoundedRectangle ( b, cornerRadius );
+	}
+	else if ( isOn )
 	{
 		g.setColour ( color );
 		GUI_LookAndFeel::drawOutlinedRect ( g, b, cornerRadius, UI::lineWidth ( roles.lineOn ), UI::getShade ( 1.0f ).withMultipliedAlpha ( 0.5f ) );

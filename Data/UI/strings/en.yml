@@ -75,6 +75,8 @@ stil:
     stil_tip: Toggles STIL notes
     viz: Chips
     viz_tip: Keeps the chip display visible even when the notes need the space
+  quote_subject: on {}
+  bug_reporter: reported a bug
 
 # Color adjustments
 color-adjust:

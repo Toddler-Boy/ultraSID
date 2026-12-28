@@ -1,6 +1,7 @@
 #pragma once
 
 #include "ultra-shared/Config/DataSource.h"
+#include "ultra-shared/Resources/Strings.h"
 
 #include "GUI_STIL_TextBox.h"
 
@@ -16,6 +17,13 @@ public:
 
 		if ( speaker.isNotEmpty () )
 			setAuthor ( speaker, datasource::loadImage ( "Portraits/Musicians/" + speaker + ".jpg" ) );
+	}
+
+	void setSubject ( const juce::String& title ) override
+	{
+		const juce::SharedResourcePointer<Strings>	strings;
+
+		setAuthorSubtitle ( title.isEmpty () ? title : strings->get ( "stil/quote_subject" ).replace ( "{}", title ) );
 	}
 
 private:

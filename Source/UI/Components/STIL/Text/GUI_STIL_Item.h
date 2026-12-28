@@ -17,6 +17,9 @@ public:
 	// override this with the themed value
 	[[ nodiscard ]] virtual int gapBelow () const	{	return 0;	}
 
+	// The tune the item talks about, takes effect with the next layout
+	virtual void setSubject ( const juce::String& /*title*/ )	{}
+
 private:
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_STIL_Item )
 };

@@ -86,6 +86,8 @@ public:
 	}
 
 private:
+	[[ nodiscard ]] UI::paddings::Role paddingRole () const override	{	return UI::paddings::stil_title_box;	}
+
 	// The rows replace the text block; their total height feeds the layout
 	// and they stack inside the text area
 	int layoutText ( const int /*width*/ ) override

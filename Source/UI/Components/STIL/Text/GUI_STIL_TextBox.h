@@ -10,35 +10,9 @@
 
 //----------------------------------------------------------------------------------
 
-// The colored marker line at the edge of a STIL box
-class GUI_STIL_Marker final : public juce::Component
-{
-public:
-	GUI_STIL_Marker ( const int _colorId )
-		: colorId ( _colorId )
-	{
-		setName ( "marker" );
-		setInterceptsMouseClicks ( false, false );
-	}
-
-	void paint ( juce::Graphics& g ) override
-	{
-		const auto	b = getLocalBounds ().toFloat ();
-
-		g.setColour ( findColour ( colorId ) );
-		g.fillRoundedRectangle ( b, b.getWidth () / 2.0f );
-	}
-
-private:
-	int	colorId;
-
-	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_STIL_Marker )
-};
-//----------------------------------------------------------------------------------
-
 // Shared shell of all STIL text boxes: paints the background box and hosts
-// the marker line, the text area and an optional author strip (portrait +
-// name), all positioned by the layout json
+// the text area and an optional author strip (portrait + name), all
+// positioned by the layout json
 class GUI_STIL_TextBox : public GUI_STIL_Item
 {
 public:
@@ -46,19 +20,12 @@ public:
 	{
 		// The themed spacings enter the layout as constants, rounded to the
 		// integer grid gin works on
-		const auto	pad = UI::paddingDef ( UI::paddings::stil_box );
-		const auto	markerPad = UI::paddingDef ( UI::paddings::stil_marker );
+		const auto	pad = UI::paddingDef ( paddingRole () );
 
 		layoutSupport.setConstant ( "padTop", juce::roundToInt ( pad.top ) );
 		layoutSupport.setConstant ( "padRight", juce::roundToInt ( pad.right ) );
 		layoutSupport.setConstant ( "padBottom", juce::roundToInt ( pad.bottom ) );
 		layoutSupport.setConstant ( "padLeft", juce::roundToInt ( pad.left ) );
-
-		layoutSupport.setConstant ( "markerLine", juce::roundToInt ( UI::lineWidth ( UI::lines::stil_marker ) ) );
-		layoutSupport.setConstant ( "markerLeft", juce::roundToInt ( markerPad.left ) );
-		layoutSupport.setConstant ( "markerTop", juce::roundToInt ( markerPad.top ) );
-		layoutSupport.setConstant ( "markerBottom", juce::roundToInt ( markerPad.bottom ) );
-		layoutSupport.setConstant ( "markerRight", juce::roundToInt ( markerPad.right ) );
 
 		const auto	authorPad = UI::paddingDef ( UI::paddings::stil_author );
 
@@ -70,6 +37,7 @@ public:
 
 		layoutSupport.setConstant ( "itemWidth", width );
 		layoutSupport.setConstant ( "hasAuthor", portrait ? 1 : 0 );
+		layoutSupport.setConstant ( "hasSubtitle", authorSubtitle && authorSubtitle->getText ().isNotEmpty () ? 1 : 0 );
 
 		// The first pass only resolves the text area width, the second pass
 		// applies the measured text height
@@ -81,7 +49,10 @@ public:
 
 		// Re-resolved here so theme switches land (they re-flow the view)
 		if ( authorName )
-			authorName->setColour ( juce::Label::textColourId, textColor () );
+			authorName->setColour ( juce::Label::textColourId, findColour ( UI::colors::text ) );
+
+		if ( authorSubtitle )
+			authorSubtitle->setColour ( juce::Label::textColourId, subtitleColor () );
 
 		textLaidOut ();
 	}
@@ -92,7 +63,7 @@ public:
 	{
 		const auto	b = getLocalBounds ().toFloat ();
 
-		g.setColour ( findColour ( boxColorId ).withMultipliedAlpha ( UI::paddingDef ( UI::paddings::stil_box_alpha ).top ) );
+		g.setColour ( fillColor () );
 		g.fillRoundedRectangle ( b, UI::corner ( UI::corners::stil_box, b ) );
 
 		// The link hover highlight paints here so its expansion isn't clipped
@@ -116,12 +87,10 @@ public:
 protected:
 	GUI_STIL_TextBox ( const int _boxColorId, juce::String text, const UI::fonts::Role _textFont )
 		: rawText ( std::move ( text ) )
-		, marker ( _boxColorId )
 		, boxColorId ( _boxColorId )
 		, textFont ( _textFont )
 	{
 		addAndMakeVisible ( textArea );
-		addAndMakeVisible ( marker );
 	}
 
 	// Creates the text block for the given width and returns its height
@@ -131,6 +100,17 @@ protected:
 
 		return textArea.textHeight ();
 	}
+
+	// The background, by default a faint version of the content color
+	[[ nodiscard ]] virtual juce::Colour fillColor () const
+	{
+		return textColor ().withMultipliedAlpha ( UI::paddingDef ( UI::paddings::stil_box_alpha ).top );
+	}
+
+	[[ nodiscard ]] virtual juce::Colour subtitleColor () const	{	return textColor ().withMultipliedAlpha ( 0.7f );	}
+
+	// Rows and text lines carry different amounts of air of their own
+	[[ nodiscard ]] virtual UI::paddings::Role paddingRole () const	{	return UI::paddings::stil_box;	}
 
 	// Called after the final layout pass, for content the layout file doesn't
 	// place itself
@@ -159,10 +139,29 @@ protected:
 		addAndMakeVisible ( *authorName );
 	}
 
+	// A second, smaller line below the author's name, empty removes it
+	void setAuthorSubtitle ( const juce::String& text )
+	{
+		if ( ! authorName )
+			return;
+
+		if ( ! authorSubtitle )
+		{
+			authorSubtitle = std::make_unique<juce::Label> ( "authorSubtitle" );
+			authorSubtitle->setBorderSize ( {} );
+			authorSubtitle->setInterceptsMouseClicks ( false, false );
+			authorSubtitle->setMinimumHorizontalScale ( 1.0f );
+			UI::setFontRole ( *authorSubtitle, UI::fonts::stil_author_subtitle );
+
+			addAndMakeVisible ( *authorSubtitle );
+		}
+
+		authorSubtitle->setText ( text, juce::dontSendNotification );
+	}
+
 	juce::String		rawText;
 
 	GUI_STIL_TextArea	textArea;
-	GUI_STIL_Marker		marker;
 
 private:
 	void runLayout ()
@@ -177,6 +176,7 @@ private:
 
 	std::unique_ptr<GUI_STIL_Portrait>	portrait;
 	std::unique_ptr<juce::Label>		authorName;
+	std::unique_ptr<juce::Label>		authorSubtitle;
 
 	gin::LayoutSupport	layoutSupport { *this };
 

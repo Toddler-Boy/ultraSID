@@ -22,6 +22,7 @@
 	X(stilBoxComment,		"stil-box/comment",			juce::Colour ( 0xff'2f3235 )) \
 	X(stilBoxQuote,			"stil-box/quote",			juce::Colour ( 0xff'2f3235 )) \
 	X(stilBoxBug,			"stil-box/bug",				juce::Colour ( 0x99'ff0000 )) \
+	X(stilBoxBugFill,		"stil-box/bug-fill",		juce::Colour ( 0xff'4a0610 )) \
 	X(stilBoxMono,			"stil-box/mono",			juce::Colour ( 0x99'ff0000 )) \
 	X(stilLink,				"stil-box/link",			juce::Colour ( 0xff'44ddff )) \
 	X(chipDivot,			"chips/divot",				juce::Colour ( 0x88'000000 )) \

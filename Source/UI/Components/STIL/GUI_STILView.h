@@ -21,10 +21,10 @@ class GUI_STILToggle final : public GUI_TagButton
 {
 public:
 	GUI_STILToggle ( const juce::String& name, const int colorId )
-		: GUI_TagButton ( name, colorId, {	UI::fonts::stil_toggle,
-											UI::corners::stil_toggle,
-											UI::lines::stil_toggle,
-											UI::lines::stil_toggle_on } )
+		: GUI_TagButton ( name, colorId, {	.font = UI::fonts::stil_toggle,
+											.corner = UI::corners::stil_toggle,
+											.line = UI::lines::stil_toggle,
+											.fillAlpha = UI::paddings::stil_toggle_alpha } )
 	{
 	}
 
@@ -83,6 +83,12 @@ private:
 	GUI_STIL_ListView	list;
 	GUI_Line			line { "line" };
 	GUI_STIL_TextView	view;
+
+	// "Turbo Outrun" for the main tune, "Turbo Outrun #5" for the others
+	[[ nodiscard ]] juce::String titleOf ( const int tune ) const;
+
+	juce::String	tuneTitle;
+	int				mainTune = 0;
 
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_STILView )
 };

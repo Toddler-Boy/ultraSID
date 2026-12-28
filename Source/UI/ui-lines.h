@@ -26,11 +26,9 @@
 	X(tag_button,		"tag-button/line",		1.5f) \
 	X(tag_button_on,	"tag-button/line-on",	0.5f) \
 	X(stil_toggle,		"stil/toggle-line",		1.5f) \
-	X(stil_toggle_on,	"stil/toggle-line-on",	0.5f) \
 	X(main_menu_badge,	"main-menu/badge-line",	1.0f) \
 	X(grid_outline,		"grid/outline-line",	0.75f) \
 	X(grid_drag,		"grid/drag-line",		2.0f) \
-	X(stil_marker,		"stil-box/marker-line",	4.0f) \
 	X(fft_curve,		"fft/curve-line",		1.0f) \
 	X(chip_voice_frequency, "fft/voice-frequency-line", 2.0f) \
 	X(chip_states,		"chip-states/line",		1.5f) \
