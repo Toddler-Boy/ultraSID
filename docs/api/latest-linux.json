@@ -1,7 +1,7 @@
 {
-  "version": "86.1.2",
-  "url": "https://github.com/Toddler-Boy/ultraSID/releases/download/v86.1.2/ultraSID.AppImage",
-  "sha256": "bad3d723e1e05fd40628c129e6fd612f4b2e6873404aa6d0ead76288a5c42ef0",
-  "bytes": 53897720,
-  "notes": "https://github.com/Toddler-Boy/ultraSID/releases/tag/v86.1.2"
+  "version": "86.2.0",
+  "url": "https://github.com/Toddler-Boy/ultraSID/releases/download/v86.2.0/ultraSID.AppImage",
+  "sha256": "d8e1bc15c79a700f8b29d4b08b1b8b3d011afc7213066b5ac7d96d948ee28c31",
+  "bytes": 54151672,
+  "notes": "https://github.com/Toddler-Boy/ultraSID/releases/tag/v86.2.0"
 }
