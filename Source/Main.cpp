@@ -107,7 +107,7 @@ public:
 	{
 		// The OpenGL teardown takes a third of a second, hide the window first.
 		// The peer, as setVisible () runs the context's detach before it hides
-		if ( auto peer = mainWindow->getPeer () )
+		if ( auto peer = mainWindow ? mainWindow->getPeer () : nullptr )
 			peer->setVisible ( false );
 
 		// Export workers message UI objects the window owns, stop them first
