@@ -105,10 +105,14 @@ public:
 
 	void shutdown () override
 	{
-		// The OpenGL teardown takes a third of a second, hide the window first.
-		// The peer, as setVisible () runs the context's detach before it hides
-		if ( auto peer = mainWindow ? mainWindow->getPeer () : nullptr )
-			peer->setVisible ( false );
+		// A second instance shuts down before it ever had a window
+		if ( mainWindow != nullptr )
+		{
+			// The OpenGL teardown takes a third of a second, hide the window first.
+			// The peer, as setVisible () runs the context's detach before it hides
+			if ( auto peer = mainWindow->getPeer () )
+				peer->setVisible ( false );
+		}
 
 		// Export workers message UI objects the window owns, stop them first
 		tuneExporter->stopThreads ();
