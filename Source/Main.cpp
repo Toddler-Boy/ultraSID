@@ -7,6 +7,7 @@
 #include "ultra-shared/Helpers/PlatformHelper.h"
 #include "ultra-shared/Resources/Strings.h"
 
+#include "App/DesktopIntegration.h"
 #include "App/TuneExporter.h"
 #include "Config/Settings.h"
 #include "Helpers/Messages.h"
@@ -76,6 +77,8 @@ public:
 			title += " - debug";
 		#endif
 
+		desktopintegration::installDesktopEntry ();
+
 		mainWindow.reset ( new MainWindow ( title, laf ) );
 
 		// The Authenticode digest seals code and appended pak in one hash, so
@@ -106,13 +109,13 @@ public:
 	void shutdown () override
 	{
 		// A second instance shuts down before it ever had a window
-		if ( mainWindow != nullptr )
-		{
-			// The OpenGL teardown takes a third of a second, hide the window first.
-			// The peer, as setVisible () runs the context's detach before it hides
-			if ( auto peer = mainWindow->getPeer () )
-				peer->setVisible ( false );
-		}
+		if ( ! mainWindow )
+			return;
+
+		// The OpenGL teardown takes a third of a second, hide the window first.
+		// The peer, as setVisible () runs the context's detach before it hides
+		if ( auto peer = mainWindow->getPeer () )
+			peer->setVisible ( false );
 
 		// Export workers message UI objects the window owns, stop them first
 		tuneExporter->stopThreads ();
@@ -176,7 +179,13 @@ public:
 
 			// Restore state
 			{
-				const auto	pos = settings->get<juce::String> ( "ui/window-position" );
+				auto	pos = settings->get<juce::String> ( "ui/window-position" );
+
+				// JUCE's fullscreen flag is a maximized window on X11, but hides
+				// the title bar and the desktop on Wayland
+				if ( desktopintegration::isWaylandSession () && pos.startsWith ( "fs " ) )
+					pos = pos.substring ( 3 );
+
 				restoreWindowStateFromString ( pos );
 
 				// First start, center window and set size
@@ -329,6 +338,8 @@ JUCE_CREATE_APPLICATION_DEFINE ( ultraSIDApp )
 JUCE_MAIN_FUNCTION
 {
 	juce::JUCEApplicationBase::createInstance = &juce_CreateApplication;
+
+	desktopintegration::loadTitleBars ();
 
 	const auto	result = juce::JUCEApplicationBase::main ( JUCE_MAIN_FUNCTION_ARGS );
 

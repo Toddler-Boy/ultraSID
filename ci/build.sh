@@ -272,6 +272,11 @@ if [ "$OS_NAME" = "Linux" ]; then
   APPDIR="$STAGE/AppDir"
   mkdir -p "$APPDIR/usr/bin"
   mv "$STAGE/ultraSID" "$APPDIR/usr/bin/"
+
+  # libdecor 0.2.5 and its Cairo plugin (built on Ubuntu 22.04, no GTK), the
+  # title bar on Wayland desktops that leave it to the app
+  cp -r "$ROOT/ci/libdecor" "$APPDIR/usr/lib"
+
   ln -s usr/bin/ultraSID "$APPDIR/AppRun"
   cp "$ROOT/ci/ultraSID.desktop" "$APPDIR/"
   cp "$ROOT/icons/windows_big.png" "$APPDIR/ultraSID.png"

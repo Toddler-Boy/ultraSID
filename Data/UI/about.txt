@@ -101,7 +101,13 @@ Third-Party Libraries & Open Source Notices:
     GNU Library General Public License v2 or later
 
 
-14. Fonts
+14. libdecor (Linux version)
+    https://gitlab.freedesktop.org/libdecor/libdecor
+    Copyright © Red Hat Inc., Jonas Ådahl, Christian Rauch and contributors
+    MIT License
+
+
+15. Fonts
     Figtree, Copyright © 2022 The Figtree Project Authors
     https://github.com/erikdkennedy/figtree
     Noto Sans Mono, Copyright © 2022 The Noto Project Authors
@@ -109,13 +115,13 @@ Third-Party Libraries & Open Source Notices:
     Both under the SIL Open Font License, Version 1.1
 
 
-15. SIDId player signatures
+16. SIDId player signatures
     https://github.com/cadaver/sidid
     Written by Lasse Öörni (Cadaver), signatures by Ian Coog, Ice00,
     Ninja, Yodelking, Wilfred/HVSC, Prof. Chaos and contributors.
 
 
-15. sidflow-data similarity vectors ("Find similar tunes")
+17. sidflow-data similarity vectors ("Find similar tunes")
     https://github.com/chrisgleissner/sidflow-data
     Copyright © 2026 Chris Gleissner
     GNU General Public License v3.0
