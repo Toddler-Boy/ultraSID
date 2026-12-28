@@ -83,10 +83,10 @@ endmacro ()
 # JUCE
 set (JUCE_ENABLE_MODULE_SOURCE_GROUPS ON)
 
-# Soft pin on develop: the fixes land there months before a tagged release
+# JUCE's preview of native Wayland support, develop plus the Wayland commits
 FetchContent_Declare (JUCE
 					GIT_REPOSITORY https://github.com/juce-framework/JUCE.git
-					GIT_TAG origin/develop
+					GIT_TAG origin/wayland
 					GIT_SHALLOW TRUE
 					SOURCE_DIR ${CMAKE_CURRENT_BINARY_DIR}/JUCE)
 FetchContent_MakeAvailable (JUCE)
