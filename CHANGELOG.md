@@ -4,6 +4,7 @@ Headline changes only: small fixes and internal work are not listed.
 
 ## 86.2.0 (2026-12-28)
 
+- The notes are easier to read: a calmer look, and quotes name the tune they're about.
 - Native Wayland support on Linux: ultraSID follows the display scale of your desktop,
   so it's no longer too small at 125% or 150%.
 - On Linux, ultraSID adds itself to the app menu, with its icon.
