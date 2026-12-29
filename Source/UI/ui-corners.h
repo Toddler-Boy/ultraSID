@@ -16,9 +16,11 @@
 	X(popup,			"popup/corner",				8.0f) \
 	X(main_menu_button,	"main-menu/button-corner",	8.0f) \
 	X(playlist_cover,	"playlist/cover-corner",	5.0f) \
+	X(playlist_header,	"playlist/header-corner",	10.0f) \
 	X(search_bar,		"search-bar/corner",		1000.0f) \
 	X(tag_button,		"tag-button/corner",		1000.0f) \
 	X(stil_toggle,		"stil/toggle-corner",		1000.0f) \
+	X(stil_list_row,	"stil/list-row-corner",		5.0f) \
 	X(tooltip,			"tooltip/corner",			4.0f) \
 	X(drop_down,		"drop-down/corner",			5.0f) \
 	X(menu_body,		"menu/corner",				8.0f) \

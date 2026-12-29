@@ -2,8 +2,6 @@
 
 #include <JuceHeader.h>
 
-#include "ultra-shared/UI/Components/GUI_Line.h"
-
 #include "UI/Components/Chips/GUI_Chips.h"
 #include "UI/Components/FFT/GUI_FFT.h"
 #include "UI/Components/FFT/GUI_FFTGrid.h"
@@ -75,8 +73,6 @@ private:
 		GUI_FFT				fftRight;
 		GUI_FFTGrid			fftGridCaptions { false, true };	// in front of them
 		GUI_FrequencyLines	freqLines;
-
-	GUI_Line			leftBorder { "leftBorder" };
 
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_SidebarRight )
 };

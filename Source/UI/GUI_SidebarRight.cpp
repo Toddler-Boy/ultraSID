@@ -14,8 +14,6 @@ GUI_SidebarRight::GUI_SidebarRight ()
 	layout.setConstant ( "twoChips", 0 );
 	layout.setConstant ( "chipHalfRows", 0 );
 
-	addAndMakeVisible ( leftBorder );
-
 	addAndMakeVisible ( stil );
 
 	visualizations.setName ( "viz" );

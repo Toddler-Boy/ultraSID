@@ -18,6 +18,7 @@ public:
 
 	// juce::Viewport
 	void resized () override;
+	void paintOverChildren ( juce::Graphics& g ) override;
 
 	// The items feed themed spacings into their layouts, so a theme switch or
 	// hot-reload must re-flow, not just repaint

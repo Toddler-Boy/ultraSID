@@ -1,5 +1,6 @@
 #pragma once
 
+#include "ultra-shared/UI/GUI_LookAndFeel.h"
 #include "ultra-shared/UI/UI_Helpers.h"
 
 #include "UI/ui-colors.h"
@@ -64,7 +65,7 @@ public:
 		const auto	b = getLocalBounds ().toFloat ();
 
 		g.setColour ( findColour ( fillColorId ) );
-		g.fillRoundedRectangle ( b, UI::corner ( UI::corners::stil_box, b ) );
+		GUI_LookAndFeel::drawOutlinedRect ( g, b, UI::corner ( UI::corners::stil_box, b ), UI::lineWidth ( UI::lines::outline ), UI::getShade ( 1.0f ).withAlpha ( UI::paddingDef ( UI::paddings::outline_alpha ).top ) );
 
 		// The link hover highlight paints here so its expansion isn't clipped
 		// at the text area's bounds; the text itself still lands on top

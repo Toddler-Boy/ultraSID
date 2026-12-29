@@ -3,6 +3,7 @@
 #include <JuceHeader.h>
 
 #include "ultra-shared/UI/Components/GUI_Label.h"
+#include "UI/Components/GUI_TextButton.h"
 
 #include "UI/Components/GUI_EQCurve.h"
 #include "UI/Components/GUI_Popup.h"
@@ -30,6 +31,7 @@ public:
 
 private:
 	GUI_DynamicLabel	header { "settings/eq/label", UI::fonts::popup_header };
+	GUI_TextButton		resetButton { "reset", "settings/eq/reset" };
 	GUI_EQCurve			curve;
 
 	juce::Rectangle<float>	curveBox;

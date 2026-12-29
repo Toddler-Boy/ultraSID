@@ -101,7 +101,7 @@ table-header:
 browser:
   text-font: 13 550
   small-font: 12 500
-  row-corner: 3
+  row-corner: 8
   thumbnail-corner: 3
 
 onboarding:
@@ -134,6 +134,8 @@ popup:
 quality-selector:
   button-font: 9 800
   button-corner: 8
+  hover-alpha: 0.06
+  selected-alpha: 0.12
 
 settings:
   section-font: 18 800
@@ -206,6 +208,11 @@ fft:
   grid: "#fcffff33"
   grid-text: "#fcffff66"
 
+# The thin white edge of the note boxes and the playlist header
+outline:
+  line: 1
+  alpha: 0.1
+
 stil:
   toggle-tunes-only: "#d5d5e2"
   toggle-stil: "#d5d5e2"
@@ -217,16 +224,18 @@ stil:
 
   list-font: 10.8 500
   list-icon-padding: 1 4 1 0
+  list-row-corner: 5
 
 stil-box:
   item-gap: 6
   corner: 10
   line-spacing: 5.5
+  fade-height: 30
 
   padding: 17 20
 
   author-height: 40
-  author-padding: 20 11 14 20
+  author-padding: 17 11 14 20
   author-font: 17.5 620
   author-subtitle-font: 11.8 600
   portrait-corner: 1000
@@ -260,6 +269,7 @@ stil-box:
 playlist:
   info-font: 10 700
   cover-corner: 8
+  header-corner: 10
 
 grid:
   outline-line: 0.75

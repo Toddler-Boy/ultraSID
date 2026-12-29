@@ -189,7 +189,7 @@ void GUI_STIL_ListView::paintRowBackground ( juce::Graphics& g, int rowNumber, i
 
 	const auto	b = juce::Rectangle<int> ( width, height ).toFloat ();
 
-	g.fillRoundedRectangle ( b, UI::corner ( UI::corners::browser_list_row, b ) );
+	g.fillRoundedRectangle ( b, UI::corner ( UI::corners::stil_list_row, b ) );
 }
 //-----------------------------------------------------------------------------
 
@@ -581,9 +581,11 @@ void GUI_STIL_ListView::timerUpdate ( const float secondsPassed )
 
 int GUI_STIL_ListView::getMaximumHeight ()
 {
-	return	getHeader ().getHeight ()
-			+ getOutlineThickness ()
-			+ ( getNumRows () * getRowHeight () );
+	// juce::Viewport drops its scrollbar when it's no higher than the bar is
+	// thick, a single row would then grow wider than the sidebar
+	const auto	rowsHeight = std::max ( getNumRows () * getRowHeight (), getViewport ()->getScrollBarThickness () + 1 );
+
+	return getHeader ().getHeight () + getOutlineThickness () + rowsHeight;
 }
 //-----------------------------------------------------------------------------
 

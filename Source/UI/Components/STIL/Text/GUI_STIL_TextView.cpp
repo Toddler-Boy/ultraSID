@@ -1,5 +1,7 @@
 #include "GUI_STIL_TextView.h"
 
+#include "ultra-shared/UI/UI_Helpers.h"
+
 #include "Resources/STIL_Lookup.h"
 
 #include "GUI_STIL_Bug.h"
@@ -123,6 +125,41 @@ void GUI_STIL_TextView::resized ()
 		contentWidth = width;
 		content.refresh ( width );
 	}
+}
+//----------------------------------------------------------------------------------
+
+// Fades the notes out towards an edge that hides more of them. Painting the
+// window color on top is enough, nothing else lies behind the notes
+void GUI_STIL_TextView::paintOverChildren ( juce::Graphics& g )
+{
+	const auto	hidden = content.getHeight () - getViewHeight ();
+	if ( hidden <= 0 )
+		return;
+
+	const auto	view = juce::Rectangle<int> ( getViewWidth (), getViewHeight () ).toFloat ();
+	const auto	fadeHeight = std::min ( UI::paddingDef ( UI::paddings::stil_fade ).top, view.getHeight () / 2.0f );
+	if ( fadeHeight <= 0.0f )
+		return;
+
+	const auto	color = findColour ( UI::colors::window );
+
+	// Grows with the hidden part, so it's gone when the end is reached
+	auto fade = [ & ] ( const juce::Rectangle<float>& r, const float edgeY, const float innerY, const int hiddenPixels )
+	{
+		const auto	strength = std::min ( float ( hiddenPixels ) / fadeHeight, 1.0f );
+		if ( strength <= 0.0f )
+			return;
+
+		g.setGradientFill ( juce::ColourGradient::vertical ( color.withMultipliedAlpha ( strength ), edgeY, color.withAlpha ( 0.0f ), innerY ) );
+		g.fillRect ( r );
+	};
+
+	const auto	above = getViewPositionY ();
+	const auto	top = view.withHeight ( fadeHeight );
+	const auto	bottom = view.withTop ( view.getBottom () - fadeHeight );
+
+	fade ( top, top.getY (), top.getBottom (), above );
+	fade ( bottom, bottom.getBottom (), bottom.getY (), hidden - above );
 }
 //----------------------------------------------------------------------------------
 

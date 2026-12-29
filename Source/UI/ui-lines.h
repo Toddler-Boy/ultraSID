@@ -22,6 +22,7 @@
 	X(slider_bubble,	"slider-bubble/line",	1.0f) \
 	X(settings_location_button,	"settings-location-button/line",	1.5f) \
 	X(settings_box,		"settings/box-line",	1.0f) \
+	X(outline,			"outline/line",			1.0f) \
 	X(search_bar,		"search-bar/line",		2.0f) \
 	X(tag_button,		"tag-button/line",		1.5f) \
 	X(tag_button_on,	"tag-button/line-on",	0.5f) \

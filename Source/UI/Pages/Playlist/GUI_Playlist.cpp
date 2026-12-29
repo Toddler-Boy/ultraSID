@@ -4,6 +4,8 @@
 
 #include "ultra-shared/Helpers/TextUtils.h"
 #include "ultra-shared/Resources/Strings.h"
+#include "ultra-shared/UI/Components/GUI_RoundedClip.h"
+#include "ultra-shared/UI/GUI_LookAndFeel.h"
 #include "ultra-shared/UI/UI_Helpers.h"
 
 #include "App/UndoManager.h"
@@ -177,8 +179,19 @@ void GUI_Playlist::resized ()
 void GUI_Playlist::paint ( juce::Graphics& g )
 {
 	const auto	b = getLocalBounds ().withHeight ( gradientSize ).toFloat ();
+	const auto	radius = UI::corner ( UI::corners::playlist_header, b );
+	const auto	gs = GUI_RoundedClip ( g, b, radius );
+
 	g.setImageResamplingQuality ( juce::Graphics::mediumResamplingQuality );
 	g.drawImage ( blurredBackground, b );
+
+	// The outline fades out with the glow
+	{
+		const auto	col = UI::getShade ( 1.0f );
+
+		g.setGradientFill ( juce::ColourGradient::vertical ( col.withAlpha ( UI::paddingDef ( UI::paddings::outline_alpha ).top ), b.getY (), col.withAlpha ( 0.0f ), b.getBottom () ) );
+		GUI_LookAndFeel::drawOutline ( g, b, radius, UI::lineWidth ( UI::lines::outline ) );
+	}
 
 	const auto	scale = g.getInternalContext ().getPhysicalPixelScaleFactor ();
 

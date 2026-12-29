@@ -17,8 +17,6 @@ GUI_SidebarLeft::GUI_SidebarLeft ( GUI_Pages& pages )
 
 	// Mini playlists
 	addAndMakeVisible ( miniPlaylists );
-
-	addAndMakeVisible ( rightBorder );
 }
 //-----------------------------------------------------------------------------
 

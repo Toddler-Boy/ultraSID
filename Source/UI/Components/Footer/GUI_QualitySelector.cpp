@@ -110,13 +110,20 @@ GUI_QualitySelector::QualityButton::QualityButton ( const juce::String& _name, c
 void GUI_QualitySelector::QualityButton::paintButton ( juce::Graphics& g, bool isHover, bool /*isDown*/ )
 {
 	const auto	b = getLocalBounds ().toFloat ();
+	const auto	col = findColour ( UI::colors::fxReal + colorId );
 
-	// Background (if hovered or keyboard-focused)
-	if ( isHover || hasKeyboardFocus ( false ) )
+	auto fillBackground = [ &g, &b ] ( const juce::Colour color, const UI::paddings::Role alpha )
 	{
-		g.setColour ( UI::getShade ( UI::shades::hover ) );
+		g.setColour ( color.withMultipliedAlpha ( UI::paddingDef ( alpha ).top ) );
 		g.fillRoundedRectangle ( b, UI::corner ( UI::corners::quality_selector_button, b ) );
-	}
+	};
+
+	// Both are see-through, so they stay lighter than the popup and add up
+	if ( getToggleState () )
+		fillBackground ( col, UI::paddings::quality_selected_alpha );
+
+	if ( isHover || hasKeyboardFocus ( false ) )
+		fillBackground ( UI::getShade ( 1.0f ), UI::paddings::quality_hover_alpha );
 
 	auto	r = b.reduced ( 12.0f, 4.0f );
 
@@ -124,18 +131,15 @@ void GUI_QualitySelector::QualityButton::paintButton ( juce::Graphics& g, bool i
 
 	// Selection circle
 	{
-		const auto	col = findColour ( UI::colors::fxReal + colorId );
-		g.setColour ( getToggleState () ? col.withMultipliedAlpha ( 0.2f ) : juce::Colours::black.withAlpha ( 0.33f ) );
+		constexpr auto	ringWidth = 1.5f;
 
 		const auto	circle = r.removeFromLeft ( lineH );
 
-		g.fillEllipse ( circle.withSizeKeepingCentre ( 20.0f, 20.0f ) );
+		g.setColour ( getToggleState () ? col : UI::getShade ( 1.0f ).withAlpha ( 0.3f ) );
+		g.drawEllipse ( circle.withSizeKeepingCentre ( 20.0f - ringWidth, 20.0f - ringWidth ), ringWidth );
 
 		if ( getToggleState () )
-		{
-			g.setColour ( col.withMultipliedAlpha ( 0.5f ) );
 			g.fillEllipse ( circle.withSizeKeepingCentre ( 10.0f, 10.0f ) );
-		}
 
 		r.removeFromLeft ( lineH / 3 );
 	}

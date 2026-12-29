@@ -298,6 +298,7 @@ settings:
     mid:   MID
     high:  HIGH
     handle: "{:+.1f} dB"
+    reset: Reset
 
   theme: Theme
 

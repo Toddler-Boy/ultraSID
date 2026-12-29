@@ -51,6 +51,12 @@ GUI_EQCurve::GUI_EQCurve ()
 	addAndMakeVisible ( backdrop );
 	addAndMakeVisible ( spectrum );
 	addAndMakeVisible ( curve );
+
+	curve.onChange = [ this ]
+	{
+		if ( onChange )
+			onChange ();
+	};
 }
 //-----------------------------------------------------------------------------
 
@@ -257,9 +263,38 @@ void GUI_EQCurve::Curve::restorePreferences ()
 	for ( auto band = 0; band < 3; ++band )
 		bandOffset[ band ] = preferences->get<float> ( offsetKey ( band ) );
 
+	offsetsChanged ();
+}
+//-----------------------------------------------------------------------------
+
+void GUI_EQCurve::Curve::reset ()
+{
+	for ( auto band = 0; band < 3; ++band )
+	{
+		bandOffset[ band ] = 0.0f;
+		preferences->set ( offsetKey ( band ), 0.0f );
+	}
+
+	msg::SettingChanged { "eq", {} }.send ();
+
+	offsetsChanged ();
+}
+//-----------------------------------------------------------------------------
+
+bool GUI_EQCurve::Curve::isFlat () const
+{
+	return std::ranges::all_of ( bandOffset, [] ( const float offset ) { return std::abs ( offset ) < 0.001f; } );
+}
+//-----------------------------------------------------------------------------
+
+void GUI_EQCurve::Curve::offsetsChanged ()
+{
 	rebuildCurve ();
 	layoutHandles ();
 	repaint ();
+
+	if ( onChange )
+		onChange ();
 }
 //-----------------------------------------------------------------------------
 
@@ -422,9 +457,7 @@ void GUI_EQCurve::Curve::publishBand ( const int band )
 	preferences->set ( offsetKey ( band ), bandOffset[ band ] );
 	msg::SettingChanged { "eq", {} }.send ();
 
-	rebuildCurve ();
-	layoutHandles ();
-	repaint ();
+	offsetsChanged ();
 
 	// Both publishers are handle interactions, so the bubble is in play
 	showBubble ( band );

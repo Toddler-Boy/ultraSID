@@ -32,6 +32,13 @@ public:
 	// this
 	void restorePreferences ()	{	curve.restorePreferences ();	}
 
+	// Back to a flat line on all three bands
+	void reset ()						{	curve.reset ();	}
+	[[ nodiscard ]] bool isFlat () const	{	return curve.isFlat ();	}
+
+	// Any band moved, whoever moved it
+	std::function<void ()>	onChange;
+
 	// The measurements are owned by the app, shared with the sidebar FFTs
 	void setFFTSources ( const FFTMeasurement& left, const FFTMeasurement& right )	{	spectrum.setSources ( left, right );	}
 	void spectrumChanged ( const bool stereo )	{	spectrum.dataChanged ( stereo );	}
@@ -89,6 +96,10 @@ private:
 
 		// this
 		void restorePreferences ();
+		void reset ();
+		[[ nodiscard ]] bool isFlat () const;
+
+		std::function<void ()>	onChange;
 
 	private:
 		class Handle final : public juce::Component
@@ -110,6 +121,7 @@ private:
 		void handleDragged ( const int band, const juce::Point<float> pos );
 		void resetOffset ( const int band );
 		void publishBand ( const int band );
+		void offsetsChanged ();
 		void layoutHandles ();
 		void rebuildCurve ();
 

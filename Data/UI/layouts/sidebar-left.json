@@ -16,7 +16,6 @@
 				{ "id": "header", "x": "bentoGap * 2", "y": 0, "r": "parW - bentoGap * 2 - 12", "h": 20 },
 				{ "id": "addPlaylist", "xd": 0, "w": "prevH", "properties": { "focusRadius": 1000 } }
 			]
-		},
-		{ "id": "rightBorder", "r": "parW", "y": 0, "w": 1, "h": "parH" }
+		}
 	]
 }

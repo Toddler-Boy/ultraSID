@@ -2,8 +2,6 @@
 
 #include <JuceHeader.h>
 
-#include "ultra-shared/UI/Components/GUI_Line.h"
-
 #include "UI/Components/MainMenu/GUI_MainMenu.h"
 #include "UI/Components/PlaylistGrid/GUI_PlaylistGrid.h"
 
@@ -48,8 +46,6 @@ private:
 
 	GUI_MainMenu		mainMenu;
 	GUI_PlaylistGrid	miniPlaylists;
-
-	GUI_Line			rightBorder { "rightBorder" };
 
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_SidebarLeft )
 };
