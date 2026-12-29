@@ -57387,7 +57387,7 @@
 /MUSICIANS/V/Vintaque/Kalahari_Night=1
 /MUSICIANS/V/Vintaque/Moustache_Man=1
 /MUSICIANS/V/Vintaque/Press_Start=0
-/MUSICIANS/V/Vintaque/Razorberries=1
+/MUSICIANS/V/Vintaque/Razorberries=0
 /MUSICIANS/V/Vintaque/Snowflakes=1
 /MUSICIANS/V/Vintaque/Stop_Motion=1
 /MUSICIANS/V/Vinzz/Song_No_1=1

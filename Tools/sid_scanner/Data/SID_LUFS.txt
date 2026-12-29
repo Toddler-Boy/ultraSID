@@ -639,7 +639,7 @@
 /DEMOS/G-L/Goldstar=-17.5/-26.1
 /DEMOS/G-L/Gorilla=-17.9/-28.9
 /DEMOS/G-L/Got_to_Be_Certain=-19.7/-27.9
-/DEMOS/G-L/Gott_Och_Blandat=-19.9/-29.5
+/DEMOS/G-L/Gott_Och_Blandat=-19.9/-29.6
 /DEMOS/G-L/Grafix_Pack_II=-17.8/-27.1
 /DEMOS/G-L/Grandi=-26.4/-34.8
 /DEMOS/G-L/Granny_Gets_Stoned=-21.1/-29.2
@@ -1360,7 +1360,7 @@
 /DEMOS/S-Z/Sex_Drugz_and_C64=-18.2/-27.7
 /DEMOS/S-Z/Sexcrime_1984_Demo=-19.4/-30.2
 /DEMOS/S-Z/Shes_Leaving_Home=-22.3/-29.7
-/DEMOS/S-Z/Shes_Lost_Control=-20.7/-31.7
+/DEMOS/S-Z/Shes_Lost_Control=-20.6/-31.7
 /DEMOS/S-Z/Shimozumochi=-23.0/-32.1
 /DEMOS/S-Z/Shit_tune_1=-18.3/-28.1
 /DEMOS/S-Z/Shit_tune_2=-18.5/-27.1
@@ -50720,7 +50720,7 @@
 /MUSICIANS/S/Sleipner/Smurf_Idiot=-18.8/-28.3
 /MUSICIANS/S/Sleipner/Smurf_Marsh=-19.3/-29.6
 /MUSICIANS/S/Sleipner/Something=-19.7/-29.1
-/MUSICIANS/S/Sleipner/Techno=-20.2/-27.6
+/MUSICIANS/S/Sleipner/Techno=-17.4/-26.4
 /MUSICIANS/S/Slide_Gorissen_Udo/Animo_tune_2=-16.1/-23.7
 /MUSICIANS/S/Slide_Gorissen_Udo/Gumptious=-17.6/-26.9
 /MUSICIANS/S/Slide_Gorissen_Udo/Hental_Mangover_tune_1=-19.1/-27.1
@@ -57562,7 +57562,7 @@
 /MUSICIANS/V/Vintaque/Kalahari_Night=-19.3/-29.6
 /MUSICIANS/V/Vintaque/Moustache_Man=-20.1/-29.9
 /MUSICIANS/V/Vintaque/Press_Start=-22.0/-30.5
-/MUSICIANS/V/Vintaque/Razorberries=-20.6/-29.9
+/MUSICIANS/V/Vintaque/Razorberries=-20.5/-29.8
 /MUSICIANS/V/Vintaque/Snowflakes=-18.2/-28.5
 /MUSICIANS/V/Vintaque/Stop_Motion=-17.5/-26.6
 /MUSICIANS/V/Vinzz/Song_No_1=-22.6/-31.9
