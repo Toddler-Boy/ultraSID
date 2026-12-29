@@ -237,7 +237,7 @@
 /DEMOS/A-F/Carmina_Burana_O_Fortuna=0
 /DEMOS/A-F/Casey_Jones=0
 /DEMOS/A-F/Cat_Demo_I=0
-/DEMOS/A-F/Catalysis=0
+/DEMOS/A-F/Catalysis=1
 /DEMOS/A-F/Cathode_Chaos=0
 /DEMOS/A-F/Catya_Dancing_Queen_tune_1=0
 /DEMOS/A-F/Cavalry_March=0
@@ -51112,7 +51112,7 @@
 /MUSICIANS/S/SounDemoN/Cars=0
 /MUSICIANS/S/SounDemoN/Cheap_Magic=0
 /MUSICIANS/S/SounDemoN/Chillout=0
-/MUSICIANS/S/SounDemoN/Church_of_64=0
+/MUSICIANS/S/SounDemoN/Church_of_64=1
 /MUSICIANS/S/SounDemoN/CiaTno=0
 /MUSICIANS/S/SounDemoN/Clarke=0
 /MUSICIANS/S/SounDemoN/Crazy_Horse=0

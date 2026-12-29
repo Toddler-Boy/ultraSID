@@ -1,5 +1,5 @@
 tune,mode,comment,chip
-/DEMOS/A-F/Catalysis.sid,none,
+/DEMOS/A-F/Catalysis.sid,freq1,
 /DEMOS/A-F/Dragons_Lair_Demo.sid,none,
 /DEMOS/A-F/Fugue_2026.sid,none,
 /DEMOS/A-F/Future_Spy.sid,none,
@@ -59,6 +59,9 @@ tune,mode,comment,chip
 /MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Bullet_in_the_Head.sid,output4x,"voice 2 + 3 tricks beyond the freq latch, the mix IS the digi"
 /MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Flat_Beat_25_Years_Flat_Eric.sid,output4x,"voice 2 + 3 tricks beyond the freq latch, the mix IS the digi"
 /MUSICIANS/S/Sieslack_Joerg/Mission_Egg.sid,none,freq LFO on all three voices
+/MUSICIANS/S/SounDemoN/Church_of_64.sid,output2x,test-bit impulses on all three voices
+/MUSICIANS/S/SounDemoN/Le_Phant.sid,none,steady 400 Hz noise restarts
+/MUSICIANS/S/SounDemoN/Tamaking.sid,none,steady 400 Hz noise restarts
 /MUSICIANS/S/SounDemoN/Vicious_SID_2-1st_loader.sid,escos,same impulse school
 /MUSICIANS/S/SounDemoN/Vicious_SID_2-Cybernoid_2.sid,output,"hard-sync ctrl stream on voice 2, the mix IS the digi"
 /MUSICIANS/S/SounDemoN/Vicious_SID_2-Escos.sid,escos,

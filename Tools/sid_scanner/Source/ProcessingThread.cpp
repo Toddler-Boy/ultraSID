@@ -356,6 +356,7 @@ void ProcessingThread::run ()
 	auto		batchBuildPending = false;
 
 	std::string		bugs;
+	std::string		digiChecks;
 
 	auto queuePattern = [ & ] ( const juce::String& patternText, const bool force6581, const bool force8580 )
 	{
@@ -536,6 +537,19 @@ void ProcessingThread::run ()
 													atSongEnd ? "song end" : "MID-SONG" ) );
 
 						fileutils::replaceFile ( scannerDataFile ( "bugs.txt" ), bugs.data (), bugs.size () );
+					}
+
+					// A digi verdict worth a look: digi-tunes.csv may need a row, or a different one
+					if ( ! res.digiCheck.empty () )
+					{
+						const juce::CriticalSection::ScopedLockType	lock ( csPrinter );
+
+						const auto	line = fmt::format ( "{}, tune {} ({:.0f}s, {:.1f} KB) - {}", queueEntry->name, queueEntry->tuneNo, queueEntry->lengthMS / 1000.0, res.dataBytes / 1024.0, res.digiCheck );
+
+						Z_WARN ( juce::String ( line ) );
+						digiChecks.append ( line + "\n" );
+
+						fileutils::replaceFile ( scannerDataFile ( "digi-check.txt" ), digiChecks.data (), digiChecks.size () );
 					}
 
 					// Add entry

@@ -71,6 +71,7 @@ PAIRS=(
     "sync|$ROOT/Tools/sid_scanner/Data/SID_WriteRates.txt|$SHARE/Data/SID_WriteRates.txt"
     "sync|$ROOT/Tools/sid_scanner/Data/SID_DigiHints.txt|$SHARE/Data/SID_DigiHints.txt"
     "sync|$ROOT/Tools/sid_scanner/Data/bugs.txt|$SHARE/Data/bugs.txt"
+    "sync|$ROOT/Tools/sid_scanner/Data/digi-check.txt|$SHARE/Data/digi-check.txt"
 )
 
 DEPLOY_DIRS=( "Data/Roms" "Data/Extra tunes" )

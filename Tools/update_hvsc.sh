@@ -209,7 +209,8 @@ fi
 # new and changed subtunes)
 #
 BUGS="Tools/sid_scanner/Data/bugs.txt"
-rm -f "$BUGS"
+DIGICHECK="Tools/sid_scanner/Data/digi-check.txt"
+rm -f "$BUGS" "$DIGICHECK"
 
 echo "Scanning the collection..."
 "$SCANNER" --batch "MUSICIANS|DEMOS|GAMES" || fatal "sid_scanner failed (exit $?), see its log (Shift+F11 in the scanner)"
@@ -219,6 +220,14 @@ if [ -f "$BUGS" ]; then
     echo
     echo "$(wc -l < "$BUGS") problem(s) during the scan, see $BUGS:"
     head -20 "$BUGS"
+    echo
+fi
+
+# Tunes whose digi verdict looks doubtful, the fix is a row in digi-tunes.csv
+if [ -f "$DIGICHECK" ]; then
+    echo
+    echo "$(wc -l < "$DIGICHECK") digi verdict(s) to check, see $DIGICHECK:"
+    head -20 "$DIGICHECK"
     echo
 fi
 

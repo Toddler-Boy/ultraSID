@@ -239,6 +239,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 	// block. Enough dense blocks = digi, however long the song
 	constexpr auto	activeBlockChanges = 4;
 	constexpr auto	digiBlocksNeeded = 10u;
+	constexpr auto	digiCheckMinMs = 30'000u;
 
 	constexpr auto	silentLevel = 1e-3f;	// -60 dBFS block peak counts as silent
 
@@ -252,8 +253,9 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 	// which only races during sample playback. Tunes without an established
 	// verdict scan in unknown mode: the buffer keeps the plain nibble level
 	// (wiggler detection intact) and every register's write rate is counted.
-	// Covered tunes (including "none" rows) skip that heuristic for good
-	const auto	scanMode = info.digiCovered ? info.digiMode : reSIDfp::DigiMode::unknown;
+	// "none" rows are counted too, only to notice when a row is wrong
+	const auto	listedAsNone = info.digiCovered && ! info.digiPlayer;
+	const auto	scanMode = info.digiPlayer && info.digiCovered ? info.digiMode : reSIDfp::DigiMode::unknown;
 	engine.setDigiScan ( scanMode );
 
 	// One digi buffer per chip, a fixed [ 3 ] would overflow on PSID v5 tunes
@@ -453,6 +455,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 	// digis are not a thing)
 	std::string	writeRates;
 	std::string	digiHint;
+	std::string	digiCheck;
 
 	if ( scanMode == reSIDfp::DigiMode::unknown && analyzeDigi )
 	{
@@ -485,6 +488,27 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 		// digi-rate registers", proving the tune clean for the triage tools
 		if ( writeRates.empty () )
 			writeRates = "-";
+
+		const auto	fastest = int ( std::ranges::max_element ( merged.maxPerBlock ) - merged.maxPerBlock.begin () );
+		const auto	fastestText = std::format ( "$D4{:02X} changes up to {} times per 1/60 s", fastest, merged.maxPerBlock[ fastest ] );
+
+		if ( listedAsNone )
+		{
+			if ( ! racing.empty () )
+				digiCheck = "listed as \"none\" in digi-tunes.csv, but " + fastestText + ( digiHint.empty () ? "" : ", looks like " + digiHint );
+
+			// The row's verdict stands until somebody changes it
+			writeRates.clear ();
+			digiHint.clear ();
+		}
+		else if ( racing.empty () && digiActiveBlocks < digiBlocksNeeded && info.c64PlayAddress == 0 && renderLengthMs >= digiCheckMinMs )
+		{
+			// Without a play address a longer tune is likely a digi. BASIC
+			// programs never have one, so it says nothing about them
+			const auto	tuneInfo = engine.getSidTune ().getInfo ();
+			if ( tuneInfo && tuneInfo->compatibility () != SidTuneInfo::COMPATIBILITY_BASIC )
+				digiCheck = "no play address, but no digi found, " + fastestText;
+		}
 	}
 
 	// A register racing at digi rates is a digi whatever school it rides,
@@ -521,6 +545,10 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 	result	res { "", integrated, midLoudness, filterUsed, digiUsed, looped, startMs, jammedAtMs, false, fingerprint };
 	res.writeRates = writeRates;
 	res.digiHint = digiHint;
+	res.digiCheck = digiCheck;
+
+	if ( const auto tuneInfo = engine.getSidTune ().getInfo () )
+		res.dataBytes = tuneInfo->c64dataLen ();
 
 	return res;
 }

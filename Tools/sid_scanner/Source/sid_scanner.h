@@ -31,7 +31,7 @@ inline juce::File dataRoot ()
 }
 //-----------------------------------------------------------------------------
 
-// The scanner's own files (SID_*.txt, bugs.txt), independent of the working
+// The scanner's own files (SID_*.txt, bugs.txt, digi-check.txt), independent of the working
 // directory: Tools/sid_scanner/Data in development, the shared Data folder
 // when portable
 inline juce::File scannerDataFile ( const juce::String& filename )
@@ -125,6 +125,12 @@ public:
 		// The capture-mode suggestion derived from which registers race;
 		// empty = nothing beyond the auto-detected $D418
 		std::string	digiHint;
+
+		// Why the digi verdict deserves a look, for digi-check.txt; empty = it's fine
+		std::string	digiCheck;
+
+		// The tune's C64 data, small ones have no room for samples
+		uint32_t	dataBytes = 0;
 	};
 
 	// storedSettingsHash, when non-empty, is compared against the settings
