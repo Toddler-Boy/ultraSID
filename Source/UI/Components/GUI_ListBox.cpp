@@ -996,6 +996,17 @@ juce::var GUI_ListBox::getDragSourceDescription ( const juce::SparseSet<int>& ro
 }
 //-----------------------------------------------------------------------------
 
+juce::String GUI_ListBox::getTuneKey ( const int rowNumber ) const
+{
+	if ( ! juce::isPositiveAndBelow ( rowNumber, int ( rowData.size () ) ) || ! rowData[ rowNumber ] )
+		return {};
+
+	const auto&	file = rowData[ rowNumber ]->file;
+
+	return juce::String ( file.data (), file.size () );
+}
+//-----------------------------------------------------------------------------
+
 juce::String GUI_ListBox::getTuneFolder ( const juce::SparseSet<int>& rows ) const
 {
 	juce::StringArray	selectedTunes;

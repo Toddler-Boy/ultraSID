@@ -121,6 +121,9 @@ protected:
 	[[ nodiscard ]] juce::StringArray getTuneList ( const juce::SparseSet<int>& rows, const bool withSubtunes = true ) const;
 	[[ nodiscard ]] juce::String getTuneFolder ( const juce::SparseSet<int>& rows ) const;
 
+	// The row's tune key without subtune, empty for a missing tune
+	[[ nodiscard ]] juce::String getTuneKey ( const int rowNumber ) const;
+
 	// What the name column shows for a row whose tune the database no longer
 	// resolves (null rowData entry)
 	[[ nodiscard ]] virtual juce::String getMissingRowText ( const int /*rowNumber*/ ) const	{	return {};	}

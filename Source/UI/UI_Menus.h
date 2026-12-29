@@ -21,7 +21,8 @@ namespace UI
 	void menu_RemoveDuplicates ( juce::PopupMenu& m, const juce::String& plName );
 	void menu_Shuffle ( juce::PopupMenu& m, const juce::String& plName );
 
-	void menu_GoToFolder ( juce::PopupMenu& m, const juce::String& folder );
+	// tune = tune key to select in the folder, empty = none
+	void menu_GoToFolder ( juce::PopupMenu& m, const juce::String& folder, const juce::String& tune = {} );
 	void menu_FindSimilar ( juce::PopupMenu& m, const juce::StringArray& tunes );
 	void menu_ExportTrack ( juce::PopupMenu& m, const juce::StringArray& tunes );
 	void menu_ExportPlaylist ( juce::PopupMenu& m, const juce::String& plName );

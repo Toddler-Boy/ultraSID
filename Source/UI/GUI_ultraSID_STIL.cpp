@@ -17,6 +17,7 @@ void GUI_ultraSID::preProcessSTIL ( const juce::String& filename, const unsigned
 	auto getStilBlocks = [ this, &folderName ] ( const juce::String& name, const int tuneNo = 0 )
 	{
 		GUI_STIL_blocks	stilBlocks;
+		GUI_STIL_blocks	notes;
 
 		if ( auto block = hvscDatabase->getSTILEntry ( name.toStdString (), tuneNo ); block.has_value () )
 		{
@@ -25,7 +26,12 @@ void GUI_ultraSID::preProcessSTIL ( const juce::String& filename, const unsigned
 				const auto	jname = juce::String ( bName );
 				const auto	jvalue = juce::String ( bValue ).trim ();
 
-				if ( jname == "COMMENT" )
+				// The addendum's own notes follow the STIL's text
+				if ( jname == "NOTE" )
+				{
+					notes.push_back ( { jname, jvalue, "" } );
+				}
+				else if ( jname == "COMMENT" )
 				{
 					// Detect quotes in comments, and separate them out as new strings
 					auto    splitStr = stilq::splitCommentQuotes ( jvalue.toStdString () );
@@ -101,6 +107,8 @@ void GUI_ultraSID::preProcessSTIL ( const juce::String& filename, const unsigned
 			}
 		}
 
+		stilBlocks.splice ( stilBlocks.end (), notes );
+
 		return stilBlocks;
 	};
 
@@ -122,7 +130,7 @@ void GUI_ultraSID::preProcessSTIL ( const juce::String& filename, const unsigned
 		fileBlocks.splice ( fileBlocks.end (), subTuneBlocks );
 	}
 
-	mainScreen.sidebarRight.setSTIL_blocks ( folderName, fileBlocks );
+	mainScreen.sidebarRight.setSTIL_blocks ( filename, fileBlocks );
 	mainScreen.sidebarRight.setTune ( filename, mainSong );
 }
 //-----------------------------------------------------------------------------

@@ -1,5 +1,6 @@
 #pragma once
 
+#include "ultra-shared/Resources/Strings.h"
 #include "ultra-shared/UI/GUI_LookAndFeel.h"
 #include "ultra-shared/UI/UI_Helpers.h"
 
@@ -78,6 +79,9 @@ public:
 		}
 	}
 
+	// Our own remark, the last paragraph of the box
+	void setNote ( const juce::String& text )	{	note = text;	}
+
 	// The box's content color, shared by every box so text and icons stay
 	// visually consistent
 	[[ nodiscard ]] juce::Colour textColor () const
@@ -98,7 +102,31 @@ protected:
 	// Creates the text block for the given width and returns its height
 	virtual int layoutText ( const int width )
 	{
-		textArea.setTextBlock ( rawText, width, textFont, textColor () );
+		return showText ( rawText, width, {} );
+	}
+
+	// Shows the text with the note below it and returns the height
+	int showText ( juce::String text, const int width, std::vector<GUI_STIL_TextArea::Aside> asides )
+	{
+		if ( note.isNotEmpty () )
+		{
+			const juce::SharedResourcePointer<Strings>	strings;
+
+			if ( text.isNotEmpty () )
+				text += "\n\n";
+
+			const auto	prefix = strings->get ( "stil/note" );
+			const auto	start = text.length ();
+
+			text += prefix + " " + note;
+
+			constexpr auto	prefixExtraWeight = 170;
+
+			asides.push_back ( { { start, start + prefix.length () }, prefixExtraWeight } );
+			asides.push_back ( { { start + prefix.length (), text.length () } } );
+		}
+
+		textArea.setTextBlock ( text, width, textFont, textColor (), subtitleColor (), std::move ( asides ) );
 
 		return textArea.textHeight ();
 	}
@@ -160,6 +188,8 @@ protected:
 	GUI_STIL_TextArea	textArea;
 
 private:
+	juce::String	note;
+
 	void runLayout ()
 	{
 		UI::setLayout ( layoutSupport, {	"UI/layouts/constants.json",

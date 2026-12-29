@@ -17,8 +17,19 @@ struct StilSegment
 						   // COMMENT segments and unattributed quotes
 };
 
+// A stretch of a quote: the interviewer's question or what the speaker says
+struct QuotePart
+{
+	bool		isQuestion;
+	std::string	text;
+};
+
 namespace stilq
 {
 	[[ nodiscard ]] std::vector<StilSegment> splitCommentQuotes ( const std::string& bodyIn );
+
+	// Takes an interview apart ("Q: ...?", blank line, "A: ..." or "MG: ..."),
+	// without the markers. Any other quote comes back as one part
+	[[ nodiscard ]] std::vector<QuotePart> splitInterview ( const std::string& quote );
 }
 //-----------------------------------------------------------------------------

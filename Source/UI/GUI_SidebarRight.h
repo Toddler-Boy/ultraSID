@@ -53,7 +53,7 @@ public:
 	// STIL view forwards; whatever changes the text height or the tune list
 	// makes the sidebar re-balance STIL vs visualizations right after
 	void setTune ( const juce::String& name, const unsigned int mainSong )	{	stil.setTune ( name, mainSong ); resized ();	}
-	void setSTIL_blocks ( const juce::String& folder, const auto& blocks )	{	stil.setSTIL_blocks ( folder, blocks ); resized ();	}
+	void setSTIL_blocks ( const juce::String& filename, const auto& blocks )	{	stil.setSTIL_blocks ( filename, blocks ); resized ();	}
 	void setTunePlaying ( const int tune )				{	stil.setTunePlaying ( tune ); resized ();	}
 	void setTuneLength ( const unsigned int tuneNo, const int lengthMS )	{	stil.setTuneLength ( tuneNo, lengthMS );	}
 	void setDefaultTune ( const std::string& title, const unsigned int startSong )	{	stil.setDefaultTune ( title, startSong ); resized ();	}

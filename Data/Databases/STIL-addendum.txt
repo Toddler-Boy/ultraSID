@@ -1386,14 +1386,16 @@
 (#1)
    NAME: Tape Loader
 (#2)
-   NAME: Main Title
-(#4)
+   NAME: Tape Loader (corrected Morse code)
+(#3)
+   NAME: Main Menu
+(#5)
    NAME: High score
-(#9)
-   NAME: Game Over
 (#10)
+   NAME: Game Over
+(#11)
    NAME: In game
-(#22)
+(#23)
    NAME: Enter Your Name
 
 /MUSICIANS/G/Galway_Martin/Arkanoid.sid
@@ -1663,6 +1665,267 @@
 (#82)
    NAME: Window hit 3
 
+# Quotes the STIL gives no speaker for, and quotation marks around things
+# nobody said (credits, song titles, a game's speech). These replace the
+# original comments.
+
+/GAMES/A-F/Catalypse_speech.sid
+COMMENT: The speech says: 'Earth, a desolate land witness of an epic battle.
+         Alone against death, your Varkan fighter is braving the nightmare.
+         The legend is in your hands.' The voice belongs to Andrea Pompili.
+
+/GAMES/M-R/Ocean_Ranger.sid
+COMMENT: Game manual doesn't specify who actually did the music, but gives
+         these credits: 'Digitized Voices by Russell Lieblich, Glyn Anderson,
+         Alex Leavens. Voice of David W. Lucas'
+
+/MUSICIANS/C/Cadaver/Darkness.sid
+COMMENT: Made using Odintracker. Covers the MOD music from the Amiga demo Born
+         by Darkness
+
+/MUSICIANS/D/Deenen_Charles/Lord_of_the_Rings.sid
+COMMENT: The corresponding game for this music was never released for the
+         Commodore 64 due to Interplay deciding to shift the game to newer
+         platforms in 1990. Deenen's C64 efforts weren't in vain, however, as
+         he was able to reuse much of the music and began a new phase of his
+         career. In a 2006 posting, Deenen reflects: "If I hadn't done the C64
+         Lord of the Rings stuff I wouldn't have gotten my first 'full-time'
+         job in the US. I'd probably be struggling in Holland now trying to
+         make it as a programmer or music guy." (CD)
+
+/MUSICIANS/H/Hoffmann_Michal/Unintelligible_Disco.sid
+COMMENT: "Here's what the ringmod voice is supposed to say, to sing along
+         with it:
+         CHORUS
+         pump it up, oh funk it up, pump it up.
+         VERSE
+         us, us and them, people dancin'.
+         let's estimate our dancin'.
+         it's awesome. oh it's awesome.
+         I've set up all for this black sound, oh my love.
+         PRE-CHORUS
+         inside the disco, mama said: eat my ass. I'm off.
+         inside the disco, mama said: go!" (MH)
+
+/MUSICIANS/H/Hubbard_Rob/Sanxion.sid
+(#1)
+COMMENT: "As I recall, the inspiration may have been about the time I bought
+         Zoolook. There was only 2 tracks that I liked on that album. I think
+         the synth solo in Sanxion is actually pretty melodic, even after all
+         these years! I did do a much slower version on the Amiga once, but
+         have no idea what ever happened to it." (RH)
+
+/MUSICIANS/M/Mitch_and_Dane/Dane/Break_the_Cycle.sid
+COMMENT: This is a 4x-amalgam of interwoven and recycled themes from the
+         following tunes on Madonna's album American Life: 'I'm So Stupid',
+         'Nobody Knows Me', 'Nothing Fails', 'Die Another Day', 'Mother &
+         Father', and 'Love Profusion'.
+
+/MUSICIANS/M/Mitch_and_Dane/Dane/Round_and_Round.sid
+COMMENT: This is a 4x-amalgam of interwoven and recycled themes from the
+         following tunes on Madonna's album American Life: 'Hollywood',
+         'Mother & Father', 'Easy Ride', 'X-static Process', and
+         'Intervention'.
+
+/MUSICIANS/S/Signor/ZChN_zbliza_sie.sid
+COMMENT: A Polish Eucharistic song. This SID covers a satirical version: 'ZchN
+         zbliza sie' by Piersi. 'ZChN' in the title is a short for
+         'Zjednoczenie Chrzescijansko-Narodowe', a Polish political party.
+
+/MUSICIANS/Y/Yip/Uuno_Turhapuro.sid
+(#2)
+COMMENT: Another version of Yip's tune from Scroll Machine, played using a
+         simpler music routine, because the original music routine interfered
+         with the game's code. Pasi Hytönen, the programmer of the game, said
+         in an interview with MikroBITTI 4/87: "I had to ask Jori to make the
+         music with slightly less sparse synching, but when I did that the
+         sound quality dropped a bit. The result was a bearable compromise.
+         The screen glitches were almost gone and the music still sounds
+         fairly good." (Pasi Hytönen)
+
+# Quotes with a quotation mark missing or one too many in the STIL. These
+# replace the original comments.
+
+/MUSICIANS/M/Mermaid/Frossenpizza.sid
+COMMENT: ""Frozen pizza". Just like those cheap frozen pizzas which taste like
+         cardboard, this is rather sad and depressing." (Mermaid)
+
+/MUSICIANS/M/Merman/Duststorm.sid
+COMMENT: "Inspired by my cover of "Music Sounds Better With You" by Stardust.
+         Attempted to enter the Mekka Symposium Y2K competition with this, but
+         the disk was stolen at the demo-party :(" (AF)
+
+/MUSICIANS/M/Merman/Revenge_track_1.sid
+COMMENT: "Written for Revenge by Domingo Alvarez, inspired by "Frontier"."
+         (AF)
+
+/MUSICIANS/V/V-12/Test_01.sid
+COMMENT: "Composed just to test the long melody and Shapie's exclusive
+         instruments. Done on 12.05.2002 using Hardtrack Composer. Tune length
+         00:30." (PR)
+
+/MUSICIANS/W/Waz/
+COMMENT: All Warren's comments are indicated by (WP). ""Zaw Productions" was
+         my own C64 music group which I formed on my 19th birthday, 10th May
+         1991. I kept it going and made various C64 tunes and music demos
+         until December 1999 when I was asked if I'd like to join Padua. I was
+         more than happy to, so I ceased Zaw Productions at the same time."
+         (WP)
+
+/MUSICIANS/A/Ames_John/Smells_Like_Teen_Spirit.sid
+COMMENT: "I really like Nirvana's musical style, but I was very unimpressed
+         with the SID mixes of their songs that I found. So I SID-mixed
+         'Smells Like Teen Spirit.'" (JA)
+
+/MUSICIANS/G/Gray_Fred/Fox_Fights_Back.sid
+(#1)
+COMMENT: "The sound effects are supposed to be the nagging wife. I've had lots
+         of experience of that hehe...I love her really. :o)" (FG)
+
+/MUSICIANS/H/Hannula_Antti/Swing_it_2.sid
+COMMENT: "Well, this is the one that actually swings! Done in April 1992 and
+         released separately at the same time as music collection #2. This one
+         is an exception to my usual formula which was "there must be a
+         bassline and drums with melody"." (AH)
+
+/MUSICIANS/H/Huelsbeck_Chris/First_TFMX_Song.sid
+COMMENT: "This is very first song I produced with TFMX... It was a piece to
+         test the whole thing and was to my knowledge never released (it's
+         not too long though)." (CH)
+
+/MUSICIANS/L/Luca/Ai_oboeteimasuka.sid
+COMMENT: "Translated from Japanese, the title means "Love, do you remember?".
+         This is the main song of the animation movie 'Superdimensional
+         Fortress Macross - Love, do you remember?', sung by Lynn Minmay
+         during the final battle." (LC)
+
+/MUSICIANS/L/Luca/Intro.sid
+COMMENT: Taken from Gottlieb's "Gold Wings" Pinball.
+
+/MUSICIANS/M/Merman/Nouveau_version_2.sid
+COMMENT: "Filtered bass at the suggestion of Warren Pilkington, from the
+         Essential Selection demo." (AF)
+
+/MUSICIANS/M/Merman/Slight_Return.sid
+COMMENT: "I did a demo based on the single's cover." (AF)
+
+/MUSICIANS/M/Mitch_and_Dane/Dane/Neurotica.sid
+COMMENT: "A tune that was originally meant for 'Krestory'. Crossbow instead
+         used it elsewhere, and it inspired GRG to do a 4x version. A musical
+         collage which was quite inspired by epic heavy metal music." (SA)
+         As this was originally an XM-composition by Dane, there is a
+         completely different take on it somewhere on an old workdisk
+
+/MUSICIANS/N/NecroPolo/Nerdistan.sid
+COMMENT: DMC4.0 "My old SIDding started with FC 4.0 in 1989 and ended with GMC
+         v1.6 in 1994. This is my first tune using something different: DMC
+         was quite a joy to use. Also, was my compo tune for AROK #11 party.
+         The song is based on a metal song of mine from 2004 using heavy
+         riffs. AROK 2009 was an important event for me because that was my
+         'official' return to the 8-bit scene after 15 years. Among some great
+         guys, I met there with Leon (GFX) and Hermit (coder) who later
+         contributed greatly to my 2009 SID remix album, 'rakBIT'." (NP)
+
+/MUSICIANS/N/NecroPolo/Worlds_Apart.sid
+COMMENT: GT2.7 "This is an older worktune that I composed on guitar around
+         2000 or so. It did not fit any of my bands so it rested in the box.
+         My 'entry composition' for Avatar was a game tunes and FX pack. The
+         ingame tune needed to be slow-flow and relaxed so I dusted off this
+         one. Some time later I re-created it with Goat Tracker2 and expanded
+         it to 3-channels (the gametune is 2-channels) and added a second
+         part including heavy riffs. It wanted to release it at
+         Revision 2012 but I missed the deadline as we arrived right after
+         the oldschool music compo. So, it became released a little later at
+         Flashback 2012. Then, a massive leap to 2022 where I showed music
+         pieces for the members of my off-scene project Diabolus in musica.
+         Finally, this tune ended up to be a supermassive final track for
+         the band's 2023 album "Sárkányfejezet", titled 'Ecce Homo'." (NP)
+
+/MUSICIANS/P/PseudoGrafx/Mountain_Bike.sid
+COMMENT: "This was my first C64 tune made in October 95 and also the first
+         tune ever finished in our music editor TFX 1.0. It covers ATARI XL/XE
+         version, since I had an 800XE before C64. Anyway the C64 version is
+         nearly the same. Maybe if I had known that Adam Gilmore made it
+         also on C64, I wouldn't have covered it." (ZE)
+
+/MUSICIANS/P/PseudoGrafx/Wish_Me_Luck.sid
+COMMENT: "Made for Ray's (Unreal's main coder and HQ) request. It was quite
+         an easy work to rewrite it (he recorded the module for me on a tape
+         since I didn't have PC yet) - it took me only 1 day and it's nearly
+         the same as the original. Made in February 1997. Sounds the best on
+         a real C64." (ZE)
+
+/MUSICIANS/R/Raf/3_Sl0wa.sid
+COMMENT: "The conversation in the begginning says:
+         "prosze sluchamy Radia Maryja , [priest]
+         (halo), [listener]
+         szczesc boze,
+         (szczesc boze , 3 slowa do ojca prowadzacego : chuj ci w dupe)"
+         which means:
+         "please , we're listening to Radio Mary,
+         (halo),
+         god bless you,
+         (god bless you , three words to leading priest: dick in your ass!)"
+         obviously this is very controversal and was used many times
+         (completely or cut) in some Polish music, mainly hip-hop." (RS)
+
+/MUSICIANS/T/TSM/Great_Bath.sid
+COMMENT: "This covers a famous tune from Turrican II. It's based on an XM
+         module made by me. I used a program written by me to extract the note
+         information from the module in a convenient format. Finally, I linked
+         this data to my music routine." (CM)
+
+/MUSICIANS/T/Tel_Jeroen/Nighthunter.sid
+COMMENT: "'Nighthunter' voice is me. The 'laughing' and the 'Allright!' is ME
+         and my BROTHER, just before we're about to hit town. That explain the
+         silly 'BURP!' and 'AJIIRK' too. My brother was pushing me to go with
+         him, so I asked him to sample some voices real fast. (in this case,
+         rather silly ones.) This is probably the most 'rushed' music I've
+         ever made. (which shows somehow). I like many of the ideas in it, but
+         I just had to meet the deadline. No time for quality checks...
+         just... PRODUCE and DELIVER. Too bad somehow. It give us a funny
+         compilation of brainactivity though :O BTW: If you want to know my
+         brother's name: It's 'Kees Tel' (he's an awesome composer and
+         musician. He composes almost any imaginable style of music and plays
+         a LOT of instruments.)" (JT)
+
+/MUSICIANS/T/Tel_Jeroen/Bad_Blood.sid
+(#2)
+COMMENT: The tune might be inspired by this piece.
+
+         "Q: Is this a cover?
+
+         JT: NO! Worldshocking huh? I could actually compose music in the
+         classical traditional sence :) It's all COMPOSED by me. More people
+         seemed to be wondering if I *really composed Bad Blood*. The answer is
+         yes with a capital Y.
+
+         Charles Deenen said it was the "best music I made on C64" when I
+         finished it. (I do NOT agree ofcourse, although I must say it's the
+         best "filmscore" soundtrack I've done for a game on the C64. I
+         actually got some kind of filmscript for it, that's why I could be
+         very specific when composing themes for characters and events in the
+         game.)" (JT)
+
+# Our own notes, where the STIL doesn't tell the whole story in ultraSID.
+# A NOTE is added below the STIL's text, the app puts the prefix in front.
+
+/MUSICIANS/G/Galway_Martin/Rambo_First_Blood_Part_II.sid
+(#2)
+   NOTE: This isn't Martin Galway's version. It was added to the HVSC later,
+         without asking him. Tune 1 is his original.
+
+/MUSICIANS/H/Huelsbeck_Chris/Shades.sid
+   NOTE: No two 6581 filters sounded alike. You hear this with the one from
+         Chris's own C64, the way he meant it.
+
+/MUSICIANS/H/Huelsbeck_Chris/Shades_filter_corrected.sid
+   NOTE: No two 6581 filters sounded alike, and Chris's was more open than
+         most. ultraSID plays his tunes with the filter of his own chip, so
+         the original /MUSICIANS/H/Huelsbeck_Chris/Shades.sid already sounds
+         the way he meant it. This version opens the filter too far and sounds
+         too bright.
+
 # Overlong STIL comments re-flowed into paragraphs; the text is identical,
 # only the whitespace differs. These replace the original comments.
 
@@ -1712,11 +1975,11 @@ COMMENT: "When I first had a look at the 512b/1k Tiny SID compo, I thought
          as well." (Freaky DNA)
 
 /GAMES/A-F/Catalypse.sid
-COMMENT: Andrea Carboni, the programmer of the game, said in an interview: "I
-         never met Michael Tschoegl, who was contacted by Genias directly. The
-         first music disk was completely broken when it arrived, so I
-         recovered all that I could (almost) hear and composed the full tunes
-         from the beginning.
+COMMENT: Andrea Carboni, the programmer of the game, said in an interview at
+         www.retrogaming.it: "I never met Michael Tschoegl, who was contacted
+         by Genias directly. The first music disk was completely broken when
+         it arrived, so I recovered all that I could (almost) hear and
+         composed the full tunes from the beginning.
 
          When I got the second disk, I realised that the tunes I modified,
          were not composed for the game parts I used them in. Moreover, they
@@ -1724,7 +1987,11 @@ COMMENT: Andrea Carboni, the programmer of the game, said in an interview: "I
          final track, the one that plays during the end titles (tune #6),
          remained untouched. Furthermore, I didn't write about this on the
          title screen, since actually the basic sound was created by Michael
-         anyway." (info comes from an interview at www.retrogaming.it)
+         anyway." (Andrea Carboni)
+(#4)
+COMMENT: Composed by Andrea Pompili. He said in an interview: "The groove in
+         the ingame tune was composed by me, and it's based upon a short piece
+         I used to play during the introduction of my band." (Andrea Pompili)
 
 /MUSICIANS/0-9/20CC/van_Santen_Edwin/Vlindertjes.sid
 COMMENT: This is a remix of /MUSICIANS/M/Mueller_Markus/Coco_Intro.sid
@@ -2317,7 +2584,7 @@ COMMENT: "Human Race was a very interesting project. The tunes tried to
 /MUSICIANS/H/Hubbard_Rob/Thrust.sid
 COMMENT: Review copies of this game had a bugged loader which mucked up the
          music and so reviewers of the game gave the music a much lower
-         rating. Julian Rignall (ex-editor of Zzap! 64) takes up the story:
+         rating.
 
          "I remember the God awful cacophony that was our review copy of
          Thrust's music as though it were still playing. This was the problem:
@@ -2331,7 +2598,7 @@ COMMENT: Review copies of this game had a bugged loader which mucked up the
          and thinking 'ooooops!'. After all it was a classic tune (it became
          one of my faves, indeed) and we'd mercilessly beaten it down in the
          review, which was totally unfair. Still, it was good to be able to do
-         a ZZAPback on it and remedy the error."
+         a ZZAPback on it and remedy the error." (Julian Rignall)
 
 /MUSICIANS/H/Huelsbeck_Chris/R-Type.sid
 COMMENT: Very interesting story here. Katakis was released in September 1988

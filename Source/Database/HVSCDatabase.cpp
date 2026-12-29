@@ -330,7 +330,7 @@ void HVSC_database::loadSTIL ()
 		{
 			if ( openField && ! openLines.isEmpty () )
 			{
-				if ( openField->first == "COMMENT" )
+				if ( openField->first == "COMMENT" || openField->first == "NOTE" )
 					openField->second = mergeComment ( openField->second, openLines ).toStdString ();
 				else
 				{

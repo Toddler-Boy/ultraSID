@@ -6,7 +6,7 @@
 
 //----------------------------------------------------------------------------------
 
-class GUI_STIL_TitleChild final : public juce::Component
+class GUI_STIL_TitleChild final : public juce::Component, public juce::TooltipClient
 {
 public:
 	GUI_STIL_TitleChild ( juce::String name, juce::String text )
@@ -28,12 +28,11 @@ public:
 
 	void paint ( juce::Graphics& g ) override
 	{
-		auto		b = getLocalBounds ().toFloat ();
 		const auto	color = findParentComponentOfClass<GUI_STIL_TextBox> ()->textColor ();
 
 		// Category icon
 		{
-			auto	cat = b.removeFromLeft ( b.getHeight () );
+			const auto	cat = getLocalBounds ().toFloat ().withWidth ( float ( getHeight () ) );
 
 			g.setColour ( color );
 
@@ -41,16 +40,28 @@ public:
 			g.fillPath ( p );
 		}
 
-		b.removeFromLeft ( UI::paddingDef ( UI::paddings::stil_title_gap ).top );
-
 		g.setFont ( UI::font ( UI::fonts::stil_title ) );
 		g.setColour ( color );
-		g.drawText ( rawText, b, juce::Justification::centredLeft, true );
+		g.drawText ( rawText, textBounds (), juce::Justification::centredLeft, true );
+	}
+
+	// juce::TooltipClient, the full text if the row cuts it off
+	juce::String getTooltip () override
+	{
+		const auto	textWidth = juce::GlyphArrangement::getStringWidth ( UI::font ( UI::fonts::stil_title ), rawText );
+
+		return textWidth > textBounds ().getWidth () ? rawText : juce::String ();
 	}
 
 	juce::String	rawText;
 
 private:
+	// Right of the category icon
+	[[ nodiscard ]] juce::Rectangle<float> textBounds () const
+	{
+		return getLocalBounds ().toFloat ().withTrimmedLeft ( float ( getHeight () ) + UI::paddingDef ( UI::paddings::stil_title_gap ).top );
+	}
+
 	juce::String	icon;
 
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_STIL_TitleChild )
@@ -64,6 +75,9 @@ public:
 		: GUI_STIL_TextBox ( UI::colors::stilBoxTitle, UI::colors::stilBoxTitleFill, {}, UI::fonts::stil_title )
 	{
 		setName ( "title" );
+
+		// The rows need the mouse for their tooltips
+		textArea.setInterceptsMouseClicks ( false, true );
 	}
 
 	void addEntry ( const juce::String& name, const juce::String& text )

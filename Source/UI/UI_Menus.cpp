@@ -274,7 +274,7 @@ void UI::menu_Shuffle ( juce::PopupMenu& m, const juce::String& plName )
 }
 //-----------------------------------------------------------------------------
 
-void UI::menu_GoToFolder ( juce::PopupMenu& m, const juce::String& folder )
+void UI::menu_GoToFolder ( juce::PopupMenu& m, const juce::String& folder, const juce::String& tune )
 {
 	const juce::SharedResourcePointer<Strings>	strings;
 	const juce::SharedResourcePointer<Icons>	icons;
@@ -287,9 +287,9 @@ void UI::menu_GoToFolder ( juce::PopupMenu& m, const juce::String& folder )
 	else
 		authorStr += " " + folder;
 
-	m.addItem ( UI::newMenuItem ( authorStr, icons->get ( "menu/go_to_folder" ), [ folder ]
+	m.addItem ( UI::newMenuItem ( authorStr, icons->get ( "menu/go_to_folder" ), [ folder, tune ]
 	{
-		msg::GoToFolder { folder }.send ();
+		msg::GoToFolder { folder, tune }.send ();
 
 	} ).setEnabled ( folder.isNotEmpty () ) );
 }

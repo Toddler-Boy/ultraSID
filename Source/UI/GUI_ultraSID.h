@@ -189,6 +189,9 @@ private:
 	void showPage ( const std::string& name );
 	void showPlaylist ( const std::string& name );
 	void jumpToPlayingTune ();
+
+	// Searches for a folder or path and selects a tune in the results
+	void goToFolder ( const juce::String& folder, const juce::String& tune );
 	void toggleLikePlaying ();
 	void updateFooterLike ();
 	void updateTransportButtons ();

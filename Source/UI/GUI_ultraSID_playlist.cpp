@@ -423,6 +423,28 @@ void GUI_ultraSID::jumpToPlayingTune ()
 }
 //-----------------------------------------------------------------------------
 
+void GUI_ultraSID::goToFolder ( const juce::String& folder, const juce::String& tune )
+{
+	auto&	pages = mainScreen.pages;
+
+	// An active filter could hide the very tune
+	if ( tune.isNotEmpty () )
+		pages.search.clearFilters ();
+
+	pages.setSearch ( folder, true );
+
+	if ( tune.isEmpty () )
+		return;
+
+	// The header re-sorts asynchronously, the row lookup must run after that pass
+	juce::MessageManager::callAsync ( [ safe = juce::Component::SafePointer<GUI_Results> ( &pages.getSearchResults () ), lowerFile = lime::str::toLower ( tune.toStdString () ) ]
+	{
+		if ( safe != nullptr )
+			safe->showRow ( safe->findRow ( lowerFile, 0 ) );
+	} );
+}
+//-----------------------------------------------------------------------------
+
 void GUI_ultraSID::playSubtune ( const int subtune )
 {
 	// A manually picked subtune (the STIL list is the only caller) detaches from

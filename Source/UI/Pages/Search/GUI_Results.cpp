@@ -840,7 +840,7 @@ void GUI_Results::cellClicked ( int row, int columnId, const juce::MouseEvent& e
 
 	// Go to artist
 	m.addSeparator ();
-	UI::menu_GoToFolder ( m, getTuneFolder ( rows ) );
+	UI::menu_GoToFolder ( m, getTuneFolder ( rows ), getTuneKey ( row ) );
 	UI::menu_FindSimilar ( m, getTuneList ( rows ) );
 
 	// Export track

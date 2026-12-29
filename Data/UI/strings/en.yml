@@ -42,8 +42,8 @@ footer:
     header: Audio Quality
     real:   Filtered through a tiny 1084 speaker, with distortion, transformer hum and hiss added.
     pure:   Faithful machine output. Nothing added, only inaudible subsonics removed.
-    magic:  Mild stereo widening, light delay & reverb and a gentle bass shelf. Recommended.
-    epic:   Heavy stereo widening, deep delay & reverb and bold bass. Not for the faint-hearted.
+    magic:  Mild stereo widening, light delay & reverb and a gentle bass shelf.
+    epic:   Wide stereo, deep delay & reverb and bold bass. Big and full. Recommended.
     mythic: Everything cranked to 11. Maximum width, endless echoes, cavernous reverb.
 
   volume:
@@ -76,6 +76,8 @@ stil:
     viz: Chips
     viz_tip: Keeps the chip display visible even when the notes need the space
   quote_subject: on {}
+  link_author: by {}
+  note: "Note from ultraSID:"
   bug_reporter: reported a bug
 
 # Color adjustments

@@ -53,5 +53,15 @@ namespace tunenames
 
 		return stem;
 	}
+	//-------------------------------------------------------------------------
+
+	// "Sentinel, The" -> "The Sentinel", for titles inside a sentence
+	[[ nodiscard ]] inline std::string sentenceName ( std::string name )
+	{
+		if ( name.ends_with ( ", The" ) )
+			name = "The " + name.substr ( 0, name.size () - 5 );
+
+		return name;
+	}
 }
 //-----------------------------------------------------------------------------

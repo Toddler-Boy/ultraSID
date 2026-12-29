@@ -25,8 +25,11 @@ public:
 	void lookAndFeelChanged () override		{	resized ();	}
 
 	// this
-	void setBlocks ( const GUI_STIL_blocks& blocks );
+	void setBlocks ( const juce::String& filename, const GUI_STIL_blocks& blocks );
 	void setTunePlaying ( const int tune, const juce::String& title );
+
+	// The database key of the tune the notes are about
+	[[ nodiscard ]] const juce::String& tuneFile () const { return filename; }
 
 	[[ nodiscard ]] bool hasInformation () const { return hasInfo; }
 
@@ -46,6 +49,7 @@ private:
 	Content		content;
 	GUI_ViewportSmoothScroll	smoothScroll { *this };
 	juce::OwnedArray<GUI_STIL_Group, juce::CriticalSection>	tuneGroups;
+	juce::String	filename;
 	bool	hasInfo = false;
 	int		contentWidth = 0;	// 0 = the next resized () must re-flow
 

@@ -2,6 +2,7 @@
 
 #include "GUI_STILView.h"
 
+#include "Database/TuneNames.h"
 #include "Resources/STIL_Lookup.h"
 
 //-----------------------------------------------------------------------------
@@ -36,7 +37,7 @@ GUI_STILView::GUI_STILView ()
 }
 //-----------------------------------------------------------------------------
 
-void GUI_STILView::setSTIL_blocks ( const juce::String& foldername, const GUI_STIL_blocks& blocks )
+void GUI_STILView::setSTIL_blocks ( const juce::String& filename, const GUI_STIL_blocks& blocks )
 {
 	//
 	// Set list to show tune entries
@@ -47,7 +48,7 @@ void GUI_STILView::setSTIL_blocks ( const juce::String& foldername, const GUI_ST
 	// Set text-view for current tune
 	//
 	view.setViewPosition ( { 0, 0 } );
-	view.setBlocks ( blocks );
+	view.setBlocks ( filename, blocks );
 }
 //-----------------------------------------------------------------------------
 
@@ -98,8 +99,7 @@ juce::String GUI_STILView::titleOf ( const int tune ) const
 	if ( tuneTitle.isEmpty () || tuneTitle.startsWith ( "<?" ) )
 		return {};
 
-	constexpr auto	article = ", The";
-	const auto	title = tuneTitle.endsWith ( article ) ? "The " + tuneTitle.upToLastOccurrenceOf ( article, false, false ) : tuneTitle;
+	const auto	title = juce::String ( tunenames::sentenceName ( tuneTitle.toStdString () ) );
 
 	return tune == mainTune ? title : title + " #" + juce::String ( tune );
 }

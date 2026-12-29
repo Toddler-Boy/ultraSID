@@ -9,9 +9,10 @@
 //----------------------------------------------------------------------------------
 
 // The text block of a STIL box: renders the laid-out text and handles the
-// embedded tune links (hover, click, drag). The owner's layout json positions
+// embedded tune links (hover, click, drag). Links show the tune's title, the
+// path is their tooltip. The owner's layout json positions
 // it, so the link hit-boxes live in local coordinates
-class GUI_STIL_TextArea final : public juce::Component
+class GUI_STIL_TextArea final : public juce::Component, public juce::TooltipClient
 {
 public:
 	GUI_STIL_TextArea ()
@@ -20,8 +21,18 @@ public:
 		setInterceptsMouseClicks ( false, false );
 	}
 
+	// A part of a text block that is set in italics and the aside color
+	struct Aside
+	{
+		juce::Range<int>	range;
+		int					extraWeight = 0;
+	};
+
+	// juce::TooltipClient
+	juce::String getTooltip () override	{	return link ? juce::String ( link->link ) : juce::String ();	}
+
 	// Link-aware STIL text
-	void setTextBlock ( const juce::String& rawText, const int width, const UI::fonts::Role fontRole, const juce::Colour color );
+	void setTextBlock ( const juce::String& rawText, const int width, const UI::fonts::Role fontRole, const juce::Colour color, const juce::Colour asideColor, std::vector<Aside> asides );
 
 	// Pre-built text without link detection (mono comments)
 	void setBlock ( const juce::AttributedString& as, const int width );
@@ -45,9 +56,19 @@ private:
 	struct Link
 	{
 		std::string					link;
+		juce::String				title;
 		juce::RectangleList<float>	bounds;
 		juce::Range<int>			range;
 	};
+
+	struct LinkText
+	{
+		juce::String	title;
+		juce::String	author;		// empty if it goes without saying
+	};
+
+	// What a sentence calls the tune behind an HVSC path
+	[[ nodiscard ]] LinkText linkText ( const std::string& path ) const;
 
 	[[ nodiscard ]] Link* getLink ( juce::Point<float> mouse );
 

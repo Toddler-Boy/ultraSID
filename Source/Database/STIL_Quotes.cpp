@@ -110,14 +110,50 @@ static std::vector<size_t> quotePositions ( const std::string& s, size_t from, s
     return v;
 }
 
-// Given quote positions and the index (into qpos) of the closing quote,
-// pick the opening quote: candidates have an EVEN number of quotes strictly
+// Is the '"' at q an opening mark? It follows a gap, a closing one a word;
+// marks before it ("'Foo) don't count
+static bool opensQuote ( const std::string& s, size_t q )
+{
+    size_t k = q;
+    while ( k > 0 && ( s[ k - 1 ] == '"' || s[ k - 1 ] == '\'' ) ) --k;
+
+    const bool gapBefore = k == 0 || std::isspace ( (unsigned char)s[ k - 1 ] ) || std::string_view ( "([-/=" ).contains ( s[ k - 1 ] );
+    return gapBefore && q + 1 < s.size () && !std::isspace ( (unsigned char)s[ q + 1 ] );
+}
+
+// The mark that opens the quotation closed by the last one in qpos, matched
+// like brackets. npos if the marks don't pair up.
+static size_t matchOpening ( const std::string& s, const std::vector<size_t>& qpos )
+{
+    // Inch marks (7", 12") look like closing ones, so a second try skips them
+    for ( const bool skipInches : { false, true } )
+    {
+        int depth = 1;
+        for ( size_t k = qpos.size () - 1; k-- > 0; )
+        {
+            const size_t q = qpos[ k ];
+            if ( opensQuote ( s, q ) )
+            {
+                if ( --depth == 0 ) return q;
+            }
+            else if ( !( skipInches && q > 0 && isDigitC ( (unsigned char)s[ q - 1 ] ) ) )
+                ++depth;
+        }
+    }
+    return std::string::npos;
+}
+
+// The fallback for marks that don't pair up: given quote positions and the
+// index (into qpos) of the closing quote, candidates have an EVEN number of quotes strictly
 // between them and the close (nested pairs balance out). Prefer the farthest
 // candidate that sits at segment start or is preceded by ": " or ", ";
 // otherwise the nearest balanced one.
 static size_t pickOpening ( const std::string& s, const std::vector<size_t>& qpos,
                            size_t closeIdx, size_t segStart )
 {
+    if ( const size_t matched = matchOpening ( s, { qpos.begin (), qpos.begin () + ptrdiff_t ( closeIdx ) + 1 } ); matched != std::string::npos )
+        return matched;
+
     // a quote glued to a word character ('breathe"') is a closing quote and
     // can never open a quotation
     auto canOpen = [ &s ] ( size_t q )
@@ -304,6 +340,36 @@ std::vector<StilSegment> splitCommentQuotes ( const std::string& bodyIn )
 
     emit ( "COMMENT", body.substr ( cursor ) );
     return out;
+}
+
+std::vector<QuotePart> splitInterview ( const std::string& quote )
+{
+    static const regex::Pattern questionPattern ( R"(^\s*Q\s*:\s*([\s\S]*)$)" );
+    static const regex::Pattern answerPattern ( R"(^\s*[A-Z]{1,3}\s*:\s*([\s\S]*)$)" );
+
+    std::vector<QuotePart> parts;
+    for ( size_t from = 0; from <= quote.size (); )
+    {
+        const size_t to = std::min ( quote.find ( "\n\n", from ), quote.size () );
+        const std::string paragraph = quote.substr ( from, to - from );
+        from = to + 2;
+
+        if ( const auto q = questionPattern.capture ( paragraph ); q.size () > 1 )
+        {
+            parts.push_back ( { true, q[ 1 ] } );
+            continue;
+        }
+
+        if ( !parts.empty () && !parts.back ().isQuestion )
+        {
+            parts.back ().text += "\n\n" + paragraph;
+            continue;
+        }
+
+        const auto a = parts.empty () ? std::vector<std::string> {} : answerPattern.capture ( paragraph );
+        parts.push_back ( { false, a.size () > 1 ? a[ 1 ] : paragraph } );
+    }
+    return parts;
 }
 
 } // namespace stilq

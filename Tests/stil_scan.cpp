@@ -6,7 +6,8 @@
 // Tests/data-roots.txt says where $HVSC$ points (see sidplay_ab_test.cpp), a
 // loose C64Music folder or the zip, read through hvscsource like the app.
 // Exit 0: detector healthy. Exit 1: a quote kept its enclosing quote
-// characters, or the detected count collapsed.
+// characters, one of a pair inside it, or has no speaker (the addendum fixes
+// the STIL's typos), or the detected count collapsed.
 
 #include <JuceHeader.h>
 
@@ -211,6 +212,29 @@ static void parseStil ( const std::vector<std::string>& lines, std::vector<Comme
 }
 //-----------------------------------------------------------------------------
 
+// Every quotation mark inside a text belongs to a pair: an opening one follows
+// a gap, a closing one a word. Inch marks (7", 12") stand alone
+static bool hasPairedMarks ( const std::string& t )
+{
+	auto	depth = 0;
+
+	for ( size_t i = 0; i < t.size (); ++i )
+	{
+		if ( t[ i ] != '"' )
+			continue;
+
+		if ( stilq::opensQuote ( t, i ) )
+			++depth;
+		else if ( depth > 0 )
+			--depth;
+		else if ( i == 0 || ! stilq::isDigitC ( uint8_t ( t[ i - 1 ] ) ) )
+			return false;
+	}
+
+	return depth == 0;
+}
+//-----------------------------------------------------------------------------
+
 int main ()
 {
 	const auto	root = fs::path ( STIL_TEST_ROOT );
@@ -264,8 +288,8 @@ int main ()
 	const char*	watched[] = { "128_Byte_Blues_BASIC", "Daglish_Ben/Last_Ninja.sid",
 							  "Galway_Martin/Arkanoid.sid", "Follin_Tim/Bionic_Commando.sid" };
 
-	size_t	quotes = 0, stillDelimited = 0, innerQuoted = 0;
-	std::vector<std::string>	delimitedCases, innerCases;
+	size_t	questions = 0, quotes = 0, stillDelimited = 0, innerQuoted = 0;
+	std::vector<std::string>	delimitedCases, innerCases, speakerlessCases, unbalancedCases;
 
 	for ( const auto& c : comments )
 	{
@@ -276,8 +300,13 @@ int main ()
 			{
 				std::cout << "======== " << c.file << " ========\n";
 				for ( const auto& seg : segs )
-					std::cout << "[" << seg.type << ( seg.speaker.empty () ? "" : "/" + seg.speaker ) << "] " << seg.text << "\n\n";
+					for ( const auto& part : stilq::splitInterview ( seg.text ) )
+						std::cout << "[" << ( part.isQuestion ? "QUESTION" : seg.type ) << ( seg.speaker.empty () ? "" : "/" + seg.speaker ) << "] " << part.text << "\n\n";
 			}
+
+		for ( const auto& seg : segs )
+			if ( ! hasPairedMarks ( seg.text ) )
+				unbalancedCases.push_back ( c.file + " #" + std::to_string ( c.tune ) + ": " + seg.text );
 
 		for ( const auto& seg : segs )
 		{
@@ -285,7 +314,18 @@ int main ()
 				continue;
 
 			++quotes;
+
+			for ( const auto& part : stilq::splitInterview ( seg.text ) )
+				if ( part.isQuestion )
+				{
+					++questions;
+					std::cout << "question: " << c.file << ": " << part.text << "\n";
+				}
+
 			const auto&	t = seg.text;
+
+			if ( seg.speaker.empty () )
+				speakerlessCases.push_back ( c.file + " #" + std::to_string ( c.tune ) + ": " + t );
 
 			if ( t.size () >= 2 && t.front () == '"' && t.back () == '"' )
 			{
@@ -303,15 +343,22 @@ int main ()
 
 	std::cout << "comments scanned:   " << comments.size () << "\n";
 	std::cout << "quotes detected:    " << quotes << "\n";
+	std::cout << "with a question:    " << questions << "\n";
 	std::cout << "still delimited:    " << stillDelimited << "\n";
-	std::cout << "with inner quotes:  " << innerQuoted << "\n\n";
+	std::cout << "with inner quotes:  " << innerQuoted << "\n";
+	std::cout << "unbalanced:         " << unbalancedCases.size () << "\n";
+	std::cout << "without a speaker:  " << speakerlessCases.size () << "\n\n";
 
 	for ( const auto& s : delimitedCases )
 		std::cout << "DELIMITED: " << s << "\n\n";
+	for ( const auto& s : unbalancedCases )
+		std::cout << "UNBALANCED: " << s << "\n\n";
+	for ( const auto& s : speakerlessCases )
+		std::cout << "NO SPEAKER: " << s << "\n\n";
 	for ( const auto& s : innerCases )
 		std::cout << "inner: " << s << "\n\n";
 
-	const auto	ok = stillDelimited == 0 && quotes >= 2000;
+	const auto	ok = stillDelimited == 0 && unbalancedCases.empty () && speakerlessCases.empty () && quotes >= 2000;
 	std::cout << ( ok ? "PASS" : "FAIL" ) << "\n";
 	return ok ? 0 : 1;
 }

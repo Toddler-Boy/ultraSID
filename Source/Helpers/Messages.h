@@ -161,11 +161,12 @@ struct ShowPlaylist
 
 struct GoToFolder
 {
-	juce::String	folder;
+	juce::String	folder;		// what the search looks for, without marker and extension
+	juce::String	tune;		// tune key to select in the results, empty = none
 
 	static constexpr auto	verb = "goToFolder";
-	[[ nodiscard ]] juce::String encode () const							{	return juce::String ( verb ) + " " + quoted ( folder );	}
-	[[ nodiscard ]] static GoToFolder decode ( const juce::StringArray& p )		{	return { p[ 0 ] };	}
+	[[ nodiscard ]] juce::String encode () const							{	return juce::String ( verb ) + " " + quoted ( folder ) + " " + quoted ( tune );	}
+	[[ nodiscard ]] static GoToFolder decode ( const juce::StringArray& p )		{	return { p[ 0 ], p[ 1 ] };	}
 
 	void send () const	{	msg::send ( *this );	}
 };

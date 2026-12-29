@@ -27,8 +27,10 @@ GUI_STIL_TextView::GUI_STIL_TextView ()
 }
 //----------------------------------------------------------------------------------
 
-void GUI_STIL_TextView::setBlocks ( const GUI_STIL_blocks& blocks )
+void GUI_STIL_TextView::setBlocks ( const juce::String& _filename, const GUI_STIL_blocks& blocks )
 {
+	filename = _filename;
+
 	tuneGroups.getLock ().enter ();
 
 	content.rootItem = nullptr;
@@ -51,7 +53,21 @@ void GUI_STIL_TextView::setBlocks ( const GUI_STIL_blocks& blocks )
 		}
 		else if ( name == "QUOTE" )
 		{
-			group->addItem ( new GUI_STIL_Quote ( value, speaker ) );
+			if ( auto previous = dynamic_cast<GUI_STIL_Quote*> ( group->getLastItem () ); previous && previous->isBy ( speaker ) )
+				previous->append ( value );
+			else
+				group->addItem ( new GUI_STIL_Quote ( value, speaker ) );
+
+			infoBlocks += infoGroups;
+		}
+		else if ( name == "NOTE" )
+		{
+			// Goes into the box it comments on, on its own it gets a grey one
+			auto	box = dynamic_cast<GUI_STIL_TextBox*> ( group->getLastItem () );
+			if ( ! box || dynamic_cast<GUI_STIL_Title*> ( box ) || dynamic_cast<GUI_STIL_MonoComment*> ( box ) )
+				box = static_cast<GUI_STIL_TextBox*> ( group->addItem ( new GUI_STIL_Comment ( {} ) ) );
+
+			box->setNote ( value );
 			infoBlocks += infoGroups;
 		}
 		else if ( name == "MONO" )

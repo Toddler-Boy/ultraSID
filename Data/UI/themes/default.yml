@@ -258,9 +258,9 @@ stil-box:
   title-icon-gap: -3
   title-icon-padding: 5 10 5 0
 
-  mono: "#ff9000"
-  mono-fill: "#3a2600"
-  mono-font: 10.625 670
+  mono: "#d5d5e2"
+  mono-fill: "#262635"
+  mono-font: 10.625 560
 
   bug: "#ff7070"
   bug-fill: "#4a0610"

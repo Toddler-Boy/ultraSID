@@ -1,9 +1,17 @@
 #include "GUI_STIL_TextArea.h"
 
+#include "libSidplayEZ/src/stringutils.h"
+
 #include "ultra-shared/Helpers/Regex.h"
+#include "ultra-shared/Resources/Strings.h"
 #include "ultra-shared/UI/UI_Helpers.h"
 
+#include "Database/Database.h"
+#include "Database/TuneNames.h"
+#include "Helpers/Messages.h"
 #include "UI/UI_Menus.h"
+
+#include "GUI_STIL_TextView.h"
 
 //----------------------------------------------------------------------------------
 
@@ -57,7 +65,8 @@ void GUI_STIL_TextArea::mouseUp ( const juce::MouseEvent& e )
 		return;
 	}
 
-	juce::String	tune = "$HVSC$" + link->link;
+	const auto	path = juce::String ( link->link );
+	const auto	tune = "$HVSC$" + path;
 
 	//
 	// Context menu
@@ -71,7 +80,7 @@ void GUI_STIL_TextArea::mouseUp ( const juce::MouseEvent& e )
 
 		UI::menu_AddToPlaylist ( m, juce::StringArray { tuneKey } );
 		m.addSeparator ();
-		UI::menu_GoToFolder ( m, tune );
+		UI::menu_GoToFolder ( m, path.upToLastOccurrenceOf ( "/", true, false ), tune );
 		m.addSeparator ();
 		UI::menu_ExportTrack ( m, juce::StringArray { tuneKey } );
 
@@ -81,19 +90,10 @@ void GUI_STIL_TextArea::mouseUp ( const juce::MouseEvent& e )
 	}
 
 	//
-	// Regular left click = navigate to the tune and play it
+	// Regular left click = show the tune in the search
 	//
 	if ( e.mods.isLeftButtonDown () && ! e.mods.isAnyModifierKeyDown () )
-	{
-		// TODO: re-implment this differently
-		#if 0
-		browser.setSearch ( link->link, true );
-		browser.setCurrentPlaylist ( nullptr );
-		browser.loadTune ( tune, 0, "STIL", -1 );
-		#endif
-
-		return;
-	}
+		msg::GoToFolder { path.upToLastOccurrenceOf ( ".sid", false, true ), tune }.send ();
 }
 //----------------------------------------------------------------------------------
 
@@ -114,7 +114,7 @@ void GUI_STIL_TextArea::mouseDrag ( const juce::MouseEvent& e )
 		const auto	baseFont = linkFont ();
 		const auto	imgFont = baseFont.withHeight ( baseFont.getHeight () * 2.0f );
 
-		const auto	lnkW = juce::GlyphArrangement::getStringWidth ( imgFont, link->link );
+		const auto	lnkW = juce::GlyphArrangement::getStringWidth ( imgFont, link->title );
 		const auto	h = imgFont.getHeight ();
 
 		auto	dragImage = juce::Image ( juce::Image::ARGB, int ( lnkW ) + 21, int ( h ) + 21, true);
@@ -145,7 +145,7 @@ void GUI_STIL_TextArea::mouseDrag ( const juce::MouseEvent& e )
 			b.reduce ( paddingX, 0.0f );
 
 			g.setFont ( imgFont );
-			g.drawText ( link->link, b, juce::Justification::centredLeft, false );
+			g.drawText ( link->title, b, juce::Justification::centredLeft, false );
 		}
 
 		dragImage.multiplyAllAlphas ( 0.75f );
@@ -174,6 +174,34 @@ void GUI_STIL_TextArea::mouseDrag ( const juce::MouseEvent& e )
 }
 //---------------------------------------------------------------------------------
 
+GUI_STIL_TextArea::LinkText GUI_STIL_TextArea::linkText ( const std::string& path ) const
+{
+	const auto	key = "$HVSC$" + path;
+
+	// Spaces that don't break keep the title on one line
+	auto inOnePiece = [] ( const std::string& title )
+	{
+		return juce::String ( stringutils::extendedASCIItoUTF8 ( tunenames::sentenceName ( title ) ) ).replaceCharacter ( ' ', juce::juce_wchar ( 0xa0 ) );
+	};
+
+	const auto	target = db::findDatabaseEntry ( key );
+	if ( ! target )
+		return { inOnePiece ( tunenames::stemName ( path ) ), {} };
+
+	const auto	view = findParentComponentOfClass<GUI_STIL_TextView> ();
+	const auto	current = view ? db::findDatabaseEntry ( view->tuneFile ().toStdString () ) : nullptr;
+	const auto	sameAuthor = current && current->author == target->author;
+
+	// Another version under the very same title, only the filename tells them apart
+	if ( sameAuthor && current != target && current->name == target->name )
+		return { inOnePiece ( tunenames::stemName ( path ) ), {} };
+
+	const auto	knownAuthor = ! target->author.empty () && ! target->author.starts_with ( "<?" );
+
+	return { inOnePiece ( std::string ( target->name ) ), sameAuthor || ! knownAuthor ? juce::String () : stringutils::extendedASCIItoUTF8 ( target->author ) };
+}
+//----------------------------------------------------------------------------------
+
 GUI_STIL_TextArea::Link* GUI_STIL_TextArea::getLink ( juce::Point<float> mouse )
 {
 	for ( auto& lnk : links )
@@ -184,7 +212,7 @@ GUI_STIL_TextArea::Link* GUI_STIL_TextArea::getLink ( juce::Point<float> mouse )
 }
 //----------------------------------------------------------------------------------
 
-void GUI_STIL_TextArea::setTextBlock ( const juce::String& rawText, const int width, const UI::fonts::Role fontRole_, const juce::Colour color )
+void GUI_STIL_TextArea::setTextBlock ( const juce::String& rawText, const int width, const UI::fonts::Role fontRole_, const juce::Colour color, const juce::Colour asideColor, std::vector<Aside> asides )
 {
 	const auto	linkCol = findColour ( UI::colors::stilLink );
 
@@ -206,7 +234,9 @@ void GUI_STIL_TextArea::setTextBlock ( const juce::String& rawText, const int wi
 		// Use regex to split string to isolate links to other tunes
 		const regex::Pattern	linkRegex ( "/MUSICIANS/.*?\\.sid|/DEMOS/.*?\\.sid|/GAMES/.*?\\.sid" );
 
-		auto	offset = 0;
+		const juce::SharedResourcePointer<Strings>	strings;
+
+		auto	rawOffset = 0;
 
 		for ( const auto& seg : linkRegex.segments ( rawText.toStdString () ) )
 		{
@@ -216,19 +246,53 @@ void GUI_STIL_TextArea::setTextBlock ( const juce::String& rawText, const int wi
 			if ( ! seg.isMatch )
 			{
 				as.append ( segStr, font, color );
-				offset += segStr.length ();
+				rawOffset += segStr.length ();
 				continue;
 			}
 
 			// Link
-			as.append ( segStr, roleLinkFont, linkCol );
-			links.push_back ( { seg.text, {}, { offset, offset + segStr.length () } } );
-			offset += segStr.length ();
+			const auto	start = as.getText ().length ();
+			const auto	shown = linkText ( seg.text );
+
+			as.append ( shown.title, roleLinkFont, linkCol );
+			links.push_back ( { seg.text, shown.title, {}, { start, start + shown.title.length () } } );
+
+			if ( shown.author.isNotEmpty () )
+				as.append ( " " + strings->get ( "stil/link_author" ).replace ( "{}", shown.author ), font, color );
+
+			// The asides behind the link move along with its new length
+			const auto	moved = as.getText ().length () - start - segStr.length ();
+
+			for ( auto& [ range, extraWeight ] : asides )
+			{
+				if ( range.getStart () > rawOffset )
+					range += moved;
+				else if ( range.getEnd () > rawOffset )
+					range.setEnd ( range.getEnd () + moved );
+			}
+
+			rawOffset = as.getText ().length ();
 		}
 	}
 	else
 	{
 		as.append ( rawText, font, color );
+	}
+
+	for ( const auto& [ range, extraWeight ] : asides )
+	{
+		const auto	def = UI::fontDef ( fontRole );
+
+		as.setFont ( range, UI::italicFontSized ( def.size, def.weight + extraWeight ) );
+		as.setColour ( range, asideColor );
+
+		// Links keep their look
+		for ( const auto& lnk : links )
+			if ( range.contains ( lnk.range ) )
+			{
+				as.setFont ( lnk.range, UI::italicFontSized ( def.size, 600 ) );
+				as.setColour ( lnk.range, linkCol );
+			}
 	}
 
 	setInterceptsMouseClicks ( ! links.empty (), false );
