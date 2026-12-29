@@ -10,8 +10,8 @@ The button next to the volume control picks one of five modes. They decide what 
 
 - **Real.** The chip through a tiny monitor speaker: harsh, distorted, with transformer hum and hiss. This is what most people actually heard in the eighties.
 - **Pure.** The chip and nothing else. Only inaudible subsonics are removed. Bit for bit, this is the raw emulation.
-- **Magic.** Mild stereo widening, a light delay and reverb, and a gentle bass shelf. The default, and the recommendation.
-- **Epic.** The same chain, turned up: wide stereo, deep delay and reverb, bold bass.
+- **Magic.** Mild stereo widening, a light delay and reverb, and a gentle bass shelf.
+- **Epic.** The same chain, turned up: wide stereo, deep delay and reverb, bold bass. The default, and the recommendation.
 - **Mythic.** Everything cranked to 11. Maximum width, endless echoes, cavernous reverb.
 
 Pure, Magic, Epic and Mythic are one chain at four intensities. Real is a different chain, built to sound like a small speaker rather than to enhance anything.
@@ -20,7 +20,7 @@ Switching modes glides instead of jumping. "Quality transition time" in Settings
 
 ## The equalizer
 
-The EQ button next to it opens a three-band equalizer: low shelf at 200 Hz, a mid band at 1 kHz, high shelf at 4 kHz, each up to 12 dB in either direction. It sits on top of whatever the mode does, so it works the same in all five. Drag a handle, read the value in the bubble, Alt+click a handle to reset it.
+The EQ button next to it opens a three-band equalizer: low shelf at 200 Hz, a mid band at 1 kHz, high shelf at 4 kHz, each up to 12 dB in either direction. It sits on top of whatever the mode does, so it works the same in all five. Drag a handle, read the value in the bubble, Alt+click a handle to reset it. The Reset button sets all three back to zero.
 
 ## Stereo placement
 

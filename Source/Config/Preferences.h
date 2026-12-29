@@ -66,7 +66,7 @@ private:
 
 			{ "player",		"volume",				100 },
 			{ "player",		"mute",					false },
-			{ "player",		"quality",				"MAGIC" },
+			{ "player",		"quality",				"EPIC" },
 			{ "player",		"normalize",			true },
 			{ "player",		"show-length",			false },
 			{ "player",		"boot-screen",			"Basic C64" },

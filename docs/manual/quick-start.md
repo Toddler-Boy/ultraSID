@@ -22,7 +22,7 @@ The five buttons above the results filter what you see: Pioneers, Winners, Gems,
 
 ## 4. Listen
 
-The footer works like every player: play and pause, previous and next, shuffle and repeat, a seek bar you can drag, volume. The coloured button next to the volume picks the [audio quality](audio-quality.md); Magic is the default and a good place to stay.
+The footer works like every player: play and pause, previous and next, shuffle and repeat, a seek bar you can drag, volume. The coloured button next to the volume picks the [audio quality](audio-quality.md); Epic is the default and a good place to stay.
 
 The right sidebar shows the STIL notes for the tune, the other subtunes in the file, and the chip at work. The CRT button in the sidebar, or a click on the thumbnail in the footer, shows the title screen or game artwork on an emulated monitor.
 
