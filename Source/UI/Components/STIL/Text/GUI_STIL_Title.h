@@ -61,7 +61,7 @@ class GUI_STIL_Title : public GUI_STIL_TextBox
 {
 public:
 	GUI_STIL_Title ()
-		: GUI_STIL_TextBox ( UI::colors::stilBoxTitle, {}, UI::fonts::stil_title )
+		: GUI_STIL_TextBox ( UI::colors::stilBoxTitle, UI::colors::stilBoxTitleFill, {}, UI::fonts::stil_title )
 	{
 		setName ( "title" );
 	}

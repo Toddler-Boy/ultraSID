@@ -27,7 +27,6 @@
 	X(stil_box_gap,		"stil-box/item-gap",				5.0f) \
 	X(stil_author,		"stil-box/author-padding",			8.0f) \
 	X(stil_author_height, "stil-box/author-height",			50.0f) \
-	X(stil_box_alpha,	"stil-box/alpha",					0.15f) \
 	X(stil_line_spacing, "stil-box/line-spacing",			3.0f) \
 	X(eq_curve_alpha,	"eq/curve-alpha",					0.85f) \
 	X(eq_bars_alpha,	"eq/bars-alpha",					1.0f) \

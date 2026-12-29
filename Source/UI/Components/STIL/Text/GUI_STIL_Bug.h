@@ -11,7 +11,7 @@ class GUI_STIL_Bug final : public GUI_STIL_TextBox
 {
 public:
 	GUI_STIL_Bug ( const juce::String& text )
-		: GUI_STIL_TextBox ( UI::colors::stilBoxBug, {}, UI::fonts::stil_bug )
+		: GUI_STIL_TextBox ( UI::colors::stilBoxBug, UI::colors::stilBoxBugFill, {}, UI::fonts::stil_bug )
 	{
 		setName ( "bug" );
 
@@ -40,8 +40,6 @@ public:
 	}
 
 private:
-	[[ nodiscard ]] juce::Colour fillColor () const override	{	return findColour ( UI::colors::stilBoxBugFill );	}
-
 	// Dimmed on the red fill it would read as a third color
 	[[ nodiscard ]] juce::Colour subtitleColor () const override	{	return textColor ();	}
 

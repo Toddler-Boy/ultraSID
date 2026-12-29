@@ -63,7 +63,7 @@ public:
 	{
 		const auto	b = getLocalBounds ().toFloat ();
 
-		g.setColour ( fillColor () );
+		g.setColour ( findColour ( fillColorId ) );
 		g.fillRoundedRectangle ( b, UI::corner ( UI::corners::stil_box, b ) );
 
 		// The link hover highlight paints here so its expansion isn't clipped
@@ -85,9 +85,10 @@ public:
 	}
 
 protected:
-	GUI_STIL_TextBox ( const int _boxColorId, juce::String text, const UI::fonts::Role _textFont )
+	GUI_STIL_TextBox ( const int _boxColorId, const int _fillColorId, juce::String text, const UI::fonts::Role _textFont )
 		: rawText ( std::move ( text ) )
 		, boxColorId ( _boxColorId )
+		, fillColorId ( _fillColorId )
 		, textFont ( _textFont )
 	{
 		addAndMakeVisible ( textArea );
@@ -99,12 +100,6 @@ protected:
 		textArea.setTextBlock ( rawText, width, textFont, textColor () );
 
 		return textArea.textHeight ();
-	}
-
-	// The background, by default a faint version of the content color
-	[[ nodiscard ]] virtual juce::Colour fillColor () const
-	{
-		return textColor ().withMultipliedAlpha ( UI::paddingDef ( UI::paddings::stil_box_alpha ).top );
 	}
 
 	[[ nodiscard ]] virtual juce::Colour subtitleColor () const	{	return textColor ().withMultipliedAlpha ( 0.7f );	}
@@ -171,6 +166,7 @@ private:
 	}
 
 	int				boxColorId;
+	int				fillColorId;
 	UI::fonts::Role	textFont;
 	juce::Image		authorImage;
 

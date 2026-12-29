@@ -221,7 +221,6 @@ stil:
 stil-box:
   item-gap: 6
   corner: 10
-  alpha: 0.178
   line-spacing: 5.5
 
   padding: 17 20
@@ -233,21 +232,25 @@ stil-box:
   portrait-corner: 1000
 
   comment: "#d5d5e2"
+  comment-fill: "#262635"
   comment-font: 14.5 480
   link: "#fd2"
   link-corner: 4
   link-padding: 2 4
 
-  quote: "#d5d5e2"
+  quote: "#d9dcff"
+  quote-fill: "#22265c"
   quote-font: 14.5 480
 
-  title: "#d5d5e2"
+  title: "#ecdcf3"
+  title-fill: "#40204c"
   title-font: 14.5 480
   title-padding: 15 20
   title-icon-gap: -3
   title-icon-padding: 5 10 5 0
 
   mono: "#ff9000"
+  mono-fill: "#3a2600"
   mono-font: 10.625 670
 
   bug: "#ff7070"

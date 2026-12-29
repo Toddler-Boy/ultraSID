@@ -8,7 +8,7 @@ class GUI_STIL_MonoComment final : public GUI_STIL_TextBox
 {
 public:
 	GUI_STIL_MonoComment ( const juce::String& text )
-		: GUI_STIL_TextBox ( UI::colors::stilBoxMono, text, UI::fonts::stil_mono )
+		: GUI_STIL_TextBox ( UI::colors::stilBoxMono, UI::colors::stilBoxMonoFill, text, UI::fonts::stil_mono )
 	{
 		setName ( "mono" );
 	}

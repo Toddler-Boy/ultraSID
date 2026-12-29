@@ -11,7 +11,7 @@ class GUI_STIL_Quote final : public GUI_STIL_TextBox
 {
 public:
 	GUI_STIL_Quote ( const juce::String& text, const juce::String& speaker = "" )
-		: GUI_STIL_TextBox ( UI::colors::stilBoxQuote, text, UI::fonts::stil_quote )
+		: GUI_STIL_TextBox ( UI::colors::stilBoxQuote, UI::colors::stilBoxQuoteFill, text, UI::fonts::stil_quote )
 	{
 		setName ( "quote" );
 

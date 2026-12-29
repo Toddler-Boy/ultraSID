@@ -19,11 +19,15 @@
 	X(stilToggleSTIL,		"stil/toggle-stil",			juce::Colour ( 0xff'00ff95 )) \
 	X(stilToggleViz,		"stil/toggle-viz",			juce::Colour ( 0xff'b388ff )) \
 	X(stilBoxTitle,			"stil-box/title",			juce::Colour ( 0xff'333355 )) \
+	X(stilBoxTitleFill,			"stil-box/title-fill",		juce::Colour ( 0xff'22225c )) \
 	X(stilBoxComment,		"stil-box/comment",			juce::Colour ( 0xff'2f3235 )) \
+	X(stilBoxCommentFill,		"stil-box/comment-fill",		juce::Colour ( 0xff'0c3540 )) \
 	X(stilBoxQuote,			"stil-box/quote",			juce::Colour ( 0xff'2f3235 )) \
+	X(stilBoxQuoteFill,			"stil-box/quote-fill",		juce::Colour ( 0xff'40204c )) \
 	X(stilBoxBug,			"stil-box/bug",				juce::Colour ( 0x99'ff0000 )) \
 	X(stilBoxBugFill,		"stil-box/bug-fill",		juce::Colour ( 0xff'4a0610 )) \
 	X(stilBoxMono,			"stil-box/mono",			juce::Colour ( 0x99'ff0000 )) \
+	X(stilBoxMonoFill,			"stil-box/mono-fill",		juce::Colour ( 0xff'3a2600 )) \
 	X(stilLink,				"stil-box/link",			juce::Colour ( 0xff'44ddff )) \
 	X(chipDivot,			"chips/divot",				juce::Colour ( 0x88'000000 )) \
 	X(chipText,				"chips/text",				juce::Colour ( 0x66'f0f8ff )) \
