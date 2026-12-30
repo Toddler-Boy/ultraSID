@@ -55,11 +55,14 @@ public:
 	int getNumQueueEntries () const;
 	const QueueEntry* getQueueEntry ( int index ) const;
 
-	// Queues all tunes matching the regex pattern; callable from any thread.
-	// A forced re-measure ignores existing measurements, scoped by chip model
-	// (the resolved tune decides inside the render job): force6581 covers tunes
-	// with any 6581, force8580 the pure 8580 tunes
+	// Queues the tunes matching the regex pattern that are new or whose settings
+	// have changed; callable from any thread. A forced re-measure ignores existing
+	// measurements, scoped by chip model: force6581 covers tunes with any 6581,
+	// force8580 the pure 8580 tunes
 	void addPattern ( const juce::String& pattern, bool force6581 = false, bool force8580 = false );
+
+	// Songs the last patterns matched without queueing them, their measurements are still valid
+	[[ nodiscard ]] int getNumUnchanged () const	{	return numUnchanged.load ();	}
 
 	// Builds once the queue is drained (immediately when idle); a finished scan
 	// also builds automatically, so the db always matches the measurement files
@@ -89,6 +92,8 @@ private:
 
 	// Raised on shutdown so in-flight measurements bail out instead of running to completion
 	std::atomic<bool>							abortRequested { false };
+
+	std::atomic<int>							numUnchanged { 0 };
 
 	std::atomic<bool>							buildRequested { false };
 	std::atomic<float>							dbProgress { -1.0f };

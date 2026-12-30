@@ -89,6 +89,33 @@ static std::string settingsHash16 ( const std::string& text )
 }
 //-----------------------------------------------------------------------------
 
+bool has6581 ( const SidTuneInfoEZ& info )
+{
+	return std::ranges::find ( info.model, "6581" ) != info.model.end ();
+}
+//-----------------------------------------------------------------------------
+
+std::string settingsFingerprint ( const SidTuneInfoEZ& info, const uint32_t lengthMs )
+{
+	// The chip part collapses to a marker where profile values can't matter
+	// (emu editors pin their own settings, 8580s have no profiles); elsewhere
+	// it is the applied non-default values, so unprofiled tunes serialize
+	// empty and new transparent-by-default fields change nothing
+	auto	text = info.chipProfile.starts_with ( "emu-" ) ? info.chipProfile
+				 : has6581 ( info ) ? info.chipSettingsValues : std::string ( "8580" );
+
+	text += "|";
+	for ( const auto& model : info.model )
+		text += model + ",";
+	text += "|" + info.clock + "|" + std::to_string ( info.stereoWidth ) + "|" + info.md5 + "|" + std::to_string ( lengthMs );
+
+	if ( info.fmAdjust != 0.0f )
+		text += "|fm " + std::to_string ( info.fmAdjust );
+
+	return settingsHash16 ( text );
+}
+//-----------------------------------------------------------------------------
+
 // The racing registers name the school: multiple voices mean resynthesis,
 // a single voice's registers pick the capture mode (its ctrl writes are the
 // technique's clock, not a signal of their own); $D418 rides along freely
@@ -138,7 +165,7 @@ static std::string deriveDigiHint ( const std::set<int>& racing )
 }
 //-----------------------------------------------------------------------------
 
-MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, const int tuneNo, const uint32_t renderLengthMs, const bool useFilter, const std::string& storedSettingsHash, const bool force6581, const bool force8580, std::atomic<uint32_t>* renderedMs, std::atomic<uint64_t>* speedSample, std::atomic<uint8_t>* featureFlags, const std::atomic<bool>* abortFlag )
+MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, const int tuneNo, const uint32_t renderLengthMs, const bool useFilter, std::atomic<uint32_t>* renderedMs, std::atomic<uint64_t>* speedSample, std::atomic<uint8_t>* featureFlags, const std::atomic<bool>* abortFlag )
 {
 	auto setFeature = [ featureFlags ] ( const uint8_t flag )
 	{
@@ -195,39 +222,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 
 	Z_DLOG ( juce::String ( filename ) << " tune " << tuneNo << ": width " << info.stereoWidth << ", profile \"" << juce::String ( info.chipProfile ) << "\"" );
 
-	// Settings fingerprint over everything that shapes this subtune's output.
-	// The chip part collapses to a marker where profile values can't matter
-	// (emu editors pin their own settings, 8580s have no profiles); elsewhere
-	// it is the applied non-default values, so unprofiled tunes serialize
-	// empty and new transparent-by-default fields change nothing
-	const auto	has6581 = std::find ( info.model.begin (), info.model.end (), "6581" ) != info.model.end ();
-
-	std::string	fingerprint;
-	{
-		std::string	chipPart;
-
-		if ( info.chipProfile.starts_with ( "emu-" ) )
-			chipPart = info.chipProfile;
-		else if ( ! has6581 )
-			chipPart = "8580";
-		else
-			chipPart = info.chipSettingsValues;
-
-		auto	text = chipPart + "|";
-		for ( const auto& model : info.model )
-			text += model + ",";
-		text += "|" + info.clock + "|" + std::to_string ( info.stereoWidth ) + "|" + info.md5 + "|" + std::to_string ( renderLengthMs );
-
-		if ( info.fmAdjust != 0.0f )
-			text += "|fm " + std::to_string ( info.fmAdjust );
-
-		fingerprint = settingsHash16 ( text );
-	}
-
-	// A forced re-measure is model-scoped: the 8580 emulation effectively
-	// never changes, so only force8580 touches tunes without a 6581
-	if ( ! storedSettingsHash.empty () && fingerprint == storedSettingsHash && ! ( has6581 ? force6581 : force8580 ) )
-		return { .settingsHash = fingerprint, .settingsMatch = true };
+	const auto	fingerprint = settingsFingerprint ( info, renderLengthMs );
 
 	const auto	isStereo = numChips > 1;
 

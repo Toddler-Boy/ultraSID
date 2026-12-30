@@ -49,6 +49,7 @@ private:
 	ToolbarComponent	toolbar;
 	juce::ToggleButton	errorFilterButton { "Errors only" };
 	juce::Label			errorCountLabel;
+	juce::Label			unchangedLabel;
 	FooterComponent		footer;
 	juce::TooltipWindow	tooltipWindow { this };
 

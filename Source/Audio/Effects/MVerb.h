@@ -53,6 +53,11 @@
 	#endif
 #endif
 
+#if defined(__clang__) || defined(__GNUC__)
+	// Four floats the compiler maps to whatever the CPU has
+	typedef float mverb_float4 __attribute__(( vector_size ( 16 ) ));
+#endif
+
 //-----------------------------------------------------------------------------
 // Small float-array kernels for the block-based MVerb process path. n is tiny
 // (<= 32) and the buffers are stack scratch or L1-resident delay-line memory,
@@ -628,11 +633,14 @@ namespace mverb_kernels
 
 	// ring-buffer helpers: (pos + i) wraps at length (length > 0) -------------
 
+	// A position that's at most one round too far. Much cheaper than a division
+	[[ nodiscard ]] inline int wrapped ( const int pos, const int length )	{	return pos >= length ? pos - length : pos;	}
+
 	// out[ 0..n ) = k * ring[ ( pos + i ) % length ]
 	inline void ringTapSet ( float* __restrict out, const float* __restrict ring, const int length, int pos,
 							 const float k, const int n, const bool avx2 )
 	{
-		pos %= length;
+		pos = wrapped ( pos, length );
 		auto	done = 0;
 		while ( done < n )
 		{
@@ -647,7 +655,7 @@ namespace mverb_kernels
 	inline void ringTapAcc ( float* __restrict out, const float* __restrict ring, const int length, int pos,
 							 const float k, const int n, const bool avx2 )
 	{
-		pos %= length;
+		pos = wrapped ( pos, length );
 		auto	done = 0;
 		while ( done < n )
 		{
@@ -661,7 +669,7 @@ namespace mverb_kernels
 	// ring[ ( pos + i ) % length ] = src[ 0..n )
 	inline void ringWrite ( float* __restrict ring, const int length, int pos, const float* __restrict src, const int n )
 	{
-		pos %= length;
+		pos = wrapped ( pos, length );
 		auto	done = 0;
 		while ( done < n )
 		{
@@ -675,7 +683,7 @@ namespace mverb_kernels
 	// out[ 0..n ) = ring[ ( pos + i ) % length ]
 	inline void ringCopyOut ( float* __restrict out, const float* __restrict ring, const int length, int pos, const int n )
 	{
-		pos %= length;
+		pos = wrapped ( pos, length );
 		auto	done = 0;
 		while ( done < n )
 		{
@@ -689,7 +697,7 @@ namespace mverb_kernels
 	// in-place allpass over a ring buffer (see allpassRunScalar for the math)
 	inline void allpassRing ( float* __restrict ring, const int length, int pos, float* __restrict x, const float g, const int n, const bool avx2 )
 	{
-		pos %= length;
+		pos = wrapped ( pos, length );
 		auto	done = 0;
 		while ( done < n )
 		{
@@ -703,7 +711,7 @@ namespace mverb_kernels
 	// same, with a per-sample feedback array
 	inline void allpassRingV ( float* __restrict ring, const int length, int pos, float* __restrict x, const float* __restrict g, const int n, const bool avx2 )
 	{
-		pos %= length;
+		pos = wrapped ( pos, length );
 		auto	done = 0;
 		while ( done < n )
 		{
@@ -926,7 +934,7 @@ private:
     // Block-based processing: identical signal routing to processScalar, but
     // everything runs as vectorized passes over small chunks, including the
     // feedback tank, whose per-chunk feedback vector is known up front (see the
-    // tank section); only the two damping filters keep a per-sample recurrence.
+    // tank section), and the filters, which take a few samples per step.
     // Chunks never exceed chunkLimit, which (together with reading each output
     // tap before or after the tank writes, see the output-tap comments)
     // guarantees every block-read tap sees exactly the values the per-sample
@@ -981,12 +989,10 @@ private:
             const float*	inL = inputs[ 0 ] + done;
             const float*	inR = inputs[ 1 ] + done;
 
-            // --- input bandwidth filters (folded SVF, one affine step per sample)
-            for ( auto i = 0; i < n; ++i )
-            {
-                bwL[ i ] = bandwidthFilter[0].Tick ( inL[ i ] );
-                bwR[ i ] = bandwidthFilter[1].Tick ( inR[ i ] );
-            }
+            // --- input bandwidth filters (folded SVF)
+            memcpy ( bwL, inL, n * sizeof ( float ) );
+            memcpy ( bwR, inR, n * sizeof ( float ) );
+            StateVariable<T,4>::Process ( bandwidthFilter[0], bwL, bandwidthFilter[1], bwR, n );
 
             // --- early reflections: per side 7 delay taps plus a direct feed.
             // All taps are at least chunkLimit samples old, so read them as block
@@ -1057,7 +1063,7 @@ private:
             for ( auto t = 0; t < 14; ++t )
             {
                 const auto&	tap = accTaps[ t ];
-                const auto	d = ( ( tap.pos + 1 - tap.wr ) % tap.len + tap.len ) % tap.len;
+                const auto	d = wrapped ( tap.pos + 1 - tap.wr + ( tap.pos + 1 < tap.wr ? tap.len : 0 ), tap.len );
                 tapPre[ t ] = ( d != 0 && d < n );
                 if ( tapPre[ t ] )
                     ringTapAcc ( tap.dst, tap.buf, tap.len, tap.pos + 1, tap.k, n, useAVX2 );
@@ -1067,24 +1073,17 @@ private:
             // (PreviousLeft/RightTank cross-feedback), but each chain ends in a
             // static delay line whose output is purely old data (>= chunkLimit
             // samples old), so the whole chunk's feedback vector is known up
-            // front and every stage becomes a vector pass over the chunk; only
-            // the damping filters keep a true per-sample recurrence.
+            // front and every stage becomes a vector pass over the chunk.
             {
                 // decay / density ramps (tiny scalar prepass)
                 alignas ( 32 ) float	dcArr[ kChunk ], d2Arr[ kChunk ];
-                auto	dc = DecaySmooth;
+                const auto	dc = DecaySmooth;
                 for ( auto i = 0; i < n; ++i )
                 {
-                    dc += DecayDelta;
-                    dcArr[ i ] = dc;
-                    auto	d2 = static_cast<T>( dc + 0.15 );
-                    if ( d2 > 0.5 )
-                        d2 = 0.5;
-                    if ( d2 < 0.25 )
-                        d2 = 0.25;
-                    d2Arr[ i ] = d2;
+                    dcArr[ i ] = dc + DecayDelta * static_cast<T>( i + 1 );
+                    d2Arr[ i ] = std::min ( std::max ( dcArr[ i ] + 0.15f, 0.25f ), 0.5f );
                 }
-                DecaySmooth = dc;
+                DecaySmooth = dcArr[ n - 1 ];
                 Density2 = d2Arr[ n - 1 ];	// member parity with the scalar path
 
                 auto&	ap0 = allpassFourTap[ 0 ];
@@ -1109,18 +1108,28 @@ private:
                 PreviousRightTank = rtOut[ n - 1 ] * dcArr[ n - 1 ];
 
                 // predelayed mono input through the four smearing allpasses.
-                // The predelay stays per-sample: its length ramps with
-                // PredelaySmooth, and keeping the exact per-sample stepping is
-                // cheap while avoiding a parameter-change transient vs the
-                // scalar path.
+                // While the length of the predelay ramps with PredelaySmooth it stays
+                // per-sample, which avoids a parameter-change transient vs the scalar path.
                 firSet ( tmp, bwL, 0.5f, n, useAVX2 );
                 firAcc ( tmp, bwR, 0.5f, n, useAVX2 );
-                auto	pd = PredelaySmooth;
-                for ( auto i = 0; i < n; ++i )
+                auto		pd = PredelaySmooth;
+                predelay.SetLength ( static_cast<int>( pd ) );
+                // Steps this small get lost in the rounding, so it has arrived
+                const auto	hasArrived = std::fabs ( PredelayDelta ) < pd * 2.98e-8f;
+                if ( const auto length = predelay.GetLength (); hasArrived && n <= length && predelay.Index () < length )
                 {
-                    pd += PredelayDelta;
-                    predelay.SetLength ( static_cast<int>( pd ) );
-                    sm[ i ] = predelay ( tmp[ i ] );
+                    ringCopyOut ( sm, predelay.Buffer (), length, predelay.Index (), n );
+                    ringWrite ( predelay.Buffer (), length, predelay.Index (), tmp, n );
+                    predelay.Advance ( n );
+                }
+                else
+                {
+                    for ( auto i = 0; i < n; ++i )
+                    {
+                        pd += PredelayDelta;
+                        predelay.SetLength ( static_cast<int>( pd ) );
+                        sm[ i ] = predelay ( tmp[ i ] );
+                    }
                 }
                 PredelaySmooth = pd;
                 for ( auto j = 0; j < 4; ++j )
@@ -1141,12 +1150,7 @@ private:
                 ringCopyOut ( dmpR, sd2.Buffer (), sd2.GetLength (), sd2.TapPos ( 1 ), n );
                 ringWrite ( sd2.Buffer (), sd2.GetLength (), sd2.TapPos ( 1 ), tnkR, n );
 
-                // damping, the only remaining per-sample recurrence
-                for ( auto i = 0; i < n; ++i )
-                {
-                    dmpL[ i ] = damping[ 0 ].Tick ( dmpL[ i ] );
-                    dmpR[ i ] = damping[ 1 ].Tick ( dmpR[ i ] );
-                }
+                StateVariable<T,4>::Process ( damping[0], dmpL, damping[1], dmpR, n );
 
                 // rest of the chains; density2 ramps per sample via d2Arr
                 allpassRingV ( ap1.Buffer (), ap1.GetLength (), ap1.TapPos ( 1 ), dmpL, d2Arr, n, useAVX2 );
@@ -1971,6 +1975,13 @@ template<typename T, int OverSampleCount>
         T cB0 = {}, cB1 = {};
         T cC0 = {}, cC1 = {};
 
+        // the same for a group of samples: what each input, both states and the constant add to its
+        // outputs and to the next band state
+        static constexpr int groupSize = 4;
+        T gX[groupSize][groupSize] = {}, gLow[groupSize] = {}, gBand[groupSize] = {}, gC[groupSize] = {};
+        T bandX[groupSize] = {}, bandLow = {}, bandBand = {}, bandC = {};
+        bool isGroupValid = false;
+
     public:
         StateVariable()
         {
@@ -2005,6 +2016,29 @@ template<typename T, int OverSampleCount>
             low = l;
             band = b;
             return low;
+        }
+
+        // The same in place for a number of samples of two channels. Written out for a few samples
+        // at once, so only each group of them has to wait for the one before, not every sample, and
+        // the CPU can work on one channel while it waits for the other
+        static void Process (StateVariable& left, T* __restrict dataL, StateVariable& right, T* __restrict dataR, int n)
+        {
+            if ( ! left.isGroupValid )
+                left.UpdateGroup ();
+            if ( ! right.isGroupValid )
+                right.UpdateGroup ();
+
+            for ( ; n >= groupSize; n -= groupSize, dataL += groupSize, dataR += groupSize )
+            {
+                left.TickGroup ( dataL );
+                right.TickGroup ( dataR );
+            }
+
+            for ( auto i = 0; i < n; ++i )
+            {
+                dataL[ i ] = left.Tick ( dataL[ i ] );
+                dataR[ i ] = right.Tick ( dataR[ i ] );
+            }
         }
 
         void Reset()
@@ -2059,8 +2093,62 @@ template<typename T, int OverSampleCount>
         }
 
     private:
+        inline void TickGroup (T* __restrict data)
+        {
+        #if defined(__clang__) || defined(__GNUC__)
+            if constexpr ( std::is_same_v<T, float> )
+            {
+                const auto load = [] ( const float* p ) { mverb_float4 v; memcpy ( &v, p, sizeof ( v ) ); return v; };
+
+                const auto in = load ( data );
+                const auto ofBand = in * load ( bandX );
+
+                // the states come last, all the rest can be ready by then
+                const auto fromInput = ( ( in[ 0 ] * load ( gX[ 0 ] ) + in[ 1 ] * load ( gX[ 1 ] ) ) + ( in[ 2 ] * load ( gX[ 2 ] ) + in[ 3 ] * load ( gX[ 3 ] ) ) ) + load ( gC );
+                const auto bandFromInput = ( ( ofBand[ 0 ] + ofBand[ 1 ] ) + ( ofBand[ 2 ] + ofBand[ 3 ] ) ) + bandC;
+
+                const auto output = fromInput + ( low * load ( gLow ) + band * load ( gBand ) );
+                memcpy ( data, &output, sizeof ( output ) );
+
+                band = bandFromInput + ( low * bandLow + band * bandBand );
+                low = output[ 3 ];
+                return;
+            }
+        #endif
+
+            for ( auto i = 0; i < groupSize; ++i )
+                data[ i ] = Tick ( data[ i ] );
+        }
+
+        void UpdateGroup()
+        {
+            // One of them at a time is 1, all others 0
+            const auto run = [ this ] ( const int input, double l, double b, const double constant, T* outputs, T& bandOutput )
+            {
+                for ( auto i = 0; i < groupSize; ++i )
+                {
+                    const auto x = i == input ? 1.0 : 0.0;
+                    const auto newLow = cA00 * l + cA01 * b + cB0 * x + cC0 * constant;
+                    b = cA10 * l + cA11 * b + cB1 * x + cC1 * constant;
+                    l = newLow;
+                    outputs[ i ] = static_cast<T>( l );
+                }
+                bandOutput = static_cast<T>( b );
+            };
+
+            for ( auto j = 0; j < groupSize; ++j )
+                run ( j, 0.0, 0.0, 0.0, gX[ j ], bandX[ j ] );
+
+            run ( -1, 1.0, 0.0, 0.0, gLow, bandLow );
+            run ( -1, 0.0, 1.0, 0.0, gBand, bandBand );
+            run ( -1, 0.0, 0.0, 1.0, gC, bandC );
+
+            isGroupValid = true;
+        }
+
         void UpdateCoefficient()
         {
+            isGroupValid = false;
             f = static_cast<T>(2. * sinf(3.141592654 * frequency / sampleRate));
 
             // Fold the OverSampleCount iterations of

@@ -1,5 +1,6 @@
 #pragma once
 
+#include <algorithm>
 #include <cmath>
 #include <numbers>
 
@@ -29,6 +30,7 @@ public:
 	FX_TransformerHum ()
 	{
 		buildHarmonics ();
+		setFrequency ( 50.0f );
 	}
 	//-----------------------------------------------------------------------------
 
@@ -37,32 +39,53 @@ public:
 		if ( gate.restingAtZero () )
 			return;
 
-		for ( auto i = 0; i < numSamples; ++i )
+		auto	done = 0;
+
+		while ( done < numSamples )
 		{
-			phase += phaseInc;
-			phase -= int ( phase );
+			const auto	count = std::min ( group, numSamples - done );
 
-			// The recurrence amplifies seed error by up to k^2, so the one master
-			// cosine is the real thing in double, not a polynomial approximation
-			const auto	c = std::cos ( phase * 2.0 * std::numbers::pi );
+			// The real thing, not a polynomial approximation: the recurrence amplifies seed
+			// error by up to k^2. The samples of a group follow by rotation
+			const auto	angle = phase * 2.0 * std::numbers::pi;
+			const auto	c0 = std::cos ( angle );
+			const auto	s0 = std::sin ( angle );
 
-			auto	km2 = 1.0;
-			auto	km1 = c;
-			auto	sum = amp[ 0 ] * c;
+			float	c[ group ], km1[ group ], km2[ group ], sum[ group ];
 
-			for ( auto k = 1; k < numHarmonics; ++k )
+			for ( auto i = 0; i < group; ++i )
 			{
-				const auto	ck = 2.0 * c * km1 - km2;
-				sum += amp[ k ] * ck;
-				km2 = km1;
-				km1 = ck;
+				km1[ i ] = c[ i ] = float ( c0 * rotateCos[ i ] - s0 * rotateSin[ i ] );
+				km2[ i ] = 1.0f;
+				sum[ i ] = amp[ 0 ] * c[ i ];
 			}
 
+			for ( auto k = 1; k < numHarmonics; ++k )
+				for ( auto i = 0; i < group; ++i )
+				{
+					const auto	ck = 2.0f * c[ i ] * km1[ i ] - km2[ i ];
+					sum[ i ] += amp[ k ] * ck;
+					km2[ i ] = km1[ i ];
+					km1[ i ] = ck;
+				}
+
+			// It moves so slowly that a straight line through the group is exact
+			const auto	wobbleBefore = lastWobble;
+			lastWobble = wobble ( count );
+			const auto	wobbleStep = ( lastWobble - wobbleBefore ) / float ( count );
+
 			// One transformer: the leak is identical in both channels
-			const auto	v = float ( sum ) * humVolume * wobble () * gate.getAndStep ();
+			float	hum[ group ];
+			for ( auto i = 0; i < count; ++i )
+				hum[ i ] = sum[ i ] * humVolume * ( wobbleBefore + wobbleStep * float ( i + 1 ) ) * gate.getAndStep ();
 
 			for ( auto ch = 0; ch < numChannels; ++ch )
-				srcDst[ ch ][ i ] += v;
+				for ( auto i = 0; i < count; ++i )
+					srcDst[ ch ][ done + i ] += hum[ i ];
+
+			phase += phaseInc * count;
+			phase -= int ( phase );
+			done += count;
 		}
 	}
 	//-----------------------------------------------------------------------------
@@ -70,6 +93,13 @@ public:
 	void setFrequency ( const float frequency )
 	{
 		phaseInc = frequency / 44100.0;
+
+		for ( auto i = 0; i < group; ++i )
+		{
+			const auto	angle = phaseInc * ( i + 1 ) * 2.0 * std::numbers::pi;
+			rotateCos[ i ] = std::cos ( angle );
+			rotateSin[ i ] = std::sin ( angle );
+		}
 	}
 	//-----------------------------------------------------------------------------
 
@@ -88,6 +118,9 @@ public:
 	//-----------------------------------------------------------------------------
 
 private:
+	// Samples calculated side by side
+	static constexpr int	group = 8;
+
 	// 16 multiples of 50/60 Hz mains reach 800/960 Hz: the buzz band that
 	// survives the speaker sim's 180 Hz highpass, and alias-free by construction
 	static constexpr int	numHarmonics = 16;
@@ -116,7 +149,7 @@ private:
 			else if ( n & 1 )
 				a *= oddLevel;
 
-			amp[ k ] = a;
+			amp[ k ] = float ( a );
 			sumSq += a * a;
 		}
 
@@ -124,7 +157,7 @@ private:
 		// parameter is the one and only level control
 		const auto	norm = 1.0 / std::sqrt ( sumSq * 0.5 );
 		for ( auto& a : amp )
-			a *= norm;
+			a = float ( a * norm );
 	}
 	//-----------------------------------------------------------------------------
 
@@ -141,11 +174,11 @@ private:
 	// Two amplitude layers, each a pair of incommensurate rates so the pattern
 	// never audibly repeats: a sub-Hz breath (old iron under varying load) and
 	// a few-Hz flutter (loose laminations rattling) riding on top
-	fxinline float wobble ()
+	fxinline float wobble ( const int numSamples )
 	{
 		for ( auto w = 0; w < 4; ++w )
 		{
-			wobblePhase[ w ] += wobbleInc[ w ];
+			wobblePhase[ w ] += wobbleInc[ w ] * float ( numSamples );
 			wobblePhase[ w ] -= int ( wobblePhase[ w ] );
 		}
 
@@ -156,10 +189,13 @@ private:
 	static constexpr float	wobbleInc[ 4 ] = {	0.31f / 44100.0f, 0.127f / 44100.0f,	// breath
 												3.7f / 44100.0f, 5.31f / 44100.0f };	// flutter
 
-	double	amp[ numHarmonics ] = {};
+	float	amp[ numHarmonics ] = {};
 	double	phase = 0.0;
 	double	phaseInc = 50.0 / 44100.0;
+	double	rotateCos[ group ] = {};
+	double	rotateSin[ group ] = {};
 	float	wobblePhase[ 4 ] = {};
+	float	lastWobble = 1.0f;
 	float	humVolume = 0.0025f;	// the app syncs real_hum_volume anyway
 	SmoothedValue	gate { 1.0f };
 };

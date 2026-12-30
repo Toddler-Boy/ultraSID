@@ -77,6 +77,14 @@ inline juce::File songdelaysFile ()
 void scannerLoadBytes ( const char* fileName, std::vector<uint8_t>& bufferRef );
 //-----------------------------------------------------------------------------
 
+[[ nodiscard ]] bool has6581 ( const SidTuneInfoEZ& info );
+
+// Settings fingerprint over everything that shapes a subtune's output, 16 hex
+// chars. Works on a TuneResolver's info as well, so checking a measurement takes
+// no engine
+[[ nodiscard ]] std::string settingsFingerprint ( const SidTuneInfoEZ& info, uint32_t lengthMs );
+//-----------------------------------------------------------------------------
+
 class MeasureLoudness
 {
 public:
@@ -111,11 +119,8 @@ public:
 		// the tune needs a fresh render with useFilter on
 		bool		filterMismatch = false;
 
-		// The settings fingerprint computed at load, stored with the
-		// measurements; settingsMatch = it equals the stored one, the existing
-		// measurements are still valid and nothing was rendered
+		// The settings fingerprint, stored with the measurements
 		std::string	settingsHash;
-		bool		settingsMatch = false;
 
 		// Unknown-mode scans only: registers written at digi rates, as
 		// "reg:maxPerBlock/busyBlocks" pairs; "-" = scanned clean, empty =
@@ -133,9 +138,6 @@ public:
 		uint32_t	dataBytes = 0;
 	};
 
-	// storedSettingsHash, when non-empty, is compared against the settings
-	// fingerprint computed after load; a match returns settingsMatch without
-	// rendering (the caller only passes it when valid measurements exist).
 	// renderedMs, when given, is continuously updated with the number of milliseconds
 	// rendered so far, so a GUI thread can display per-tune progress.
 	// speedSample, when given, is updated every 600 blocks (10s of audio) and once at
@@ -144,7 +146,7 @@ public:
 	// featureFlags, when given, has FeatureFlags bits or-ed in as detections happen.
 	// abortFlag, when given, is polled once per render block; raising it makes the
 	// measurement bail out quickly, returning the error "aborted"
-	result measureTune ( const char* filename, const int tuneNo, const uint32_t lengthMS, const bool useFilter, const std::string& storedSettingsHash = {}, const bool force6581 = false, const bool force8580 = false, std::atomic<uint32_t>* renderedMs = nullptr, std::atomic<uint64_t>* speedSample = nullptr, std::atomic<uint8_t>* featureFlags = nullptr, const std::atomic<bool>* abortFlag = nullptr );
+	result measureTune ( const char* filename, const int tuneNo, const uint32_t lengthMS, const bool useFilter, std::atomic<uint32_t>* renderedMs = nullptr, std::atomic<uint64_t>* speedSample = nullptr, std::atomic<uint8_t>* featureFlags = nullptr, const std::atomic<bool>* abortFlag = nullptr );
 
 private:
 	libsidplayEZ::Player	engine;

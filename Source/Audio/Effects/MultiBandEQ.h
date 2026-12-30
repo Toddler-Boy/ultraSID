@@ -176,8 +176,29 @@ public:
 			}
 
 			const auto	bndCnt = static_cast<int>( bands.size () );
-			for ( auto i = 0; i < bndCnt; ++i )
-				processBand ( i, scratch, n );
+
+			if ( std::ranges::none_of ( bands, [] ( const auto& b ) { return b.isRamping (); } ) ) [[ likely ]]
+			{
+				// More than that don't fit into the registers
+				constexpr auto	maxAtOnce = 5;
+
+				for ( auto i = 0; i < bndCnt; )
+				{
+					switch ( const auto count = std::min ( bndCnt - i, maxAtOnce ); i += count, count )
+					{
+						case 1:		processSteadyBands<1> ( i - 1, scratch, n );	break;
+						case 2:		processSteadyBands<2> ( i - 2, scratch, n );	break;
+						case 3:		processSteadyBands<3> ( i - 3, scratch, n );	break;
+						case 4:		processSteadyBands<4> ( i - 4, scratch, n );	break;
+						default:	processSteadyBands<5> ( i - 5, scratch, n );	break;
+					}
+				}
+			}
+			else
+			{
+				for ( auto i = 0; i < bndCnt; ++i )
+					processBand ( i, scratch, n );
+			}
 
 			for ( auto s = 0; s < n; ++s )
 			{
@@ -205,6 +226,8 @@ private:
 		double targetDb = 0.0, currentDb = 0.0;
 		double b0 = 1, b1 = 0, b2 = 0, a1 = 0, a2 = 0;
 		double z1[ 2 ] = { 0, 0 }, z2[ 2 ] = { 0, 0 }; // [L, R], transposed DF2 state
+
+		[[ nodiscard ]] bool isRamping () const { return std::fabs ( targetDb - currentDb ) > 1.0e-4; }
 	};
 
 	// One band over interleaved [L,R] double pairs, via the shared
@@ -215,7 +238,7 @@ private:
 		auto	z1 = simd::v2_load ( b.z1 );
 		auto	z2 = simd::v2_load ( b.z2 );
 
-		if ( std::fabs ( b.targetDb - b.currentDb ) > 1.0e-4 ) [[ unlikely ]] // ramping
+		if ( b.isRamping () ) [[ unlikely ]]
 		{
 			for ( auto s = 0; s < n; ++s )
 			{
@@ -251,6 +274,43 @@ private:
 
 		simd::v2_store ( b.z1, z1 );
 		simd::v2_store ( b.z2, z2 );
+	}
+
+	// Several bands in one pass. Each of them has to wait for its own last sample, so the
+	// CPU can work on the others meanwhile
+	template<int numBands>
+	fxnoinline void processSteadyBands ( const int firstBand, double* __restrict buf, int n )
+	{
+		simd::V2	b0[ numBands ], b1[ numBands ], b2[ numBands ], a1[ numBands ], a2[ numBands ], z1[ numBands ], z2[ numBands ];
+
+		for ( auto k = 0; k < numBands; ++k )
+		{
+			const auto&	b = bands[ size_t ( firstBand + k ) ];
+			b0[ k ] = simd::v2_dup ( b.b0 );	b1[ k ] = simd::v2_dup ( b.b1 );	b2[ k ] = simd::v2_dup ( b.b2 );
+			a1[ k ] = simd::v2_dup ( b.a1 );	a2[ k ] = simd::v2_dup ( b.a2 );
+			z1[ k ] = simd::v2_load ( b.z1 );	z2[ k ] = simd::v2_load ( b.z2 );
+		}
+
+		for ( auto s = 0; s < n; ++s )
+		{
+			auto	x = simd::v2_load ( buf + 2 * s );
+
+			for ( auto k = 0; k < numBands; ++k )
+			{
+				const auto	y = simd::v2_fma ( z1[ k ], b0[ k ], x );
+				z1[ k ] = simd::v2_fms ( simd::v2_fma ( z2[ k ], b1[ k ], x ), a1[ k ], y );
+				z2[ k ] = simd::v2_fms ( simd::v2_mul ( b2[ k ], x ), a2[ k ], y );
+				x = y;
+			}
+
+			simd::v2_store ( buf + 2 * s, x );
+		}
+
+		for ( auto k = 0; k < numBands; ++k )
+		{
+			simd::v2_store ( bands[ size_t ( firstBand + k ) ].z1, z1[ k ] );
+			simd::v2_store ( bands[ size_t ( firstBand + k ) ].z2, z2[ k ] );
+		}
 	}
 
 	struct Coeffs { double b0, b1, b2, a1, a2; };

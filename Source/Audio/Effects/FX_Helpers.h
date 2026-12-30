@@ -101,6 +101,7 @@ public:
 
 	void set ( const float val ) noexcept { dstValue = val; }
 	[[ nodiscard ]] float get () const noexcept { return curValue; }
+	[[ nodiscard ]] float getTarget () const noexcept { return dstValue; }
 	void snap () noexcept	{ curValue = dstValue; }
 
 	void step () noexcept { curValue = fast::lerp ( curValue, dstValue, fast ); }

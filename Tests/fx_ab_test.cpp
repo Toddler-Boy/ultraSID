@@ -208,6 +208,18 @@ static const FxEntry	kEntries[] =
 		};
 	} },
 
+	{ "splitter_mono", [] () -> ProcessFn
+	{
+		auto	fx = std::make_shared<FX_Splitter> ();
+		fx->setFrequency ( 200.0f );
+		return [ fx ] ( float* const* b, int n, int64_t )
+		{
+			fx->splitBands ( b, n, 1 );
+			std::copy_n ( b[ 0 ], n, b[ 1 ] );
+			fx->mergeBands ( b, n );
+		};
+	} },
+
 	{ "splitter_48db", [] () -> ProcessFn
 	{
 		auto	fx = std::make_shared<FX_Splitter> ();
@@ -301,6 +313,45 @@ static bool splitterSelfCheck ()
 		snprintf ( name, sizeof ( name ), "splitter check %ddb", slope );
 		printf ( "%-20s %s  flat %.3f dB, low %.1f/%.1f dB @2fc/4fc (expect %.1f/%.1f)\n",
 				 name, ok ? "ok  " : "FAIL", maxFlat, low[ 0 ], low[ 1 ], expect[ 0 ], expect[ 1 ] );
+	}
+
+	// one channel has a path of its own, which must do the same as two identical ones,
+	// and hand over to them in between
+	{
+		constexpr auto	blockSize = 441;
+
+		FX_Splitter	mono, stereo;
+		mono.setFrequency ( static_cast<float>( kSplitFc ) );
+		stereo.setFrequency ( static_cast<float>( kSplitFc ) );
+
+		auto	ok = true;
+		for ( auto block = 0; block < 100; ++block )
+		{
+			float	buf[ 4 ][ blockSize ];
+			for ( auto i = 0; i < blockSize; ++i )
+				buf[ 0 ][ i ] = buf[ 1 ][ i ] = buf[ 2 ][ i ] = buf[ 3 ][ i ] = frand ();
+
+			float*	a[ 2 ] = { buf[ 0 ], buf[ 1 ] };
+			float*	b[ 2 ] = { buf[ 2 ], buf[ 3 ] };
+
+			const auto	isMono = block % 10 != 9;
+			mono.splitBands ( a, blockSize, isMono ? 1 : 2 );
+			stereo.splitBands ( b, blockSize, 2 );
+
+			if ( isMono )
+				std::copy_n ( a[ 0 ], blockSize, a[ 1 ] );
+
+			mono.mergeBands ( a, blockSize );
+			stereo.mergeBands ( b, blockSize );
+
+			for ( auto ch = 0; ch < 2; ++ch )
+				ok = ok && std::equal ( a[ ch ], a[ ch ] + blockSize, b[ ch ] );
+		}
+
+		if ( !ok )
+			allOk = false;
+
+		printf ( "%-20s %s  mono %s stereo\n", "splitter check mono", ok ? "ok  " : "FAIL", ok ? "same as" : "DIFFERS from" );
 	}
 
 	return allOk;

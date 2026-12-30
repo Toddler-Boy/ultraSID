@@ -1,6 +1,6 @@
 tune,width,bass,fm
 /DEMOS/M-R/Outerversal_2SID.sid,40,
-/DEMOS/M-R/Parodius_NES_FM_2SID.sid,0,,
+/DEMOS/M-R/Parodius_NES_FM_2SID.sid,0,,+3.0
 /GAMES/G-L/Kalevala_2SID.sid,30,
 /MUSICIANS/A/A-Man/Phat_Frog_2SID.sid,80,
 /MUSICIANS/B/Booker/Icu_2SID.sid,,-6.0
@@ -128,6 +128,7 @@ tune,width,bass,fm
 /MUSICIANS/T/Toggle/Anticipation.sid,,+6.0
 /MUSICIANS/T/Toggle/Kicks_Like_a_M_U_L_E.sid,,-5.0
 ,,
+/DEMOS/G-L/Lagrange_Point_NES_VRC7_FM.sid,,,+3.0
 /MUSICIANS/0-9/4-Mat/Decline_FM.sid,,,+1.0
 /MUSICIANS/0-9/4-Mat/Endless_FM.sid,,,+2.0
 /MUSICIANS/0-9/4-Mat/FMSid_1_3_FM.sid,,,-2.0

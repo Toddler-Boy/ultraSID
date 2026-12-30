@@ -58,6 +58,8 @@ MainComponent::MainComponent ( juce::PropertiesFile* settings, const bool batch 
 	addAndMakeVisible ( errorCountLabel );
 	errorCountLabel.setText ( "Errors: 0", juce::dontSendNotification );
 
+	addAndMakeVisible ( unchangedLabel );
+
 	addAndMakeVisible ( footer );
 
 	setSize ( 800, 600 );
@@ -102,7 +104,8 @@ void MainComponent::resized ()
 	auto	headerArea = area.removeFromTop ( 24 );
 	auto	leftHeader = headerArea.removeFromLeft ( leftWidth );
 	errorFilterButton.setBounds ( leftHeader.removeFromLeft ( 110 ) );
-	errorCountLabel.setBounds ( leftHeader );
+	errorCountLabel.setBounds ( leftHeader.removeFromLeft ( 110 ) );
+	unchangedLabel.setBounds ( leftHeader );
 
 	area.removeFromTop ( 8 );
 	area.removeFromBottom ( 8 );
@@ -251,6 +254,8 @@ void MainComponent::timerCallback ()
 	}
 
 	errorCountLabel.setText ( "Errors: " + juce::String ( static_cast<int> ( failedEntries.size () ) ), juce::dontSendNotification );
+
+	unchangedLabel.setText ( "Unchanged: " + juce::String ( processingThread.getNumUnchanged () ), juce::dontSendNotification );
 
 	const auto	errorsOnly = errorFilterButton.getToggleState ();
 

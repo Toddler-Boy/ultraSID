@@ -1,4 +1,5 @@
 #include <fmt/format.h>
+#include <thread>
 #include <unordered_set>
 
 #include "ProcessingThread.h"
@@ -11,6 +12,26 @@
 #include "DatabaseBuilder.h"
 #include "sid_scanner.h"
 
+//-----------------------------------------------------------------------------
+
+namespace
+{
+	// A subtune, with what the measurement files say about it
+	struct Song
+	{
+		uint32_t	lengthMS = 0;
+		std::string	storedHash;			// empty = there's nothing valid
+		bool		useFilter = false;
+		bool		hasVerdict = false;	// useFilter comes from a measurement
+		bool		isCurrent = false;	// nothing to render
+	};
+
+	struct Tune
+	{
+		std::string			name;
+		std::vector<Song>	songs;
+	};
+}
 //-----------------------------------------------------------------------------
 
 // Fired after a finished scan that ran for at least half an hour: sends a
@@ -358,6 +379,204 @@ void ProcessingThread::run ()
 	std::string		bugs;
 	std::string		digiChecks;
 
+	auto queueRender = [ & ] ( QueueEntry* const queueEntry, const bool useFilter, const bool hasVerdict )
+	{
+		tp.addJob ( [ &, queueEntry, useFilter, hasVerdict ]
+		{
+			if ( abortRequested.load () || queueEntry->abort.load () )
+				return;
+
+			queueEntry->state = EntryState::running;
+
+			auto	path = resolveTuneSpec ( juce::String ( queueEntry->name ) );
+
+			auto	renderFilter = useFilter;
+
+			MeasureLoudness::result	res;
+
+			for (;;)
+			{
+				auto	sid = std::make_unique<MeasureLoudness> ( sharedConfig );
+
+				res = sid->measureTune ( path.toRawUTF8 (), queueEntry->tuneNo, queueEntry->lengthMS, renderFilter, &queueEntry->renderedMS, &queueEntry->speedSample, &queueEntry->features, &queueEntry->abort );
+
+				if ( ! res.filterMismatch )
+					break;
+
+				// Discard the filter-less progress and measure again with the filter
+				// engaged; only a stale stored verdict is an anomaly worth a warning,
+				// an unknown tune upgrading is the designed path
+				if ( hasVerdict )
+					Z_WARN ( juce::String ( queueEntry->name ) << " tune " << queueEntry->tuneNo << ": stale no-filter verdict, re-measuring with the filter" );
+
+				renderFilter = true;
+				queueEntry->features = 0;
+				queueEntry->renderedMS = 0;
+			}
+
+			queueEntry->completedAtMs = juce::Time::getMillisecondCounter ();
+
+			// An aborted measurement is incomplete (app shutdown, or superseded by a
+			// forced re-add): back to pending, don't record anything
+			if ( abortRequested.load () || queueEntry->abort.load () )
+			{
+				queueEntry->features = 0;
+				queueEntry->state = EntryState::pending;
+				return;
+			}
+
+			// Store the error on the entry and append it to the bugs file
+			if ( ! res.error.empty () )
+			{
+				queueEntry->error = res.error;
+				queueEntry->state = EntryState::failed;
+
+				const juce::CriticalSection::ScopedLockType	lock ( csPrinter );
+
+				bugs.append ( fmt::format ( "{}, tune {} - {}\n", queueEntry->name, queueEntry->tuneNo, res.error ) );
+
+				fileutils::replaceFile ( scannerDataFile ( "bugs.txt" ), bugs.data (), bugs.size () );
+
+				return;
+			}
+
+			queueEntry->state = EntryState::done;
+
+			// A jam mid-render is a valid one-shot measurement, but the rip is
+			// broken and worth reporting upstream, so it still gets a bugs entry.
+			// Near or past the songlength the crash is the rip's own ending,
+			// well before it the tune got cut short, a real bug
+			if ( res.jammedAtMs != 0 )
+			{
+				const juce::CriticalSection::ScopedLockType	lock ( csPrinter );
+
+				const auto	atSongEnd = res.jammedAtMs + 2000 >= queueEntry->lengthMS;
+
+				bugs.append ( fmt::format ( "{}{}, tune {} - HLT after {:.1f}s of {:.1f}s ({}), measured as one-shot\n",
+											atSongEnd ? "" : "ERROR: ", queueEntry->name, queueEntry->tuneNo, res.jammedAtMs / 1000.0, queueEntry->lengthMS / 1000.0,
+											atSongEnd ? "song end" : "MID-SONG" ) );
+
+				fileutils::replaceFile ( scannerDataFile ( "bugs.txt" ), bugs.data (), bugs.size () );
+			}
+
+			// A digi verdict worth a look: digi-tunes.csv may need a row, or a different one
+			if ( ! res.digiCheck.empty () )
+			{
+				const juce::CriticalSection::ScopedLockType	lock ( csPrinter );
+
+				const auto	line = fmt::format ( "{}, tune {} ({:.0f}s, {:.1f} KB) - {}", queueEntry->name, queueEntry->tuneNo, queueEntry->lengthMS / 1000.0, res.dataBytes / 1024.0, res.digiCheck );
+
+				Z_WARN ( juce::String ( line ) );
+				digiChecks.append ( line + "\n" );
+
+				fileutils::replaceFile ( scannerDataFile ( "digi-check.txt" ), digiChecks.data (), digiChecks.size () );
+			}
+
+			// Add entry
+			{
+				const auto	lock = juce::CriticalSection::ScopedLockType ( csPrinter );
+
+				db.addEntry ( queueEntry->name, queueEntry->tuneNo, res.loudness, res.midLoudness, res.filterUsed, res.digiUsed, res.looped, res.startMs, res.settingsHash, res.writeRates, res.digiHint );
+				++finishedCnt;
+				++measuredTotal;
+				if ( finishedCnt == 10 )
+				{
+					finishedCnt = 0;
+					db.saveLUFS ();
+					db.saveFilterUsed ();
+					db.saveDigiUsed ();
+					db.saveLooped ();
+					db.saveStarts ();
+					db.saveSettings ();
+					db.saveWriteRates ();
+					db.saveDigiHints ();
+				}
+			}
+		} );
+	};
+
+	// Everything the pattern matches, with what the measurement files say about it
+	auto findTunes = [ & ] ( const regex::Pattern& pattern )
+	{
+		std::vector<Tune>	tunes;
+
+		// Finished renders add their results to the same entries
+		const juce::CriticalSection::ScopedLockType	lock ( csPrinter );
+
+		for ( const auto& [ name, ent ] : db.db )
+		{
+			if ( ! pattern.contains ( name ) )
+				continue;
+
+			auto&	tune = tunes.emplace_back ( Tune { .name = name } );
+			tune.songs.reserve ( ent.lengths.size () );
+
+			for ( auto i = size_t ( 0 ); i < ent.lengths.size (); ++i )
+			{
+				auto&	song = tune.songs.emplace_back ();
+				song.lengthMS = ent.lengths[ i ];
+
+				// Measurements only count when BOTH loudness values were really measured:
+				// those are the sole reliable "was rendered" markers, the other columns
+				// pad out-of-order gaps with safe defaults
+				const auto	loud = i < ent.loudness.size () ? ent.loudness[ i ] : -96.0f;
+				const auto	mid = i < ent.midLoudness.size () ? ent.midLoudness[ i ] : -96.0f;
+				if ( loud > -96.0f && loud != 0.0f && mid > -96.0f && i < ent.settings.size () )
+					song.storedHash = ent.settings[ i ];
+
+				// The stored verdict picks the faster filter-less emulation where it
+				// can, and an unknown tune starts filter-less until proven otherwise;
+				// a wrong guess is caught mid-render and re-rendered with the filter
+				song.hasVerdict = i < ent.filterUsed.size ();
+				song.useFilter = song.hasVerdict && ent.filterUsed[ i ];
+			}
+		}
+
+		return tunes;
+	};
+
+	// Finds the songs whose measurements are still valid. There's no engine involved, the whole
+	// collection takes about a second
+	auto checkTunes = [ & ] ( std::vector<Tune>& tunes, const bool force6581, const bool force8580 )
+	{
+		std::atomic<size_t>	next = 0;
+
+		auto checkNext = [ & ]
+		{
+			libsidplayEZ::TuneResolver	resolver;
+			resolver.setSharedConfig ( sharedConfig );
+
+			for ( size_t n; ( n = next++ ) < tunes.size () && ! threadShouldExit (); )
+			{
+				auto&	songs = tunes[ n ].songs;
+
+				if ( std::ranges::all_of ( songs, [] ( const Song& song ) { return song.storedHash.empty (); } ) )
+					continue;
+
+				if ( ! resolver.load ( scannerLoadBytes, resolveTuneSpec ( tunes[ n ].name ).toRawUTF8 () ) )
+					continue;
+
+				for ( auto i = size_t ( 0 ); i < songs.size (); ++i )
+				{
+					if ( songs[ i ].storedHash.empty () || ! resolver.selectSong ( unsigned ( i + 1 ) ) )
+						continue;
+
+					// A forced re-measure is model-scoped: the 8580 emulation effectively
+					// never changes, so only force8580 touches tunes without a 6581
+					const auto&	info = resolver.getInfo ();
+					const auto	isForced = has6581 ( info ) ? force6581 : force8580;
+
+					songs[ i ].isCurrent = ! isForced && settingsFingerprint ( info, songs[ i ].lengthMS ) == songs[ i ].storedHash;
+				}
+			}
+		};
+
+		// Threads of their own, a running scan keeps the pool busy
+		std::vector<std::jthread>	checkers;
+		for ( auto i = size_t ( 0 ); i < std::min ( size_t ( cpuNum ), tunes.size () ); ++i )
+			checkers.emplace_back ( checkNext );
+	};
+
 	auto queuePattern = [ & ] ( const juce::String& patternText, const bool force6581, const bool force8580 )
 	{
 		auto	patternStr = patternText.replace ( "/", "\\/" );
@@ -370,6 +589,9 @@ void ProcessingThread::run ()
 			sendActionMessage ( "error Invalid regex: " + patternText );
 			return;
 		}
+
+		auto	tunes = findTunes ( pattern );
+		checkTunes ( tunes, force6581, force8580 );
 
 		// New entries splice into the queue in chunks: taking queueLock per
 		// subtune would contend with the GUI's per-tick full-queue poll and
@@ -411,40 +633,25 @@ void ProcessingThread::run ()
 			chunk.clear ();
 		};
 
-		for ( auto& [ name, ent ] : db.db )
+		for ( const auto& tune : tunes )
 		{
 			if ( threadShouldExit () )
 				break;
 
-			if ( ! pattern.contains ( name ) )
-				continue;
-
-			for ( auto tuneNo = 0; const auto len : ent.lengths )
+			for ( auto i = size_t ( 0 ); i < tune.songs.size (); ++i )
 			{
-				// Everything queues; the settings fingerprint and the force scope
-				// decide inside the render job whether existing measurements are
-				// still valid. It may only skip a subtune whose BOTH loudness
-				// values were really measured: those are the sole reliable "was
-				// rendered" markers, the other columns pad out-of-order gaps with
-				// safe defaults
-				auto	storedHash = std::string ();
+				const auto&	song = tune.songs[ i ];
+
+				if ( song.isCurrent )
 				{
-					const auto	loud = tuneNo < static_cast<int> ( ent.loudness.size () ) ? ent.loudness[ tuneNo ] : -96.0f;
-					const auto	mid = tuneNo < static_cast<int> ( ent.midLoudness.size () ) ? ent.midLoudness[ tuneNo ] : -96.0f;
-					if ( loud > -96.0f && loud != 0.0f && mid > -96.0f && tuneNo < static_cast<int> ( ent.settings.size () ) )
-						storedHash = ent.settings[ tuneNo ];
+					++numUnchanged;
+					continue;
 				}
 
-				// The stored verdict picks the faster filter-less emulation where it
-				// can, and an unknown tune starts filter-less until proven otherwise;
-				// a wrong guess is caught mid-render and re-rendered with the filter
-				const auto	hasVerdict = tuneNo < static_cast<int> ( ent.filterUsed.size () );
-				const auto	useFilter = hasVerdict && ent.filterUsed[ tuneNo ];
-
 				auto	newEntry = std::make_unique<QueueEntry> ();
-				newEntry->name = name;
-				newEntry->tuneNo = tuneNo + 1;
-				newEntry->lengthMS = len;
+				newEntry->name = tune.name;
+				newEntry->tuneNo = int ( i + 1 );
+				newEntry->lengthMS = song.lengthMS;
 
 				auto* const	queueEntry = newEntry.get ();
 				chunk.push_back ( std::move ( newEntry ) );
@@ -454,127 +661,7 @@ void ProcessingThread::run ()
 				if ( ! scanStartMs )
 					scanStartMs = juce::Time::currentTimeMillis ();
 
-				tp.addJob ( [ &, queueEntry, useFilter, hasVerdict, storedHash, force6581, force8580 ]
-				{
-					if ( abortRequested.load () || queueEntry->abort.load () )
-						return;
-
-					queueEntry->state = EntryState::running;
-
-					auto	path = resolveTuneSpec ( juce::String ( queueEntry->name ) );
-
-					auto	renderFilter = useFilter;
-
-					MeasureLoudness::result	res;
-
-					for (;;)
-					{
-						auto	sid = std::make_unique<MeasureLoudness> ( sharedConfig );
-
-						res = sid->measureTune ( path.toRawUTF8 (), queueEntry->tuneNo, queueEntry->lengthMS, renderFilter, storedHash, force6581, force8580, &queueEntry->renderedMS, &queueEntry->speedSample, &queueEntry->features, &queueEntry->abort );
-
-						if ( ! res.filterMismatch )
-							break;
-
-						// Discard the filter-less progress and measure again with the filter
-						// engaged; only a stale stored verdict is an anomaly worth a warning,
-						// an unknown tune upgrading is the designed path
-						if ( hasVerdict )
-							Z_WARN ( juce::String ( queueEntry->name ) << " tune " << queueEntry->tuneNo << ": stale no-filter verdict, re-measuring with the filter" );
-
-						renderFilter = true;
-						queueEntry->features = 0;
-						queueEntry->renderedMS = 0;
-					}
-
-					queueEntry->completedAtMs = juce::Time::getMillisecondCounter ();
-
-					// An aborted measurement is incomplete (app shutdown, or superseded by a
-					// forced re-add): back to pending, don't record anything
-					if ( abortRequested.load () || queueEntry->abort.load () )
-					{
-						queueEntry->features = 0;
-						queueEntry->state = EntryState::pending;
-						return;
-					}
-
-					// Unchanged settings and valid measurements: nothing to re-render
-					if ( res.settingsMatch )
-					{
-						queueEntry->state = EntryState::done;
-						return;
-					}
-
-					// Store the error on the entry and append it to the bugs file
-					if ( ! res.error.empty () )
-					{
-						queueEntry->error = res.error;
-						queueEntry->state = EntryState::failed;
-
-						const juce::CriticalSection::ScopedLockType	lock ( csPrinter );
-
-						bugs.append ( fmt::format ( "{}, tune {} - {}\n", queueEntry->name, queueEntry->tuneNo, res.error ) );
-
-						fileutils::replaceFile ( scannerDataFile ( "bugs.txt" ), bugs.data (), bugs.size () );
-
-						return;
-					}
-
-					queueEntry->state = EntryState::done;
-
-					// A jam mid-render is a valid one-shot measurement, but the rip is
-					// broken and worth reporting upstream, so it still gets a bugs entry.
-					// Near or past the songlength the crash is the rip's own ending,
-					// well before it the tune got cut short, a real bug
-					if ( res.jammedAtMs != 0 )
-					{
-						const juce::CriticalSection::ScopedLockType	lock ( csPrinter );
-
-						const auto	atSongEnd = res.jammedAtMs + 2000 >= queueEntry->lengthMS;
-
-						bugs.append ( fmt::format ( "{}{}, tune {} - HLT after {:.1f}s of {:.1f}s ({}), measured as one-shot\n",
-													atSongEnd ? "" : "ERROR: ", queueEntry->name, queueEntry->tuneNo, res.jammedAtMs / 1000.0, queueEntry->lengthMS / 1000.0,
-													atSongEnd ? "song end" : "MID-SONG" ) );
-
-						fileutils::replaceFile ( scannerDataFile ( "bugs.txt" ), bugs.data (), bugs.size () );
-					}
-
-					// A digi verdict worth a look: digi-tunes.csv may need a row, or a different one
-					if ( ! res.digiCheck.empty () )
-					{
-						const juce::CriticalSection::ScopedLockType	lock ( csPrinter );
-
-						const auto	line = fmt::format ( "{}, tune {} ({:.0f}s, {:.1f} KB) - {}", queueEntry->name, queueEntry->tuneNo, queueEntry->lengthMS / 1000.0, res.dataBytes / 1024.0, res.digiCheck );
-
-						Z_WARN ( juce::String ( line ) );
-						digiChecks.append ( line + "\n" );
-
-						fileutils::replaceFile ( scannerDataFile ( "digi-check.txt" ), digiChecks.data (), digiChecks.size () );
-					}
-
-					// Add entry
-					{
-						const auto	lock = juce::CriticalSection::ScopedLockType ( csPrinter );
-
-						db.addEntry ( queueEntry->name, queueEntry->tuneNo, res.loudness, res.midLoudness, res.filterUsed, res.digiUsed, res.looped, res.startMs, res.settingsHash, res.writeRates, res.digiHint );
-						++finishedCnt;
-						++measuredTotal;
-						if ( finishedCnt == 10 )
-						{
-							finishedCnt = 0;
-							db.saveLUFS ();
-							db.saveFilterUsed ();
-							db.saveDigiUsed ();
-							db.saveLooped ();
-							db.saveStarts ();
-							db.saveSettings ();
-							db.saveWriteRates ();
-							db.saveDigiHints ();
-						}
-					}
-				} );
-
-				++tuneNo;
+				queueRender ( queueEntry, song.useFilter, song.hasVerdict );
 			}
 		}
 
@@ -586,6 +673,8 @@ void ProcessingThread::run ()
 	//
 	// Main loop: queue newly added patterns, flush finished measurements while idle
 	//
+	auto	wasIdle = true;
+
 	while ( ! threadShouldExit () )
 	{
 		juce::String	patternText;
@@ -605,10 +694,17 @@ void ProcessingThread::run ()
 
 		if ( patternText.isNotEmpty () )
 		{
+			// The patterns of a list count together
+			if ( wasIdle )
+				numUnchanged = 0;
+			wasIdle = false;
+
 			queuePattern ( patternText, patternForce6581, patternForce8580 );
 			batchBuildPending = batch;
 			continue;
 		}
+
+		wasIdle = ! tp.getNumJobs ();
 
 		// Idle with the pool drained: flush any completed measurements. The
 		// run total detects the drain, finishedCnt only tracks what the last

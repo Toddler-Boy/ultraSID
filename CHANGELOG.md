@@ -2,6 +2,16 @@
 
 Headline changes only: small fixes and internal work are not listed.
 
+## 86.3.0
+
+- Tunes render more than 10 times faster and start without a delay.
+- The equalizer has a Reset button.
+- EPIC is the default audio quality now.
+- Links in the notes show the title of the tune they lead to, and a click finds it in
+  the search.
+- Five tunes that didn't play right are fixed.
+- Catalysis and Church of 64 show their digis.
+
 ## 86.2.0 (2026-12-28)
 
 - The notes are easier to read: a calmer look, and quotes name the tune they're about.
