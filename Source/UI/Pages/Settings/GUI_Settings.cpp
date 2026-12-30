@@ -1,6 +1,8 @@
+#include <fmt/format.h>
 #include <JuceHeader.h>
 
 #include <algorithm>
+#include <cmath>
 
 #include "GUI_Settings.h"
 
@@ -15,6 +17,7 @@
 #include "ultra-shared/UI/Components/GUI_ComboBox.h"
 #include "ultra-shared/UI/Components/GUI_CRTSliderLabel.h"
 #include "ultra-shared/UI/Components/GUI_Disabler.h"
+#include "ultra-shared/UI/Components/GUI_Label.h"
 #include "ultra-shared/UI/Components/GUI_SettingsChoice.h"
 #include "ultra-shared/UI/Components/GUI_SettingsNumberEdit.h"
 #include "ultra-shared/UI/Components/GUI_SettingsToggle.h"
@@ -112,12 +115,49 @@ GUI_Settings::GUI_Settings ( AudioOutput& _audioOutput )
 	// Viewport
 	settingsVP.setViewedComponent ( &settingsWrapper, false );
 	addAndMakeVisible ( settingsVP );
+
+	audioOutput.addChangeListener ( this );
 }
 //-----------------------------------------------------------------------------
 
 GUI_Settings::~GUI_Settings ()
 {
+	audioOutput.removeChangeListener ( this );
+
 	settings->set ( "output/device", audioOutput.getChosenDevice () );
+}
+//-----------------------------------------------------------------------------
+
+void GUI_Settings::changeListenerCallback ( juce::ChangeBroadcaster* /*source*/ )
+{
+	updateOutputStatus ();
+}
+//-----------------------------------------------------------------------------
+
+void GUI_Settings::updateOutputStatus ()
+{
+	// The page isn't built before it's first shown
+	if ( componentMap.empty () )
+		return;
+
+	auto	label = componentutils::findComponent<GUI_Label> ( "audio-device/output-status", componentMap );
+	if ( ! label )
+		return;
+
+	const auto	rate = audioOutput.getSampleRate ();
+	if ( rate <= 0.0 )
+	{
+		label->setText ( {} );
+		return;
+	}
+
+	// One decimal at most
+	auto toMs = [ rate ] ( const int samples ) { return std::round ( samples * 10'000.0 / rate ) / 10.0; };
+
+	const auto	blockSize = audioOutput.getBlockSize ();
+	const auto	pattern = juce::SharedResourcePointer<Strings> ()->get ( "settings/output-status" ).toStdString ();
+
+	label->setText ( fmt::format ( fmt::runtime ( pattern ), rate / 1000.0, blockSize, toMs ( blockSize ), toMs ( audioOutput.getLatencyInSamples () ) ) );
 }
 //-----------------------------------------------------------------------------
 
@@ -145,6 +185,8 @@ void GUI_Settings::resized ()
 			jassert ( ads );
 			if ( ads )
 				ads->setAudioOutput ( audioOutput );
+
+			updateOutputStatus ();
 		}
 
 		// Set the HVSC status for the HVSC location component

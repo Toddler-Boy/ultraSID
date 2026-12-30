@@ -293,6 +293,7 @@ settings:
     normalize-help: Play all tunes at a consistent volume.
 
   sound_output: Sound output device
+  output-status: "Sample rate: {:g} kHz, block size: {} samples ({:g} ms), latency: {:g} ms"
 
   eq:
     label: Equalizer

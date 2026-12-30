@@ -22,6 +22,7 @@
 #include "App/ScreenshotLookup.h"
 #include "App/ThumbnailCache.h"
 #include "App/UndoManager.h"
+#include "Audio/OutputResampler.h"
 #include "Audio/SIDEffects.h"
 #include "Audio/SIDPlayer.h"
 #include "Config/Preferences.h"
@@ -324,10 +325,9 @@ private:
 	// The SID engine's rate
 	static constexpr auto	internalSamplerate = 44100;
 
-	// 60Hz worth of audio-data (technically only 44100 / 60 are needed, but better safe than sorry)
+	// The device's rate, and what gets us there
 	int	sampleRate = 0;
-	juce::AudioBuffer<float>	sidBuffer;
-    gin::ResamplingFifo			resamplingFifo { 1024 * 5 };
+	OutputResampler	outputResampler;
 
 	juce::SharedResourcePointer<GUI_TooltipWindow>	tooltipWindow;
 

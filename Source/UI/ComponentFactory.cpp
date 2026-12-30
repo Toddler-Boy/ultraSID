@@ -105,6 +105,12 @@ std::pair<juce::Component*, bool> componentFactory ( const juce::String& typeNam
 		return { new GUI_AudioDeviceSelector, false };
 
 	//
+	// Muted line whose text the page sets
+	//
+	if ( compType == "set-status" )
+		return { new GUI_Label ( {}, UI::fonts::settings_help, UI::colors::textMuted ), false };
+
+	//
 	// Header1
 	//
 	if ( compType == "header1" )

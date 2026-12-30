@@ -45,16 +45,17 @@ void GUI_ultraSID::prepareToPlay ( int samplesPerBlockExpected, double sampleRat
 
 	Z_INFO ( "Audio device running at " << sampleRate << " Hz with " << samplesPerBlockExpected << "-sample blocks" );
 
-	// FIFO buffer (for resampling from internal samplerate to output samplerate)
-	sidBuffer.setSize ( 2, samplesPerBlockExpected );
-	resamplingFifo.setSize ( samplesPerBlockExpected, 2, sampleRate );
-	resamplingFifo.setResamplingRatio ( internalSamplerate, double ( sampleRate ) );
+	if ( sampleRate != internalSamplerate )
+		outputResampler.prepare ( internalSamplerate, sampleRate_ );
+
+	// The settings page shows the device's numbers
+	audioOutput.sendChangeMessage ();
 
 	// Get output latency from audio device and set it to player for accurate display timing
 	const auto	latency = audioOutput.getLatencyInSamples ();
 	player.setOutputLatency ( latency );
 
-	// The resampling FIFO holds up to one block of 44.1 kHz audio, the device its latency
+	// One block covers what the resampler still holds, the device adds its latency
 	player.setEndDelay ( samplesPerBlockExpected + int ( int64_t ( latency ) * internalSamplerate / std::max ( 1, sampleRate ) ) );
 }
 //-----------------------------------------------------------------------------
@@ -95,11 +96,8 @@ void GUI_ultraSID::getNextAudioBlock ( const juce::AudioSourceChannelInfo& buffe
 	// Fill output buffer
 	//
 	{
-		auto renderAudio = [ this ] ( juce::AudioBuffer<float>& buffer )
+		auto renderAudio = [ this ] ( float* const* buffers, const int numSamples )
 		{
-			auto		buffers = buffer.getArrayOfWritePointers ();
-			const auto	numSamples = buffer.getNumSamples ();
-
 			if ( player.play ( buffers, numSamples ) )
 			{
 				dspEffects.setPlaying ( true );
@@ -110,7 +108,8 @@ void GUI_ultraSID::getNextAudioBlock ( const juce::AudioSourceChannelInfo& buffe
 
 				// The FX still hold a ringing tail: feed silence until it has
 				// fully drained, then go idle
-				buffer.clear ();
+				for ( const auto channel : { 0, 1 } )
+					std::fill_n ( buffers[ channel ], numSamples, 0.0f );
 
 				if ( dspEffects.drained () )
 					return;
@@ -129,17 +128,11 @@ void GUI_ultraSID::getNextAudioBlock ( const juce::AudioSourceChannelInfo& buffe
 		if ( sampleRate == internalSamplerate )
 		{
 			// Render into output directly
-			renderAudio ( out );
+			renderAudio ( out.getArrayOfWritePointers (), out.getNumSamples () );
 		}
 		else
 		{
-			while ( resamplingFifo.samplesReady () < out.getNumSamples () )
-			{
-				renderAudio ( sidBuffer );
-				resamplingFifo.pushAudioBuffer ( sidBuffer );
-			}
-
-			resamplingFifo.popAudioBuffer ( out );
+			outputResampler.process ( out.getArrayOfWritePointers (), out.getNumSamples (), renderAudio );
 		}
 	}
 

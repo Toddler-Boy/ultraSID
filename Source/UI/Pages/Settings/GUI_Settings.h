@@ -12,7 +12,7 @@ class AudioOutput;
 
 //-----------------------------------------------------------------------------
 
-class GUI_Settings final : public juce::Component
+class GUI_Settings final : public juce::Component, private juce::ChangeListener
 {
 public:
 	explicit GUI_Settings ( AudioOutput& audioOutput );
@@ -27,7 +27,12 @@ public:
 	void setHVSCStatus ( GUI_SettingsLocationStatus::Status status, const juce::String& message );
 
 private:
+	// juce::ChangeListener
+	void changeListenerCallback ( juce::ChangeBroadcaster* source ) override;
+
+	// this
 	void updateDisablers ();
+	void updateOutputStatus ();
 
 	juce::SharedResourcePointer<Settings>	settings;
 
