@@ -3,7 +3,7 @@
 
 #include "Database.h"
 
-#include "libUltraSID/src/profiles/SharedConfig.h"
+#include "libUltra64/src/player/profiles/SharedConfig.h"
 
 #include "ultra-shared/Helpers/FileUtils.h"
 

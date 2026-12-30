@@ -4,8 +4,8 @@
 
 #include "updater_sidtune.h"
 
-namespace psid = libUltraSID::tune::psid;
-namespace psidinfo = libUltraSID::tune::psidinfo;
+namespace psid = libUltra64::player::tune::psid;
+namespace psidinfo = libUltra64::player::tune::psidinfo;
 
 constexpr auto	psidId = 0x50534944u;
 constexpr auto	rsidId = 0x52534944u;

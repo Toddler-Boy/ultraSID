@@ -1,6 +1,6 @@
 #include "STIL_Lookup.h"
 
-#include "libUltraSID/src/TinyCSV.h"
+#include "libUltra64/src/player/TinyCSV.h"
 
 #include "ultra-shared/Config/DataSource.h"
 
@@ -14,7 +14,7 @@ void STILLookup::load ()
 	if ( str.empty () )
 		return;
 
-	auto	csv = libUltraSID::TinyCSV ();
+	auto	csv = libUltra64::player::TinyCSV ();
 	const auto	numEntries = csv.parse ( str );
 
 	for ( auto i = 0; i < numEntries; ++i )

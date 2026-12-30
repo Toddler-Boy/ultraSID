@@ -2,7 +2,7 @@
 
 #include "GUI_Info.h"
 
-#include "libUltraSID/src/tune/Info.h"
+#include "libUltra64/src/player/tune/Info.h"
 
 #include "Helpers/Messages.h"
 
@@ -51,7 +51,7 @@ void GUI_Info::lookAndFeelChanged ()
 }
 //-----------------------------------------------------------------------------
 
-void GUI_Info::setStrings ( const libUltraSID::tune::Info& src )
+void GUI_Info::setStrings ( const libUltra64::player::tune::Info& src )
 {
 	title.setText ( src.title );
 	author.setText ( src.author );

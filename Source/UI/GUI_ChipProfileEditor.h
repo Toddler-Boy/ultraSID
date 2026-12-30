@@ -9,7 +9,7 @@
 #include "ultra-shared/UI/Components/GUI_Slider.h"
 #include "ultra-shared/UI/Components/GUI_Toggle.h"
 
-#include "libUltraSID/src/profiles/ChipProfiles.h"
+#include "libUltra64/src/player/profiles/ChipProfiles.h"
 
 #include "Audio/SIDPlayer.h"
 #include "UI/Components/GUI_TextButton.h"
@@ -31,7 +31,7 @@ public:
 	// this
 	// Re-populate from a freshly loaded tune's profile and push it live; also
 	// drops the loop region, its times belong to the previous tune
-	void refresh ( const libUltraSID::profiles::ChipProfile& profile );
+	void refresh ( const libUltra64::player::profiles::ChipProfile& profile );
 
 	// Loop region, polled once per v-blank by the main GUI
 	[[ nodiscard ]] bool isLoopSet () const				{	return loopEndMS > loopStartMS;	}
@@ -56,7 +56,7 @@ private:
 
 	// this
 	void pushFromControls ();
-	[[ nodiscard ]] libUltraSID::sid::Settings settingsFromControls () const;
+	[[ nodiscard ]] libUltra64::sid::Settings settingsFromControls () const;
 	[[ nodiscard ]] juce::String buildCsvRow () const;
 	void saveToUserProfile ();
 	void saveToFactoryProfile ();
@@ -72,7 +72,7 @@ private:
 
 	// The tune's real profile; keeps what the controls don't edit (approved
 	// status and the exceptions cell) intact for the CSV output
-	libUltraSID::profiles::ChipProfile	current;
+	libUltra64::player::profiles::ChipProfile	current;
 
 	uint32_t	loopStartMS = 0;
 	uint32_t	loopEndMS = 0;

@@ -2,7 +2,7 @@
 
 #include "TuneExporter.h"
 
-#include "libUltraSID/src/tune/Info.h"
+#include "libUltra64/src/player/tune/Info.h"
 
 #include "ultra-shared/Helpers/PlatformHelper.h"
 #include "ultra-shared/Resources/Strings.h"
@@ -92,7 +92,7 @@ static void trimTrailingSilence ( juce::AudioBuffer<float>& src )
 // the same route as the live path (process then applyGlain); after the tune
 // the buffer grows by silence until the chain reports its tails drained, so
 // delay and reverb ring out instead of cutting at the tune end
-static bool applyExportFX ( juce::AudioBuffer<float>& src, const int fxMode, const libUltraSID::tune::Info& info, std::atomic<uint32_t>& progressMs, const std::function<bool ()>& abort )
+static bool applyExportFX ( juce::AudioBuffer<float>& src, const int fxMode, const libUltra64::player::tune::Info& info, std::atomic<uint32_t>& progressMs, const std::function<bool ()>& abort )
 {
 	constexpr auto	sixtyHzLength = 44100 / 60;
 
@@ -106,7 +106,7 @@ static bool applyExportFX ( juce::AudioBuffer<float>& src, const int fxMode, con
 
 	fx->setFXMode ( fxMode );
 	fx->setStereo ( isStereo );
-	fx->setChipModel ( ! info.models.empty () && info.models.front () == libUltraSID::sid::Model::mos6581, info.isNtsc, info.stereoWidth, info.bassAdjust );
+	fx->setChipModel ( ! info.models.empty () && info.models.front () == libUltra64::sid::Model::mos6581, info.isNtsc, info.stereoWidth, info.bassAdjust );
 	fx->clearBuffers ();
 
 	// A fresh chain starts drained, arm it (this also opens the noise gates)

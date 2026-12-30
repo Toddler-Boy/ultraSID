@@ -2,7 +2,7 @@
 
 #include <JuceHeader.h>
 
-#include "libUltraSID/src/tune/Info.h"
+#include "libUltra64/src/player/tune/Info.h"
 
 #include "ultra-shared/UI/GUI_CRTSettings.h"
 #include "ultra-shared/Video/VIC2_Render.h"
@@ -40,7 +40,7 @@ public:
 	void textDropped ( const juce::String& text, int x, int y ) override;
 
 	// this
-	void setStrings ( const libUltraSID::tune::Info& src );
+	void setStrings ( const libUltra64::player::tune::Info& src );
 	void reloadOverlayProfile ()	{	overlay.reloadOverlayProfile ();	}
 
 	// A file under the user Overlays / CRT Masks folders changed (relPath is
@@ -136,7 +136,7 @@ private:
 	// A dropped file, shown from its own path rather than the tree
 	[[ nodiscard ]] bool isDroppedPicture () const	{	return juce::File::isAbsolutePath ( lastLoadedName );	}
 
-	libUltraSID::tune::Info		tuneInfo;
+	libUltra64::player::tune::Info		tuneInfo;
 	juce::String		sidname;
 	juce::String		tuneKey;			// The playing tune, whatever the CRT shows
 	juce::String		lastLoadedName;		// Relative to Screenshots/, or a dropped file's path

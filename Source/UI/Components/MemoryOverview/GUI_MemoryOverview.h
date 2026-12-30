@@ -2,7 +2,7 @@
 
 #include <JuceHeader.h>
 
-#include "libUltraSID/src/tune/Info.h"
+#include "libUltra64/src/player/tune/Info.h"
 
 #include "ultra-shared/Resources/Strings.h"
 
@@ -20,10 +20,10 @@ public:
 	juce::String getTooltip () override;
 
 	// this
-	void setSidTuneInfo ( const libUltraSID::tune::Info& _info );
+	void setSidTuneInfo ( const libUltra64::player::tune::Info& _info );
 
 private:
-	libUltraSID::tune::Info	info;
+	libUltra64::player::tune::Info	info;
 	juce::SharedResourcePointer<Strings>	strings;
 
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_MemoryOverview )

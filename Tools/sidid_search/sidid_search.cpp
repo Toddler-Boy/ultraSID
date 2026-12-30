@@ -53,7 +53,7 @@
 #include <thread>
 #include <vector>
 
-#include "libUltraSID/src/profiles/SidId.h"
+#include "libUltra64/src/player/profiles/SidId.h"
 
 #include "ultra-shared/Config/PakFile.h"
 
@@ -540,7 +540,7 @@ int main ( int argc, char** argv )
 		return issues ? EXIT_FAILURE : EXIT_SUCCESS;
 	}
 
-	libUltraSID::profiles::sidid::PlayerDatabase	config;
+	libUltra64::player::profiles::sidid::PlayerDatabase	config;
 	if ( ! config.loadSignatures ( cfgPath.c_str () ) )
 	{
 		std::println ( "Error: no signatures defined ({})", cfgPath );
@@ -621,10 +621,10 @@ int main ( int argc, char** argv )
 	}
 
 	// --sig: an ad-hoc signature to hunt for
-	libUltraSID::profiles::sidid::Signature	wantedSig;
+	libUltra64::player::profiles::sidid::Signature	wantedSig;
 	if ( ! sigLine.empty () )
 	{
-		wantedSig = libUltraSID::profiles::sidid::parseSignature ( sigLine );
+		wantedSig = libUltra64::player::profiles::sidid::parseSignature ( sigLine );
 		if ( wantedSig.empty () )
 		{
 			std::println ( "Error: could not parse signature \"{}\"", sigLine );
@@ -787,7 +787,7 @@ int main ( int argc, char** argv )
 	struct Scratch
 	{
 		std::string								data;
-		std::vector<libUltraSID::profiles::sidid::PlayerDatabase::Candidate>	cands;
+		std::vector<libUltra64::player::profiles::sidid::PlayerDatabase::Candidate>	cands;
 	};
 
 	auto processFile = [ & ] ( const FileEntry& entry, std::string& out, Stats& st, Scratch& scratch )
@@ -822,7 +822,7 @@ int main ( int argc, char** argv )
 		// --sig extension: match offset, C64 address and colliding players
 		if ( ! wantedSig.empty () )
 		{
-			const auto	offset = libUltraSID::profiles::sidid::findSignature ( data, length, wantedSig );
+			const auto	offset = libUltra64::player::profiles::sidid::findSignature ( data, length, wantedSig );
 			if ( ! offset )
 				return;
 
@@ -835,7 +835,7 @@ int main ( int argc, char** argv )
 			{
 				if ( cand.player == lastPlayer )
 					continue;
-				if ( ! libUltraSID::profiles::sidid::findSignature ( data, length, *cand.sig ) )
+				if ( ! libUltra64::player::profiles::sidid::findSignature ( data, length, *cand.sig ) )
 					continue;
 
 				lastPlayer = cand.player;
@@ -870,7 +870,7 @@ int main ( int argc, char** argv )
 				if ( wantedPlayer != size_t ( -1 ) && cand.player != wantedPlayer )
 					continue;
 
-				const auto	offset = libUltraSID::profiles::sidid::findSignature ( data, length, *cand.sig );
+				const auto	offset = libUltra64::player::profiles::sidid::findSignature ( data, length, *cand.sig );
 				if ( ! offset )
 					continue;
 
@@ -918,7 +918,7 @@ int main ( int argc, char** argv )
 		{
 			// -p: only the wanted player's signatures
 			for ( const auto& sig : players[ wantedPlayer ].sigs )
-				if ( const auto offset = libUltraSID::profiles::sidid::findSignature ( data, length, sig ) )
+				if ( const auto offset = libUltra64::player::profiles::sidid::findSignature ( data, length, sig ) )
 				{
 					found = true;
 					st.playerCounts[ wantedPlayer ]++;
@@ -936,7 +936,7 @@ int main ( int argc, char** argv )
 				if ( cand.player == lastPlayer )
 					continue;
 
-				const auto	offset = libUltraSID::profiles::sidid::findSignature ( data, length, *cand.sig );
+				const auto	offset = libUltra64::player::profiles::sidid::findSignature ( data, length, *cand.sig );
 				if ( ! offset )
 					continue;
 

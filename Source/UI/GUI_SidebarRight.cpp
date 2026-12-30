@@ -96,13 +96,13 @@ void GUI_SidebarRight::likeChanged ()
 }
 //-----------------------------------------------------------------------------
 
-void GUI_SidebarRight::showTune ( const libUltraSID::tune::Info& info, const bool digiUsed )
+void GUI_SidebarRight::showTune ( const libUltra64::player::tune::Info& info, const bool digiUsed )
 {
 	const auto	numChips = int ( info.models.size () );
 
 	for ( auto chipIndex = 0; const auto chipModel : info.models )
 	{
-		const auto	model = std::string ( libUltraSID::sid::toString ( chipModel ) );
+		const auto	model = std::string ( libUltra64::sid::toString ( chipModel ) );
 
 		chips.setModel ( chipIndex, model );
 		chips.setProfile ( chipIndex, info.chipProfile, info.chipProfile, info.isChipProfileApproved );

@@ -2,7 +2,7 @@
 
 #include "GUI_CRT.h"
 
-#include "libUltraSID/src/StringUtils.h"
+#include "libUltra64/src/player/StringUtils.h"
 
 #include "ultra-shared/Config/BuildInfo.h"
 #include "ultra-shared/Config/DataSource.h"
@@ -220,7 +220,7 @@ void GUI_CRT::showArtworkIndex ( const int index )
 }
 //-----------------------------------------------------------------------------
 
-void GUI_CRT::setStrings ( const libUltraSID::tune::Info& src )
+void GUI_CRT::setStrings ( const libUltra64::player::tune::Info& src )
 {
 	tuneInfo = src;
 	composeDirty = true;
@@ -1187,12 +1187,12 @@ void GUI_CRT::composePlayerScreen ( const std::string& currentTime, const std::s
 	// The tune fields stay quiet on the boot screen
 	if ( isPlayerUI )
 	{
-		const auto	title = printableOnly ( libUltraSID::stringutils::utf8ToLatin1 ( tuneInfo.title ) );
+		const auto	title = printableOnly ( libUltra64::player::stringutils::utf8ToLatin1 ( tuneInfo.title ) );
 
 		pokeField ( "NAME", title.empty () ? printableOnly ( sidname.toStdString () ) : title );
 
 		// The filename without extension, cut to the 16 chars CBM DOS allows
-		auto	file = printableOnly ( libUltraSID::stringutils::utf8ToLatin1 ( sidname.upToLastOccurrenceOf ( ".", false, false ).toStdString () ) );
+		auto	file = printableOnly ( libUltra64::player::stringutils::utf8ToLatin1 ( sidname.upToLastOccurrenceOf ( ".", false, false ).toStdString () ) );
 		if ( file.size () > 16 )
 			file.resize ( 16 );
 
@@ -1201,13 +1201,13 @@ void GUI_CRT::composePlayerScreen ( const std::string& currentTime, const std::s
 		// Ready-made load-line tails, the layout draws the opening LOAD"/RUN"
 		pokeField ( "FILE64", file + "\",8,1" );
 		pokeField ( "FILE128", file + "\" FROM 8" );
-		pokeField ( "AUTHOR", printableOnly ( libUltraSID::stringutils::utf8ToLatin1 ( tuneInfo.author ) ) );
-		pokeField ( "RELEASE", printableOnly ( libUltraSID::stringutils::utf8ToLatin1 ( tuneInfo.released ) ) );
+		pokeField ( "AUTHOR", printableOnly ( libUltra64::player::stringutils::utf8ToLatin1 ( tuneInfo.author ) ) );
+		pokeField ( "RELEASE", printableOnly ( libUltra64::player::stringutils::utf8ToLatin1 ( tuneInfo.released ) ) );
 		pokeField ( "TUNE", std::to_string ( tuneInfo.currentSong ) + " of " + std::to_string ( tuneInfo.numSongs ) );
 
 		std::string	models;
 		for ( const auto model : tuneInfo.models )
-			models += std::string ( models.empty () ? "" : "+" ) + libUltraSID::sid::toString ( model );
+			models += std::string ( models.empty () ? "" : "+" ) + libUltra64::sid::toString ( model );
 
 		// The clock has its own field, drop it from the speed string
 		auto	speed = tuneInfo.speed;

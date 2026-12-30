@@ -402,7 +402,7 @@ source_group (TREE ${CMAKE_CURRENT_SOURCE_DIR}/Source PREFIX Source FILES ${sour
 # call boundaries. GROUP mode compiles every source without a UNITY_GROUP normally,
 # so the JUCE/Gin/lime module sources are unaffected.
 set (emu_unity_sources ${source_files})
-list (FILTER emu_unity_sources INCLUDE REGEX "/libUltraSID/.*\\.cpp$")
+list (FILTER emu_unity_sources INCLUDE REGEX "/libUltra64/.*\\.cpp$")
 set_source_files_properties (${emu_unity_sources} PROPERTIES UNITY_GROUP "emulation")
 set_target_properties (ultraSID PROPERTIES UNITY_BUILD ON UNITY_BUILD_MODE GROUP)
 
@@ -560,13 +560,13 @@ endif()
 #   Builds/vs/Release/mverb_ab_test.exe
 # Compile flags mirror the app's, so the tests verify what actually ships.
 # ---------------------------------------------------------------------------
-# libUltraSID golden-output regression + performance test. Compiles the
+# libUltra64 golden-output regression + performance test. Compiles the
 # library sources itself (they only live inside the app target otherwise);
 # the emulation .cpps already carry the "emulation" UNITY_GROUP source
 # property from above, so with GROUP unity mode this target gets the same
 # merged emulation TU, and therefore app-equivalent performance numbers.
 set (engine_sources ${source_files})
-list (FILTER engine_sources INCLUDE REGEX "/libUltraSID/.*\\.(c|cpp)$")
+list (FILTER engine_sources INCLUDE REGEX "/libUltra64/.*\\.(c|cpp)$")
 ultra_console_app (sidplay_ab_test Tests DSP Tests/sidplay_ab_test.cpp ${engine_sources}
 	Source/Config/HVSCSource.cpp
 	Source/ultra-shared/Config/PakFile.cpp
@@ -588,6 +588,11 @@ ultra_console_app (psidv5_test Tests DSP Tests/psidv5_test.cpp ${engine_sources}
 	Source/ultra-shared/Config/ZipFolder.cpp)
 target_compile_definitions (psidv5_test PRIVATE SIDPLAY_TEST_ROOT="${CMAKE_CURRENT_SOURCE_DIR}")
 set_target_properties (psidv5_test PROPERTIES UNITY_BUILD ON UNITY_BUILD_MODE GROUP)
+
+# Boots a C64 with its real ROMs, types on it and moves the joysticks
+ultra_test (c64_test DSP Tests/c64_test.cpp ${engine_sources})
+target_compile_definitions (c64_test PRIVATE C64_TEST_ROOT="${CMAKE_CURRENT_SOURCE_DIR}")
+set_target_properties (c64_test PROPERTIES UNITY_BUILD ON UNITY_BUILD_MODE GROUP)
 
 # FX / EQ golden-output regression + performance test. The effects are
 # header-only and self-contained, so no library sources are needed.
@@ -634,7 +639,7 @@ ultra_console_app (hvscupdater_test Tests Tests/hvscupdater_test.cpp
 	Source/Database/HVSCUpdater/HVSCTree.cpp
 	Source/Database/HVSCUpdater/HVSCUpdater.cpp
 	Source/Database/HVSCUpdater/updater_sidtune.cpp
-	Source/libUltraSID/src/tune/PsidInfo.cpp
+	Source/libUltra64/src/player/tune/PsidInfo.cpp
 	Source/ultra-shared/Config/PakFile.cpp
 	Source/ultra-shared/Config/ZipFolder.cpp)
 
@@ -708,7 +713,7 @@ endif()
 # or an ad-hoc signature line), to vet new sidid.cfg entries, see the usage
 # comment in the source
 ultra_console_app (sidid_search Tools Tools/sidid_search/sidid_search.cpp
-	Source/libUltraSID/src/profiles/SidId.cpp
+	Source/libUltra64/src/player/profiles/SidId.cpp
 	Source/ultra-shared/Config/PakFile.cpp)
 
 # hvsc_update applies official HVSC update archives to the zip collection
@@ -719,7 +724,7 @@ ultra_console_app (hvsc_update Tools Tools/hvsc_update/hvsc_update.cpp
 	Source/Database/HVSCUpdater/HVSCUpdater.cpp
 	Source/Database/HVSCUpdater/updater_sidtune.cpp
 	Source/Helpers/Unarchiver.cpp
-	Source/libUltraSID/src/tune/PsidInfo.cpp
+	Source/libUltra64/src/player/tune/PsidInfo.cpp
 	Source/ultra-shared/Config/PakFile.cpp
 	Source/ultra-shared/Config/ZipFolder.cpp)
 target_include_directories (hvsc_update PRIVATE ${libarchive_SOURCE_DIR}/libarchive)
@@ -730,7 +735,7 @@ target_compile_definitions (hvsc_update PRIVATE LIBARCHIVE_STATIC)
 # a no-op otherwise so the target is safe to run every time. Requires cc65
 # (ca65/ld65) on PATH when it actually rebuilds. The stamp keeps psiddrv.bin
 # out of the build graph (a source includes it), so only this target runs it.
-set(psiddrv_dir ${CMAKE_CURRENT_SOURCE_DIR}/Source/libUltraSID/src/c64/driver)
+set(psiddrv_dir ${CMAKE_CURRENT_SOURCE_DIR}/Source/libUltra64/src/player/driver)
 set(psiddrv_stamp ${CMAKE_CURRENT_BINARY_DIR}/psiddrv.stamp)
 add_custom_command(OUTPUT ${psiddrv_stamp}
 	COMMAND ${CMAKE_COMMAND} -P ${psiddrv_dir}/make-psiddrv.cmake

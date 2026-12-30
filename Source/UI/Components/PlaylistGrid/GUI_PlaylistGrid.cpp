@@ -1,6 +1,6 @@
 #include "GUI_PlaylistGrid.h"
 
-#include "libUltraSID/src/StringUtils.h"
+#include "libUltra64/src/player/StringUtils.h"
 
 #include "ultra-shared/Helpers/Regex.h"
 #include "ultra-shared/UI/UI_Helpers.h"
@@ -295,7 +295,7 @@ void GUI_PlaylistGrid::updateGridItem ( GUI_PlaylistGridItem& item )
 		if ( ! entry )	// Missing tune, no author to credit
 			continue;
 
-		auto	str = libUltraSID::stringutils::latin1ToUtf8 ( entry->author );
+		auto	str = libUltra64::player::stringutils::latin1ToUtf8 ( entry->author );
 
 		// Remove nicknames in brackets, e.g. "Artist Name (Nickname)" -> "Artist Name"
 		str = re.replaceAll ( str, "" );

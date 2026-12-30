@@ -278,7 +278,7 @@ std::pair<uint8_t*, int> SIDPlayer::getSidStatus ( int sidNum ) const
 }
 //-----------------------------------------------------------------------------
 
-std::pair<const libUltraSID::fm::Voices*, int> SIDPlayer::getFmStatus () const
+std::pair<const libUltra64::fm::Voices*, int> SIDPlayer::getFmStatus () const
 {
 	if ( fmVoices.empty () )
 		return { nullptr, 0 };
@@ -340,7 +340,7 @@ void SIDPlayer::run ()
 }
 //-----------------------------------------------------------------------------
 
-void SIDPlayer::pushLiveSettings ( const libUltraSID::sid::Settings& settings )
+void SIDPlayer::pushLiveSettings ( const libUltra64::sid::Settings& settings )
 {
 	{
 		const juce::SpinLock::ScopedLockType	sl ( liveSettingsLock );
@@ -357,7 +357,7 @@ void SIDPlayer::applyLiveSettings ()
 	if ( ! liveSettingsDirty.exchange ( false ) )
 		return;
 
-	libUltraSID::sid::Settings	settings;
+	libUltra64::sid::Settings	settings;
 	{
 		const juce::SpinLock::ScopedLockType	sl ( liveSettingsLock );
 

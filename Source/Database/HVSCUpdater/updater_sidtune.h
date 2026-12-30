@@ -6,8 +6,8 @@
 #include <string>
 #include <vector>
 
-#include "libUltraSID/src/tune/Psid.h"
-#include "libUltraSID/src/tune/PsidInfo.h"
+#include "libUltra64/src/player/tune/Psid.h"
+#include "libUltra64/src/player/tune/PsidInfo.h"
 
 // Leave TITLE, AUTHOR, RELEASED in exact order as enumerated below.
 const static std::vector<std::string>	keywords =
@@ -29,7 +29,7 @@ enum mode_type
 };
 //-----------------------------------------------------------------------------
 
-constexpr auto	maxSidInfoLen = libUltraSID::tune::psidinfo::maxTotalLength;  // not including terminator, before version 5 it is 32
+constexpr auto	maxSidInfoLen = libUltra64::player::tune::psidinfo::maxTotalLength;  // not including terminator, before version 5 it is 32
 
 constexpr auto	classMaxSongs = 256u;		// also file format limit
 constexpr auto	infoStringNum = 5u;			// maximum
@@ -139,7 +139,7 @@ protected:
 	char infoString[ infoStringNum ][ infoStringLen ] = {};
 
 	// The strings as they came, version 5 allows more than one layout
-	std::array<uint8_t, libUltraSID::tune::psidinfo::areaSize>	infoArea = {};
+	std::array<uint8_t, libUltra64::player::tune::psidinfo::areaSize>	infoArea = {};
 
 	std::vector<uint8_t>	cachedData;
 
@@ -147,7 +147,7 @@ protected:
 	uint32_t				fileOffset = 0;	// for files with header: offset to real data
 
 	// Convert 32-bit PSID-style speed word to internal tables.
-	void convertOldStyleSpeedToTables ( uint32_t oldStyleSpeed, int clock = libUltraSID::tune::psid::flagPal );
+	void convertOldStyleSpeedToTables ( uint32_t oldStyleSpeed, int clock = libUltra64::player::tune::psid::flagPal );
 
 	[[ nodiscard ]] bool checkRealC64Info ( uint32_t speed );
 	[[ nodiscard ]] bool checkCompatibility ( void );

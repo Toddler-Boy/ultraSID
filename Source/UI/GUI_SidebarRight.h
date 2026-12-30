@@ -28,8 +28,8 @@ public:
 	void likeChanged ();
 
 	// Tune lifecycle
-	void showTune ( const libUltraSID::tune::Info& info, const bool digiUsed );
-	void showMemoryOverview ( const libUltraSID::tune::Info& info )	{	memoryOverview.setSidTuneInfo ( info );	}
+	void showTune ( const libUltra64::player::tune::Info& info, const bool digiUsed );
+	void showMemoryOverview ( const libUltra64::player::tune::Info& info )	{	memoryOverview.setSidTuneInfo ( info );	}
 
 	// The measurements are owned by the app and shared with the footer spectrum
 	void setFFTSources ( const FFTMeasurement& left, const FFTMeasurement& right )
@@ -46,7 +46,7 @@ public:
 		freqLines.updateState ( chipIndex, regs, regIndex );
 	}
 
-	void updateFm ( const libUltraSID::fm::Voices* voices, const int index )	{	freqLines.updateFm ( voices, index );	}
+	void updateFm ( const libUltra64::fm::Voices* voices, const int index )	{	freqLines.updateFm ( voices, index );	}
 
 	void setChipDigiData ( const int chipIndex, int8_t* data, const int lookback )	{	chips.setDigiData ( chipIndex, data, lookback );	}
 

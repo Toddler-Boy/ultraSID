@@ -220,7 +220,7 @@ GUI_ChipProfileEditor::GUI_ChipProfileEditor ( SIDPlayer& _player, const juce::F
 }
 //-----------------------------------------------------------------------------
 
-void GUI_ChipProfileEditor::refresh ( const libUltraSID::profiles::ChipProfile& profile )
+void GUI_ChipProfileEditor::refresh ( const libUltra64::player::profiles::ChipProfile& profile )
 {
 	current = profile;
 
@@ -256,9 +256,9 @@ void GUI_ChipProfileEditor::pushFromControls ()
 }
 //-----------------------------------------------------------------------------
 
-libUltraSID::sid::Settings GUI_ChipProfileEditor::settingsFromControls () const
+libUltra64::sid::Settings GUI_ChipProfileEditor::settingsFromControls () const
 {
-	libUltraSID::sid::Settings	s;
+	libUltra64::sid::Settings	s;
 
 	s.hasOldCapacitors = panel.capOld.getToggleState ();
 	s.filterCurve = panel.flt0Dac.slider.getValue ();
@@ -269,7 +269,7 @@ libUltraSID::sid::Settings GUI_ChipProfileEditor::settingsFromControls () const
 	s.extInDc = panel.extInDC.slider.getValue ();
 	s.voiceBias = panel.bias.slider.getValue ();
 	s.leakageRate = panel.leakage.slider.getValue ();
-	s.combinedWaveforms = libUltraSID::sid::CombinedWaveforms ( panel.cwsLevel.getSelectedItemIndex () );
+	s.combinedWaveforms = libUltra64::sid::CombinedWaveforms ( panel.cwsLevel.getSelectedItemIndex () );
 	s.hasUltraSawPulse = panel.cwsUltra.getToggleState ();
 
 	return s;
@@ -280,7 +280,7 @@ juce::String GUI_ChipProfileEditor::buildCsvRow () const
 {
 	const auto	s = settingsFromControls ();
 
-	const libUltraSID::sid::Settings	defaults;
+	const libUltra64::sid::Settings	defaults;
 
 	auto fmt = [] ( const double v )
 	{

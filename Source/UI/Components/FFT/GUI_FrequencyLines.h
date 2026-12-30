@@ -20,7 +20,7 @@ public:
 	void setChipsUsed ( int count, bool hasFm );
 	void reset ( const bool isNTSC );
 	void updateState ( const int chipNo, uint8_t* regs, const int regIndex );
-	void updateFm ( const libUltraSID::fm::Voices* voices, const int index )	{	fmLines.updateState ( voices, index );	}
+	void updateFm ( const libUltra64::fm::Voices* voices, const int index )	{	fmLines.updateState ( voices, index );	}
 
 private:
 	// Grows the list to hold count chips, like GUI_Chips
@@ -30,7 +30,7 @@ private:
 	int		chipsUsed = 0;
 
 	std::vector<std::unique_ptr<GUI_ChipFrequencyLines>>	chips;
-	GUI_ChipFrequencyLines	fmLines { int ( std::tuple_size_v<libUltraSID::fm::Voices> ) };
+	GUI_ChipFrequencyLines	fmLines { int ( std::tuple_size_v<libUltra64::fm::Voices> ) };
 
 	JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR ( GUI_FrequencyLines )
 };

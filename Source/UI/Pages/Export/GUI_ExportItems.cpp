@@ -2,7 +2,7 @@
 
 #include "GUI_ExportItems.h"
 
-#include "libUltraSID/src/TinyCSV.h"
+#include "libUltra64/src/player/TinyCSV.h"
 
 #include "ultra-shared/Helpers/FileUtils.h"
 #include "ultra-shared/Resources/Icons.h"
@@ -512,7 +512,7 @@ void GUI_ExportItems::load ()
 	if ( ! file.existsAsFile () )
 		return;
 
-	libUltraSID::TinyCSV	csv;
+	libUltra64::player::TinyCSV	csv;
 	const auto	numEntries = csv.parse ( file.loadFileAsString ().toStdString () );
 
 	if ( const auto& err = csv.getError (); ! err.empty () )

@@ -177,7 +177,7 @@ void GUI_ChipFrequencyLines::updateState ( uint8_t* regs, const int regIndex )
 }
 //-----------------------------------------------------------------------------
 
-void GUI_ChipFrequencyLines::updateState ( const libUltraSID::fm::Voices* voices, const int index )
+void GUI_ChipFrequencyLines::updateState ( const libUltra64::fm::Voices* voices, const int index )
 {
 	auto	count = std::min ( index, UI::fft::numHistory );
 	if ( ! count )

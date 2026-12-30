@@ -4,7 +4,7 @@
 
 #include "SIDEffects.h"
 
-#include "libUltraSID/src/dsp/DownMix.h"
+#include "libUltra64/src/dsp/DownMix.h"
 
 #include "Effects/FX_Helpers.h"
 
@@ -348,7 +348,7 @@ void SIDEffects::processChunk ( float* const* inOut, const int numSamples )
 		else if ( stereoProcessing )
 			newWidth = downWidth;
 
-		libUltraSID::dsp::downMix ( inOut[ 0 ], inOut[ 1 ], numSamples, newWidth );
+		libUltra64::dsp::downMix ( inOut[ 0 ], inOut[ 1 ], numSamples, newWidth );
 	}
 
 	for ( auto i = 0; i < numInputs; ++i )

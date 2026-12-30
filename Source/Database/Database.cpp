@@ -350,12 +350,12 @@ int Database::load ( const juce::MemoryBlock& mb )
 }
 //-----------------------------------------------------------------------------
 
-void Database::applyOverrides ( const std::vector<libUltraSID::profiles::TuneOverrides::Override>& overrides )
+void Database::applyOverrides ( const std::vector<libUltra64::player::profiles::TuneOverrides::Override>& overrides )
 {
 	//
 	// Apply overrides
 	//
-	auto applyOverride = [] ( entry& ent, const libUltraSID::profiles::TuneOverrides::Override& over )
+	auto applyOverride = [] ( entry& ent, const libUltra64::player::profiles::TuneOverrides::Override& over )
 	{
 		// Start song
 		if ( over.startTune )
@@ -511,7 +511,7 @@ void UserDatabase::addUserTune ( const juce::File& file )
 	if ( ! in.openedOk () )
 		return;
 
-	namespace psid = libUltraSID::tune::psid;
+	namespace psid = libUltra64::player::tune::psid;
 
 	// Everything of interest sits in the header, up to and including the flags word
 	constexpr auto	bytesNeeded = psid::flagsOffset + sizeof ( psid::Header::flags );

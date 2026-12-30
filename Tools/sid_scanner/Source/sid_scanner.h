@@ -5,7 +5,7 @@
 #include <atomic>
 #include <memory>
 
-#include "libUltraSID/src/Player.h"
+#include "libUltra64/src/player/Player.h"
 
 #include "Config/HVSCSource.h"
 #include "Config/TunePatches.h"
@@ -77,18 +77,18 @@ inline juce::File songdelaysFile ()
 [[ nodiscard ]] std::vector<uint8_t> scannerLoadBytes ( const std::string& path );
 //-----------------------------------------------------------------------------
 
-[[ nodiscard ]] bool has6581 ( const libUltraSID::tune::Info& info );
+[[ nodiscard ]] bool has6581 ( const libUltra64::player::tune::Info& info );
 
 // Settings fingerprint over everything that shapes a subtune's output, 16 hex
 // chars. Works on a TuneResolver's info as well, so checking a measurement takes
 // no engine
-[[ nodiscard ]] std::string settingsFingerprint ( const libUltraSID::tune::Info& info, uint32_t lengthMs );
+[[ nodiscard ]] std::string settingsFingerprint ( const libUltra64::player::tune::Info& info, uint32_t lengthMs );
 //-----------------------------------------------------------------------------
 
 class MeasureLoudness
 {
 public:
-	explicit MeasureLoudness ( std::shared_ptr<const libUltraSID::profiles::SharedConfig> config );
+	explicit MeasureLoudness ( std::shared_ptr<const libUltra64::player::profiles::SharedConfig> config );
 
 	// Feature-flag bits published into measureTune's featureFlags output. Bits only
 	// ever turn on: filter, digi and delayed-start latch as soon as they are
@@ -149,7 +149,7 @@ public:
 	result measureTune ( const char* filename, const int tuneNo, const uint32_t lengthMS, const bool useFilter, std::atomic<uint32_t>* renderedMs = nullptr, std::atomic<uint64_t>* speedSample = nullptr, std::atomic<uint8_t>* featureFlags = nullptr, const std::atomic<bool>* abortFlag = nullptr );
 
 private:
-	libUltraSID::Player	engine;
+	libUltra64::player::Player	engine;
 
 	float	outBufferL[ 1024 ];
 	float	outBufferR[ 1024 ];

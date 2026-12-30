@@ -18,14 +18,14 @@
 #include "test_common.h"
 #include "ultra-shared/Config/ZipFolder.h"
 
-#include "libUltraSID/src/Player.h"
-#include "libUltraSID/src/tune/Psid.h"
-#include "libUltraSID/src/tune/PsidV5.h"
-#include "libUltraSID/src/tune/Tune.h"
+#include "libUltra64/src/player/Player.h"
+#include "libUltra64/src/player/tune/Psid.h"
+#include "libUltra64/src/player/tune/PsidV5.h"
+#include "libUltra64/src/player/tune/Tune.h"
 
-namespace psid = libUltraSID::tune::psid;
-namespace psidinfo = libUltraSID::tune::psidinfo;
-namespace psidv5 = libUltraSID::tune::psidv5;
+namespace psid = libUltra64::player::tune::psid;
+namespace psidinfo = libUltra64::player::tune::psidinfo;
+namespace psidv5 = libUltra64::player::tune::psidv5;
 
 static int	failures = 0;
 
@@ -39,7 +39,7 @@ static void check ( const bool ok, const std::string& what )
 }
 //-----------------------------------------------------------------------------
 
-static std::string channelText ( const std::vector<libUltraSID::tune::Channel>& channels )
+static std::string channelText ( const std::vector<libUltra64::Channel>& channels )
 {
 	std::string	text;
 
@@ -171,7 +171,7 @@ static void testFiles ()
 		file.insert ( file.end (), { 0x00, 0x10, 0x60, 0xEA, 0xEA, 0x60 } );
 		file.insert ( file.end (), trailer.begin (), trailer.end () );
 
-		libUltraSID::tune::Tune	tune;
+		libUltra64::player::tune::Tune	tune;
 
 		return tune.load ( "test.sid", std::move ( file ) ) ? -1 : int ( tune.getInfo ().dataLength );
 	};
@@ -198,13 +198,13 @@ struct TuneResult
 
 using Roms = std::array<std::vector<char>, 3>;
 
-static TuneResult playTune ( const std::shared_ptr<libUltraSID::profiles::SharedConfig> config, const Roms& roms, const TuneRef ref )
+static TuneResult playTune ( const std::shared_ptr<libUltra64::player::profiles::SharedConfig> config, const Roms& roms, const TuneRef ref )
 {
 	constexpr auto	sampleRate = 44100;
 	constexpr auto	chunk = 735;
 	constexpr auto	numChunks = 20 * sampleRate / chunk;
 
-	auto	player = std::make_unique<libUltraSID::Player> ();
+	auto	player = std::make_unique<libUltra64::player::Player> ();
 	player->setSharedConfig ( config );
 	player->setRoms ( roms[ 0 ].data (), roms[ 1 ].data (), roms[ 2 ].data () );
 	player->setSampleRate ( sampleRate );
@@ -268,7 +268,7 @@ int main ( int argc, char* argv[] )
 
 	const auto	data = testcommon::fs::path ( SIDPLAY_TEST_ROOT ) / "Data";
 
-	auto	config = std::make_shared<libUltraSID::profiles::SharedConfig> ();
+	auto	config = std::make_shared<libUltra64::player::profiles::SharedConfig> ();
 	config->loadPlayerIds ( ( data / "sidid.cfg" ).string ().c_str () );
 	config->loadChipProfiles ( testcommon::slurp ( data / "Databases" / "chip-profiles.csv" ) );
 	config->loadAudioProfiles ( testcommon::slurp ( data / "Databases" / "audio-profiles.csv" ) );

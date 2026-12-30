@@ -118,7 +118,7 @@ void AppRoots::loadDatabase ()
 void AppRoots::loadSidIDConfig ( SIDPlayer& player )
 {
 	// Keep whatever profiles and overrides are already loaded
-	auto	newConfig = std::make_shared<libUltraSID::profiles::SharedConfig> ();
+	auto	newConfig = std::make_shared<libUltra64::player::profiles::SharedConfig> ();
 	if ( auto current = profiles->getPlayerConfig () )
 		*newConfig = *current;
 
@@ -136,7 +136,7 @@ bool AppRoots::loadProfilesAndOverrides ( SIDPlayer& player )
 	// parsed sidid signatures survive, and reload the three CSVs on it. Players
 	// keep the config they were given until they get the new one
 	//
-	auto	newConfig = std::make_shared<libUltraSID::profiles::SharedConfig> ();
+	auto	newConfig = std::make_shared<libUltra64::player::profiles::SharedConfig> ();
 	if ( auto current = profiles->getPlayerConfig () )
 		*newConfig = *current;
 

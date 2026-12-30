@@ -1,4 +1,4 @@
-// Golden-output regression + performance test for libUltraSID.
+// Golden-output regression + performance test for libUltra64.
 //
 // Tunes are listed in Tests/tunes/tunes.txt, each prefixed with the root it
 // lives under ("$HVSC$/MUSICIANS/..." , "$XTRA$/..."), and played from where
@@ -60,7 +60,7 @@
 #include <vector>
 
 #include "Config/HVSCSource.h"
-#include "libUltraSID/src/Player.h"
+#include "libUltra64/src/player/Player.h"
 
 #include "test_common.h"
 
@@ -136,7 +136,7 @@ int main ( int argc, char** argv )
 	fs::create_directories ( refDir, ec );
 
 	// full app config so the render matches what ultraSID plays
-	auto	config = std::make_shared<libUltraSID::profiles::SharedConfig> ();
+	auto	config = std::make_shared<libUltra64::player::profiles::SharedConfig> ();
 	config->loadPlayerIds ( ( root / "Data" / "sidid.cfg" ).string ().c_str () );
 	config->loadChipProfiles ( slurp ( root / "Data" / "Databases" / "chip-profiles.csv" ) );
 	config->loadAudioProfiles ( slurp ( root / "Data" / "Databases" / "audio-profiles.csv" ) );
@@ -247,7 +247,7 @@ int main ( int argc, char** argv )
 		Render	r;
 
 		// one Player per tune/render, never reused across tunes
-		auto	playerPtr = std::make_unique<libUltraSID::Player> ();
+		auto	playerPtr = std::make_unique<libUltra64::player::Player> ();
 		auto&	player = *playerPtr;
 		player.setSharedConfig ( config );
 		player.setRoms ( kernal.empty () ? nullptr : kernal.data (),

@@ -4,7 +4,7 @@
 #include <lime_Logger/lime_Logger.h>
 #include <memory>
 
-#include "libUltraSID/src/profiles/SharedConfig.h"
+#include "libUltra64/src/player/profiles/SharedConfig.h"
 
 #include "ultra-shared/Config/DataSource.h"
 
@@ -17,14 +17,14 @@ public:
 	// tune overrides, parsed once and handed to every player. To change parts
 	// of it, copy the current config, reload the changed part on the copy and
 	// publish it here, players keep whatever config they were given
-	[[ nodiscard ]] std::shared_ptr<const libUltraSID::profiles::SharedConfig> getPlayerConfig () const
+	[[ nodiscard ]] std::shared_ptr<const libUltra64::player::profiles::SharedConfig> getPlayerConfig () const
 	{
 		const juce::ScopedLock	sl ( lock );
 		return playerConfig;
 	}
 	//-----------------------------------------------------------------------------
 
-	void setPlayerConfig ( std::shared_ptr<const libUltraSID::profiles::SharedConfig> config )
+	void setPlayerConfig ( std::shared_ptr<const libUltra64::player::profiles::SharedConfig> config )
 	{
 		const juce::ScopedLock	sl ( lock );
 		playerConfig = std::move ( config );
@@ -70,7 +70,7 @@ public:
 private:
 	juce::CriticalSection	lock;
 
-	std::shared_ptr<const libUltraSID::profiles::SharedConfig>	playerConfig;
+	std::shared_ptr<const libUltra64::player::profiles::SharedConfig>	playerConfig;
 
 	juce::MemoryBlock	romKernal;
 	juce::MemoryBlock	romBasic;

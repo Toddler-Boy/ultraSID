@@ -1,4 +1,4 @@
-#include "libUltraSID/src/profiles/CollectionPath.h"
+#include "libUltra64/src/player/profiles/CollectionPath.h"
 
 #include "App/SharedProfiles.h"
 
@@ -75,14 +75,14 @@ void GUI_ultraSID::restartTweakRender ( const uint32_t resumeMS )
 }
 //-----------------------------------------------------------------------------
 
-libUltraSID::profiles::ChipProfile GUI_ultraSID::currentChipProfile () const
+libUltra64::player::profiles::ChipProfile GUI_ultraSID::currentChipProfile () const
 {
 	const auto&	info = player.getFileInfo ();
 
 	// Tunes from an editor with an emulation have no profile, only settings
 	if ( info.chipProfile.starts_with ( "emu-" ) )
 	{
-		libUltraSID::profiles::ChipProfile	profile;
+		libUltra64::player::profiles::ChipProfile	profile;
 
 		profile.name = info.chipProfile;
 		profile.settings = player.getChipSettings ();
@@ -91,7 +91,7 @@ libUltraSID::profiles::ChipProfile GUI_ultraSID::currentChipProfile () const
 	}
 
 	if ( const auto cfg = profiles->getPlayerConfig () )
-		return cfg->chips.getProfile ( libUltraSID::profiles::collectionPath ( info.filename ), info.currentSong );
+		return cfg->chips.getProfile ( libUltra64::player::profiles::collectionPath ( info.filename ), info.currentSong );
 
 	return {};
 }

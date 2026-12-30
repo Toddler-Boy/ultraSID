@@ -103,7 +103,7 @@ juce::String GUI_MemoryOverview::getTooltip ()
 }
 //-----------------------------------------------------------------------------
 
-void GUI_MemoryOverview::setSidTuneInfo ( const libUltraSID::tune::Info& _info )
+void GUI_MemoryOverview::setSidTuneInfo ( const libUltra64::player::tune::Info& _info )
 {
 	info = _info;
 	repaint ();

@@ -32,8 +32,8 @@ Third-Party Libraries & Open Source Notices:
    BSD 3-Clause License
 
 
-3. libUltraSID (the ultraSID player core)
-   https://github.com/Toddler-Boy/libUltraSID
+3. libUltra64 (the C64 emulation of ultraSID)
+   https://github.com/Toddler-Boy/libUltra64
    Based on libsidplayfp,
    Copyright © Simon White, Antti Lankila, Leandro Nini and contributors
    Includes reSIDfp, based on reSID by Dag Lem, and an FM chip based on

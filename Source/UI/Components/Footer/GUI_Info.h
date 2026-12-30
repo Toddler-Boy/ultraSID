@@ -7,7 +7,7 @@
 
 #include "GUI_Thumbnail.h"
 
-namespace libUltraSID::tune { struct Info; }
+namespace libUltra64::player::tune { struct Info; }
 
 //-----------------------------------------------------------------------------
 
@@ -20,7 +20,7 @@ public:
 	void lookAndFeelChanged () override;
 
 	// this
-	void setStrings ( const libUltraSID::tune::Info& src );
+	void setStrings ( const libUltra64::player::tune::Info& src );
 	void setLiked ( const bool liked );
 
 	// The heart follows the end of the title, call after every layout

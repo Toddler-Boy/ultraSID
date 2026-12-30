@@ -1,0 +1,226 @@
+# The tunes that show it first when the emulation changes, grouped by what they're good for. All other ones
+# play the same code as these. One path per line, like in tunes.txt, then the song and how many seconds
+# to play. Without them it's the start song and 20 seconds
+
+# They crash at their end, and earlier if the CPU, the CIAs or the SID are off by a single cycle
+$HVSC$/MUSICIANS/L/Lead/House_Designs.sid 1 180
+$HVSC$/GAMES/M-R/Mexico_86.sid 1 21
+$HVSC$/MUSICIANS/A/Ash_and_Dave/Digital_Acid.sid 1 95
+$HVSC$/MUSICIANS/S/Simmons_Jim/Rocket_Ranger.sid 2 88
+$HVSC$/DEMOS/M-R/New_Scener.sid 1 116
+$HVSC$/MUSICIANS/W/Wizard_Oxygen/No_Name_Wizardry_II.sid 1 118
+
+# Have shown a difference before
+$HVSC$/MUSICIANS/B/Blues_Muz/Gallefoss_Glenn/Summer_Song.sid
+$HVSC$/MUSICIANS/H/Huelsbeck_Chris/Shades.sid
+$HVSC$/MUSICIANS/G/Galway_Martin/Green_Beret.sid
+$HVSC$/MUSICIANS/D/Dunn_Jonathan/Ocean_Loader_4.sid
+$HVSC$/MUSICIANS/H/Huelsbeck_Chris/Great_Giana_Sisters.sid
+$HVSC$/MUSICIANS/H/Huelsbeck_Chris/R-Type.sid
+$HVSC$/MUSICIANS/F/F7sus4/Timewarp_Spheres_2SID.sid
+$HVSC$/MUSICIANS/J/Jazzman/Bluesbox.sid
+$HVSC$/MUSICIANS/C/Cooksey_Mark/Overlander.sid
+$HVSC$/DEMOS/0-9/12th_Sector_Music.sid
+$HVSC$/MUSICIANS/W/Whittaker_David/Glider_Rider.sid
+$HVSC$/MUSICIANS/G/Galway_Martin/Wizball.sid
+$HVSC$/MUSICIANS/F/Follin_Tim/Bionic_Commando.sid
+$HVSC$/MUSICIANS/M/Mixer/Jungle.sid
+
+# The sound test
+$HVSC$/DEMOS/A-F/Dance_of_the_Sugar_Plum_Fairy_10SID.sid
+$HVSC$/DEMOS/A-F/Desole.sid
+$HVSC$/DEMOS/G-L/Lagrange_Point_NES_VRC7_FM.sid
+$HVSC$/DEMOS/M-R/Parodius_NES_FM_2SID.sid
+$HVSC$/MUSICIANS/C/C0zmo/50_Shades_of_Gradius.sid
+$HVSC$/MUSICIANS/G/Gray_Fred/Hysteria.sid
+$HVSC$/MUSICIANS/H/Hubbard_Rob/Arcade_Classics.sid
+$HVSC$/MUSICIANS/H/Hubbard_Rob/Commando.sid
+$HVSC$/MUSICIANS/H/Hubbard_Rob/Pandora.sid
+$HVSC$/MUSICIANS/J/Jammer/Drum_Fool.sid
+$HVSC$/MUSICIANS/K/Kawasaki_Ryo/Kawasaki_Synthesizer_Demo.sid
+$HVSC$/MUSICIANS/L/Lead/No_Women_Allowed.sid
+$HVSC$/MUSICIANS/L/Lead/Paradise.sid
+$HVSC$/MUSICIANS/L/Lead/Poing.sid
+$HVSC$/MUSICIANS/L/Lft/Machine_Yearning_2SID.sid
+$HVSC$/MUSICIANS/L/Linus/64_Forever.sid
+$HVSC$/MUSICIANS/L/LMan/Tuneful_Eight_8SID.sid
+$HVSC$/MUSICIANS/M/Mahoney/Kapla_Caves.sid
+$HVSC$/MUSICIANS/M/Mahoney/Stereophonik_6581_2SID.sid
+$HVSC$/MUSICIANS/M/Mibri/Embukyaku_FM.sid
+$HVSC$/MUSICIANS/N/Norman_Paul/Bowling_BASIC.sid
+$HVSC$/MUSICIANS/N/Norman_Paul/Forbidden_Forest.sid
+$HVSC$/MUSICIANS/S/Shogoon/Cheezzy_Top_Fixed_3SID.sid
+$HVSC$/MUSICIANS/S/Spino2006/Peek_and_Poke.sid
+$HVSC$/MUSICIANS/T/Tel_Jeroen/Cybernoid.sid
+$HVSC$/MUSICIANS/T/Tel_Jeroen/Cybernoid_II.sid
+$HVSC$/MUSICIANS/T/Tjelta_Geir/Artillery.sid
+$HVSC$/MUSICIANS/T/Tjelta_Geir/Echofied_6581.sid
+$HVSC$/MUSICIANS/T/Toggle/Kicks_Like_a_M_U_L_E.sid
+
+# Every way to play a digi, see digi-tunes.csv
+$HVSC$/DEMOS/A-F/Catalysis.sid
+$HVSC$/DEMOS/G-L/HBFS.sid
+$HVSC$/GAMES/A-F/Davy-King_of_the_Wild_Frontier.sid
+$HVSC$/MUSICIANS/A/Andy/Justinblue_tune_6.sid
+$HVSC$/MUSICIANS/B/Beyond_Reproach/Super_Carling_the_Spider_credits.sid
+$HVSC$/MUSICIANS/D/Deetsay/1_2_3_C64.sid
+$HVSC$/MUSICIANS/D/Deutsch_Matthias/Ice_Guys.sid
+$HVSC$/MUSICIANS/K/Khugiani_Naveed/Journey_into_Space.sid
+$HVSC$/MUSICIANS/M/Mankeli/Your_Love.sid
+$HVSC$/MUSICIANS/M/Mibri/Pearly_Off_Minor_FM.sid
+$HVSC$/MUSICIANS/M/Mibri/Rollin_with_Tha_Mouse_FM.sid
+$HVSC$/MUSICIANS/M/Mixer/Vicious_SID_2-Carmina_Burana.sid
+$HVSC$/MUSICIANS/R/Rosenbaum_Thorsten_and_Thomas/Bullet_in_the_Head.sid
+$HVSC$/MUSICIANS/S/SounDemoN/Vicious_SID_2-1st_loader.sid
+$HVSC$/MUSICIANS/S/Swallow/Spasmolytic_part_2.sid
+$HVSC$/MUSICIANS/S/Swallow/Wonderland_XI-End.sid
+$HVSC$/MUSICIANS/W/Warp_8/Ithaka_2SID.sid
+
+# The CPU: illegal opcodes, interrupts in the middle of something
+$HVSC$/DEMOS/S-Z/Vandalism_News_48_intro.sid
+$HVSC$/MUSICIANS/L/Lft/A_Mind_Is_Born.sid
+$HVSC$/MUSICIANS/H/Holt_Hein/Game_Player.sid
+$HVSC$/MUSICIANS/V/V0yager/Kult_of_SID.sid
+$HVSC$/MUSICIANS/W/Wisdom/Rock_the_Wall_V2.sid
+$HVSC$/MUSICIANS/M/Mixer/Vicious_SID_2-15638Hz.sid
+$HVSC$/MUSICIANS/E/Eprom/This_Year_2_tune_1.sid
+$HVSC$/MUSICIANS/W/Winterberg_Michael/Sound_Sample_VII.sid
+$HVSC$/MUSICIANS/S/Schuette_Joerg/Born_in_Fire_3.sid
+$HVSC$/MUSICIANS/K/Kleinert_Tim/Graphixmania_part_2.sid
+$HVSC$/MUSICIANS/K/King_Fisher/Strobe.sid
+$HVSC$/DEMOS/G-L/Grandi.sid
+$HVSC$/MUSICIANS/R/Rayden/Boot_Zak_v2.sid
+$HVSC$/MUSICIANS/F/Fanta/Coma_Light_13_tune_4.sid
+$HVSC$/MUSICIANS/Z/Zeta/Bah.sid
+$HVSC$/MUSICIANS/R/Reynolds_Daryll/Ninja.sid
+$HVSC$/MUSICIANS/M/Magnar/Comaland_tune_3.sid
+$HVSC$/MUSICIANS/M/Magnar/Comaland_100_percent_end.sid
+$HVSC$/MUSICIANS/F/Fly_The_Vikings/Viking_Raid_2_part_3.sid
+$HVSC$/MUSICIANS/A/Abaddon/Out_of_Contex_tune_4.sid
+$HVSC$/MUSICIANS/Y/Yattaman/Rolnicze_Techno.sid
+$HVSC$/MUSICIANS/W/Wisdom/Out_of_Notes_V2.sid
+$HVSC$/MUSICIANS/W/Warlock/Where_Is_Leming.sid
+$HVSC$/MUSICIANS/T/Tamanegi-itame/Inn.sid
+$HVSC$/MUSICIANS/S/Summers_Paul/Desolator.sid
+$HVSC$/MUSICIANS/S/Sieslack_Joerg/Balloon_Raid.sid
+$HVSC$/MUSICIANS/S/Siebold_Markus/Technolo-G_digitune.sid
+$HVSC$/MUSICIANS/R/Rayden/Popel_Premiere_Intr0h_2SID.sid
+$HVSC$/MUSICIANS/P/Prosonix/Pettersen_Ole_Marius/Your_Cup_of_Tea.sid
+$HVSC$/MUSICIANS/P/Phobos/What_Is_Love_2SID.sid
+$HVSC$/MUSICIANS/M/Mankeli/Humphrey_Bogart.sid
+$HVSC$/MUSICIANS/L/Lieblich_Russell/Chop_n_Drop.sid
+$HVSC$/MUSICIANS/K/Knatter/Waking_Up_part_4.sid
+$HVSC$/MUSICIANS/J/Jammer/Still_Floateeng.sid
+$HVSC$/MUSICIANS/J/Jammer/Come_at_Me_Bro.sid
+$HVSC$/MUSICIANS/F/Feiweier_Goesta/Summix.sid
+$HVSC$/GAMES/S-Z/Starflight.sid
+$HVSC$/GAMES/M-R/Nemesis.sid
+
+# VIC timing: bad lines, sprites, raster interrupts
+$HVSC$/MUSICIANS/H/Hilty_James/Cliffhanger_BASIC.sid
+$HVSC$/MUSICIANS/S/Swallow/Commando_Remix.sid
+$HVSC$/MUSICIANS/G/Groepaz/Mongobong.sid
+$HVSC$/MUSICIANS/A/Andy/Justincase_part_6.sid
+$HVSC$/MUSICIANS/K/Knatter/Microsleep_tune_10.sid
+$HVSC$/MUSICIANS/M/Mac_Gyver/Break_Dance.sid
+$HVSC$/MUSICIANS/V/Visac/Sure_Shot.sid
+$HVSC$/MUSICIANS/H/Higginbottom_Paul/Invention_8.sid
+
+# The CIAs: timers, clock, serial port
+$HVSC$/MUSICIANS/S/Simmons_Jim/Designasaurus.sid
+$HVSC$/MUSICIANS/S/Shogoon/Dune_Cover.sid
+$HVSC$/MUSICIANS/G/Grieve_Nigel/Starglider.sid
+$HVSC$/MUSICIANS/M/Morton_Adam/Digiplayer-Crunk_it.sid
+
+# Memory and the CPU port
+$HVSC$/GAMES/S-Z/Super_Galaxie.sid
+$HVSC$/MUSICIANS/C/Charnetski_Joseph/Jingle_Bells_BASIC.sid
+$HVSC$/MUSICIANS/K/Kaze/New_Limits.sid
+$HVSC$/MUSICIANS/D/Detert_Thomas/Quadrant.sid
+$HVSC$/MUSICIANS/L/Lft/Platform_Hopping.sid
+$HVSC$/MUSICIANS/G/Griff/Sun_for_Fun_part_8.sid
+$HVSC$/DEMOS/UNKNOWN/Dragons_Lair.sid
+
+# SID oscillators: noise, test bit, sync, ring modulation, combined waveforms
+$HVSC$/MUSICIANS/O/Oeie_Karl_Bjoernar/Technotica_tune_1.sid
+$HVSC$/MUSICIANS/T/Tjelta_Geir/Artillery_credits.sid
+$HVSC$/MUSICIANS/J/JCH/Alligator.sid
+$HVSC$/MUSICIANS/T/Toggle/MuckelSID.sid
+$HVSC$/MUSICIANS/M/Mitch_and_Dane/Dane/Under_the_Edge.sid
+$HVSC$/MUSICIANS/W/Warp_8/Iillinois3.sid
+$HVSC$/MUSICIANS/J/JO/First_Digi.sid
+$HVSC$/MUSICIANS/D/DRAX/Sub_Hunter_Highscore_echoed.sid
+$HVSC$/MUSICIANS/P/Pick_Simon/Mad_Nurse.sid
+$HVSC$/MUSICIANS/P/PVCF/Game_Over.sid
+
+# SID envelopes
+$HVSC$/DEMOS/A-F/Future_Spy.sid
+$HVSC$/DEMOS/M-R/Pojedynek_z_Blizniakami.sid
+$HVSC$/MUSICIANS/S/Swallow/Wonderland_X_part_1.sid
+$HVSC$/MUSICIANS/K/Khugiani_Naveed/FRODIGI_3.sid
+$HVSC$/MUSICIANS/H/Hoffmann_Michal/A_Waste_of_Space.sid
+
+# SID filters and the three voices together
+$HVSC$/MUSICIANS/J/Jammer/GubbLIITCH.sid
+$HVSC$/MUSICIANS/B/Bond_Alan/Legion_of_One_BASIC.sid
+$HVSC$/GAMES/A-F/Barrier-System.sid
+$HVSC$/MUSICIANS/B/Bayliss_Richard/Pollys_House_Party.sid
+$HVSC$/MUSICIANS/T/Tel_Jeroen/Hawkeye.sid
+$HVSC$/GAMES/S-Z/Wastelands.sid
+$HVSC$/MUSICIANS/T/Tjelta_Geir/Echoes.sid
+$HVSC$/MUSICIANS/P/Proton/Cybernoid_2_The_Revenge_2SID.sid
+$HVSC$/MUSICIANS/K/Khugiani_Naveed/FRODIGI_4_tune_2.sid
+$HVSC$/DEMOS/UNKNOWN/Pigman.sid
+$HVSC$/MUSICIANS/W/Williams_Nick/Twilight_Mists.sid
+$HVSC$/MUSICIANS/W/Wilson_Mark/A_Walk_in_the_Park.sid
+$HVSC$/MUSICIANS/T/Tempest/Mathematicians_Air_Display.sid
+$HVSC$/MUSICIANS/T/Tel_Kees/Yeahhrgpt.sid
+$HVSC$/MUSICIANS/F/Factor6/Beeporgy.sid
+$HVSC$/GAMES/S-Z/Trickly_BASIC.sid
+
+# The digi display
+$HVSC$/MUSICIANS/S/SounDemoN/Vicious_SID_2-Cybernoid_2.sid
+$HVSC$/MUSICIANS/M/Magnar/Wonderland_XIII_tune_1.sid
+$HVSC$/MUSICIANS/V/Vanderaart_John/Hollanditis.sid
+$HVSC$/MUSICIANS/S/Swallow/Wonderland_XII-Digi_part_4.sid
+$HVSC$/MUSICIANS/S/Street_Tuff/G-Spot_tinitus_remix.sid
+$HVSC$/MUSICIANS/S/Street_Tuff/Calling_Earth.sid
+$HVSC$/MUSICIANS/R/Reynolds_Daryll/Skull_Island.sid
+$HVSC$/MUSICIANS/G/Groepaz/Wer_ist_Paula.sid
+$HVSC$/MUSICIANS/C/Cyberbrain/Voodoo_People_part_3.sid
+$HVSC$/DEMOS/A-F/Crazy_World_3_digipart.sid
+
+# The FM chip
+$HVSC$/MUSICIANS/0-9/4-Mat/Decline_FM.sid
+$HVSC$/MUSICIANS/H/Hulten_Jonas/Sound_Expander_Intro_FM.sid
+$HVSC$/MUSICIANS/M/Mr_Mouse/Casu_Quo_FM.sid
+$HVSC$/MUSICIANS/0-9/4-Mat/FMX_Demo_FM.sid
+$HVSC$/MUSICIANS/M/Mibri/Burn_Now_Like_the_Sun_FM.sid
+$HVSC$/MUSICIANS/J/Jammer/Ed_in_His_Lib_FM.sid
+$HVSC$/MUSICIANS/0-9/4-Mat/FMSid_FM.sid
+
+# Resampling
+$HVSC$/MUSICIANS/N/Nordischsound/Bohemian_Rhapsody_2SID.sid
+$HVSC$/MUSICIANS/M/Moraff/Kuusamon_kiehinen_2SID.sid
+$HVSC$/MUSICIANS/B/Bain_David/Touched_by_the_Hand_of_God.sid
+
+# Several SIDs with their own places in the stereo image
+$HVSC$/MUSICIANS/H/Hermit/4SID_Example-Tune_4SID.sid
+$HVSC$/MUSICIANS/S/Shad0wfax/Crocketts_Theme_8SID.sid
+
+# Unusual timing between all of them
+$HVSC$/MUSICIANS/S/Stice/Voodo_People.sid
+$HVSC$/MUSICIANS/M/Morton_Adam/Synthmeld.sid
+$HVSC$/MUSICIANS/V/Viznut/Progress_without_Progress.sid
+$HVSC$/MUSICIANS/T/Twilight/Dildo.sid
+$HVSC$/MUSICIANS/S/SoundLogic/Track_011.sid
+$HVSC$/MUSICIANS/M/Mahoney/We_Are_Demo_tune_2.sid
+$HVSC$/DEMOS/S-Z/Xmas_BASIC.sid
+$HVSC$/MUSICIANS/G/Galway_Martin/Combat_School.sid
+$HVSC$/DEMOS/M-R/Mixed_Radix.sid
+$HVSC$/DEMOS/G-L/Hitech.sid
+$HVSC$/MUSICIANS/R/Ray_Manta/PETSCII_TV_3SID.sid
+$HVSC$/MUSICIANS/H/Hubbard_Rob/Delta.sid
+$HVSC$/MUSICIANS/E/Eprom/1581_Swappers.sid
+$HVSC$/MUSICIANS/D/Daglish_Ben/Last_Ninja.sid
+$HVSC$/MUSICIANS/B/Bayliss_Richard/Egg_Catcher.sid

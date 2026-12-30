@@ -7,8 +7,8 @@
 
 #include "sid_scanner.h"
 
-#include "libUltraSID/src/dsp/DownMix.h"
-#include "libUltraSID/src/dsp/SubsonicFilter.h"
+#include "libUltra64/src/dsp/DownMix.h"
+#include "libUltra64/src/dsp/SubsonicFilter.h"
 
 #include "ultra-shared/Config/YamlFile.h"
 
@@ -61,7 +61,7 @@ static juce::MemoryBlock loadRom ( const char* name )
 }
 //-----------------------------------------------------------------------------
 
-MeasureLoudness::MeasureLoudness ( std::shared_ptr<const libUltraSID::profiles::SharedConfig> config )
+MeasureLoudness::MeasureLoudness ( std::shared_ptr<const libUltra64::player::profiles::SharedConfig> config )
 {
 	engine.setSharedConfig ( std::move ( config ) );
 
@@ -91,13 +91,13 @@ static std::string settingsHash16 ( const std::string& text )
 }
 //-----------------------------------------------------------------------------
 
-bool has6581 ( const libUltraSID::tune::Info& info )
+bool has6581 ( const libUltra64::player::tune::Info& info )
 {
-	return std::ranges::contains ( info.models, libUltraSID::sid::Model::mos6581 );
+	return std::ranges::contains ( info.models, libUltra64::sid::Model::mos6581 );
 }
 //-----------------------------------------------------------------------------
 
-std::string settingsFingerprint ( const libUltraSID::tune::Info& info, const uint32_t lengthMs )
+std::string settingsFingerprint ( const libUltra64::player::tune::Info& info, const uint32_t lengthMs )
 {
 	// The chip part collapses to a marker where profile values can't matter
 	// (emu editors pin their own settings, 8580s have no profiles); elsewhere
@@ -108,7 +108,7 @@ std::string settingsFingerprint ( const libUltraSID::tune::Info& info, const uin
 
 	text += "|";
 	for ( const auto model : info.models )
-		text += std::string ( libUltraSID::sid::toString ( model ) ) + ",";
+		text += std::string ( libUltra64::sid::toString ( model ) ) + ",";
 	text += std::string ( info.isNtsc ? "|NTSC|" : "|PAL|" ) + std::to_string ( info.stereoWidth ) + "|" + info.md5 + "|" + std::to_string ( lengthMs );
 
 	if ( info.fmAdjust != 0.0f )
@@ -252,7 +252,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 	// (wiggler detection intact) and every register's write rate is counted.
 	// "none" rows are counted too, only to notice when a row is wrong
 	const auto	listedAsNone = info.isDigiCovered && ! info.hasDigiPlayer;
-	const auto	scanMode = info.hasDigiPlayer && info.isDigiCovered ? info.digiMode : libUltraSID::sid::DigiMode::unknown;
+	const auto	scanMode = info.hasDigiPlayer && info.isDigiCovered ? info.digiMode : libUltra64::sid::DigiMode::unknown;
 	engine.setDigiScanMode ( scanMode );
 
 	// One digi buffer per chip, a fixed [ 3 ] would overflow on PSID v5 tunes
@@ -287,7 +287,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 		return activity;
 	};
 
-	libUltraSID::dsp::SubsonicFilter	subsonicFilter[ 2 ];
+	libUltra64::dsp::SubsonicFilter	subsonicFilter[ 2 ];
 
 	// Publishes rendered-audio/wall-time as one consistent pair, so the reader
 	// can never see a numerator and denominator from different moments
@@ -325,7 +325,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 			if ( blockIndex < musicBlocks )
 			{
 				if ( isStereo )
-					libUltraSID::dsp::downMix ( outBufferL, outBufferR, wordsWritten, info.stereoWidth * 0.01f );
+					libUltra64::dsp::downMix ( outBufferL, outBufferR, wordsWritten, info.stereoWidth * 0.01f );
 
 				const float*	ebuChannels[ 2 ] = { outBufferL, isStereo ? outBufferR : nullptr };
 				ebu.process ( ebuChannels, wordsWritten );
@@ -450,15 +450,15 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 	std::string	digiHint;
 	std::string	digiCheck;
 
-	if ( scanMode == libUltraSID::sid::DigiMode::unknown && analyzeDigi )
+	if ( scanMode == libUltra64::sid::DigiMode::unknown && analyzeDigi )
 	{
-		libUltraSID::sid::DigiCapture::WriteRates	merged;
+		libUltra64::sid::DigiCapture::WriteRates	merged;
 
 		for ( auto chip = 0; chip < numChips; ++chip )
 		{
 			const auto&	rates = engine.getDigiWriteRates ( chip );
 
-			for ( auto reg = 0; reg < libUltraSID::sid::DigiCapture::watchedRegs; ++reg )
+			for ( auto reg = 0; reg < libUltra64::sid::DigiCapture::watchedRegs; ++reg )
 			{
 				merged.maxPerBlock[ reg ] = std::max ( merged.maxPerBlock[ reg ], rates.maxPerBlock[ reg ] );
 				merged.busyBlocks[ reg ] = std::max ( merged.busyBlocks[ reg ], rates.busyBlocks[ reg ] );
@@ -466,7 +466,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 		}
 
 		std::set<int>	racing;
-		for ( auto reg = 0; reg < libUltraSID::sid::DigiCapture::watchedRegs; ++reg )
+		for ( auto reg = 0; reg < libUltra64::sid::DigiCapture::watchedRegs; ++reg )
 			if ( merged.busyBlocks[ reg ] >= digiBlocksNeeded )
 			{
 				racing.insert ( reg );
@@ -496,7 +496,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 		{
 			// Without a play address a longer tune is likely a digi. BASIC
 			// programs never have one, so it says nothing about them
-			if ( info.environment != libUltraSID::tune::Environment::basic )
+			if ( info.environment != libUltra64::player::tune::Environment::basic )
 				digiCheck = "no play address, but no digi found, " + fastestText;
 		}
 	}

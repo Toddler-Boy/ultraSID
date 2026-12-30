@@ -12,7 +12,7 @@
 #include "Database/SonglengthsParser.h"
 #include "Database/TuneNames.h"
 #include "Database/uSIDFormat.h"
-#include "libUltraSID/src/tune/Psid.h"
+#include "libUltra64/src/player/tune/Psid.h"
 #include "sid_scanner.h"
 
 //-----------------------------------------------------------------------------
@@ -267,7 +267,7 @@ int buildDatabase ( std::atomic<float>* progress )
 		value.songs = ( bytes[ 0x0E ] << 8 ) | bytes[ 0x0F ];
 		value.start = ( bytes[ 0x10 ] << 8 ) | bytes[ 0x11 ];
 
-		const auto	strings = libUltraSID::tune::psid::readTexts ( value.version, sidData );
+		const auto	strings = libUltra64::player::tune::psid::readTexts ( value.version, sidData );
 
 		value.name = trimStdString ( strings[ 0 ] );
 		value.author = trimStdString ( strings[ 1 ] );
@@ -277,7 +277,7 @@ int buildDatabase ( std::atomic<float>* progress )
 		if ( startsWithIgnoreCase ( value.name, "The " ) )
 			value.name = value.name.substr ( 4 ) + ", " + value.name.substr ( 0, 3 );
 
-		value.flags = ( value.version >= 2 ) ? libUltraSID::tune::psid::modelFlags ( value.version, uint16_t ( ( bytes[ 0x76 ] << 8 ) | bytes[ 0x77 ] ) ) : 0;
+		value.flags = ( value.version >= 2 ) ? libUltra64::player::tune::psid::modelFlags ( value.version, uint16_t ( ( bytes[ 0x76 ] << 8 ) | bytes[ 0x77 ] ) ) : 0;
 
 		processedEntries.push_back ( value );
 

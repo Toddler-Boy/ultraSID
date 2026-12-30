@@ -3,7 +3,7 @@
 #include <cassert>
 #include <cmath>
 
-#include "libUltraSID/src/config.h"
+#include "libUltra64/src/config.h"
 
 #if defined(_MSC_VER) && !defined(__clang__) && !defined(__INTEL_COMPILER)
 	#define fxinline __forceinline
@@ -83,14 +83,14 @@ namespace fx::helpers
 {
 	constexpr auto dbToLin = [] ( float db ) -> float { return std::pow ( 10.0f, db * 0.05f ); };
 
-	// CPU SIMD-level detection lives in libUltraSID (EZ/config.h), aliased here
+	// CPU SIMD-level detection lives in libUltra64 (EZ/config.h), aliased here
 	// so FX code keeps its fx::helpers:: spelling without a second copy to maintain
-	using libUltraSID::SimdLevel;
-	using libUltraSID::SIMD_SSE42;
-	using libUltraSID::SIMD_AVX;
-	using libUltraSID::SIMD_AVX2;
-	using libUltraSID::SIMD_NEON;
-	using libUltraSID::simdLevel;
+	using libUltra64::SimdLevel;
+	using libUltra64::SIMD_SSE42;
+	using libUltra64::SIMD_AVX;
+	using libUltra64::SIMD_AVX2;
+	using libUltra64::SIMD_NEON;
+	using libUltra64::simdLevel;
 }
 //-----------------------------------------------------------------------------
 

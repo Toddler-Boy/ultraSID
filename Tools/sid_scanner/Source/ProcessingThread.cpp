@@ -269,7 +269,7 @@ void ProcessingThread::run ()
 	//
 	// Parse all configuration once; every player re-uses the same shared data
 	//
-	auto	sharedConfig = std::make_shared<libUltraSID::profiles::SharedConfig> ();
+	auto	sharedConfig = std::make_shared<libUltra64::player::profiles::SharedConfig> ();
 	if ( ! sharedConfig->loadPlayerIds ( sididCfgPath ) )
 	{
 		sendActionMessage ( "error Failed to parse \"Data/sidid.cfg\"" );
@@ -543,7 +543,7 @@ void ProcessingThread::run ()
 
 		auto checkNext = [ & ]
 		{
-			libUltraSID::TuneResolver	resolver;
+			libUltra64::player::TuneResolver	resolver;
 			resolver.setSharedConfig ( sharedConfig );
 
 			for ( size_t n; ( n = next++ ) < tunes.size () && ! threadShouldExit (); )

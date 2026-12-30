@@ -2,8 +2,8 @@
 
 #include <JuceHeader.h>
 
-#include "libUltraSID/src/dsp/SubsonicFilter.h"
-#include "libUltraSID/src/Player.h"
+#include "libUltra64/src/dsp/SubsonicFilter.h"
+#include "libUltra64/src/player/Player.h"
 
 #include "Audio/PerceivedLoudness.h"
 
@@ -58,8 +58,8 @@ public:
 	[[ nodiscard ]] bool isPaused () const			{	return readyToPlay ? paused.load () : true;	}
 	[[ nodiscard ]] int getNumChips () const		{	return engine.getNumChips ();			}
 
-	[[ nodiscard ]] const libUltraSID::tune::Info& getFileInfo () const	{	return engine.getInfo (); }
-	[[ nodiscard ]] const libUltraSID::sid::Settings& getChipSettings () const	{	return engine.getChipSettings ();	}
+	[[ nodiscard ]] const libUltra64::player::tune::Info& getFileInfo () const	{	return engine.getInfo (); }
+	[[ nodiscard ]] const libUltra64::sid::Settings& getChipSettings () const	{	return engine.getChipSettings ();	}
 
 	[[ nodiscard ]] unsigned int getCurrentSong () const	{	return engine.getInfo ().currentSong;		}
 	[[ nodiscard ]] unsigned int getNumberOfSongs () const	{	return engine.getInfo ().numSongs;		}
@@ -76,7 +76,7 @@ public:
 	[[ nodiscard ]] std::pair<uint8_t*, int> getSidStatus ( int sidNum ) const;
 	// The FM voices at the play position and how many frames lie up to there,
 	// nullptr when the tune has no FM chip
-	[[ nodiscard ]] std::pair<const libUltraSID::fm::Voices*, int> getFmStatus () const;
+	[[ nodiscard ]] std::pair<const libUltra64::fm::Voices*, int> getFmStatus () const;
 	[[ nodiscard ]] uint16_t getCPUCycles () const;
 	[[ nodiscard ]] bool lockDigiBuffers ();
 	void unlockDigiBuffers ();
@@ -86,7 +86,7 @@ public:
 
 	[[ nodiscard ]] int getNumChannels () const	{	return waveform.getNumChannels ();	}
 
-	void setSharedConfig ( std::shared_ptr<const libUltraSID::profiles::SharedConfig> config ) { engine.setSharedConfig ( std::move ( config ) ); }
+	void setSharedConfig ( std::shared_ptr<const libUltra64::player::profiles::SharedConfig> config ) { engine.setSharedConfig ( std::move ( config ) ); }
 
 	void setRoms ( const void* kernal, const void* basic = nullptr, const void* character = nullptr )	{	engine.setRoms ( kernal, basic, character );	}
 
@@ -103,7 +103,7 @@ public:
 	[[ nodiscard ]] bool isLiveTweak () const	{	return liveTweak;		}
 
 	// Message thread -> render thread; applied between emulation chunks
-	void pushLiveSettings ( const libUltraSID::sid::Settings& settings );
+	void pushLiveSettings ( const libUltra64::sid::Settings& settings );
 
 private:
 	// Set from the message thread, read by the audio callback and the render thread
@@ -119,7 +119,7 @@ private:
 	std::atomic<bool>		loop = false;
 	int		silentSamples = 0;		// Audio callback only
 
-	libUltraSID::Player	engine;
+	libUltra64::player::Player	engine;
 
 	// juce::Thread
 	uint32_t	renderLengthMs = 0;
@@ -141,7 +141,7 @@ private:
 	std::atomic<bool>	liveTweak = false;
 	std::atomic<bool>	liveSettingsDirty = false;
 	juce::SpinLock		liveSettingsLock;
-	libUltraSID::sid::Settings	liveSettings;			// guarded by liveSettingsLock
+	libUltra64::sid::Settings	liveSettings;			// guarded by liveSettingsLock
 
 	void applyLiveSettings ();							// render thread, between chunks
 
@@ -171,7 +171,7 @@ private:
 	juce::CriticalSection		waveformLock;
 	juce::AudioBuffer<float>	waveform;
 
-	libUltraSID::dsp::SubsonicFilter	subsonicFilter[ 2 ];
+	libUltra64::dsp::SubsonicFilter	subsonicFilter[ 2 ];
 
 	template <typename T>
 	requires std::is_trivially_constructible_v<T>
@@ -198,7 +198,7 @@ private:
 	std::vector<regs>	registers;
 
 	// Empty for tunes without an FM chip
-	std::vector<libUltraSID::fm::Voices>	fmVoices;
+	std::vector<libUltra64::fm::Voices>	fmVoices;
 
 	std::vector<uninitialized<uint16_t>>	cycles;
 };

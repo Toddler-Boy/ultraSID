@@ -94,7 +94,7 @@ bool GUI_ultraSID::initSong ( unsigned int songNum, const bool subTuneOnly )
 		//
 		// Tell effects how many channels to process
 		//
-		dspEffects.setChipModel ( ! str.models.empty () && str.models.front () == libUltraSID::sid::Model::mos6581, str.isNtsc, str.stereoWidth, str.bassAdjust );
+		dspEffects.setChipModel ( ! str.models.empty () && str.models.front () == libUltra64::sid::Model::mos6581, str.isNtsc, str.stereoWidth, str.bassAdjust );
 	}
 	dspEffects.clearClipIndicators ();
 
