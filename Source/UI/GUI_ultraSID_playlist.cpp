@@ -77,7 +77,7 @@ bool GUI_ultraSID::initSong ( unsigned int songNum, const bool subTuneOnly )
 	lastSidDataCount = 0;
 	fftMeasureLeft.reset ();
 	fftMeasureRight.reset ();
-	mainScreen.sidebarRight.showTune ( str, player.getNumChips (), player.isNTSC (), database->getSongDigiUsed ( lastFilename, lastSong ) );
+	mainScreen.sidebarRight.showTune ( str, database->getSongDigiUsed ( lastFilename, lastSong ) );
 
 	player.setDacLeakage ( preferences->get<bool> ( "emulation/dac-leakage" ) * 1.0 );
 
@@ -94,14 +94,14 @@ bool GUI_ultraSID::initSong ( unsigned int songNum, const bool subTuneOnly )
 		//
 		// Tell effects how many channels to process
 		//
-		dspEffects.setChipModel ( ! str.model.empty () && str.model[ 0 ] == "6581", str.clock == "NTSC", str.stereoWidth, str.bassAdjust );
+		dspEffects.setChipModel ( ! str.models.empty () && str.models.front () == libUltraSID::sid::Model::mos6581, str.isNtsc, str.stereoWidth, str.bassAdjust );
 	}
 	dspEffects.clearClipIndicators ();
 
 	// The chip-profile editor follows the tune (fresh values + fresh push); a
 	// live-tweak restart of the same tune keeps the tweaked values instead
 	if ( ready && chipEditor != nullptr && ! inTweakRestart )
-		chipEditor->refresh ( currentChipSettings () );
+		chipEditor->refresh ( currentChipProfile () );
 
 	enableAudio ();
 

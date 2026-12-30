@@ -1,4 +1,4 @@
-// Golden-output regression + performance test for libSidplayEZ.
+// Golden-output regression + performance test for libUltraSID.
 //
 // Tunes are listed in Tests/tunes/tunes.txt, each prefixed with the root it
 // lives under ("$HVSC$/MUSICIANS/..." , "$XTRA$/..."), and played from where
@@ -60,7 +60,7 @@
 #include <vector>
 
 #include "Config/HVSCSource.h"
-#include "libSidplayEZ/src/EZ/player.h"
+#include "libUltraSID/src/Player.h"
 
 #include "test_common.h"
 
@@ -136,8 +136,8 @@ int main ( int argc, char** argv )
 	fs::create_directories ( refDir, ec );
 
 	// full app config so the render matches what ultraSID plays
-	auto	config = std::make_shared<libsidplayEZ::SharedPlayerConfig> ();
-	config->loadSidIDConfig ( ( root / "Data" / "sidid.cfg" ).string ().c_str () );
+	auto	config = std::make_shared<libUltraSID::profiles::SharedConfig> ();
+	config->loadPlayerIds ( ( root / "Data" / "sidid.cfg" ).string ().c_str () );
 	config->loadChipProfiles ( slurp ( root / "Data" / "Databases" / "chip-profiles.csv" ) );
 	config->loadAudioProfiles ( slurp ( root / "Data" / "Databases" / "audio-profiles.csv" ) );
 	config->loadTuneOverrides ( slurp ( root / "Data" / "Databases" / "tune-overrides.csv" ) );
@@ -247,18 +247,18 @@ int main ( int argc, char** argv )
 		Render	r;
 
 		// one Player per tune/render, never reused across tunes
-		auto	playerPtr = std::make_unique<libsidplayEZ::Player> ();
+		auto	playerPtr = std::make_unique<libUltraSID::Player> ();
 		auto&	player = *playerPtr;
 		player.setSharedConfig ( config );
 		player.setRoms ( kernal.empty () ? nullptr : kernal.data (),
 						 basic.empty () ? nullptr : basic.data (),
 						 character.empty () ? nullptr : character.data () );
-		player.setSamplerate ( SR );
+		player.setSampleRate ( SR );
 
-		const auto	loaded = tune.collection ? player.loadSidFile ( hvscsource::loadBytes, tune.enginePath.c_str () )
-												: player.loadSidFile ( tune.enginePath.c_str () );
+		const auto	error = tune.collection	? player.load ( tune.enginePath, hvscsource::loadBytes ( tune.enginePath ) )
+												: player.load ( tune.enginePath );
 
-		if ( !loaded || !player.setTuneNumber ( 0, filter ) || !player.isReadyToPlay () )
+		if ( error || player.selectSong ( 0, filter ) )
 			return r;
 
 		r.stereo = player.getNumChips () >= 2;
@@ -281,7 +281,7 @@ int main ( int argc, char** argv )
 		for ( uint32_t done = 0; done < total; )
 		{
 			const auto	want = std::min ( kRenderChunk, total - done );
-			const auto	got = player.runEmulation ( { r.L.data () + done, want },
+			const auto	got = player.render ( { r.L.data () + done, want },
 													r.stereo ? std::span<float> { r.R.data () + done, want } : std::span<float> {},
 													digiPtrs );
 			if ( got != want )

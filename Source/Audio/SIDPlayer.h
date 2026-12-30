@@ -2,11 +2,8 @@
 
 #include <JuceHeader.h>
 
-#include <optional>
-
-#include "libSidplayEZ/src/EZ/chip-profile-selector.h"
-#include "libSidplayEZ/src/EZ/dsp-subsonic-filter.h"
-#include "libSidplayEZ/src/EZ/player.h"
+#include "libUltraSID/src/dsp/SubsonicFilter.h"
+#include "libUltraSID/src/Player.h"
 
 #include "Audio/PerceivedLoudness.h"
 
@@ -14,15 +11,13 @@
 #include "sid-constants.h"
 #include "SIDEffects.h"
 
-struct SidTuneInfoEZ;
-
 class SIDPlayer final : private juce::Thread
 {
 public:
 	SIDPlayer ();
 	~SIDPlayer () override;
 
-	void setSamplerate ( const int _sampleRate )	{	engineEZ.setSamplerate ( _sampleRate );	}
+	void setSamplerate ( const int _sampleRate )	{	engine.setSampleRate ( _sampleRate );	}
 	void setOutputLatency ( const int _latency )	{	outputLatency = _latency;				}
 
 	// Silence (44.1 kHz samples) pulled before the end is signalled, the queued tail plays out
@@ -32,9 +27,6 @@ public:
 
 	// The replay-gain target every rated tune is leveled to
 	static constexpr auto	targetLUFS = -18.0f;
-
-	[[ nodiscard ]] bool load ( const char* filename );
-	[[ nodiscard ]] bool load ( SidTune::LoaderFunc loader, const char* filename );
 
 	// Loads from a real file (absolute path) or from factory data (data-relative)
 	[[ nodiscard ]] bool loadTune ( const std::string& name );
@@ -64,16 +56,16 @@ public:
 
 	[[ nodiscard ]] bool isReadyToPlay () const		{	return readyToPlay;						}
 	[[ nodiscard ]] bool isPaused () const			{	return readyToPlay ? paused.load () : true;	}
-	[[ nodiscard ]] int getNumChips () const		{	return engineEZ.getNumChips ();			}
+	[[ nodiscard ]] int getNumChips () const		{	return engine.getNumChips ();			}
 
-	[[ nodiscard ]] const SidTuneInfoEZ& getFileInfo () const	{	return engineEZ.getFileInfo (); }
-	[[ nodiscard ]] const SidTune& getSidTune () const			{	return engineEZ.getSidTune ();	}
+	[[ nodiscard ]] const libUltraSID::tune::Info& getFileInfo () const	{	return engine.getInfo (); }
+	[[ nodiscard ]] const libUltraSID::sid::Settings& getChipSettings () const	{	return engine.getChipSettings ();	}
 
-	[[ nodiscard ]] unsigned int getCurrentSong () const	{	return engineEZ.getFileInfo ().currentSong;		}
-	[[ nodiscard ]] unsigned int getNumberOfSongs () const	{	return engineEZ.getFileInfo ().numSongs;		}
+	[[ nodiscard ]] unsigned int getCurrentSong () const	{	return engine.getInfo ().currentSong;		}
+	[[ nodiscard ]] unsigned int getNumberOfSongs () const	{	return engine.getInfo ().numSongs;		}
 
 	[[ nodiscard ]] uint32_t getTimeMS () const		{	return uint32_t ( renderPlayOffset / 44.1f );	}
-	[[ nodiscard ]] uint32_t getRenderProgressMS () const	{	return engineEZ.getEmulatedTimeMs ();	}
+	[[ nodiscard ]] uint32_t getRenderProgressMS () const	{	return engine.getTimeMs ();	}
 
 	[[ nodiscard ]] bool finishedPlaying () const;
 
@@ -84,7 +76,7 @@ public:
 	[[ nodiscard ]] std::pair<uint8_t*, int> getSidStatus ( int sidNum ) const;
 	// The FM voices at the play position and how many frames lie up to there,
 	// nullptr when the tune has no FM chip
-	[[ nodiscard ]] std::pair<const libsidplayfp::FmVoices*, int> getFmStatus () const;
+	[[ nodiscard ]] std::pair<const libUltraSID::fm::Voices*, int> getFmStatus () const;
 	[[ nodiscard ]] uint16_t getCPUCycles () const;
 	[[ nodiscard ]] bool lockDigiBuffers ();
 	void unlockDigiBuffers ();
@@ -94,15 +86,11 @@ public:
 
 	[[ nodiscard ]] int getNumChannels () const	{	return waveform.getNumChannels ();	}
 
-	[[ nodiscard ]] bool isNTSC () const	{	return engineEZ.getFileInfo ().clock == "NTSC";	}
+	void setSharedConfig ( std::shared_ptr<const libUltraSID::profiles::SharedConfig> config ) { engine.setSharedConfig ( std::move ( config ) ); }
 
-	void setSharedConfig ( std::shared_ptr<const libsidplayEZ::SharedPlayerConfig> config ) { engineEZ.setSharedConfig ( std::move ( config ) ); }
-	[[ nodiscard ]] const libsidplayEZ::OverrideSelector::overrideMap& getAllTuneOverrides () const { return engineEZ.getAllTuneOverrides (); }
+	void setRoms ( const void* kernal, const void* basic = nullptr, const void* character = nullptr )	{	engine.setRoms ( kernal, basic, character );	}
 
-	void setRoms ( const void* kernal, const void* basic = nullptr, const void* character = nullptr )	{	engineEZ.setRoms ( kernal, basic, character );	}
-
-	void setDacLeakage ( const double leakage ) {	engineEZ.setDacLeakage ( leakage );		}
-	void setVoiceDrift ( const double drift )	{	engineEZ.set6581VoiceDrift ( drift );	}
+	void setDacLeakage ( const double leakage ) {	engine.setDacLeakage ( leakage );		}
 
 	void setReplayGain ( const bool use ) { useReplayGain = use; }
 
@@ -111,13 +99,11 @@ public:
 	// ~100 ms ahead of the playhead, so pushed profile changes become audible
 	// almost immediately instead of landing in already-rendered audio
 	//
-	using ChipSettings = libsidplayEZ::ChipProfileSelector::settings;
-
 	void setLiveTweak ( const bool enabled )	{	liveTweak = enabled;	}
 	[[ nodiscard ]] bool isLiveTweak () const	{	return liveTweak;		}
 
 	// Message thread -> render thread; applied between emulation chunks
-	void pushLiveProfile ( const ChipSettings& s );
+	void pushLiveSettings ( const libUltraSID::sid::Settings& settings );
 
 private:
 	// Set from the message thread, read by the audio callback and the render thread
@@ -133,7 +119,7 @@ private:
 	std::atomic<bool>		loop = false;
 	int		silentSamples = 0;		// Audio callback only
 
-	libsidplayEZ::Player	engineEZ;
+	libUltraSID::Player	engine;
 
 	// juce::Thread
 	uint32_t	renderLengthMs = 0;
@@ -153,15 +139,11 @@ private:
 	static constexpr auto	liveAheadSamples = 4410;	// 100 ms
 
 	std::atomic<bool>	liveTweak = false;
-	std::atomic<bool>	liveProfileDirty = false;
-	juce::SpinLock		liveProfileLock;
-	ChipSettings		liveProfile;					// guarded by liveProfileLock
+	std::atomic<bool>	liveSettingsDirty = false;
+	juce::SpinLock		liveSettingsLock;
+	libUltraSID::sid::Settings	liveSettings;			// guarded by liveSettingsLock
 
-	// Render-thread only; empty forces a full apply (after init () reset the
-	// engine to CSV values)
-	std::optional<ChipSettings>	lastAppliedProfile;
-
-	void applyLiveProfile ();							// render thread, between chunks
+	void applyLiveSettings ();							// render thread, between chunks
 
 	std::atomic<bool>	rendered = false;
 	bool	renderStarted = false;		// Buffers allocated; a resumed render skips that
@@ -189,7 +171,7 @@ private:
 	juce::CriticalSection		waveformLock;
 	juce::AudioBuffer<float>	waveform;
 
-	libsidplayEZ::dsp::SubsonicFilter	subsonicFilter[ 2 ];
+	libUltraSID::dsp::SubsonicFilter	subsonicFilter[ 2 ];
 
 	template <typename T>
 	requires std::is_trivially_constructible_v<T>
@@ -216,7 +198,7 @@ private:
 	std::vector<regs>	registers;
 
 	// Empty for tunes without an FM chip
-	std::vector<libsidplayfp::FmVoices>	fmVoices;
+	std::vector<libUltraSID::fm::Voices>	fmVoices;
 
 	std::vector<uninitialized<uint16_t>>	cycles;
 };

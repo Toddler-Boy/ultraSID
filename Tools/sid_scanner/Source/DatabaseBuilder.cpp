@@ -12,7 +12,7 @@
 #include "Database/SonglengthsParser.h"
 #include "Database/TuneNames.h"
 #include "Database/uSIDFormat.h"
-#include "libSidplayEZ/src/sidtune/PSID.h"
+#include "libUltraSID/src/tune/Psid.h"
 #include "sid_scanner.h"
 
 //-----------------------------------------------------------------------------
@@ -253,9 +253,7 @@ int buildDatabase ( std::atomic<float>* progress )
 			continue;
 
 		// The whole file through the scanner's loader, so header patches land in the db
-		std::vector<uint8_t>	sidData;
-
-		scannerLoadBytes ( spec.toRawUTF8 (), sidData );
+		const auto	sidData = scannerLoadBytes ( spec.toStdString () );
 
 		if ( sidData.size () < 0x78 )
 			continue;
@@ -269,7 +267,7 @@ int buildDatabase ( std::atomic<float>* progress )
 		value.songs = ( bytes[ 0x0E ] << 8 ) | bytes[ 0x0F ];
 		value.start = ( bytes[ 0x10 ] << 8 ) | bytes[ 0x11 ];
 
-		const auto	strings = libsidplayfp::PSID::readInfoStrings ( value.version, sidData );
+		const auto	strings = libUltraSID::tune::psid::readTexts ( value.version, sidData );
 
 		value.name = trimStdString ( strings[ 0 ] );
 		value.author = trimStdString ( strings[ 1 ] );
@@ -279,7 +277,7 @@ int buildDatabase ( std::atomic<float>* progress )
 		if ( startsWithIgnoreCase ( value.name, "The " ) )
 			value.name = value.name.substr ( 4 ) + ", " + value.name.substr ( 0, 3 );
 
-		value.flags = ( value.version >= 2 ) ? libsidplayfp::PSID::modelFlags ( value.version, uint16_t ( ( bytes[ 0x76 ] << 8 ) | bytes[ 0x77 ] ) ) : 0;
+		value.flags = ( value.version >= 2 ) ? libUltraSID::tune::psid::modelFlags ( value.version, uint16_t ( ( bytes[ 0x76 ] << 8 ) | bytes[ 0x77 ] ) ) : 0;
 
 		processedEntries.push_back ( value );
 

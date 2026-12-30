@@ -3,7 +3,7 @@
 
 #include "GUI_ListBox.h"
 
-#include "libSidplayEZ/src/stringutils.h"
+#include "libUltraSID/src/StringUtils.h"
 
 #include "ultra-shared/Config/BuildInfo.h"
 #include "ultra-shared/Resources/Icons.h"
@@ -374,7 +374,7 @@ void GUI_ListBox::paintCell ( juce::Graphics& g, int rowNumber, int columnId, in
 						auto	area = b.removeFromTop ( b.getHeight () / 2.0f );
 
 						const auto	nameCol = findColour ( rowPlaying == rowNumber ? UI::colors::accentBright : UI::colors::text );
-						const auto	name = stringutils::extendedASCIItoUTF8 ( ent.name );
+						const auto	name = libUltraSID::stringutils::latin1ToUtf8 ( ent.name );
 						const auto	hits = getHighlights ( ent.name, textField::name );
 
 						if ( subTune != ent.startTune )
@@ -394,7 +394,7 @@ void GUI_ListBox::paintCell ( juce::Graphics& g, int rowNumber, int columnId, in
 					{
 						const auto	subtitle = getRowSubtitle ( rowNumber );
 						const auto	line = subtitle.empty () ? ent.author : subtitle;
-						const auto	text = stringutils::extendedASCIItoUTF8 ( line );
+						const auto	text = libUltraSID::stringutils::latin1ToUtf8 ( line );
 
 						const auto	smlFont = UI::font ( UI::fonts::browser_small );
 						const auto	lineWidth = juce::GlyphArrangement::getStringWidth ( smlFont, text );
@@ -455,7 +455,7 @@ void GUI_ListBox::paintCell ( juce::Graphics& g, int rowNumber, int columnId, in
 			{
 				b.reduce ( 0.0f, 4.5f );
 
-				auto	str = juce::String ( stringutils::extendedASCIItoUTF8 ( ent.release ) );
+				auto	str = juce::String ( libUltraSID::stringutils::latin1ToUtf8 ( ent.release ) );
 
 				g.setColour ( rowIsSelected ? txtCol : col );
 
@@ -627,13 +627,13 @@ juce::String GUI_ListBox::getNameForRow ( int rowNumber )
 	if ( rowPlaying == rowNumber )
 		parts.add ( strings->get ( "accessibility/playing" ) );
 
-	auto	name = spokenChips ( stringutils::extendedASCIItoUTF8 ( ent.name ) );
+	auto	name = spokenChips ( libUltraSID::stringutils::latin1ToUtf8 ( ent.name ) );
 	if ( subTune != ent.startTune )
 		name += " #" + juce::String ( subTune );
 	parts.add ( name );
 
-	parts.add ( spokenField ( stringutils::extendedASCIItoUTF8 ( ent.author ), "accessibility/unknown-author" ) );
-	parts.add ( spokenField ( stringutils::extendedASCIItoUTF8 ( ent.release ), "accessibility/unknown-release" ) );
+	parts.add ( spokenField ( libUltraSID::stringutils::latin1ToUtf8 ( ent.author ), "accessibility/unknown-author" ) );
+	parts.add ( spokenField ( libUltraSID::stringutils::latin1ToUtf8 ( ent.release ), "accessibility/unknown-release" ) );
 	parts.add ( chipTypeText ( ent, true ) );
 	parts.add ( videoStandardText ( ent ) );
 	parts.add ( spokenLength ( SID::getTuneLength ( ent.file, subTune ) ) );

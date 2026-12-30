@@ -41,7 +41,7 @@ public:
 	void loadROMs ( SIDPlayer& player );
 
 	// Load ultraSID.db and the similarity vectors, apply tune overrides, publish versions to InstallState
-	void loadDatabase ( SIDPlayer& player );
+	void loadDatabase ();
 
 	// Parse sidid.cfg into a fresh shared player config, keeping the already
 	// loaded profiles and overrides

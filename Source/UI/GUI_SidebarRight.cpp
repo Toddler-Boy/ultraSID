@@ -96,13 +96,17 @@ void GUI_SidebarRight::likeChanged ()
 }
 //-----------------------------------------------------------------------------
 
-void GUI_SidebarRight::showTune ( const SidTuneInfoEZ& info, const int numChips, const bool isNTSC, const bool digiUsed )
+void GUI_SidebarRight::showTune ( const libUltraSID::tune::Info& info, const bool digiUsed )
 {
-	for ( auto chipIndex = 0; const auto& model : info.model )
+	const auto	numChips = int ( info.models.size () );
+
+	for ( auto chipIndex = 0; const auto chipModel : info.models )
 	{
+		const auto	model = std::string ( libUltraSID::sid::toString ( chipModel ) );
+
 		chips.setModel ( chipIndex, model );
-		chips.setProfile ( chipIndex, info.chipProfile, info.chipProfile, info.chipProfileIsApproved );
-		chips.getChipState ( chipIndex ).reset ( isNTSC, model );
+		chips.setProfile ( chipIndex, info.chipProfile, info.chipProfile, info.isChipProfileApproved );
+		chips.getChipState ( chipIndex ).reset ( info.isNtsc, model );
 
 		++chipIndex;
 	}
@@ -122,7 +126,7 @@ void GUI_SidebarRight::showTune ( const SidTuneInfoEZ& info, const int numChips,
 	}
 
 	freqLines.setChipsUsed ( numChips, info.usesFm );
-	freqLines.reset ( isNTSC );
+	freqLines.reset ( info.isNtsc );
 }
 //-----------------------------------------------------------------------------
 

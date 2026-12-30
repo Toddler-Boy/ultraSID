@@ -196,11 +196,11 @@ bool hvscsource::allPathsValid ( const juce::File& rootOrZip, const juce::String
 }
 //-----------------------------------------------------------------------------
 
-void hvscsource::loadBytes ( const char* fileName, std::vector<uint8_t>& bufferRef )
+std::vector<uint8_t> hvscsource::loadBytes ( const std::string& path )
 {
-	const auto	mb = loadData ( fileName );
+	const auto	mb = loadData ( path );
 	const auto	data = static_cast<const uint8_t*> ( mb.getData () );
 
-	bufferRef.assign ( data, data + mb.getSize () );
+	return { data, data + mb.getSize () };
 }
 //-----------------------------------------------------------------------------

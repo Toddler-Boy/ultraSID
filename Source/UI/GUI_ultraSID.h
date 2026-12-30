@@ -254,7 +254,7 @@ private:
 	void toggleChipProfileEditor ();
 	void closeChipProfileEditor ();
 	void restartTweakRender ( uint32_t resumeMS );
-	[[ nodiscard ]] SIDPlayer::ChipSettings currentChipSettings () const;
+	[[ nodiscard ]] libUltraSID::profiles::ChipProfile currentChipProfile () const;
 
 	std::unique_ptr<GUI_ChipProfileEditor>	chipEditor;
 	bool	inTweakRestart = false;

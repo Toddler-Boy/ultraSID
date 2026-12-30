@@ -7,8 +7,8 @@
 
 #include "sid_scanner.h"
 
-#include "libSidplayEZ/src/EZ/dsp-downmix.h"
-#include "libSidplayEZ/src/EZ/dsp-subsonic-filter.h"
+#include "libUltraSID/src/dsp/DownMix.h"
+#include "libUltraSID/src/dsp/SubsonicFilter.h"
 
 #include "ultra-shared/Config/YamlFile.h"
 
@@ -27,23 +27,25 @@ juce::File ultraSIDHVSCPath ()
 }
 //-----------------------------------------------------------------------------
 
-void scannerLoadBytes ( const char* fileName, std::vector<uint8_t>& bufferRef )
+std::vector<uint8_t> scannerLoadBytes ( const std::string& path )
 {
 	// Collection paths start with a slash, which can look absolute too
 	static const auto	dataPath = dataRoot ().getFullPathName ();
 
-	if ( ! juce::String ( fileName ).startsWith ( dataPath ) )
+	if ( ! juce::String ( path ).startsWith ( dataPath ) )
 	{
-		hvscsource::loadBytes ( fileName, bufferRef );
-		tunepatches::apply ( fileName, bufferRef );
-		return;
+		auto	bytes = hvscsource::loadBytes ( path );
+		tunepatches::apply ( path.c_str (), bytes );
+
+		return bytes;
 	}
 
 	juce::MemoryBlock	mb;
-	juce::File ( fileName ).loadFileAsData ( mb );
+	juce::File ( path ).loadFileAsData ( mb );
 
-	const auto*	data = static_cast<const uint8_t*> ( mb.getData () );
-	bufferRef.assign ( data, data + mb.getSize () );
+	const auto	data = static_cast<const uint8_t*> ( mb.getData () );
+
+	return { data, data + mb.getSize () };
 }
 //-----------------------------------------------------------------------------
 
@@ -59,11 +61,11 @@ static juce::MemoryBlock loadRom ( const char* name )
 }
 //-----------------------------------------------------------------------------
 
-MeasureLoudness::MeasureLoudness ( std::shared_ptr<const libsidplayEZ::SharedPlayerConfig> config )
+MeasureLoudness::MeasureLoudness ( std::shared_ptr<const libUltraSID::profiles::SharedConfig> config )
 {
 	engine.setSharedConfig ( std::move ( config ) );
 
-	engine.setSamplerate ( 44100 );
+	engine.setSampleRate ( 44100 );
 
 	// The blocks outlive every engine regardless of whether setRoms copies
 	static const auto	kernal = loadRom ( "kernal.bin" );
@@ -89,25 +91,25 @@ static std::string settingsHash16 ( const std::string& text )
 }
 //-----------------------------------------------------------------------------
 
-bool has6581 ( const SidTuneInfoEZ& info )
+bool has6581 ( const libUltraSID::tune::Info& info )
 {
-	return std::ranges::find ( info.model, "6581" ) != info.model.end ();
+	return std::ranges::contains ( info.models, libUltraSID::sid::Model::mos6581 );
 }
 //-----------------------------------------------------------------------------
 
-std::string settingsFingerprint ( const SidTuneInfoEZ& info, const uint32_t lengthMs )
+std::string settingsFingerprint ( const libUltraSID::tune::Info& info, const uint32_t lengthMs )
 {
 	// The chip part collapses to a marker where profile values can't matter
 	// (emu editors pin their own settings, 8580s have no profiles); elsewhere
 	// it is the applied non-default values, so unprofiled tunes serialize
 	// empty and new transparent-by-default fields change nothing
 	auto	text = info.chipProfile.starts_with ( "emu-" ) ? info.chipProfile
-				 : has6581 ( info ) ? info.chipSettingsValues : std::string ( "8580" );
+				 : has6581 ( info ) ? info.chipSettings : std::string ( "8580" );
 
 	text += "|";
-	for ( const auto& model : info.model )
-		text += model + ",";
-	text += "|" + info.clock + "|" + std::to_string ( info.stereoWidth ) + "|" + info.md5 + "|" + std::to_string ( lengthMs );
+	for ( const auto model : info.models )
+		text += std::string ( libUltraSID::sid::toString ( model ) ) + ",";
+	text += std::string ( info.isNtsc ? "|NTSC|" : "|PAL|" ) + std::to_string ( info.stereoWidth ) + "|" + info.md5 + "|" + std::to_string ( lengthMs );
 
 	if ( info.fmAdjust != 0.0f )
 		text += "|fm " + std::to_string ( info.fmAdjust );
@@ -208,16 +210,16 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 
 	lengthWanted += loopExtraBlocks * sixtyHzLength;
 
-	if ( ! engine.loadSidFile ( scannerLoadBytes, filename ) )
-		return { "loadSidFile failed", -96.0f, -96.0f, true, true };
+	if ( const auto error = engine.load ( filename, scannerLoadBytes ( filename ) ) )
+		return { error, -96.0f, -96.0f, true, true };
 
-	if ( ! engine.setTuneNumber ( tuneNo, useFilter ) )
-		return { "setTuneNumber failed", -96.0f, -96.0f, true, true };
+	if ( const auto error = engine.selectSong ( unsigned ( tuneNo ), useFilter ) )
+		return { error, -96.0f, -96.0f, true, true };
 
 	if ( engine.isJammed () )
 		return { "HLT", -96.0f, -96.0f, true, true };
 
-	const auto& info = engine.getFileInfo ();
+	const auto& info = engine.getInfo ();
 	const auto	numChips = engine.getNumChips ();
 
 	Z_DLOG ( juce::String ( filename ) << " tune " << tuneNo << ": width " << info.stereoWidth << ", profile \"" << juce::String ( info.chipProfile ) << "\"" );
@@ -238,7 +240,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 
 	constexpr auto	silentLevel = 1e-3f;	// -60 dBFS block peak counts as silent
 
-	const auto	analyzeDigi = info.digiPlayer || info.c64PlayAddress == 0;
+	const auto	analyzeDigi = info.hasDigiPlayer || info.playAddress == 0;
 
 	// Rate detection wants raw level changes, not display conditioning
 	engine.setDigiSmoothing ( false );
@@ -249,9 +251,9 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 	// verdict scan in unknown mode: the buffer keeps the plain nibble level
 	// (wiggler detection intact) and every register's write rate is counted.
 	// "none" rows are counted too, only to notice when a row is wrong
-	const auto	listedAsNone = info.digiCovered && ! info.digiPlayer;
-	const auto	scanMode = info.digiPlayer && info.digiCovered ? info.digiMode : reSIDfp::DigiMode::unknown;
-	engine.setDigiScan ( scanMode );
+	const auto	listedAsNone = info.isDigiCovered && ! info.hasDigiPlayer;
+	const auto	scanMode = info.hasDigiPlayer && info.isDigiCovered ? info.digiMode : libUltraSID::sid::DigiMode::unknown;
+	engine.setDigiScanMode ( scanMode );
 
 	// One digi buffer per chip, a fixed [ 3 ] would overflow on PSID v5 tunes
 	const auto	chipCount = size_t ( numChips );
@@ -285,7 +287,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 		return activity;
 	};
 
-	libsidplayEZ::dsp::SubsonicFilter	subsonicFilter[ 2 ];
+	libUltraSID::dsp::SubsonicFilter	subsonicFilter[ 2 ];
 
 	// Publishes rendered-audio/wall-time as one consistent pair, so the reader
 	// can never see a numerator and denominator from different moments
@@ -309,7 +311,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 
 		const auto	requestLength = std::min ( lengthWanted, sixtyHzLength );	// generate only up to 60Hz worth of data
 		{
-			const auto	wordsWritten = engine.runEmulation ( std::span ( outBufferL, requestLength ), isStereo ? std::span<float> ( outBufferR, requestLength ) : std::span<float> (), digiSpans );
+			const auto	wordsWritten = engine.render ( std::span ( outBufferL, requestLength ), isStereo ? std::span<float> ( outBufferR, requestLength ) : std::span<float> (), digiSpans );
 
 			// Some rips end by crashing the CPU (a BRK into the psid driver's halt
 			// trap): everything rendered so far is the tune, and a dead CPU can't
@@ -323,7 +325,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 			if ( blockIndex < musicBlocks )
 			{
 				if ( isStereo )
-					libsidplayEZ::dsp::downMix ( outBufferL, outBufferR, wordsWritten, info.stereoWidth * 0.01f );
+					libUltraSID::dsp::downMix ( outBufferL, outBufferR, wordsWritten, info.stereoWidth * 0.01f );
 
 				const float*	ebuChannels[ 2 ] = { outBufferL, isStereo ? outBufferR : nullptr };
 				ebu.process ( ebuChannels, wordsWritten );
@@ -333,22 +335,18 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 				{
 					for ( auto chip = 0; chip < numChips; ++chip )
 					{
-						uint8_t	regs[ 32 ];
-						if ( engine.getSidStatus ( chip, regs ) )
+						// A voice routed into the filter is shaped or, with no mode
+						// selected, muted; an engaged filter with nothing routed is inaudible
+						filterUsed = ( engine.getRegisters ( chip )[ 0x17 ] & 0x07 ) != 0;
+
+						if ( filterUsed )
 						{
-							// A voice routed into the filter is shaped or, with no mode
-							// selected, muted; an engaged filter with nothing routed is inaudible
-							filterUsed = ( regs[ 0x17 ] & 0x07 ) != 0;
+							// Rendering filter-less on a stale verdict, bail for a filtered re-render
+							if ( ! useFilter )
+								return { .filterMismatch = true };
 
-							if ( filterUsed )
-							{
-								// Rendering filter-less on a stale verdict, bail for a filtered re-render
-								if ( ! useFilter )
-									return { .filterMismatch = true };
-
-								setFeature ( featFilter );
-								break;
-							}
+							setFeature ( featFilter );
+							break;
 						}
 					}
 				}
@@ -452,17 +450,15 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 	std::string	digiHint;
 	std::string	digiCheck;
 
-	if ( scanMode == reSIDfp::DigiMode::unknown && analyzeDigi )
+	if ( scanMode == libUltraSID::sid::DigiMode::unknown && analyzeDigi )
 	{
-		reSIDfp::DigiCapture::WriteRates	merged;
+		libUltraSID::sid::DigiCapture::WriteRates	merged;
 
 		for ( auto chip = 0; chip < numChips; ++chip )
 		{
-			reSIDfp::DigiCapture::WriteRates	rates;
-			if ( ! engine.getDigiWriteRates ( chip, rates ) )
-				continue;
+			const auto&	rates = engine.getDigiWriteRates ( chip );
 
-			for ( auto reg = 0; reg < reSIDfp::DigiCapture::watchedRegs; ++reg )
+			for ( auto reg = 0; reg < libUltraSID::sid::DigiCapture::watchedRegs; ++reg )
 			{
 				merged.maxPerBlock[ reg ] = std::max ( merged.maxPerBlock[ reg ], rates.maxPerBlock[ reg ] );
 				merged.busyBlocks[ reg ] = std::max ( merged.busyBlocks[ reg ], rates.busyBlocks[ reg ] );
@@ -470,7 +466,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 		}
 
 		std::set<int>	racing;
-		for ( auto reg = 0; reg < reSIDfp::DigiCapture::watchedRegs; ++reg )
+		for ( auto reg = 0; reg < libUltraSID::sid::DigiCapture::watchedRegs; ++reg )
 			if ( merged.busyBlocks[ reg ] >= digiBlocksNeeded )
 			{
 				racing.insert ( reg );
@@ -496,12 +492,11 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 			writeRates.clear ();
 			digiHint.clear ();
 		}
-		else if ( racing.empty () && digiActiveBlocks < digiBlocksNeeded && info.c64PlayAddress == 0 && renderLengthMs >= digiCheckMinMs )
+		else if ( racing.empty () && digiActiveBlocks < digiBlocksNeeded && info.playAddress == 0 && renderLengthMs >= digiCheckMinMs )
 		{
 			// Without a play address a longer tune is likely a digi. BASIC
 			// programs never have one, so it says nothing about them
-			const auto	tuneInfo = engine.getSidTune ().getInfo ();
-			if ( tuneInfo && tuneInfo->compatibility () != SidTuneInfo::COMPATIBILITY_BASIC )
+			if ( info.environment != libUltraSID::tune::Environment::basic )
 				digiCheck = "no play address, but no digi found, " + fastestText;
 		}
 	}
@@ -542,8 +537,7 @@ MeasureLoudness::result MeasureLoudness::measureTune ( const char* filename, con
 	res.digiHint = digiHint;
 	res.digiCheck = digiCheck;
 
-	if ( const auto tuneInfo = engine.getSidTune ().getInfo () )
-		res.dataBytes = tuneInfo->c64dataLen ();
+	res.dataBytes = info.dataLength;
 
 	return res;
 }

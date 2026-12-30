@@ -91,7 +91,7 @@ public:
 	// CRT page
 	void loadGameArtwork ( const juce::String& sidName, const juce::String& index = "" )	{	crtPage.loadGameArtwork ( sidName, index );	}
 	void loadGameArtwork ( const int index )				{	crtPage.loadGameArtwork ( index );	}
-	void setTuneStrings ( const SidTuneInfoEZ& info )		{	crtPage.setStrings ( info );	}
+	void setTuneStrings ( const libUltraSID::tune::Info& info )		{	crtPage.setStrings ( info );	}
 	[[ nodiscard ]] bool isCRTVisible () const				{	return crtPage.isVisible ();	}
 	[[ nodiscard ]] bool areCRTSettingsVisible () const		{	return crtPage.areSettingsVisible ();	}
 	void showCRTSettings ( const bool visible )				{	crtPage.showSettings ( visible );	}

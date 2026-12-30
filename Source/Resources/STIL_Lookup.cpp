@@ -1,6 +1,6 @@
 #include "STIL_Lookup.h"
 
-#include "libSidplayEZ/src/EZ/tinyCSV.h"
+#include "libUltraSID/src/TinyCSV.h"
 
 #include "ultra-shared/Config/DataSource.h"
 
@@ -14,8 +14,8 @@ void STILLookup::load ()
 	if ( str.empty () )
 		return;
 
-	auto	csv = libsidplayEZ::TinyCSV ();
-	const auto	numEntries = csv.parseCSV ( str );
+	auto	csv = libUltraSID::TinyCSV ();
+	const auto	numEntries = csv.parse ( str );
 
 	for ( auto i = 0; i < numEntries; ++i )
 		entries.push_back (	{ csv.get ( i, "folder" ), csv.get ( i, "name" ), csv.get ( i, "initials" ) } );

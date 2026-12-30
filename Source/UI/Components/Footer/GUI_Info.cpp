@@ -2,7 +2,7 @@
 
 #include "GUI_Info.h"
 
-#include "libSidplayEZ/src/EZ/SidTuneInfoEZ.h"
+#include "libUltraSID/src/tune/Info.h"
 
 #include "Helpers/Messages.h"
 
@@ -51,7 +51,7 @@ void GUI_Info::lookAndFeelChanged ()
 }
 //-----------------------------------------------------------------------------
 
-void GUI_Info::setStrings ( const SidTuneInfoEZ& src )
+void GUI_Info::setStrings ( const libUltraSID::tune::Info& src )
 {
 	title.setText ( src.title );
 	author.setText ( src.author );

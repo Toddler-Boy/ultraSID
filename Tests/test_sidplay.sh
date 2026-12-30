@@ -1,5 +1,5 @@
 #!/bin/bash -e
-# Build (on demand) and run the libSidplayEZ golden-output regression +
+# Build (on demand) and run the libUltraSID golden-output regression +
 # performance test from the repo root. Arguments are forwarded to the tool:
 #   ./Tests/test_sidplay.sh [hvscRoot] [seconds] [-jN]
 # (roots live in Tests/data-roots.txt, machine-specific; the argument overrides $HVSC$;

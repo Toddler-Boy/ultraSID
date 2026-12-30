@@ -815,7 +815,7 @@ void GUI_ultraSID::setUserRoot ()
 
 void GUI_ultraSID::loadDatabase ()
 {
-	roots.loadDatabase ( player );
+	roots.loadDatabase ();
 	checkDatabaseStatus ();
 
 	mainScreen.pages.setFileDatabase ( database->getAllEntries () );

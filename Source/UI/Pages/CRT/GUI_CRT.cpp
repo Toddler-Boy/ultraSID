@@ -2,7 +2,7 @@
 
 #include "GUI_CRT.h"
 
-#include "libSidplayEZ/src/stringutils.h"
+#include "libUltraSID/src/StringUtils.h"
 
 #include "ultra-shared/Config/BuildInfo.h"
 #include "ultra-shared/Config/DataSource.h"
@@ -65,7 +65,7 @@ GUI_CRT::GUI_CRT ()
 	settingsPanel.onOverlayChanged = [ this ]	{	overlay.updateOverlay ();		};
 	settingsPanel.onZoomChanged = [ this ]		{	overlay.updateZoom ();			};
 
-	settingsPanel.autoSystem = [ this ]			{	return lastForceNTSC ? juce::String ( "NTSC" ) : juce::String ( sidInfoStr.clock );	};
+	settingsPanel.autoSystem = [ this ]			{	return juce::String ( lastForceNTSC || tuneInfo.isNtsc ? "NTSC" : "PAL" );	};
 	settingsPanel.autoFirstLuma = [ this ]		{	return lastFirstLuma;	};
 
 	// Screenshot browser
@@ -220,9 +220,9 @@ void GUI_CRT::showArtworkIndex ( const int index )
 }
 //-----------------------------------------------------------------------------
 
-void GUI_CRT::setStrings ( const SidTuneInfoEZ& src )
+void GUI_CRT::setStrings ( const libUltraSID::tune::Info& src )
 {
-	sidInfoStr = src;
+	tuneInfo = src;
 	composeDirty = true;
 }
 //-----------------------------------------------------------------------------
@@ -712,7 +712,7 @@ void GUI_CRT::drawRasterBars ( uint8_t* dst, const uint16_t cpuCycles )
 	};
 
 	// Convert cycles to rasterlines of the emulated machine, whatever the CRT displays
-	const auto	cyclesPerLine = sidInfoStr.clock == "NTSC" ? 65 : 63;
+	const auto	cyclesPerLine = tuneInfo.isNtsc ? 65 : 63;
 	const auto	lineWidth = cyclesPerLine * 8;
 	const auto	fullLines = cpuCycles / cyclesPerLine;
 	const auto	remainder = ( cpuCycles - ( fullLines * cyclesPerLine ) ) * 8;
@@ -1187,12 +1187,12 @@ void GUI_CRT::composePlayerScreen ( const std::string& currentTime, const std::s
 	// The tune fields stay quiet on the boot screen
 	if ( isPlayerUI )
 	{
-		const auto	title = printableOnly ( stringutils::utf8toExtendedASCII ( sidInfoStr.title ) );
+		const auto	title = printableOnly ( libUltraSID::stringutils::utf8ToLatin1 ( tuneInfo.title ) );
 
 		pokeField ( "NAME", title.empty () ? printableOnly ( sidname.toStdString () ) : title );
 
 		// The filename without extension, cut to the 16 chars CBM DOS allows
-		auto	file = printableOnly ( stringutils::utf8toExtendedASCII ( sidname.upToLastOccurrenceOf ( ".", false, false ).toStdString () ) );
+		auto	file = printableOnly ( libUltraSID::stringutils::utf8ToLatin1 ( sidname.upToLastOccurrenceOf ( ".", false, false ).toStdString () ) );
 		if ( file.size () > 16 )
 			file.resize ( 16 );
 
@@ -1201,32 +1201,32 @@ void GUI_CRT::composePlayerScreen ( const std::string& currentTime, const std::s
 		// Ready-made load-line tails, the layout draws the opening LOAD"/RUN"
 		pokeField ( "FILE64", file + "\",8,1" );
 		pokeField ( "FILE128", file + "\" FROM 8" );
-		pokeField ( "AUTHOR", printableOnly ( stringutils::utf8toExtendedASCII ( sidInfoStr.author ) ) );
-		pokeField ( "RELEASE", printableOnly ( stringutils::utf8toExtendedASCII ( sidInfoStr.released ) ) );
-		pokeField ( "TUNE", std::to_string ( sidInfoStr.currentSong ) + " of " + std::to_string ( sidInfoStr.numSongs ) );
+		pokeField ( "AUTHOR", printableOnly ( libUltraSID::stringutils::utf8ToLatin1 ( tuneInfo.author ) ) );
+		pokeField ( "RELEASE", printableOnly ( libUltraSID::stringutils::utf8ToLatin1 ( tuneInfo.released ) ) );
+		pokeField ( "TUNE", std::to_string ( tuneInfo.currentSong ) + " of " + std::to_string ( tuneInfo.numSongs ) );
 
 		std::string	models;
-		for ( const auto& m : sidInfoStr.model )
-			models += ( models.empty () ? "" : "+" ) + m;
+		for ( const auto model : tuneInfo.models )
+			models += std::string ( models.empty () ? "" : "+" ) + libUltraSID::sid::toString ( model );
 
 		// The clock has its own field, drop it from the speed string
-		auto	speed = sidInfoStr.speed;
+		auto	speed = tuneInfo.speed;
 		if ( const auto paren = speed.find ( " (" ); paren != std::string::npos )
 			speed.resize ( paren );
 
 		pokeField ( "MODEL", printableOnly ( models ) );
-		pokeField ( "CLOCK", printableOnly ( sidInfoStr.clock ) );
+		pokeField ( "CLOCK", tuneInfo.isNtsc ? "NTSC" : "PAL" );
 		pokeField ( "SPEED", printableOnly ( speed ) );
 
 		char	buf[ 24 ];
 
-		std::snprintf ( buf, sizeof ( buf ), "$%04X-%04X", sidInfoStr.c64LoadAddress, uint16_t ( sidInfoStr.c64LoadAddress + sidInfoStr.c64DataLength - 1 ) );
+		std::snprintf ( buf, sizeof ( buf ), "$%04X-%04X", tuneInfo.loadAddress, uint16_t ( tuneInfo.loadAddress + tuneInfo.dataLength - 1 ) );
 		pokeField ( "LOAD", buf );
 
-		std::snprintf ( buf, sizeof ( buf ), "$%04X", sidInfoStr.c64InitAddress );
+		std::snprintf ( buf, sizeof ( buf ), "$%04X", tuneInfo.initAddress );
 		pokeField ( "INIT", buf );
 
-		std::snprintf ( buf, sizeof ( buf ), "$%04X", sidInfoStr.c64PlayAddress );
+		std::snprintf ( buf, sizeof ( buf ), "$%04X", tuneInfo.playAddress );
 		pokeField ( "PLAY", buf );
 
 		pokeField ( "TIME", currentTime, true );

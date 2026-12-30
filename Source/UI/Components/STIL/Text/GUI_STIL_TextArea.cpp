@@ -1,6 +1,6 @@
 #include "GUI_STIL_TextArea.h"
 
-#include "libSidplayEZ/src/stringutils.h"
+#include "libUltraSID/src/StringUtils.h"
 
 #include "ultra-shared/Helpers/Regex.h"
 #include "ultra-shared/Resources/Strings.h"
@@ -181,7 +181,7 @@ GUI_STIL_TextArea::LinkText GUI_STIL_TextArea::linkText ( const std::string& pat
 	// Spaces that don't break keep the title on one line
 	auto inOnePiece = [] ( const std::string& title )
 	{
-		return juce::String ( stringutils::extendedASCIItoUTF8 ( tunenames::sentenceName ( title ) ) ).replaceCharacter ( ' ', juce::juce_wchar ( 0xa0 ) );
+		return juce::String ( libUltraSID::stringutils::latin1ToUtf8 ( tunenames::sentenceName ( title ) ) ).replaceCharacter ( ' ', juce::juce_wchar ( 0xa0 ) );
 	};
 
 	const auto	target = db::findDatabaseEntry ( key );
@@ -198,7 +198,7 @@ GUI_STIL_TextArea::LinkText GUI_STIL_TextArea::linkText ( const std::string& pat
 
 	const auto	knownAuthor = ! target->author.empty () && ! target->author.starts_with ( "<?" );
 
-	return { inOnePiece ( std::string ( target->name ) ), sameAuthor || ! knownAuthor ? juce::String () : stringutils::extendedASCIItoUTF8 ( target->author ) };
+	return { inOnePiece ( std::string ( target->name ) ), sameAuthor || ! knownAuthor ? juce::String () : libUltraSID::stringutils::latin1ToUtf8 ( target->author ) };
 }
 //----------------------------------------------------------------------------------
 

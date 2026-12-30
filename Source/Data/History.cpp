@@ -2,7 +2,7 @@
 
 #include "History.h"
 
-#include "libSidplayEZ/src/EZ/tinyCSV.h"
+#include "libUltraSID/src/TinyCSV.h"
 
 #include "ultra-shared/Helpers/FileUtils.h"
 
@@ -34,8 +34,8 @@ void History::load ()
 	if ( ! file.existsAsFile () )
 		return;
 
-	libsidplayEZ::TinyCSV	csv;
-	const auto	numRows = csv.parseCSV ( file.loadFileAsString ().toStdString () );
+	libUltraSID::TinyCSV	csv;
+	const auto	numRows = csv.parse ( file.loadFileAsString ().toStdString () );
 
 	const auto	isDamaged = ! csv.getError ().empty ();
 	if ( isDamaged )

@@ -269,8 +269,8 @@ void ProcessingThread::run ()
 	//
 	// Parse all configuration once; every player re-uses the same shared data
 	//
-	auto	sharedConfig = std::make_shared<libsidplayEZ::SharedPlayerConfig> ();
-	if ( ! sharedConfig->loadSidIDConfig ( sididCfgPath ) )
+	auto	sharedConfig = std::make_shared<libUltraSID::profiles::SharedConfig> ();
+	if ( ! sharedConfig->loadPlayerIds ( sididCfgPath ) )
 	{
 		sendActionMessage ( "error Failed to parse \"Data/sidid.cfg\"" );
 		juce::JUCEApplication::getInstance ()->setApplicationReturnValue ( 20 );
@@ -543,7 +543,7 @@ void ProcessingThread::run ()
 
 		auto checkNext = [ & ]
 		{
-			libsidplayEZ::TuneResolver	resolver;
+			libUltraSID::TuneResolver	resolver;
 			resolver.setSharedConfig ( sharedConfig );
 
 			for ( size_t n; ( n = next++ ) < tunes.size () && ! threadShouldExit (); )
@@ -553,7 +553,9 @@ void ProcessingThread::run ()
 				if ( std::ranges::all_of ( songs, [] ( const Song& song ) { return song.storedHash.empty (); } ) )
 					continue;
 
-				if ( ! resolver.load ( scannerLoadBytes, resolveTuneSpec ( tunes[ n ].name ).toRawUTF8 () ) )
+				const auto	path = resolveTuneSpec ( tunes[ n ].name ).toStdString ();
+
+				if ( resolver.load ( path, scannerLoadBytes ( path ) ) )
 					continue;
 
 				for ( auto i = size_t ( 0 ); i < songs.size (); ++i )

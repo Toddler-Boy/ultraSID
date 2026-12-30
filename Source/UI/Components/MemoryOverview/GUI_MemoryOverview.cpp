@@ -50,7 +50,7 @@ void GUI_MemoryOverview::paint ( juce::Graphics& g )
 	};
 
 	// Tune itself
-	showRegion ( info.c64LoadAddress, info.c64DataLength, false, juce::Colour ( 0xff706deb ) );	// Light blue
+	showRegion ( info.loadAddress, info.dataLength, false, juce::Colour ( 0xff706deb ) );	// Light blue
 
 	// Basic
 	showRegion ( 0xA000, 0x2000, true, juce::Colours::yellow );
@@ -71,7 +71,7 @@ void GUI_MemoryOverview::paint ( juce::Graphics& g )
 
 juce::String GUI_MemoryOverview::getTooltip ()
 {
-	if ( ! info.c64DataLength )
+	if ( ! info.dataLength )
 		return strings->get ( "memory/nothing_loaded_tip" );
 
 	// The themed strings are fmt patterns, so a translation can reorder the
@@ -82,19 +82,19 @@ juce::String GUI_MemoryOverview::getTooltip ()
 		return fmt::format ( fmt::runtime ( pattern ), std::forward<decltype ( args )> ( args )... );
 	};
 
-	auto	tip = format ( "memory/load_address", info.c64LoadAddress, info.c64LoadAddress + info.c64DataLength - 1,
-						   textutils::getHumanNumber ( info.c64DataLength ).toStdString () ) + "\n";
+	auto	tip = format ( "memory/load_address", info.loadAddress, info.loadAddress + info.dataLength - 1,
+						   textutils::getHumanNumber ( info.dataLength ).toStdString () ) + "\n";
 
-	if ( info.c64InitAddress )
-		tip += format ( "memory/init_address", info.c64InitAddress );
+	if ( info.initAddress )
+		tip += format ( "memory/init_address", info.initAddress );
 	else
 		tip += strings->get ( "memory/basic_program" ).toStdString ();
 
-	if ( info.c64PlayAddress )
-		tip += "\n" + format ( "memory/play_address", info.c64PlayAddress );
+	if ( info.playAddress )
+		tip += "\n" + format ( "memory/play_address", info.playAddress );
 
-	if ( ! info.playroutineID.empty () )
-		for ( const auto& pr : info.playroutineID )
+	if ( ! info.players.empty () )
+		for ( const auto& pr : info.players )
 			tip += "\n" + format ( "memory/playroutine", pr );
 
 	tip += "\n" + info.speed;
@@ -103,7 +103,7 @@ juce::String GUI_MemoryOverview::getTooltip ()
 }
 //-----------------------------------------------------------------------------
 
-void GUI_MemoryOverview::setSidTuneInfo ( const SidTuneInfoEZ& _info )
+void GUI_MemoryOverview::setSidTuneInfo ( const libUltraSID::tune::Info& _info )
 {
 	info = _info;
 	repaint ();

@@ -2,7 +2,7 @@
 
 #include "GUI_ExportItems.h"
 
-#include "libSidplayEZ/src/EZ/tinyCSV.h"
+#include "libUltraSID/src/TinyCSV.h"
 
 #include "ultra-shared/Helpers/FileUtils.h"
 #include "ultra-shared/Resources/Icons.h"
@@ -512,8 +512,8 @@ void GUI_ExportItems::load ()
 	if ( ! file.existsAsFile () )
 		return;
 
-	libsidplayEZ::TinyCSV	csv;
-	const auto	numEntries = csv.parseCSV ( file.loadFileAsString ().toStdString () );
+	libUltraSID::TinyCSV	csv;
+	const auto	numEntries = csv.parse ( file.loadFileAsString ().toStdString () );
 
 	if ( const auto& err = csv.getError (); ! err.empty () )
 		Z_ERR ( "Export list: " << err );

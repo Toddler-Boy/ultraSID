@@ -83,7 +83,7 @@ static juce::MemoryBlock makePSIDv5 ( const juce::String& title, const bool isNT
 	h[ 0x7B ] = 0x50;	// from $D500
 	h[ 0x83 ] = 0x90;	// 1:30
 
-	const auto	area = libsidplayfp::psidinfo::writeV5 ( { title.toStdString (), "V. Author", "2026 V" } );
+	const auto	area = libUltraSID::tune::psidinfo::writeV5 ( { title.toStdString (), "V. Author", "2026 V" } );
 	std::memcpy ( h + 0x16, area->data (), area->size () );
 
 	// Valid too, but not the recommended layout

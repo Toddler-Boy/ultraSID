@@ -6,7 +6,7 @@
 #include <string>
 #include <unordered_map>
 
-namespace libsidplayEZ { struct SharedPlayerConfig; }
+namespace libUltraSID::profiles { struct SharedConfig; }
 
 //-----------------------------------------------------------------------------
 
@@ -33,7 +33,7 @@ public:
 
 	// For the hint save: hints of tunes digi-tunes.csv covers by now are
 	// stale to-do items and get dropped
-	void setSharedConfig ( std::shared_ptr<const libsidplayEZ::SharedPlayerConfig> config )	{	sharedConfig = std::move ( config );	}
+	void setSharedConfig ( std::shared_ptr<const libUltraSID::profiles::SharedConfig> config )	{	sharedConfig = std::move ( config );	}
 
 	struct entry
 	{
@@ -83,6 +83,6 @@ private:
 	template <typename FormatValues>
 	void saveFile ( const char* filename, FormatValues formatValues );
 
-	std::shared_ptr<const libsidplayEZ::SharedPlayerConfig>	sharedConfig;
+	std::shared_ptr<const libUltraSID::profiles::SharedConfig>	sharedConfig;
 };
 //-----------------------------------------------------------------------------

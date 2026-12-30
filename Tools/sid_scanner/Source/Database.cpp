@@ -3,7 +3,7 @@
 
 #include "Database.h"
 
-#include "libSidplayEZ/src/EZ/shared-config.h"
+#include "libUltraSID/src/profiles/SharedConfig.h"
 
 #include "ultra-shared/Helpers/FileUtils.h"
 
@@ -419,7 +419,7 @@ void Database::saveDigiHints ()
 
 		// A tune covered by digi-tunes.csv in the meantime is handled, its
 		// hint was the to-do item
-		if ( sharedConfig && sharedConfig->digiSelector.getDigi ( name.c_str (), ".sid", {} ).covered )
+		if ( sharedConfig && sharedConfig->digis.getDigi ( name + ".sid", {} ).isCovered )
 			continue;
 
 		// Hints carry spaces, subtunes join on '|'; "-" pads a subtune

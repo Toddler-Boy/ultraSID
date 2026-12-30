@@ -2,7 +2,7 @@
 
 #include <JuceHeader.h>
 
-#include "libSidplayEZ/src/fm/FmVoice.h"
+#include "libUltraSID/src/fm/FmVoice.h"
 
 #include "Audio/sid-constants.h"
 
@@ -23,7 +23,7 @@ public:
 	// this
 	void reset ( const bool isNTSC );
 	void updateState ( uint8_t* regs, const int regIndex );
-	void updateState ( const libsidplayfp::FmVoices* voices, const int index );
+	void updateState ( const libUltraSID::fm::Voices* voices, const int index );
 
 private:
 	[[ nodiscard ]] inline float pitchRegToFreq ( const uint16_t _curPitch ) const

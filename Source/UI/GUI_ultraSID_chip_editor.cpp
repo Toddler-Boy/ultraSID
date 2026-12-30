@@ -1,3 +1,5 @@
+#include "libUltraSID/src/profiles/CollectionPath.h"
+
 #include "App/SharedProfiles.h"
 
 #include "GUI_ChipProfileEditor.h"
@@ -26,7 +28,7 @@ void GUI_ultraSID::toggleChipProfileEditor ()
 
 	player.setLiveTweak ( true );
 
-	chipEditor->refresh ( currentChipSettings () );
+	chipEditor->refresh ( currentChipProfile () );
 
 	// Re-render throttled, playback continues right where it is
 	restartTweakRender ( player.getTimeMS () );
@@ -73,26 +75,23 @@ void GUI_ultraSID::restartTweakRender ( const uint32_t resumeMS )
 }
 //-----------------------------------------------------------------------------
 
-SIDPlayer::ChipSettings GUI_ultraSID::currentChipSettings () const
+libUltraSID::profiles::ChipProfile GUI_ultraSID::currentChipProfile () const
 {
 	const auto&	info = player.getFileInfo ();
 
-	// Emu-based editor tunes get fixed engine-side values, mirror them (only
-	// the two that differ from the struct defaults)
-	if ( juce::String ( info.chipProfile ).startsWith ( "emu-" ) )
+	// Tunes from an editor with an emulation have no profile, only settings
+	if ( info.chipProfile.starts_with ( "emu-" ) )
 	{
-		SIDPlayer::ChipSettings	s;
+		libUltraSID::profiles::ChipProfile	profile;
 
-		s.name = info.chipProfile;
-		s.flt0Dac = 0.5;
-		s.fltGain = 1.0;
+		profile.name = info.chipProfile;
+		profile.settings = player.getChipSettings ();
 
-		return s;
+		return profile;
 	}
 
 	if ( const auto cfg = profiles->getPlayerConfig () )
-		if ( const auto* tuneInfo = player.getSidTune ().getInfo () )
-			return cfg->chipSelector.getProfile ( tuneInfo->path (), tuneInfo->dataFileName (), int ( info.currentSong ) );
+		return cfg->chips.getProfile ( libUltraSID::profiles::collectionPath ( info.filename ), info.currentSong );
 
 	return {};
 }

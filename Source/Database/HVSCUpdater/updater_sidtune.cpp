@@ -4,15 +4,20 @@
 
 #include "updater_sidtune.h"
 
-using namespace libsidplayfp;
+namespace psid = libUltraSID::tune::psid;
+namespace psidinfo = libUltraSID::tune::psidinfo;
 
-// The flags word holds one 2-bit model field per SID chip. PSID_SIDMODEL masks the
-// first, the others sit two and four bits above it
-constexpr auto	PSID_SIDMODEL2 = PSID_SIDMODEL << 2;
-constexpr auto	PSID_SIDMODEL3 = PSID_SIDMODEL << 4;
+constexpr auto	psidId = 0x50534944u;
+constexpr auto	rsidId = 0x52534944u;
 
-// PSID_SIDMODEL_* are the values of a model field once shifted down, this puts one back
-constexpr auto	psidSidModelShift = 4;
+// The flags word holds one 2-bit model field per SID chip, the second and third
+// sit two and four bits above the first
+constexpr auto	secondSidMask = psid::sidMask << 2;
+constexpr auto	thirdSidMask = psid::sidMask << 4;
+
+// The values of the first one
+constexpr auto	sidModel6581 = 1 << 4;
+constexpr auto	sidModel8580 = 2 << 4;
 
 constexpr auto	text_emptyFile = "ERROR: File is empty";
 constexpr auto	text_unrecognizedFormat = "ERROR: Could not determine file format";
@@ -33,16 +38,16 @@ updater_sidTune::updater_sidTune ( const juce::MemoryBlock& data )
 	info.songs = ( info.startSong = ( info.currentSong = 0 ) );
 	info.musPlayer = false;
 	info.compatibility = SIDTUNE_COMPATIBILITY_C64;
-	info.sidModel = PSID_SIDMODEL_UNKNOWN;
+	info.sidModel = 0;
 	info.fixLoad = false;
 	info.songSpeed = SIDTUNE_SPEED_VBI;
-	info.clockSpeed = PSID_CLOCK_UNKNOWN;
+	info.clockSpeed = 0;
 	info.lengthInSeconds = 0;
 	info.relocStartPage = 0;
 	info.relocPages = 0;
 
 	std::fill_n ( songSpeed, classMaxSongs, SIDTUNE_SPEED_VBI );
-	std::fill_n ( clockSpeed, classMaxSongs, PSID_CLOCK_PAL );
+	std::fill_n ( clockSpeed, classMaxSongs, psid::flagPal );
 	std::fill_n ( songLength, classMaxSongs, 0 );
 
 	info.numberOfInfoStrings = 0;
@@ -332,7 +337,7 @@ static const char _sidtune_truncated[] = "ERROR: File is most likely truncated";
 static const char _sidtune_invalid[] = "ERROR: File contains invalid data";
 static const char _sidtune_reloc[] = "ERROR: File contains bad reloc data";
 
-constexpr auto	_sidtune_psid_maxStrLen = libsidplayfp::psidinfo::fieldSize;
+constexpr auto	_sidtune_psid_maxStrLen = psidinfo::fieldSize;
 
 // Everything a version 5 flags word holds beyond version 2: panning, song lengths, FM
 constexpr auto	flagsV5Mask = 0xFFC0;
@@ -375,7 +380,7 @@ inline uint16_t readEndian ( uint8_t hi, uint8_t lo )
 
 bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 {
-	int	clock = PSID_CLOCK_UNKNOWN;
+	int	clock = 0;
 	int	compatibility = SIDTUNE_COMPATIBILITY_C64;
 
 	// Require minimum size to allow access to the first few bytes.
@@ -389,7 +394,7 @@ bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 	if ( bufLen < 6 )
 		return false;
 
-	if ( readBEdword ( (const uint8_t*)pHeader->id ) == PSID_ID )
+	if ( readBEdword ( (const uint8_t*)pHeader->id ) == psidId )
 	{
 		if ( readBEword ( pHeader->version ) > 5 )
 		{
@@ -398,7 +403,7 @@ bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 		}
 		info.formatString = _sidtune_format_psid;
 	}
-	else if ( readBEdword ( (const uint8_t*)pHeader->id ) == RSID_ID )
+	else if ( readBEdword ( (const uint8_t*)pHeader->id ) == rsidId )
 	{
 		if ( ( readBEword ( pHeader->version ) < 2 ) || ( readBEword ( pHeader->version ) > 5 ) )
 		{
@@ -446,7 +451,7 @@ bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 	if ( info.songs > classMaxSongs )	info.songs = classMaxSongs;
 
 	info.musPlayer = false;
-	info.sidModel = PSID_SIDMODEL_UNKNOWN;
+	info.sidModel = 0;
 	info.flagsV5 = 0;
 	info.relocPages = 0;
 	info.relocStartPage = 0;
@@ -454,10 +459,10 @@ bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 	{
 		const auto	flags = readBEword ( pHeader->flags );
 
-		if ( flags & PSID_MUS )
+		if ( flags & psid::flagMus )
 		{
 			// MUS tunes run at any speed
-			clock = PSID_CLOCK_ANY;
+			clock = psid::clockMask;
 			info.musPlayer = true;
 		}
 
@@ -466,30 +471,30 @@ bool updater_sidTune::PSID_fileSupport ( const void* buffer, uint32_t bufLen )
 		switch ( compatibility )
 		{
 			case SIDTUNE_COMPATIBILITY_C64:
-				if ( flags & PSID_SPECIFIC )
+				if ( flags & psid::flagPlaySid )
 					info.compatibility = SIDTUNE_COMPATIBILITY_PSID;
 				break;
 
 			case SIDTUNE_COMPATIBILITY_R64:
-				if ( flags & PSID_BASIC )
+				if ( flags & psid::flagBasic )
 					info.compatibility = SIDTUNE_COMPATIBILITY_BASIC;
 				break;
 		}
 
-		clock |= flags & PSID_CLOCK;
+		clock |= flags & psid::clockMask;
 		info.clockSpeed = uint8_t ( clock );
 
-		info.sidModel = flags & PSID_SIDMODEL;
+		info.sidModel = flags & psid::sidMask;
 		// added for v3
 		if ( info.version == 3 || info.version == 4 )
 		{
-			info.sidModel |= flags & PSID_SIDMODEL2;
+			info.sidModel |= flags & secondSidMask;
 			info.reserved = readBEword ( pHeader->reserved );
 		}
 		// added for v4
 		if ( info.version == 4 )
 		{
-			info.sidModel |= flags & PSID_SIDMODEL3;
+			info.sidModel |= flags & thirdSidMask;
 			info.reserved = readBEword ( pHeader->reserved );
 		}
 
@@ -567,7 +572,7 @@ bool updater_sidTune::PSID_fileSupportSave ( juce::OutputStream& fMyOut, const u
 {
 	updater_psidHeader myHeader;
 
-	writeBEdword ( (uint8_t*)myHeader.id, PSID_ID );
+	writeBEdword ( (uint8_t*)myHeader.id, psidId );
 	writeBEword ( myHeader.version, info.version );
 	writeBEword ( myHeader.data, sizeof ( updater_psidHeader ) );
 	writeBEword ( myHeader.load, 0 );
@@ -586,9 +591,9 @@ bool updater_sidTune::PSID_fileSupportSave ( juce::OutputStream& fMyOut, const u
 	writeBEdword ( myHeader.speed, speed );
 
 	uint16_t	tmpFlags = 0;
-	if ( info.musPlayer )											tmpFlags |= PSID_MUS;
-	if ( info.compatibility == SIDTUNE_COMPATIBILITY_PSID )			tmpFlags |= PSID_SPECIFIC;
-	else if ( info.compatibility == SIDTUNE_COMPATIBILITY_BASIC )	tmpFlags |= PSID_BASIC;
+	if ( info.musPlayer )											tmpFlags |= psid::flagMus;
+	if ( info.compatibility == SIDTUNE_COMPATIBILITY_PSID )			tmpFlags |= psid::flagPlaySid;
+	else if ( info.compatibility == SIDTUNE_COMPATIBILITY_BASIC )	tmpFlags |= psid::flagBasic;
 
 	tmpFlags |= info.clockSpeed;
 	tmpFlags |= info.sidModel;
@@ -603,7 +608,7 @@ bool updater_sidTune::PSID_fileSupportSave ( juce::OutputStream& fMyOut, const u
 
 	if ( info.version == 5 )
 	{
-		const auto	strings = psidinfo::strings_t { info.infoString[ 0 ], info.infoString[ 1 ], info.infoString[ 2 ] };
+		const auto	strings = psidinfo::Texts { info.infoString[ 0 ], info.infoString[ 1 ], info.infoString[ 2 ] };
 		const auto	area = strings == psidinfo::read ( info.version, infoArea ) ? infoArea : psidinfo::writeV5 ( strings );
 		if ( ! area )
 			return false;
@@ -624,7 +629,7 @@ bool updater_sidTune::PSID_fileSupportSave ( juce::OutputStream& fMyOut, const u
 			[[ fallthrough ]];
 
 		case SIDTUNE_COMPATIBILITY_R64:
-			writeBEdword ( (uint8_t*)myHeader.id, RSID_ID );
+			writeBEdword ( (uint8_t*)myHeader.id, rsidId );
 			writeBEword ( myHeader.play, 0 );
 			writeBEdword ( myHeader.speed, 0 );
 			break;
@@ -736,7 +741,7 @@ bool updater_sidTune::writeToSidTune ( char newInfoString[][ maxSidInfoLen + 1 ]
 				return false;
 
 			// The song lengths at the end of the file have one entry per song
-			if ( ( info.flagsV5 & PSID_SONGLENGTHS ) && info.songs != oldSongs )
+			if ( ( info.flagsV5 & psid::flagSongLengths ) && info.songs != oldSongs )
 				return false;
 
 			break;
@@ -825,13 +830,13 @@ bool updater_sidTune::writeToSidTune ( char newInfoString[][ maxSidInfoLen + 1 ]
 				; // Do nothing - this field is not to be changed.
 			}
 			else if ( ! std::strcmp ( newInfoString[ infoStringIndex ], "UNKNOWN" ) )
-				info.clockSpeed = PSID_CLOCK_UNKNOWN;
+				info.clockSpeed = 0;
 			else if ( ! std::strcmp ( newInfoString[ infoStringIndex ], "PAL" ) )
-				info.clockSpeed = PSID_CLOCK_PAL;
+				info.clockSpeed = psid::flagPal;
 			else if ( ! std::strcmp ( newInfoString[ infoStringIndex ], "NTSC" ) )
-				info.clockSpeed = PSID_CLOCK_NTSC;
+				info.clockSpeed = psid::flagNtsc;
 			else if ( ! std::strcmp ( newInfoString[ infoStringIndex ], "ANY" ) || !std::strcmp ( newInfoString[ infoStringIndex ], "EITHER" ) )
-				info.clockSpeed = PSID_CLOCK_ANY;
+				info.clockSpeed = psid::clockMask;
 			else
 				return false;
 
@@ -849,13 +854,13 @@ bool updater_sidTune::writeToSidTune ( char newInfoString[][ maxSidInfoLen + 1 ]
 				; // Do nothing - this field is not to be changed.
 			}
 			else if ( ! std::strcmp ( newInfoString[ infoStringIndex ], "UNKNOWN" ) )
-				info.sidModel = PSID_SIDMODEL_UNKNOWN;
+				info.sidModel = 0;
 			else if ( ! std::strcmp ( newInfoString[ infoStringIndex ], "6581" ) )
-				info.sidModel = PSID_SIDMODEL_6581 << psidSidModelShift;
+				info.sidModel = sidModel6581;
 			else if ( ! std::strcmp ( newInfoString[ infoStringIndex ], "8580" ) )
-				info.sidModel = PSID_SIDMODEL_8580 << psidSidModelShift;
+				info.sidModel = sidModel8580;
 			else if ( ! std::strcmp ( newInfoString[ infoStringIndex ], "ANY" ) || ! std::strcmp ( newInfoString[ infoStringIndex ], "EITHER" ) )
-				info.sidModel = PSID_SIDMODEL_ANY << psidSidModelShift;
+				info.sidModel = psid::sidMask;
 			else
 				return false;
 

@@ -350,12 +350,12 @@ int Database::load ( const juce::MemoryBlock& mb )
 }
 //-----------------------------------------------------------------------------
 
-void Database::applyOverrides ( const libsidplayEZ::OverrideSelector::overrideMap& overMap )
+void Database::applyOverrides ( const std::vector<libUltraSID::profiles::TuneOverrides::Override>& overrides )
 {
 	//
 	// Apply overrides
 	//
-	auto applyOverride = [] ( entry& ent, const libsidplayEZ::OverrideSelector::overrides& over )
+	auto applyOverride = [] ( entry& ent, const libUltraSID::profiles::TuneOverrides::Override& over )
 	{
 		// Start song
 		if ( over.startTune )
@@ -370,7 +370,7 @@ void Database::applyOverrides ( const libsidplayEZ::OverrideSelector::overrideMa
 			ent.flags = ( ent.flags & ~0x0030 ) | uint16_t ( over.chipModel << 4 );
 	};
 
-	for ( const auto& overEntry : overMap )
+	for ( const auto& overEntry : overrides )
 	{
 		const auto	dbTunePath = std::string ( filepaths::hvscMarker ) + overEntry.tune;
 
@@ -511,10 +511,10 @@ void UserDatabase::addUserTune ( const juce::File& file )
 	if ( ! in.openedOk () )
 		return;
 
-	using namespace libsidplayfp;
+	namespace psid = libUltraSID::tune::psid;
 
 	// Everything of interest sits in the header, up to and including the flags word
-	constexpr auto	bytesNeeded = psid_headerSize + sizeof ( psidHeader::flags );
+	constexpr auto	bytesNeeded = psid::flagsOffset + sizeof ( psid::Header::flags );
 
 	juce::MemoryBlock	destBlock;
 	auto	readSize = in.readIntoMemoryBlock ( destBlock, bytesNeeded );
@@ -537,9 +537,9 @@ void UserDatabase::addUserTune ( const juce::File& file )
 	auto	numTunes = getWORD ( 0x0E );
 	auto	start = getWORD ( 0x10 );
 //	auto	speed = getLONGWORD ( 0x12 );
-	auto	flags = ( version >= 2 ) ? PSID::modelFlags ( version, getWORD ( psid_headerSize ) ) : uint16_t ( 0 );
+	auto	flags = ( version >= 2 ) ? psid::modelFlags ( version, getWORD ( psid::flagsOffset ) ) : uint16_t ( 0 );
 
-	const auto	strings = PSID::readInfoStrings ( version, { static_cast<const uint8_t*> ( destBlock.getData () ), destBlock.getSize () } );
+	const auto	strings = psid::readTexts ( version, { static_cast<const uint8_t*> ( destBlock.getData () ), destBlock.getSize () } );
 
 	// Re-adding a known tune: the old entry aliases the backing, drop it first
 	db.erase ( key );

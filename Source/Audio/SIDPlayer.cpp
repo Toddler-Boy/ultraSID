@@ -2,8 +2,6 @@
 
 #include "SIDPlayer.h"
 
-#include "libSidplayEZ/src/EZ/SidTuneInfoEZ.h"
-
 #include "ultra-shared/Config/DataSource.h"
 
 #include "Config/FilePaths.h"
@@ -18,10 +16,12 @@
 namespace
 {
 	// Collection tunes reach the engine with their patches applied
-	void loadCollectionBytes ( const char* fileName, std::vector<uint8_t>& bufferRef )
+	std::vector<uint8_t> loadCollectionBytes ( const std::string& path )
 	{
-		hvscsource::loadBytes ( fileName, bufferRef );
-		tunepatches::apply ( fileName, bufferRef );
+		auto	bytes = hvscsource::loadBytes ( path );
+		tunepatches::apply ( path.c_str (), bytes );
+
+		return bytes;
 	}
 }
 //-----------------------------------------------------------------------------
@@ -38,35 +38,35 @@ SIDPlayer::~SIDPlayer ()
 }
 //-----------------------------------------------------------------------------
 
-bool SIDPlayer::load ( const char* filename )
-{
-	readyToPlay = false;
-	paused = false;
-
-	return engineEZ.loadSidFile ( filename );
-}
-//-----------------------------------------------------------------------------
-
-bool SIDPlayer::load ( SidTune::LoaderFunc loader, const char* filename )
-{
-	readyToPlay = false;
-	paused = false;
-
-	return engineEZ.loadSidFile ( loader, filename );
-}
-//-----------------------------------------------------------------------------
-
 bool SIDPlayer::loadTune ( const std::string& name )
 {
-	// "$HVSC$/..." keys: the engine gets the "/MUSICIANS/..." name the profile
-	// selectors match on, the bytes come through the loader
-	if ( name.starts_with ( filepaths::hvscMarker ) && name.size () > filepaths::hvscMarker.size () + 1 )
-		return load ( loadCollectionBytes, name.c_str () + filepaths::hvscMarker.size () );
+	readyToPlay = false;
+	paused = false;
 
-	if ( juce::File::isAbsolutePath ( name ) )
-		return load ( name.c_str () );
+	auto load = [ this, &name ]
+	{
+		// "$HVSC$/..." keys: the databases know the tune by its "/MUSICIANS/..." path
+		if ( name.starts_with ( filepaths::hvscMarker ) && name.size () > filepaths::hvscMarker.size () + 1 )
+		{
+			const auto	path = name.substr ( filepaths::hvscMarker.size () );
 
-	return load ( datasource::loadBytes, name.c_str () );
+			return engine.load ( path, loadCollectionBytes ( path ) );
+		}
+
+		if ( juce::File::isAbsolutePath ( name ) )
+			return engine.load ( name );
+
+		std::vector<uint8_t>	bytes;
+		datasource::loadBytes ( name.c_str (), bytes );
+
+		return engine.load ( name, std::move ( bytes ) );
+	};
+
+	const auto	error = load ();
+	if ( error )
+		Z_ERR ( "Can't load " << juce::String ( name ) << ": " << error );
+
+	return ! error;
 }
 //-----------------------------------------------------------------------------
 
@@ -74,15 +74,15 @@ bool SIDPlayer::init ( const unsigned int songNo, const bool useFilter )
 {
 	// A real machine powers up with an arbitrary TOD clock; roll a fresh one per
 	// (re)init so TOD-reading tunes vary between plays like on hardware
-	engineEZ.setTodPowerOnSeed ( uint32_t ( juce::Random::getSystemRandom ().nextInt () ) | 1u );
+	engine.setTodPowerOnSeed ( uint32_t ( juce::Random::getSystemRandom ().nextInt () ) | 1u );
 
-	engineEZ.setTuneNumber ( songNo, useFilter );
+	const auto	error = engine.selectSong ( songNo, useFilter );
 
-	// setTuneNumber runs the tune's own init routine, which can hit an illegal opcode
-	if ( engineEZ.isJammed () )
+	// The tune's own init routine has run, it can hit an illegal opcode
+	if ( error || engine.isJammed () )
 	{
-		Z_ERR ( "Illegal instruction in the init routine of " << juce::String ( engineEZ.getFileInfo ().filename )
-				<< " (song " << int ( songNo ) << ")" );
+		Z_ERR ( "Can't start " << juce::String ( engine.getInfo ().filename ) << " (song " << int ( songNo ) << "): "
+				<< ( error ? error : "illegal instruction in its init routine" ) );
 
 		readyToPlay = false;
 		return false;
@@ -104,18 +104,17 @@ bool SIDPlayer::init ( const unsigned int songNo, const bool useFilter )
 	renderPlayOffset = 0;
 	renderProgress = 0;
 
-	// setTuneNumber applies the CSV profile, so the render thread's picture of
-	// the engine is stale; force a full re-apply of any live tweaks
-	lastAppliedProfile.reset ();
+	// The new chips have the settings of the CSV profile
 	if ( liveTweak )
-		liveProfileDirty = true;
+		liveSettingsDirty = true;
+
 	ebuGainMain = 1.0f;
 	ebuGain[ 0 ].setAndSnap ( 1.0f );
 	ebuGain[ 1 ].setAndSnap ( 1.0f );
 
-	readyToPlay = engineEZ.isReadyToPlay ();
+	readyToPlay = true;
 
-	return readyToPlay;
+	return true;
 }
 //-----------------------------------------------------------------------------
 
@@ -279,7 +278,7 @@ std::pair<uint8_t*, int> SIDPlayer::getSidStatus ( int sidNum ) const
 }
 //-----------------------------------------------------------------------------
 
-std::pair<const libsidplayfp::FmVoices*, int> SIDPlayer::getFmStatus () const
+std::pair<const libUltraSID::fm::Voices*, int> SIDPlayer::getFmStatus () const
 {
 	if ( fmVoices.empty () )
 		return { nullptr, 0 };
@@ -341,58 +340,31 @@ void SIDPlayer::run ()
 }
 //-----------------------------------------------------------------------------
 
-void SIDPlayer::pushLiveProfile ( const ChipSettings& s )
+void SIDPlayer::pushLiveSettings ( const libUltraSID::sid::Settings& settings )
 {
 	{
-		const juce::SpinLock::ScopedLockType	sl ( liveProfileLock );
+		const juce::SpinLock::ScopedLockType	sl ( liveSettingsLock );
 
-		liveProfile = s;
+		liveSettings = settings;
 	}
 
-	liveProfileDirty = true;
+	liveSettingsDirty = true;
 }
 //-----------------------------------------------------------------------------
 
-void SIDPlayer::applyLiveProfile ()
+void SIDPlayer::applyLiveSettings ()
 {
-	if ( ! liveProfileDirty.exchange ( false ) )
+	if ( ! liveSettingsDirty.exchange ( false ) )
 		return;
 
-	ChipSettings	s;
+	libUltraSID::sid::Settings	settings;
 	{
-		const juce::SpinLock::ScopedLockType	sl ( liveProfileLock );
+		const juce::SpinLock::ScopedLockType	sl ( liveSettingsLock );
 
-		s = liveProfile;
+		settings = liveSettings;
 	}
 
-	// Only touch what changed: some setters rebuild large filter tables, and a
-	// digi-volume nudge must not pay for a bandpass LUT rebuild
-	const auto	last = lastAppliedProfile;
-
-	if ( ! last || last->fltCapOld != s.fltCapOld )
-		engineEZ.set6581Filter_uCoxAndCap ( 20.0, s.fltCapOld );
-	if ( ! last || last->flt0Dac != s.flt0Dac )
-		engineEZ.set6581FilterCurve ( s.flt0Dac );
-	if ( ! last || last->fltGain != s.fltGain )
-		engineEZ.set6581FilterGain ( s.fltGain );
-	if ( ! last || last->fltSaturation != s.fltSaturation )
-		engineEZ.set6581FilterSaturation ( s.fltSaturation );
-	if ( ! last || last->fltResonance != s.fltResonance )
-		engineEZ.set6581FilterResonance ( s.fltResonance );
-	if ( ! last || last->waveDC != s.waveDC )
-		engineEZ.set6581WaveDCOffset ( s.waveDC );
-	if ( ! last || last->extInDC != s.extInDC )
-		engineEZ.set6581ExtInDC ( s.extInDC );
-	if ( ! last || last->voiceBias != s.voiceBias )
-		engineEZ.set6581VoiceDCBias ( s.voiceBias );
-	if ( ! last || last->leakageRate != s.leakageRate )
-		engineEZ.set6581LeakageRate ( s.leakageRate );
-	if ( ! last || last->cwsLevel != s.cwsLevel )
-		engineEZ.set6581CombinedWaveforms ( reSIDfp::CombinedWaveforms ( s.cwsLevel ), 1.0f );
-	if ( ! last || last->cwsSawPulseUltra != s.cwsSawPulseUltra )
-		engineEZ.set6581SawPulseUltra ( s.cwsSawPulseUltra );
-
-	lastAppliedProfile = s;
+	engine.setChipSettings ( settings );
 }
 //-----------------------------------------------------------------------------
 
@@ -422,7 +394,7 @@ juce::AudioBuffer<float> SIDPlayer::takeWaveform ()
 // measures loudness; returns false when aborted or the emulation stalls
 bool SIDPlayer::renderCore ( const std::function<bool ()>& shouldAbort )
 {
-	juce::Thread::setCurrentThreadName ( engineEZ.getFileInfo ().filename );
+	juce::Thread::setCurrentThreadName ( engine.getInfo ().filename );
 
 	auto calcEbuGain = [ this ] ( const float level )
 	{
@@ -465,7 +437,7 @@ bool SIDPlayer::renderCore ( const std::function<bool ()>& shouldAbort )
 	// Round up to next block-size
 	totalLength = uint32_t ( ( ( (uint64_t)totalLength + sixtyHzLength - 1 ) / sixtyHzLength ) * sixtyHzLength );
 
-	const auto	numSids = engineEZ.getNumChips ();
+	const auto	numSids = engine.getNumChips ();
 	const auto	isStereo = numSids >= 2;
 
 	const auto	freshRender = ! renderStarted;
@@ -490,7 +462,7 @@ bool SIDPlayer::renderCore ( const std::function<bool ()>& shouldAbort )
 		for ( auto& reg : registers )
 			reg = regs ( regLength );
 
-		fmVoices.assign ( engineEZ.getFileInfo ().usesFm ? regLength : 0, {} );
+		fmVoices.assign ( engine.getInfo ().usesFm ? regLength : 0, {} );
 
 		cycles = std::vector<uninitialized<uint16_t>> ( totalLength / sixtyHzLength + 1 );
 
@@ -518,13 +490,13 @@ bool SIDPlayer::renderCore ( const std::function<bool ()>& shouldAbort )
 				return false;
 
 			const auto	requestLength = std::min ( skipLeft, sixtyHzLength );
-			const auto	wordsWritten = engineEZ.runEmulation ( { skipBuffer[ 0 ], requestLength },
+			const auto	wordsWritten = engine.render ( { skipBuffer[ 0 ], requestLength },
 																isStereo ? std::span<float> { skipBuffer[ 1 ], requestLength } : std::span<float> {},
 																skipDigiPtrs );
 
-			if ( engineEZ.isJammed () )
+			if ( engine.isJammed () )
 			{
-				Z_ERR ( "Illegal instruction while skipping the intro of " << juce::String ( engineEZ.getFileInfo ().filename )
+				Z_ERR ( "Illegal instruction while skipping the intro of " << juce::String ( engine.getInfo ().filename )
 						<< " (song " << int ( getCurrentSong () ) << ")" );
 				return false;
 			}
@@ -560,7 +532,7 @@ bool SIDPlayer::renderCore ( const std::function<bool ()>& shouldAbort )
 			// render close to the playhead instead of racing ahead
 			if ( liveTweak.load ( std::memory_order_relaxed ) )
 			{
-				applyLiveProfile ();
+				applyLiveSettings ();
 
 				while ( liveTweak && progress - renderPlayOffset.load () > liveAheadSamples )
 				{
@@ -572,14 +544,14 @@ bool SIDPlayer::renderCore ( const std::function<bool ()>& shouldAbort )
 			}
 
 			const auto	requestLength = std::min ( lengthWanted, sixtyHzLength );		// generate only up to 60Hz worth of data
-			const auto	wordsWritten = engineEZ.runEmulation ( { outBuffer[ 0 ], requestLength },
+			const auto	wordsWritten = engine.render ( { outBuffer[ 0 ], requestLength },
 																isStereo ? std::span<float> { outBuffer[ 1 ], requestLength } : std::span<float> {},
 																digiPtrs );
 
 			// The tune's play routine runs here and can hit an illegal opcode
-			if ( engineEZ.isJammed () )
+			if ( engine.isJammed () )
 			{
-				Z_ERR ( "Illegal instruction while rendering " << juce::String ( engineEZ.getFileInfo ().filename )
+				Z_ERR ( "Illegal instruction while rendering " << juce::String ( engine.getInfo ().filename )
 						<< " (song " << int ( getCurrentSong () ) << ")" );
 				return false;
 			}
@@ -595,17 +567,18 @@ bool SIDPlayer::renderCore ( const std::function<bool ()>& shouldAbort )
 			for ( auto i = 0; i < numSids; ++i )
 			{
 				// Write SID registers into buffer
-				engineEZ.getSidStatus ( i, (uint8_t*)&registers[ i ][ sidRegOffset ][ 0 ] );
+				const auto	sidRegisters = engine.getRegisters ( i );
+				std::memcpy ( &registers[ i ][ sidRegOffset ], sidRegisters.data (), sidRegisters.size () );
 
 				// Write digi samples into buffer
 				std::memcpy ( digiWaveforms[ i ].data () + progress, digiPtrs[ i ].data (), wordsWritten );
 			}
 
 			if ( ! fmVoices.empty () )
-				fmVoices[ size_t ( sidRegOffset ) ] = engineEZ.getFmVoices ();
+				fmVoices[ size_t ( sidRegOffset ) ] = engine.getFmVoices ();
 
 			// Write cycle count into buffer
-			cycles[ sidRegOffset ] = engineEZ.getInterruptCycles ();
+			cycles[ sidRegOffset ] = engine.getIrqCycles ();
 
 			++sidRegOffset;
 

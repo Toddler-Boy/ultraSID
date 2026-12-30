@@ -400,21 +400,11 @@ source_group (TREE ${CMAKE_CURRENT_SOURCE_DIR}/Source PREFIX Source FILES ${sour
 # with link.exe, which can't consume ThinLTO bitcode. Instead, merge the emulation
 # sources into one unity TU so clang can inline across the per-cycle CPU/MMU/CIA/SID
 # call boundaries. GROUP mode compiles every source without a UNITY_GROUP normally,
-# so the JUCE/Gin/lime module sources are unaffected. MD5.cpp stays out of the
-# group: it defines dozens of unscoped macros (T1..T64) that would leak into any
-# file merged after it.
+# so the JUCE/Gin/lime module sources are unaffected.
 set (emu_unity_sources ${source_files})
-list (FILTER emu_unity_sources INCLUDE REGEX "/libSidplayEZ/.*\\.cpp$")
-list (FILTER emu_unity_sources EXCLUDE REGEX "/MD5/")
+list (FILTER emu_unity_sources INCLUDE REGEX "/libUltraSID/.*\\.cpp$")
 set_source_files_properties (${emu_unity_sources} PROPERTIES UNITY_GROUP "emulation")
 set_target_properties (ultraSID PROPERTIES UNITY_BUILD ON UNITY_BUILD_MODE GROUP)
-
-# src/player.cpp and src/EZ/player.cpp both compile only through the unity TU,
-# so neither emits its own player.obj, but MSBuild's duplicate-output check
-# (MSB8027) scans the raw item list before unity filtering. Give one a distinct
-# object name to appease it. Inert everywhere but the VS generator.
-set_source_files_properties (${CMAKE_CURRENT_SOURCE_DIR}/Source/libSidplayEZ/src/EZ/player.cpp
-							 PROPERTIES VS_SETTINGS "ObjectFileName=$(IntDir)EZ_player.obj")
 
 # The About screen's icon is the canonical app icon, synced from icons/ on the
 # machine that edits the tree; the mac and the Linux box build it read-only
@@ -570,14 +560,14 @@ endif()
 #   Builds/vs/Release/mverb_ab_test.exe
 # Compile flags mirror the app's, so the tests verify what actually ships.
 # ---------------------------------------------------------------------------
-# libSidplayEZ golden-output regression + performance test. Compiles the
+# libUltraSID golden-output regression + performance test. Compiles the
 # library sources itself (they only live inside the app target otherwise);
 # the emulation .cpps already carry the "emulation" UNITY_GROUP source
 # property from above, so with GROUP unity mode this target gets the same
 # merged emulation TU, and therefore app-equivalent performance numbers.
-set (sidplayez_test_sources ${source_files})
-list (FILTER sidplayez_test_sources INCLUDE REGEX "/libSidplayEZ/.*\\.(c|cpp)$")
-ultra_console_app (sidplay_ab_test Tests DSP Tests/sidplay_ab_test.cpp ${sidplayez_test_sources}
+set (engine_sources ${source_files})
+list (FILTER engine_sources INCLUDE REGEX "/libUltraSID/.*\\.(c|cpp)$")
+ultra_console_app (sidplay_ab_test Tests DSP Tests/sidplay_ab_test.cpp ${engine_sources}
 	Source/Config/HVSCSource.cpp
 	Source/ultra-shared/Config/PakFile.cpp
 	Source/ultra-shared/Config/ZipFolder.cpp)
@@ -592,7 +582,7 @@ ultra_console_app (tunemoves_test Tests Tests/tunemoves_test.cpp
 
 # PSID v5 loader: panning and address rules against the format description in
 # the HVSC, then every v5 tune of the collection through the engine
-ultra_console_app (psidv5_test Tests DSP Tests/psidv5_test.cpp ${sidplayez_test_sources}
+ultra_console_app (psidv5_test Tests DSP Tests/psidv5_test.cpp ${engine_sources}
 	Source/Config/HVSCSource.cpp
 	Source/ultra-shared/Config/PakFile.cpp
 	Source/ultra-shared/Config/ZipFolder.cpp)
@@ -644,7 +634,7 @@ ultra_console_app (hvscupdater_test Tests Tests/hvscupdater_test.cpp
 	Source/Database/HVSCUpdater/HVSCTree.cpp
 	Source/Database/HVSCUpdater/HVSCUpdater.cpp
 	Source/Database/HVSCUpdater/updater_sidtune.cpp
-	Source/libSidplayEZ/src/sidtune/PSIDInfo.cpp
+	Source/libUltraSID/src/tune/PsidInfo.cpp
 	Source/ultra-shared/Config/PakFile.cpp
 	Source/ultra-shared/Config/ZipFolder.cpp)
 
@@ -662,7 +652,7 @@ file (GLOB_RECURSE sid_scanner_sources CONFIGURE_DEPENDS
 	${CMAKE_CURRENT_SOURCE_DIR}/Tools/sid_scanner/Source/*.cpp
 	${CMAKE_CURRENT_SOURCE_DIR}/Tools/sid_scanner/Source/*.h)
 
-target_sources (sid_scanner PRIVATE ${sid_scanner_sources} ${sidplayez_test_sources}
+target_sources (sid_scanner PRIVATE ${sid_scanner_sources} ${engine_sources}
 	Source/Audio/PerceivedLoudness.cpp
 	Source/Config/HVSCSource.cpp
 	Source/Config/TunePatches.cpp
@@ -718,7 +708,7 @@ endif()
 # or an ad-hoc signature line), to vet new sidid.cfg entries, see the usage
 # comment in the source
 ultra_console_app (sidid_search Tools Tools/sidid_search/sidid_search.cpp
-	Source/libSidplayEZ/src/EZ/sidid.cpp
+	Source/libUltraSID/src/profiles/SidId.cpp
 	Source/ultra-shared/Config/PakFile.cpp)
 
 # hvsc_update applies official HVSC update archives to the zip collection
@@ -729,7 +719,7 @@ ultra_console_app (hvsc_update Tools Tools/hvsc_update/hvsc_update.cpp
 	Source/Database/HVSCUpdater/HVSCUpdater.cpp
 	Source/Database/HVSCUpdater/updater_sidtune.cpp
 	Source/Helpers/Unarchiver.cpp
-	Source/libSidplayEZ/src/sidtune/PSIDInfo.cpp
+	Source/libUltraSID/src/tune/PsidInfo.cpp
 	Source/ultra-shared/Config/PakFile.cpp
 	Source/ultra-shared/Config/ZipFolder.cpp)
 target_include_directories (hvsc_update PRIVATE ${libarchive_SOURCE_DIR}/libarchive)
@@ -740,7 +730,7 @@ target_compile_definitions (hvsc_update PRIVATE LIBARCHIVE_STATIC)
 # a no-op otherwise so the target is safe to run every time. Requires cc65
 # (ca65/ld65) on PATH when it actually rebuilds. The stamp keeps psiddrv.bin
 # out of the build graph (a source includes it), so only this target runs it.
-set(psiddrv_dir ${CMAKE_CURRENT_SOURCE_DIR}/Source/libSidplayEZ/src)
+set(psiddrv_dir ${CMAKE_CURRENT_SOURCE_DIR}/Source/libUltraSID/src/c64/driver)
 set(psiddrv_stamp ${CMAKE_CURRENT_BINARY_DIR}/psiddrv.stamp)
 add_custom_command(OUTPUT ${psiddrv_stamp}
 	COMMAND ${CMAKE_COMMAND} -P ${psiddrv_dir}/make-psiddrv.cmake

@@ -6,8 +6,8 @@
 #include <string>
 #include <string_view>
 
-#include "libSidplayEZ/src/EZ/override-selector.h"
-#include "libSidplayEZ/src/sidtune/PSID.h"
+#include "libUltraSID/src/profiles/TuneOverrides.h"
+#include "libUltraSID/src/tune/Psid.h"
 
 #include "Database/uSIDFormat.h"
 
@@ -46,7 +46,7 @@ public:
 	int load ( const juce::MemoryBlock& mb );
 	[[ nodiscard ]] int getVersion () const;
 
-	void applyOverrides ( const libsidplayEZ::OverrideSelector::overrideMap& overMap );
+	void applyOverrides ( const std::vector<libUltraSID::profiles::TuneOverrides::Override>& overrides );
 
 	[[ nodiscard ]] float getSongLoudness ( const std::string& filename, unsigned int songNo ) const;
 	[[ nodiscard ]] float getSongMidLoudness ( const std::string& filename, unsigned int songNo ) const;
@@ -136,8 +136,8 @@ public:
 		[[ nodiscard ]] float getMidLoudness ( const int songNo ) const;
 
 		// A tune that declares both clocks counts as NTSC
-		[[ nodiscard ]] bool isNTSC () const	{	return flags & libsidplayfp::PSID_CLOCK_NTSC;	}
-		[[ nodiscard ]] bool isPAL () const		{	return flags & libsidplayfp::PSID_CLOCK_PAL;	}
+		[[ nodiscard ]] bool isNTSC () const	{	return flags & libUltraSID::tune::psid::flagNtsc;	}
+		[[ nodiscard ]] bool isPAL () const		{	return flags & libUltraSID::tune::psid::flagPal;	}
 
 		[[ nodiscard ]] int sidCount () const;
 

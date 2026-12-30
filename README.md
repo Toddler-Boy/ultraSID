@@ -1,5 +1,7 @@
 <h1><img align="top" src="icons/macos15_big.png" height="45" /> ultraSID</h1>
-Open source SID player deluxe. Uses Toddler-Boy/libSidplayEZ. Requires the HVSC.
+Open source SID player deluxe. Uses Toddler-Boy/libUltraSID. Requires the HVSC.
+
+Made by Michael Hartmann together with Claude (Anthropic).
 
 ## Features
 

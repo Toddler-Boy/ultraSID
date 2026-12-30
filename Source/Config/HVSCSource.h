@@ -3,6 +3,7 @@
 #include <JuceHeader.h>
 
 #include <cstdint>
+#include <string>
 #include <vector>
 
 class ZipFolder;
@@ -44,7 +45,7 @@ namespace hvscsource
 	// trailing '/' = folder, otherwise file
 	[[ nodiscard ]] bool allPathsValid ( const juce::File& rootOrZip, const juce::StringArray& arr );
 
-	// SidTune::LoaderFunc-shaped byte loader for collection tunes
-	void loadBytes ( const char* fileName, std::vector<uint8_t>& bufferRef );
+	// Same as loadData, for the tune loaders
+	[[ nodiscard ]] std::vector<uint8_t> loadBytes ( const std::string& path );
 }
 //-----------------------------------------------------------------------------

@@ -99,7 +99,7 @@ void AppRoots::loadROMs ( SIDPlayer& player )
 }
 //-----------------------------------------------------------------------------
 
-void AppRoots::loadDatabase ( SIDPlayer& player )
+void AppRoots::loadDatabase ()
 {
 	similarity->waitUntilLoaded ();
 
@@ -110,18 +110,19 @@ void AppRoots::loadDatabase ( SIDPlayer& player )
 
 	similarity->load ();
 
-	database->applyOverrides ( player.getAllTuneOverrides () );
+	if ( const auto config = profiles->getPlayerConfig () )
+		database->applyOverrides ( config->overrides.getAllOverrides () );
 }
 //-----------------------------------------------------------------------------
 
 void AppRoots::loadSidIDConfig ( SIDPlayer& player )
 {
 	// Keep whatever profiles and overrides are already loaded
-	auto	newConfig = std::make_shared<libsidplayEZ::SharedPlayerConfig> ();
+	auto	newConfig = std::make_shared<libUltraSID::profiles::SharedConfig> ();
 	if ( auto current = profiles->getPlayerConfig () )
 		*newConfig = *current;
 
-	newConfig->loadSidIDConfigText ( datasource::loadText ( "sidid.cfg" ).toStdString () );
+	newConfig->loadPlayerIdsText ( datasource::loadText ( "sidid.cfg" ).toStdString () );
 
 	profiles->setPlayerConfig ( newConfig );
 	player.setSharedConfig ( newConfig );
@@ -135,7 +136,7 @@ bool AppRoots::loadProfilesAndOverrides ( SIDPlayer& player )
 	// parsed sidid signatures survive, and reload the three CSVs on it. Players
 	// keep the config they were given until they get the new one
 	//
-	auto	newConfig = std::make_shared<libsidplayEZ::SharedPlayerConfig> ();
+	auto	newConfig = std::make_shared<libUltraSID::profiles::SharedConfig> ();
 	if ( auto current = profiles->getPlayerConfig () )
 		*newConfig = *current;
 
@@ -184,7 +185,7 @@ bool AppRoots::loadProfilesAndOverrides ( SIDPlayer& player )
 	player.setSharedConfig ( newConfig );
 
 	if ( overridesLoaded )
-		database->applyOverrides ( player.getAllTuneOverrides () );
+		database->applyOverrides ( newConfig->overrides.getAllOverrides () );
 
 	return overridesLoaded;
 }

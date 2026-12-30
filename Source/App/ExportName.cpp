@@ -5,7 +5,7 @@
 
 #include "ExportName.h"
 
-#include "libSidplayEZ/src/stringutils.h"
+#include "libUltraSID/src/StringUtils.h"
 
 #include "std_lime/lime_string_utils.h"
 
@@ -23,7 +23,7 @@ std::optional<std::string> exportname::make ( std::string nameTemplate, const st
 	// folders, a slash inside an author field must not
 	auto clean = [] ( const std::string& s )
 	{
-		return juce::String ( stringutils::trim ( s ) ).removeCharacters ( "\\/" ).toStdString ();
+		return juce::String ( libUltraSID::stringutils::trim ( s ) ).removeCharacters ( "\\/" ).toStdString ();
 	};
 
 	auto mark = [ markTokens ] ( const char token, const std::string& s ) -> std::string
@@ -123,11 +123,11 @@ std::string exportname::makeExportPath ( const Database::entry& ent, const int s
 {
 	const juce::SharedResourcePointer<Preferences>	preferences;
 
-	const auto	utf8Name = stringutils::trim ( stringutils::extendedASCIItoUTF8 ( ent.name ) );
-	const auto	utf8Author = stringutils::trim ( stringutils::extendedASCIItoUTF8 ( ent.author ) );
+	const auto	utf8Name = libUltraSID::stringutils::trim ( libUltraSID::stringutils::latin1ToUtf8 ( ent.name ) );
+	const auto	utf8Author = libUltraSID::stringutils::trim ( libUltraSID::stringutils::latin1ToUtf8 ( ent.author ) );
 
 	auto	made = make ( preferences->get<std::string> ( "export/name-template" ),
-						  utf8Name, utf8Author, stringutils::extendedASCIItoUTF8 ( ent.release ),
+						  utf8Name, utf8Author, libUltraSID::stringutils::latin1ToUtf8 ( ent.release ),
 						  quality, subtune, ent.startTune );
 
 	if ( ! made )
@@ -139,7 +139,7 @@ std::string exportname::makeExportPath ( const Database::entry& ent, const int s
 		if ( subtune != ent.startTune )
 			fallback += " #" + std::to_string ( subtune );
 
-		made = juce::String ( stringutils::trim ( fallback ) ).removeCharacters ( "\\/:*?\"<>|" ).toStdString ();
+		made = juce::String ( libUltraSID::stringutils::trim ( fallback ) ).removeCharacters ( "\\/:*?\"<>|" ).toStdString ();
 	}
 
 	const juce::SharedResourcePointer<Settings>	settings;

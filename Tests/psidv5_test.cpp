@@ -18,13 +18,14 @@
 #include "test_common.h"
 #include "ultra-shared/Config/ZipFolder.h"
 
-#include "libSidplayEZ/src/EZ/player.h"
-#include "libSidplayEZ/src/sidplayfp/SidTune.h"
-#include "libSidplayEZ/src/sidtune/PSID.h"
-#include "libSidplayEZ/src/sidtune/PSIDv5.h"
+#include "libUltraSID/src/Player.h"
+#include "libUltraSID/src/tune/Psid.h"
+#include "libUltraSID/src/tune/PsidV5.h"
+#include "libUltraSID/src/tune/Tune.h"
 
-namespace psidinfo = libsidplayfp::psidinfo;
-namespace psidv5 = libsidplayfp::psidv5;
+namespace psid = libUltraSID::tune::psid;
+namespace psidinfo = libUltraSID::tune::psidinfo;
+namespace psidv5 = libUltraSID::tune::psidv5;
 
 static int	failures = 0;
 
@@ -38,7 +39,7 @@ static void check ( const bool ok, const std::string& what )
 }
 //-----------------------------------------------------------------------------
 
-static std::string channelText ( const std::vector<SidTuneInfo::channel_t>& channels )
+static std::string channelText ( const std::vector<libUltraSID::tune::Channel>& channels )
 {
 	std::string	text;
 
@@ -46,7 +47,7 @@ static std::string channelText ( const std::vector<SidTuneInfo::channel_t>& chan
 	{
 		if ( ! text.empty () )
 			text += '-';
-		text += "LRC"[ channel ];
+		text += "LRC"[ size_t ( channel ) ];
 	}
 
 	return text;
@@ -101,14 +102,9 @@ static void testAddresses ()
 
 	auto addresses = [] ( const int config, const int start = 0, const bool usesOpl = false ) -> list
 	{
-		try
-		{
-			return psidv5::sidAddresses ( uint8_t ( config ), uint8_t ( start ), usesOpl );
-		}
-		catch ( const libsidplayfp::loadError& )
-		{
-			return {};
-		}
+		list	result;
+
+		return psidv5::placeSids ( uint8_t ( config ), uint8_t ( start ), usesOpl, result ) ? list {} : result;
 	};
 
 	check ( addresses ( 0x00 ) == list { 0xD400 }, "one chip" );
@@ -141,17 +137,17 @@ static void testFiles ()
 
 	auto strings = [] ( const std::string& area )
 	{
-		std::vector<uint8_t>	file ( libsidplayfp::psid_infoOffset );
+		std::vector<uint8_t>	file ( psid::textsOffset );
 		file.insert ( file.end (), area.begin (), area.end () );
 
-		const auto	s = libsidplayfp::PSID::readInfoStrings ( 5, file );
+		const auto	s = psid::readTexts ( 5, file );
 		return s[ 0 ] + "|" + s[ 1 ] + "|" + s[ 2 ];
 	};
 
 	// Writing and reading back, for every branch of the recommended layout
 	for ( const auto& lengths : { std::array { 10, 10, 10 }, { 32, 32, 32 }, { 40, 20, 32 }, { 10, 34, 25 }, { 60, 20, 14 }, { 32, 31, 31 }, { 31, 40, 23 }, { 1, 1, 92 } } )
 	{
-		const auto	stored = psidinfo::strings_t { std::string ( size_t ( lengths[ 0 ] ), 'T' ), std::string ( size_t ( lengths[ 1 ] ), 'A' ), std::string ( size_t ( lengths[ 2 ] ), 'R' ) };
+		const auto	stored = psidinfo::Texts { std::string ( size_t ( lengths[ 0 ] ), 'T' ), std::string ( size_t ( lengths[ 1 ] ), 'A' ), std::string ( size_t ( lengths[ 2 ] ), 'R' ) };
 		const auto	area = psidinfo::writeV5 ( stored );
 
 		check ( area && psidinfo::read ( 5, *area ) == stored, "string round trip " + std::to_string ( lengths[ 0 ] ) + "/" + std::to_string ( lengths[ 1 ] ) + "/" + std::to_string ( lengths[ 2 ] ) );
@@ -175,11 +171,12 @@ static void testFiles ()
 		file.insert ( file.end (), { 0x00, 0x10, 0x60, 0xEA, 0xEA, 0x60 } );
 		file.insert ( file.end (), trailer.begin (), trailer.end () );
 
-		SidTune	tune ( file.data (), uint32_t ( file.size () ) );
-		return tune.getStatus () ? int ( tune.getInfo ()->c64dataLen () ) : -1;
+		libUltraSID::tune::Tune	tune;
+
+		return tune.load ( "test.sid", std::move ( file ) ) ? -1 : int ( tune.getInfo ().dataLength );
 	};
 
-	constexpr auto	songLengths = uint8_t ( libsidplayfp::PSID_SONGLENGTHS >> 8 );
+	constexpr auto	songLengths = uint8_t ( psid::flagSongLengths >> 8 );
 
 	check ( dataLength ( 0, {} ) == 4, "plain file" );
 	check ( dataLength ( songLengths, { 0x02, 0x44, 0x05, 0x54, 0x01, 0x16, 0x08, 0x10 } ) == 4, "song lengths kept out of the C64 data" );
@@ -201,32 +198,22 @@ struct TuneResult
 
 using Roms = std::array<std::vector<char>, 3>;
 
-static TuneResult playTune ( const std::shared_ptr<libsidplayEZ::SharedPlayerConfig> config, const Roms& roms, const TuneRef ref )
+static TuneResult playTune ( const std::shared_ptr<libUltraSID::profiles::SharedConfig> config, const Roms& roms, const TuneRef ref )
 {
 	constexpr auto	sampleRate = 44100;
 	constexpr auto	chunk = 735;
 	constexpr auto	numChunks = 20 * sampleRate / chunk;
 
-	const auto	path = ref.path.c_str ();
-
-	SidTune	tune;
-	if ( ref.collection )
-		tune.load ( hvscsource::loadBytes, path, true );
-	else
-		tune.load ( path );
-
-	const auto	info = tune.getInfo ();
-	if ( ! tune.getStatus () || ! info )
-		return { ref.path + ": " + tune.statusString () };
-
-	auto	player = std::make_unique<libsidplayEZ::Player> ();
+	auto	player = std::make_unique<libUltraSID::Player> ();
 	player->setSharedConfig ( config );
 	player->setRoms ( roms[ 0 ].data (), roms[ 1 ].data (), roms[ 2 ].data () );
-	player->setSamplerate ( sampleRate );
+	player->setSampleRate ( sampleRate );
 
-	const auto	loaded = ref.collection ? player->loadSidFile ( hvscsource::loadBytes, path ) : player->loadSidFile ( path );
-	if ( ! loaded || ! player->setTuneNumber ( 0, true ) )
-		return { ref.path + ": the player can't start it" };
+	if ( const auto error = ref.collection ? player->load ( ref.path, hvscsource::loadBytes ( ref.path ) ) : player->load ( ref.path ) )
+		return { ref.path + ": " + error };
+
+	if ( const auto error = player->selectSong () )
+		return { ref.path + ": " + error };
 
 	const auto	numChips = player->getNumChips ();
 
@@ -236,7 +223,7 @@ static TuneResult playTune ( const std::shared_ptr<libsidplayEZ::SharedPlayerCon
 
 	for ( auto i = 0; i < numChunks; ++i )
 	{
-		if ( player->runEmulation ( left, right, {} ) != uint32_t ( chunk ) )
+		if ( player->render ( left, right, {} ) != uint32_t ( chunk ) )
 			return { ref.path + ": stopped playing" };
 
 		for ( const auto s : left )		energy[ 0 ] += s * s;
@@ -245,30 +232,25 @@ static TuneResult playTune ( const std::shared_ptr<libsidplayEZ::SharedPlayerCon
 		for ( auto chip = 0; chip < numChips; ++chip )
 		{
 			// The last three hold the envelope levels
-			std::array<uint8_t, 32>	regs = {};
-			if ( player->getSidStatus ( chip, regs.data () ) && ( regs[ 0x1D ] || regs[ 0x1E ] || regs[ 0x1F ] ) )
+			const auto	regs = player->getRegisters ( chip );
+			if ( regs[ 0x1D ] || regs[ 0x1E ] || regs[ 0x1F ] )
 				active[ size_t ( chip ) ] = true;
 		}
 	}
 
 	auto toDb = [] ( const double e ) { return 10.0 * std::log10 ( e / ( numChunks * chunk ) + 1e-12 ); };
 
-	std::vector<SidTuneInfo::channel_t>	channels;
-	if ( info->hasSidChannels () )
-		for ( auto i = 0; i < info->sidChips (); ++i )
-			channels.push_back ( info->sidChannel ( unsigned ( i ) ) );
-
 	const auto	name = juce::String ( ref.path ).replaceCharacter ( '\\', '/' ).fromLastOccurrenceOf ( "/", false, false ).upToLastOccurrenceOf ( ".", false, false );
 	const auto	tag = name.fromLastOccurrenceOf ( "_", false, false );
 	const auto	expectedChips = tag.endsWith ( "SID" ) ? std::max ( 1, tag.getIntValue () ) : 1;
 	const auto	isSilent = std::max ( toDb ( energy[ 0 ] ), toDb ( energy[ 1 ] ) ) < -80.0;
-	const auto&	strings = player->getFileInfo ();
+	const auto&	info = player->getInfo ();
 
 	std::array<char, 256>	text;
-	std::snprintf ( text.data (), text.size (), "%-33s %-2s %2d chips, %2d active  L %6.1f dB  R %6.1f dB  %-19s | ", name.toRawUTF8 (), info->usesOpl () ? "FM" : "", numChips,
-					int ( std::count ( active.begin (), active.end (), true ) ), toDb ( energy[ 0 ] ), toDb ( energy[ 1 ] ), channelText ( channels ).c_str () );
+	std::snprintf ( text.data (), text.size (), "%-33s %-2s %2d chips, %2d active  L %6.1f dB  R %6.1f dB  %-19s | ", name.toRawUTF8 (), info.usesFm ? "FM" : "", numChips,
+					int ( std::count ( active.begin (), active.end (), true ) ), toDb ( energy[ 0 ] ), toDb ( energy[ 1 ] ), channelText ( info.channels ).c_str () );
 
-	return { text.data () + strings.title + " / " + strings.author + " / " + strings.released, numChips == expectedChips && ! isSilent };
+	return { text.data () + info.title + " / " + info.author + " / " + info.released, numChips == expectedChips && ! isSilent };
 }
 //-----------------------------------------------------------------------------
 
@@ -286,8 +268,8 @@ int main ( int argc, char* argv[] )
 
 	const auto	data = testcommon::fs::path ( SIDPLAY_TEST_ROOT ) / "Data";
 
-	auto	config = std::make_shared<libsidplayEZ::SharedPlayerConfig> ();
-	config->loadSidIDConfig ( ( data / "sidid.cfg" ).string ().c_str () );
+	auto	config = std::make_shared<libUltraSID::profiles::SharedConfig> ();
+	config->loadPlayerIds ( ( data / "sidid.cfg" ).string ().c_str () );
 	config->loadChipProfiles ( testcommon::slurp ( data / "Databases" / "chip-profiles.csv" ) );
 	config->loadAudioProfiles ( testcommon::slurp ( data / "Databases" / "audio-profiles.csv" ) );
 	config->loadTuneOverrides ( testcommon::slurp ( data / "Databases" / "tune-overrides.csv" ) );
@@ -309,7 +291,7 @@ int main ( int argc, char* argv[] )
 			tunes.push_back ( { path.toStdString (), true } );
 
 			// Not every file follows the recommended layout, but the strings have to survive it
-			const auto	stored = std::span ( static_cast<const uint8_t*> ( header.getData () ) + libsidplayfp::psid_infoOffset, psidinfo::areaSize );
+			const auto	stored = std::span ( static_cast<const uint8_t*> ( header.getData () ) + psid::textsOffset, psidinfo::areaSize );
 			const auto	strings = psidinfo::read ( 5, stored );
 			const auto	area = psidinfo::writeV5 ( strings );
 			check ( area && psidinfo::read ( 5, *area ) == strings, "strings of " + path.toStdString () );

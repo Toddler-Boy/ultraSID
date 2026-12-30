@@ -1,3 +1,5 @@
+Made by Michael Hartmann together with Claude (Anthropic).
+
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
 the Free Software Foundation, either version 3 of the License, or
@@ -30,8 +32,8 @@ Third-Party Libraries & Open Source Notices:
    BSD 3-Clause License
 
 
-3. libSidplayEZ (the ultraSID player core)
-   https://github.com/Toddler-Boy/libSidplayEZ
+3. libUltraSID (the ultraSID player core)
+   https://github.com/Toddler-Boy/libUltraSID
    Based on libsidplayfp,
    Copyright © Simon White, Antti Lankila, Leandro Nini and contributors
    Includes reSIDfp, based on reSID by Dag Lem, and an FM chip based on
@@ -89,25 +91,19 @@ Third-Party Libraries & Open Source Notices:
     MIT License
 
 
-12. MD5
-    Copyright © 1999 Aladdin Enterprises, L. Peter Deutsch
-    Derived by Michael Schwendt for libsidplayfp
-    zlib-style license
-
-
-13. LAME
+12. LAME
     https://lame.sourceforge.io
     Copyright © The LAME Project and contributors
     GNU Library General Public License v2 or later
 
 
-14. libdecor (Linux version)
+13. libdecor (Linux version)
     https://gitlab.freedesktop.org/libdecor/libdecor
     Copyright © Red Hat Inc., Jonas Ådahl, Christian Rauch and contributors
     MIT License
 
 
-15. Fonts
+14. Fonts
     Figtree, Copyright © 2022 The Figtree Project Authors
     https://github.com/erikdkennedy/figtree
     Noto Sans Mono, Copyright © 2022 The Noto Project Authors
@@ -115,13 +111,13 @@ Third-Party Libraries & Open Source Notices:
     Both under the SIL Open Font License, Version 1.1
 
 
-16. SIDId player signatures
+15. SIDId player signatures
     https://github.com/cadaver/sidid
     Written by Lasse Öörni (Cadaver), signatures by Ian Coog, Ice00,
     Ninja, Yodelking, Wilfred/HVSC, Prof. Chaos and contributors.
 
 
-17. sidflow-data similarity vectors ("Find similar tunes")
+16. sidflow-data similarity vectors ("Find similar tunes")
     https://github.com/chrisgleissner/sidflow-data
     Copyright © 2026 Chris Gleissner
     GNU General Public License v3.0

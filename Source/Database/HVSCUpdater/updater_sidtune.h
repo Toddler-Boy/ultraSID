@@ -6,8 +6,8 @@
 #include <string>
 #include <vector>
 
-#include "libSidplayEZ/src/sidtune/PSID.h"
-#include "libSidplayEZ/src/sidtune/PSIDInfo.h"
+#include "libUltraSID/src/tune/Psid.h"
+#include "libUltraSID/src/tune/PsidInfo.h"
 
 // Leave TITLE, AUTHOR, RELEASED in exact order as enumerated below.
 const static std::vector<std::string>	keywords =
@@ -29,7 +29,7 @@ enum mode_type
 };
 //-----------------------------------------------------------------------------
 
-constexpr auto	maxSidInfoLen = libsidplayfp::psidinfo::maxTotalLength;  // not including terminator, before version 5 it is 32
+constexpr auto	maxSidInfoLen = libUltraSID::tune::psidinfo::maxTotalLength;  // not including terminator, before version 5 it is 32
 
 constexpr auto	classMaxSongs = 256u;		// also file format limit
 constexpr auto	infoStringNum = 5u;			// maximum
@@ -71,10 +71,10 @@ struct updater_sidTuneInfo
 	// at this address
 	uint16_t currentSong;			// the one that has been initialized
 	uint8_t songSpeed;			// intended speed, see top
-	uint8_t clockSpeed;			// PSID_CLOCK_* bits, in their header positions
+	uint8_t clockSpeed;			// psid::flagPal and flagNtsc
 	bool musPlayer;				// whether Sidplayer routine has been installed
 	int	 compatibility;			// compatibility requirements
-	uint16_t sidModel;				// PSID_SIDMODEL* bits for all three chips, in their header positions
+	uint16_t sidModel;				// the bits of all three chips, in their header positions
 	uint16_t flagsV5;				// version 5 header flags past the chip model, kept as they are
 	uint16_t reserved;				// SID address of 2nd sid; added for v3
 	bool fixLoad;				// whether load address might be duplicate
@@ -139,7 +139,7 @@ protected:
 	char infoString[ infoStringNum ][ infoStringLen ] = {};
 
 	// The strings as they came, version 5 allows more than one layout
-	std::array<uint8_t, libsidplayfp::psidinfo::areaSize>	infoArea = {};
+	std::array<uint8_t, libUltraSID::tune::psidinfo::areaSize>	infoArea = {};
 
 	std::vector<uint8_t>	cachedData;
 
@@ -147,7 +147,7 @@ protected:
 	uint32_t				fileOffset = 0;	// for files with header: offset to real data
 
 	// Convert 32-bit PSID-style speed word to internal tables.
-	void convertOldStyleSpeedToTables ( uint32_t oldStyleSpeed, int clock = libsidplayfp::PSID_CLOCK_PAL );
+	void convertOldStyleSpeedToTables ( uint32_t oldStyleSpeed, int clock = libUltraSID::tune::psid::flagPal );
 
 	[[ nodiscard ]] bool checkRealC64Info ( uint32_t speed );
 	[[ nodiscard ]] bool checkCompatibility ( void );

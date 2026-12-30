@@ -3,8 +3,8 @@
 	url = https://github.com/FigBug/Gin
 	shallow = true
 [submodule "Source/libSidplayEZ"]
-	path = Source/libSidplayEZ
-	url = https://github.com/Toddler-Boy/libSidplayEZ
+	path = Source/libUltraSID
+	url = https://github.com/Toddler-Boy/libUltraSID
 [submodule "modules/lime"]
 	path = modules/lime
 	url = https://github.com/Toddler-Boy/Lime

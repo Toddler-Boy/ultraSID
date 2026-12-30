@@ -148,7 +148,7 @@ GUI_ChipProfileEditor::Panel::Panel ( GUI_ChipProfileEditor& _owner )
 	capOld.onClick = push;
 	cwsUltra.onClick = push;
 
-	// Item ids are the ChipProfileSelector level enum plus one (0 is reserved)
+	// Item ids are the CombinedWaveforms enum plus one (0 is reserved)
 	cwsLevel.addItem ( "weak", 1 );
 	cwsLevel.addItem ( "average", 2 );
 	cwsLevel.addItem ( "strong", 3 );
@@ -220,55 +220,57 @@ GUI_ChipProfileEditor::GUI_ChipProfileEditor ( SIDPlayer& _player, const juce::F
 }
 //-----------------------------------------------------------------------------
 
-void GUI_ChipProfileEditor::refresh ( const ChipSettings& s )
+void GUI_ChipProfileEditor::refresh ( const libUltraSID::profiles::ChipProfile& profile )
 {
-	current = s;
+	current = profile;
 
-	panel.nameEdit.setText ( juce::String ( s.name ) );
-	panel.folderEdit.setText ( juce::String ( s.folder ) );
+	const auto&	s = profile.settings;
 
-	panel.capOld.setToggleState ( s.fltCapOld, juce::dontSendNotification );
-	panel.flt0Dac.slider.setValue ( s.flt0Dac, juce::dontSendNotification );
-	panel.fltGain.slider.setValue ( s.fltGain, juce::dontSendNotification );
-	panel.fltSat.slider.setValue ( s.fltSaturation, juce::dontSendNotification );
-	panel.resonance.slider.setValue ( s.fltResonance, juce::dontSendNotification );
-	panel.waveDC.slider.setValue ( s.waveDC, juce::dontSendNotification );
-	panel.extInDC.slider.setValue ( s.extInDC, juce::dontSendNotification );
+	panel.nameEdit.setText ( juce::String ( profile.name ) );
+	panel.folderEdit.setText ( juce::String ( profile.folder ) );
+
+	panel.capOld.setToggleState ( s.hasOldCapacitors, juce::dontSendNotification );
+	panel.flt0Dac.slider.setValue ( s.filterCurve, juce::dontSendNotification );
+	panel.fltGain.slider.setValue ( s.filterGain, juce::dontSendNotification );
+	panel.fltSat.slider.setValue ( s.filterSaturation, juce::dontSendNotification );
+	panel.resonance.slider.setValue ( s.filterResonance, juce::dontSendNotification );
+	panel.waveDC.slider.setValue ( s.waveDc, juce::dontSendNotification );
+	panel.extInDC.slider.setValue ( s.extInDc, juce::dontSendNotification );
 	panel.bias.slider.setValue ( s.voiceBias, juce::dontSendNotification );
 	panel.leakage.slider.setValue ( s.leakageRate, juce::dontSendNotification );
-	panel.cwsLevel.setSelectedId ( std::clamp ( s.cwsLevel, 0, 2 ) + 1, juce::dontSendNotification );
-	panel.cwsUltra.setToggleState ( s.cwsSawPulseUltra, juce::dontSendNotification );
+	panel.cwsLevel.setSelectedId ( int ( s.combinedWaveforms ) + 1, juce::dontSendNotification );
+	panel.cwsUltra.setToggleState ( s.hasUltraSawPulse, juce::dontSendNotification );
 
 	loopStartMS = loopEndMS = 0;
 	updateLoopLabel ();
 
 	updateTitle ();
 
-	player.pushLiveProfile ( s );
+	player.pushLiveSettings ( s );
 }
 //-----------------------------------------------------------------------------
 
 void GUI_ChipProfileEditor::pushFromControls ()
 {
-	player.pushLiveProfile ( settingsFromControls () );
+	player.pushLiveSettings ( settingsFromControls () );
 }
 //-----------------------------------------------------------------------------
 
-GUI_ChipProfileEditor::ChipSettings GUI_ChipProfileEditor::settingsFromControls () const
+libUltraSID::sid::Settings GUI_ChipProfileEditor::settingsFromControls () const
 {
-	auto	s = current;	// keeps approved status and the exceptions
+	libUltraSID::sid::Settings	s;
 
-	s.fltCapOld = panel.capOld.getToggleState ();
-	s.flt0Dac = panel.flt0Dac.slider.getValue ();
-	s.fltGain = panel.fltGain.slider.getValue ();
-	s.fltSaturation = panel.fltSat.slider.getValue ();
-	s.fltResonance = panel.resonance.slider.getValue ();
-	s.waveDC = panel.waveDC.slider.getValue ();
-	s.extInDC = panel.extInDC.slider.getValue ();
+	s.hasOldCapacitors = panel.capOld.getToggleState ();
+	s.filterCurve = panel.flt0Dac.slider.getValue ();
+	s.filterGain = panel.fltGain.slider.getValue ();
+	s.filterSaturation = panel.fltSat.slider.getValue ();
+	s.filterResonance = panel.resonance.slider.getValue ();
+	s.waveDc = panel.waveDC.slider.getValue ();
+	s.extInDc = panel.extInDC.slider.getValue ();
 	s.voiceBias = panel.bias.slider.getValue ();
 	s.leakageRate = panel.leakage.slider.getValue ();
-	s.cwsLevel = panel.cwsLevel.getSelectedItemIndex ();
-	s.cwsSawPulseUltra = panel.cwsUltra.getToggleState ();
+	s.combinedWaveforms = libUltraSID::sid::CombinedWaveforms ( panel.cwsLevel.getSelectedItemIndex () );
+	s.hasUltraSawPulse = panel.cwsUltra.getToggleState ();
 
 	return s;
 }
@@ -278,7 +280,7 @@ juce::String GUI_ChipProfileEditor::buildCsvRow () const
 {
 	const auto	s = settingsFromControls ();
 
-	static const ChipSettings	defaults;
+	const libUltraSID::sid::Settings	defaults;
 
 	auto fmt = [] ( const double v )
 	{
@@ -310,28 +312,28 @@ juce::String GUI_ChipProfileEditor::buildCsvRow () const
 
 	juce::String	cws;
 
-	if ( s.cwsLevel != defaults.cwsLevel || s.cwsSawPulseUltra )
+	if ( s.combinedWaveforms != defaults.combinedWaveforms || s.hasUltraSawPulse )
 	{
-		cws = cwsNames[ s.cwsLevel ];
-		if ( s.cwsSawPulseUltra )
+		cws = cwsNames[ size_t ( s.combinedWaveforms ) ];
+		if ( s.hasUltraSawPulse )
 			cws += "+";
 	}
 
 	const juce::StringArray	cells = {
-		quoted ( juce::String ( s.folder ) ),
-		quoted ( juce::String ( s.name ) ),
-		s.isApproved ? "approved" : "",
-		s.fltCapOld ? "old" : "",
-		num ( s.flt0Dac, defaults.flt0Dac ),
-		num ( s.fltGain, defaults.fltGain ),
-		num ( s.fltSaturation, defaults.fltSaturation ),
-		num ( s.fltResonance, defaults.fltResonance ),
-		num ( s.waveDC, defaults.waveDC ),
-		num ( s.extInDC, defaults.extInDC ),
+		quoted ( juce::String ( current.folder ) ),
+		quoted ( juce::String ( current.name ) ),
+		current.isApproved ? "approved" : "",
+		s.hasOldCapacitors ? "old" : "",
+		num ( s.filterCurve, defaults.filterCurve ),
+		num ( s.filterGain, defaults.filterGain ),
+		num ( s.filterSaturation, defaults.filterSaturation ),
+		num ( s.filterResonance, defaults.filterResonance ),
+		num ( s.waveDc, defaults.waveDc ),
+		num ( s.extInDc, defaults.extInDc ),
 		num ( s.voiceBias, defaults.voiceBias ),
 		cws,
 		num ( s.leakageRate, defaults.leakageRate ),
-		quoted ( juce::String ( s.exceptionsCsv ) ),
+		quoted ( juce::String ( current.exceptionsCsv ) ),
 	};
 
 	return cells.joinIntoString ( "," );
