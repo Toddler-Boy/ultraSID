@@ -315,35 +315,10 @@ foreach(_t liblzma libgnu archive_static mp3lame fmt melatonin_inspector melaton
   endif()
 endforeach()
 
-# PGO for the emulation core (Tools/pgo: profile-list.txt scopes it, train.sh
-# writes the profile, one per mangling; a present profile is always used)
-option (ULTRA_PGO_GENERATE "Instrument the emulation core for a PGO training run" OFF)
-set (pgo_list ${CMAKE_CURRENT_SOURCE_DIR}/Tools/pgo/profile-list.txt)
-if (WIN32)
-	set (pgo_profile ${CMAKE_CURRENT_SOURCE_DIR}/Tools/pgo/sidplayez-msvc.profdata)
-else ()
-	set (pgo_profile ${CMAKE_CURRENT_SOURCE_DIR}/Tools/pgo/sidplayez-itanium.profdata)
-endif ()
-set_property (DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${pgo_list} ${pgo_profile}.commit)
-
-# Profiled files that changed since the training have lost part of the profile.
-# Exit code 1 = changed; CI's shallow clones lack the trained commit (128)
-if (EXISTS ${pgo_profile}.commit)
-	file (READ ${pgo_profile}.commit pgo_trained)
-	string (STRIP "${pgo_trained}" pgo_trained)
-	file (STRINGS ${pgo_list} pgo_sources REGEX "^source:")
-	list (TRANSFORM pgo_sources REPLACE "^source:\\*libSidplayEZ\\*" "")
-	execute_process (COMMAND git -C ${CMAKE_CURRENT_SOURCE_DIR}/Source/libSidplayEZ diff --quiet ${pgo_trained} HEAD -- ${pgo_sources}
-					 RESULT_VARIABLE pgo_changed ERROR_QUIET)
-	if (pgo_changed EQUAL 1)
-		message (WARNING "Profiled libSidplayEZ files changed since the PGO training at ${pgo_trained}: run Tools/pgo/train.sh")
-	endif ()
-endif ()
-
 # Own targets: no module scanning, finite-math-only off (same reasons as fmt
-# above); DSP adds the fast-math set, PGO the profile
+# above); DSP adds the fast-math set
 function (ultra_target target)
-	cmake_parse_arguments (arg "DSP;PGO" "" "" ${ARGN})
+	cmake_parse_arguments (arg "DSP" "" "" ${ARGN})
 	set_target_properties (${target} PROPERTIES CXX_SCAN_FOR_MODULES OFF)
 	if (arg_DSP AND WIN32)
 		target_compile_options (${target} PRIVATE -Wno-missing-braces $<$<CONFIG:Release,Development>:/clang:-O3> /clang:-fno-math-errno /clang:-ffast-math /clang:-fno-finite-math-only /clang:-msse4.2 /clang:-ffp-contract=fast /clang:-funsafe-math-optimizations)
@@ -352,41 +327,25 @@ function (ultra_target target)
 	elseif (WIN32)
 		target_compile_options (${target} PRIVATE -Wno-missing-braces /clang:-fno-finite-math-only)
 	endif ()
-	if (arg_PGO AND ULTRA_PGO_GENERATE)
-		set (pgo_flags -fprofile-instr-generate -fprofile-list=${pgo_list})
-		if (NOT WIN32)
-			target_link_options (${target} PRIVATE -fprofile-instr-generate)
-		endif ()
-	elseif (arg_PGO AND EXISTS ${pgo_profile})
-		set (pgo_flags -fprofile-instr-use=${pgo_profile} -fprofile-list=${pgo_list} -Wno-profile-instr-unprofiled)
-	endif ()
-	if (pgo_flags AND WIN32)
-		list (TRANSFORM pgo_flags PREPEND /clang:)
-	endif ()
-	if (pgo_flags)
-		target_compile_options (${target} PRIVATE ${pgo_flags})
-	endif ()
 endfunction ()
 
 # Framework-free test executable, never part of the normal build
 function (ultra_test target)
-	cmake_parse_arguments (arg "DSP;PGO" "" "" ${ARGN})
+	cmake_parse_arguments (arg "DSP" "" "" ${ARGN})
 	add_executable (${target} EXCLUDE_FROM_ALL ${arg_UNPARSED_ARGUMENTS})
 	target_include_directories (${target} PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/Source)
 	target_compile_definitions (${target} PRIVATE _CRT_SECURE_NO_WARNINGS)
 	set_target_properties (${target} PROPERTIES FOLDER Tests)
 	set (opts)
-	foreach (opt DSP PGO)
-		if (arg_${opt})
-			list (APPEND opts ${opt})
-		endif ()
-	endforeach ()
+	if (arg_DSP)
+		set (opts DSP)
+	endif ()
 	ultra_target (${target} ${opts})
 endfunction ()
 
 # juce_core console app, never part of the normal build
 function (ultra_console_app target folder)
-	cmake_parse_arguments (arg "DSP;PGO" "" "" ${ARGN})
+	cmake_parse_arguments (arg "DSP" "" "" ${ARGN})
 	juce_add_console_app (${target} PRODUCT_NAME ${target})
 	target_sources (${target} PRIVATE ${arg_UNPARSED_ARGUMENTS})
 	target_include_directories (${target} PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/Source)
@@ -398,11 +357,9 @@ function (ultra_console_app target folder)
 		set_target_properties (${target}_rc_lib PROPERTIES FOLDER utility)
 	endif ()
 	set (opts)
-	foreach (opt DSP PGO)
-		if (arg_${opt})
-			list (APPEND opts ${opt})
-		endif ()
-	endforeach ()
+	if (arg_DSP)
+		set (opts DSP)
+	endif ()
 	ultra_target (${target} ${opts})
 endfunction ()
 
@@ -539,7 +496,7 @@ target_compile_definitions (ultraSID PRIVATE
 								$<$<NOT:$<CONFIG:Release>>:ULTRA_SHARED_DATA_DIR="${CMAKE_CURRENT_SOURCE_DIR}/Source/ultra-shared/Data">
 							)
 
-ultra_target (ultraSID DSP PGO)
+ultra_target (ultraSID DSP)
 
 if (APPLE)
 	set_target_properties(ultraSID PROPERTIES
@@ -620,7 +577,7 @@ endif()
 # merged emulation TU, and therefore app-equivalent performance numbers.
 set (sidplayez_test_sources ${source_files})
 list (FILTER sidplayez_test_sources INCLUDE REGEX "/libSidplayEZ/.*\\.(c|cpp)$")
-ultra_console_app (sidplay_ab_test Tests DSP PGO Tests/sidplay_ab_test.cpp ${sidplayez_test_sources}
+ultra_console_app (sidplay_ab_test Tests DSP Tests/sidplay_ab_test.cpp ${sidplayez_test_sources}
 	Source/Config/HVSCSource.cpp
 	Source/ultra-shared/Config/PakFile.cpp
 	Source/ultra-shared/Config/ZipFolder.cpp)
@@ -747,7 +704,7 @@ target_compile_definitions (sid_scanner PRIVATE
 							)
 
 set_target_properties (sid_scanner PROPERTIES EXCLUDE_FROM_ALL TRUE UNITY_BUILD ON UNITY_BUILD_MODE GROUP)
-ultra_target (sid_scanner DSP PGO)
+ultra_target (sid_scanner DSP)
 if (WIN32)
 	# Symbols for the optimized config, so crashes in real rendering speed stay debuggable
 	target_compile_options (sid_scanner PRIVATE $<$<CONFIG:Development>:/Z7>)

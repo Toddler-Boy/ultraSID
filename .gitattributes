@@ -2,4 +2,3 @@
 *.jucer text eol=crlf
 *.sh text eol=lf
 *.desktop text eol=lf
-*.profdata binary
