@@ -13,9 +13,9 @@ fi
 rm -f "$BUILD_DIR"/CMakeFiles/fc-stamp/{juce,melatonin_inspector,melatonin_blur}/update.stamp
 
 case "$TOOLCHAIN" in
-    vs)    cmake --preset vs "${SEED_ARGS[@]}" 2>&1 | tee "$LOG_DIR/configure.log" ;;
-    xcode) cmake -S . -B "$BUILD_DIR" -G Ninja -DCMAKE_BUILD_TYPE=Release 2>&1 | tee "$LOG_DIR/configure.log" ;;
-    *)     cmake --preset "$TOOLCHAIN" -B "$BUILD_DIR" 2>&1 | tee "$LOG_DIR/configure.log" ;;
+    vs)    cmake --preset vs -Wno-author "${SEED_ARGS[@]}" 2>&1 | tee "$LOG_DIR/configure.log" ;;
+    xcode) cmake -S . -B "$BUILD_DIR" -G Ninja -Wno-author -DCMAKE_BUILD_TYPE=Release 2>&1 | tee "$LOG_DIR/configure.log" ;;
+    *)     cmake --preset "$TOOLCHAIN" -B "$BUILD_DIR" -Wno-author 2>&1 | tee "$LOG_DIR/configure.log" ;;
 esac
 
 # Skip git checkout lines quoting commit messages
