@@ -497,45 +497,13 @@ void GUI_ultraSID::updateFooterThumbnail ( const std::string& tunename )
 void GUI_ultraSID::updateColors ()
 {
 	const auto	bgCol = findColour ( UI::colors::window );
-	const auto	textCol = findColour ( UI::colors::text );
-	UI::setShades ( bgCol, textCol );
 
-	const auto	darkCol = UI::getShade ( 0.1f );
-	const auto	bento = bgCol;
-	auto&	laf = getLookAndFeel ();
+	UI::updateDerivedColors ( getLookAndFeel () );
 
-	laf.setColour ( juce::ResizableWindow::backgroundColourId, bgCol );
-	laf.setColour ( juce::TextEditor::backgroundColourId, darkCol );
-	laf.setColour ( juce::TextButton::buttonColourId, juce::Colours::orangered );
-
-	laf.setColour ( UI::colors::bento, bento );
-	laf.setColour ( UI::colors::textMuted, UI::getShade ( 0.5f ) );
-	laf.setColour ( UI::colors::accentBright, UI::getColorWithPerceivedBrightness ( laf.findColour ( UI::colors::accent ), 0.6f ) );
-
-	// Set some JUCE colors
+	if ( auto p = findParentComponentOfClass<juce::DocumentWindow> () )
 	{
-		laf.setColour ( juce::TooltipWindow::backgroundColourId, darkCol );
-
-		laf.setColour ( juce::ScrollBar::backgroundColourId, UI::getShade ( 1.0f / 32.0f ) );
-		laf.setColour ( juce::ScrollBar::thumbColourId, UI::getShade ( 0.25f ) );
-		laf.setColour ( juce::ScrollBar::trackColourId, UI::getShade ( 0.5f ) );
-
-		const auto	comboCol = UI::getShade ( 0.2f );
-
-		laf.setColour ( juce::ComboBox::backgroundColourId, comboCol );
-		laf.setColour ( juce::ComboBox::buttonColourId, comboCol );
-		laf.setColour ( juce::ComboBox::textColourId, textCol );
-		laf.setColour ( juce::ComboBox::arrowColourId, textCol );
-
-		laf.setColour ( juce::PopupMenu::backgroundColourId, darkCol );
-		laf.setColour ( juce::PopupMenu::textColourId, textCol );
-		laf.setColour ( juce::PopupMenu::highlightedBackgroundColourId, UI::getShade ( 0.2f ) );
-
-		if ( auto p = findParentComponentOfClass<juce::DocumentWindow> () )
-		{
-			p->setBackgroundColour ( bgCol );
-			p->sendLookAndFeelChange ();
-		}
+		p->setBackgroundColour ( bgCol );
+		p->sendLookAndFeelChange ();
 	}
 
 	mainScreen.pages.setCRTBackground ( bgCol );
